@@ -6,6 +6,8 @@
 
 [进入逐篇试验流程图](paper-workflows.md) · [血检论文流程图](blood-test-lumipulse.md) · [原有 2006–2026 详表](timeline-2006-2026.md)
 
+**逐篇证据正文：** [标志物论文专章：影像、脑脊液与血检](biomarker-research.md) · [多组学论文专章：遗传、单核、空间与蛋白代谢](omics-research.md)
+
 ## 总图：按研究阶段
 
 ![1997–2026 五阶段流程图](images/map-30-overview.svg)
