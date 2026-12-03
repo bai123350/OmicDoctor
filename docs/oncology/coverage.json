@@ -139,5 +139,14 @@
       "status": "evidence-draft",
       "research_deep_dive": "docs/prostate-cancer/prostate-prg4-psma-evidence.md"
     }
+  ],
+  "research_supplements": [
+    {
+      "slug": "bladder-urothelial-carcinoma",
+      "title": "膀胱尿路上皮癌",
+      "status": "research-supplement-only",
+      "directory": "docs/bladder-urothelial-carcinoma/",
+      "article": "docs/bladder-urothelial-carcinoma/perioperative-biomarker-evidence.md"
+    }
   ]
 }
