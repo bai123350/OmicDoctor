@@ -2,6 +2,8 @@
 
 先看研究设计，再看效果和风险。每张图按研究问题、筛选、随机分组、随访与分析、临床结果、安全性和适用边界阅读。图是根据原文自绘的教学图，不是原论文截图；没有重算个体数据。
 
+诊断类研究见 [血检论文流程图](blood-test-lumipulse.md)，区分阳性预测值和敏感度。
+
 ## Clarity AD：lecanemab
 
 van Dyck 等 · NEJM · 2022 年在线发表／2023 年卷期 · DOI `10.1056/NEJMoa2212948` · [正文、图表与方法](https://mediacenteratypon.nejmgroup-production.org/NEJMoa2212948.pdf) · [PubMed · 36449413](https://pubmed.ncbi.nlm.nih.gov/36449413/) · [试验注册 · NCT03887455](https://clinicaltrials.gov/study/NCT03887455)

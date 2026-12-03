@@ -2,7 +2,7 @@
 
 从 1997 到 2026，共 30 个历年，逐年有引文。流程图按问题把里程碑串起来：箭头表示阅读或研究问题的推进，不代表论文之间有直接因果关系。选录代表性论文并标出个别框架、指南和监管节点，不是系统综述，也不声称收全。核对至 2026-12-03。
 
-[进入逐篇试验流程图](paper-workflows.md) · [原有 2006–2026 详表](timeline-2006-2026.md)
+[进入逐篇试验流程图](paper-workflows.md) · [血检论文流程图](blood-test-lumipulse.md) · [原有 2006–2026 详表](timeline-2006-2026.md)
 
 ## 总图：按研究阶段
 
@@ -33,6 +33,9 @@
 - **2020｜p-tau217：从脑走向血**：用多个队列比较 AD 与其他病因。提供特定条件下的区分能力证据。 **边界：** 不能外推到所有产品与无症状筛查。 [来源](https://jamanetwork.com/journals/jama/fullarticle/2768841)
 - **2025｜特定血检进入美国临床用途**：FDA 授权材料；这一节点是监管决定，不是研究论文。用于辅助评估有症状者，不作独立确诊。 **边界：** 不能把一种产品的用途外推到所有血检。 [来源](https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease)
 - **2026｜tau PET：比较范围与负荷**：四队列比较异常信号覆盖范围和区域平均负荷。空间范围与强度不完全是同一维度。 **边界：** 仍不是个人自读 PET 的诊断阈值。 [来源](https://pubmed.ncbi.nlm.nih.gov/42449130/)
+
+- **Lumipulse 原始验证论文公开。** 499 人是支持 2025 年美国 FDA 放行的同一批资料；219 阳性、98 不确定、182 阴性。 [来源](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71644) · [血检论文流程图](blood-test-lumipulse.md) **边界：** 不是独立复现；97.6% 敏感度不含不确定结果。
+- **美国 FDA 放行 Elecsys pTau217。** 2026-08-19 放行；测 pTau217 浓度，不是 Lumipulse 的比值。 [来源](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261686) · [血检论文流程图](blood-test-lumipulse.md) **边界：** 预测值随人群及场景变化；不能外推中国授权。
 
 ## 病程干预：成功与失败
 
@@ -76,7 +79,7 @@
 - **2025｜US POINTER：结构化与自我指导**：两种生活方式干预，随机比较两年。认知复合评分变化差有利于结构化方案。 **边界：** 不是证明少发多少 AD。 [来源](https://pubmed.ncbi.nlm.nih.gov/40720610/)
 - **2026｜p-tau217：预测不等于确认病因**：多队列用基线血检预测随访中的认知受损进展。提供预后风险证据。 **边界：** 实际使用还要看校准、绝对风险和当地人群。 [来源](https://pubmed.ncbi.nlm.nih.gov/42449500/)
 
-## 逐年证据索引：30 年、50 条
+## 逐年证据索引：30 年、52 条
 
 ### 1997
 
@@ -213,6 +216,8 @@
 
 ### 2026
 
+- **Lumipulse 原始验证论文公开。** 499 人是支持 2025 年美国 FDA 放行的同一批资料；219 阳性、98 不确定、182 阴性。 [来源](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71644) · [血检论文流程图](blood-test-lumipulse.md) **边界：** 不是独立复现；97.6% 敏感度不含不确定结果。
+- **美国 FDA 放行 Elecsys pTau217。** 2026-08-19 放行；测 pTau217 浓度，不是 Lumipulse 的比值。 [来源](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261686) · [血检论文流程图](blood-test-lumipulse.md) **边界：** 预测值随人群及场景变化；不能外推中国授权。
 - **evoke / evoke+ 阴性。** 3,808 人随机入组；口服 semaglutide 在两个Ⅲ期试验均未改善 104 周 CDR-SB 主要终点，差值分别 −0.08（95% CI −0.35 至 0.20）和 +0.10（−0.17 至 0.38）。 [Lancet 原始试验](https://pubmed.ncbi.nlm.nih.gov/41865758/) **边界：** 真实世界关联或候选机制，不能覆盖针对同一治疗问题的阴性随机试验；该结论不是对所有代谢干预问题的回答。
 - **tau PET 从负荷走向空间范围。** 四个队列共 2,459 人，898 人有纵向随访，最长约 7 年；分别比较信号覆盖范围及区域平均负荷。 [原文含方法与图表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375551/) **边界：** 两类指标反映不同维度；示踪剂、区域阈值和队列差异需要核对，不是每个人可共用的读片阈值。
 - **血液 p-tau217 和预后风险。** 多队列研究 2,684 人，在中位 5.4 年随访中记录 478 个认知受损进展事件，分析基线值与后续风险。 [原始研究](https://pubmed.ncbi.nlm.nih.gov/42449500/) **边界：** 预测“以后可能进展”与确认“当下由 AD 导致”是不同任务。需看绝对风险、校准、当地人群及具体平台。
