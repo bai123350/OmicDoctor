@@ -4,7 +4,33 @@
 
 [完整疾病正文](complete-guide.md) · [1997–2026 逐年证据索引](research-map-1997-2026.md) · [标志物论文专章](biomarker-research.md) · [多组学论文专章](omics-research.md)
 
-![按五个时期的重大论文研究路线](images/paper-timeline-roadmap.svg)
+## 论文发现横轴
+
+轴上方：病理、标志物和多组学。轴下方：治疗试验、预防和照护。同年发现共用一个刻度，沿引线错开。相邻刻度按收录年份排列，间距不代表实际相隔年数。 网页版提供横向滚动；这里分段展示，避免单张长图缩小后难以辨认。
+
+**1907–1992**
+
+![1907 到 1992：年份横排，研究发现在轴的上方与下方](images/paper-timeline-roadmap.svg)
+
+**1993–2006**
+
+![1993 到 2006：年份横排，研究发现在轴的上方与下方](images/paper-timeline-part-02.svg)
+
+**2008–2014**
+
+![2008 到 2014：年份横排，研究发现在轴的上方与下方](images/paper-timeline-part-03.svg)
+
+**2015–2020**
+
+![2015 到 2020：年份横排，研究发现在轴的上方与下方](images/paper-timeline-part-04.svg)
+
+**2021–2025**
+
+![2021 到 2025：年份横排，研究发现在轴的上方与下方](images/paper-timeline-part-05.svg)
+
+**2026**
+
+![2026：年份横排，研究发现在轴的上方与下方](images/paper-timeline-part-06.svg)
 
 ## 跨年份研究主线
 
