@@ -8,6 +8,8 @@
 
 **逐篇证据正文：** [标志物论文专章：影像、脑脊液与血检](biomarker-research.md) · [多组学论文专章：遗传、单核、空间与蛋白代谢](omics-research.md)
 
+**按年份读重大论文：** [阿尔茨海默病重大论文时间线](paper-discovery-timeline.md)（含各节点原文和学术检索入口）。本页保留 30 年逐年索引。
+
 ## 总图：按研究阶段
 
 ![1997–2026 五阶段流程图](images/map-30-overview.svg)

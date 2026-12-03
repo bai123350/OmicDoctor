@@ -6,6 +6,8 @@
 
 **本次重点：** [标志物论文专章：影像、脑脊液与血检](biomarker-research.md) · [多组学论文专章：遗传、单核、空间与蛋白代谢](omics-research.md)
 
+**按年份读重大论文：** [阿尔茨海默病重大论文时间线](paper-discovery-timeline.md)
+
 ## 正文包括什么
 
 - **[01｜疾病是怎么被认识的：从症状到病理](complete-guide.md#ch-01-foundations)**：同一个词常被用来指病理、临床病因和痴呆阶段。先分清这三层，后面的检测和药物才不会被误读。

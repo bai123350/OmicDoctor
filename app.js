@@ -33,7 +33,8 @@ function renderDetail(focus){
   const biomarkers=el('a','标志物论文专章：影像、脑脊液与血检');biomarkers.href='docs/alzheimers/biomarker-research.html';
   const omics=el('a','多组学论文专章：遗传、单核、空间与蛋白代谢');omics.href='docs/alzheimers/omics-research.html';
   const research=el('p');research.append(biomarkers,' · ',omics);header.append(research);
-  const links=el('p');links.append(illustrated,' · ',papers,' · ',map);
+  const timeline=el('a','阿尔茨海默病重大论文时间线');timeline.href='docs/alzheimers/paper-discovery-timeline.html';
+  const links=el('p');links.append(timeline,' · ',illustrated,' · ',papers,' · ',map);
   header.append(links);
  }
  detail.append(header);
