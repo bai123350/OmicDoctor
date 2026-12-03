@@ -1,0 +1,51 @@
+const el=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e};
+const query=document.getElementById('query'), results=document.getElementById('results'), detail=document.getElementById('detail');
+const count=document.getElementById('count');
+function renderList(){
+ const found=search(query.value);
+ count.textContent=found.length+' / '+catalog.length;
+ results.replaceChildren();
+ if(!found.length)results.append(el('p','未找到已收录的疾病。试试英文名或简称。'));
+ for(const d of found){
+  const card=el('a',undefined,'card');card.href='#'+d.id;
+  card.append(el('span',d.system,'eyebrow'),el('h3',d.name),el('p',d.lead),el('small',d.status+' · 查看证据 →'));
+  results.append(card);
+ }
+}
+function renderDetail(focus){
+ const id=location.hash.slice(1).split('--')[0],d=catalog.find(x=>x.id===id);
+ detail.hidden=!d;
+ detail.replaceChildren();
+ if(!d)return;
+ const header=el('div',undefined,'detailhead');
+ header.append(el('div',d.system+' / '+d.status,'eyebrow'),el('h2',d.name),el('p',d.english+' · 来源核对：'+d.checked));
+ detail.append(header);
+ const nav=el('nav',undefined,'toc');nav.setAttribute('aria-label','疾病章节');
+ for(const [key,label] of Object.entries(sections)){
+  const a=el('a',label);a.href='#'+id+'--'+key;nav.append(a);
+ }
+ detail.append(nav);
+ for(const [key,label] of Object.entries(sections)){
+  const section=el('section',undefined,'entry');section.id=id+'--'+key;section.append(el('h3',label));
+  if(!d.entries[key].length)section.append(el('p','待补：本版没有纳入足够来源，暂不撰写结论。','muted'));
+  for(const [title,body,level,refs] of d.entries[key]){
+   const row=el('div',undefined,'claim'),head=el('h4',title);
+   head.append(' ',el('span',level,'pill'));
+   row.append(head,el('p',body));
+   const links=el('ul',undefined,'refs');
+   for(const i of refs){
+    const [name,url]=d.sources[i-1], a=el('a','['+i+'] '+name), li=el('li');a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);links.append(li);
+   }
+   row.append(links);section.append(row);
+  }
+  detail.append(section);
+ }
+ const gaps=el('section',undefined,'entry');gaps.append(el('h3','尚未覆盖'));const list=el('ul');
+ for(const gap of d.gaps)list.append(el('li',gap));gaps.append(list);detail.append(gaps);
+ const sub=location.hash.slice(1);
+ if(sub!==id) document.getElementById(sub)?.scrollIntoView();
+ else if(focus){detail.focus();detail.scrollIntoView()}
+}
+query.addEventListener('input',renderList);
+window.addEventListener('hashchange',()=>renderDetail(true));
+renderList();renderDetail(false);
