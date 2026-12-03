@@ -1,0 +1,97 @@
+{
+  "revision": "2026-12-03",
+  "classification": {
+    "iarc": "https://tumourclassification.iarc.who.int/",
+    "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
+    "nci": "https://www.cancer.gov/types"
+  },
+  "tier": "topic-index-not-complete",
+  "families": [
+    {
+      "name": "胸部",
+      "scope": "非小细胞肺癌已写；小细胞肺癌、肺神经内分泌肿瘤、胸腺肿瘤、胸膜间皮瘤待扩"
+    },
+    {
+      "name": "乳腺",
+      "scope": "HR 阳性、HER2 阳性、三阴性及罕见组织学类型待扩"
+    },
+    {
+      "name": "肝胆胰",
+      "scope": "肝细胞癌已写；肝内胆管、肝外胆管、胆囊、混合型肝癌、胰腺导管腺癌待扩"
+    },
+    {
+      "name": "消化道",
+      "scope": "结直肠腺癌已写；食管鳞癌与腺癌、胃癌、小肠癌、肛管癌待扩"
+    },
+    {
+      "name": "妇科",
+      "scope": "高级别浆液性癌已写；其他卵巢亚型、子宫内膜癌、宫颈癌、阴道和外阴癌待扩"
+    },
+    {
+      "name": "泌尿与男性生殖",
+      "scope": "前列腺、肾细胞、尿路上皮、睾丸生殖细胞及阴茎癌待扩"
+    },
+    {
+      "name": "皮肤",
+      "scope": "黑色素瘤、皮肤鳞癌、基底细胞癌、Merkel 细胞癌待扩"
+    },
+    {
+      "name": "头颈",
+      "scope": "口腔、口咽、鼻咽、下咽、喉、鼻腔鼻窦、唾液腺待扩"
+    },
+    {
+      "name": "内分泌与神经内分泌",
+      "scope": "甲状腺、肾上腺皮质及各器官神经内分泌肿瘤待扩"
+    },
+    {
+      "name": "眼和中枢神经系统",
+      "scope": "眼内黑色素瘤、视网膜母细胞瘤；胶质瘤、脑膜瘤恶性类型及其他中枢病种待扩"
+    },
+    {
+      "name": "骨、软组织和间叶肿瘤",
+      "scope": "骨肉瘤、尤文肉瘤、脂肪肉瘤、平滑肌肉瘤、胃肠间质瘤等待扩"
+    },
+    {
+      "name": "造血和淋巴系统",
+      "scope": "急慢性白血病、不同 B/T/NK 细胞淋巴瘤、浆细胞肿瘤及髓系肿瘤待扩"
+    },
+    {
+      "name": "儿童专章",
+      "scope": "神经母细胞瘤、肾母细胞瘤、肝母细胞瘤等，及跨器官儿童特定分子亚型待扩"
+    },
+    {
+      "name": "其他分层与交叉入口",
+      "scope": "原发不明癌、罕见实体、遗传易感和跨癌种靶点专题待扩；交叉引用不重复计数"
+    }
+  ],
+  "written": [
+    {
+      "slug": "hepatocellular-carcinoma",
+      "language": "zh-CN",
+      "title": "肝细胞癌",
+      "milestones": 12,
+      "status": "evidence-draft"
+    },
+    {
+      "slug": "non-small-cell-lung-cancer",
+      "language": "zh-CN",
+      "title": "非小细胞肺癌",
+      "milestones": 10,
+      "status": "evidence-draft"
+    },
+    {
+      "slug": "high-grade-serous-carcinoma",
+      "language": "zh-CN",
+      "title": "高级别浆液性癌",
+      "milestones": 10,
+      "status": "evidence-draft"
+    },
+    {
+      "slug": "colorectal-adenocarcinoma",
+      "language": "zh-CN",
+      "title": "结直肠腺癌",
+      "milestones": 9,
+      "status": "evidence-draft"
+    }
+  ]
+}
