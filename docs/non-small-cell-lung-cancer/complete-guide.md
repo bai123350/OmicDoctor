@@ -1,5 +1,9 @@
 # 非小细胞肺癌（NSCLC）：从肺结节到精准治疗
 
+先区别肺结节和组织诊断 → 从筛查 CT 到病理、分期与基因检测 → 区分术后、不可切除局部晚期和转移治疗 → 深读 ctDNA、演化与空间免疫。
+
+[标志物专章](biomarker-research.md) · [多组学专章](omics-research.md) · [重大论文横向时间线](paper-discovery-timeline.md)
+
 [回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/non-small-cell-lung-cancer-workflow.svg)
@@ -30,25 +34,8 @@
 
 Salcher 等整合 29 套数据、318 人、556 份样本约 128 万个单细胞，发现组织驻留中性粒细胞异质性；某些表达签名与抗 PD-L1 治疗失败相关，不代表已找到经临床验证的选药工具。Sorin 等以成像质谱流式描绘 416 名肺腺癌患者组织中逾 160 万细胞的空间蛋白，将细胞邻域与术后结局连接。空间蛋白不是空间 RNA，切除样本不代表活检病例或所有亚型；验证时按患者划分数据，防止同一人的组织芯跨到训练集和验证集。[Salcher 原文](https://doi.org/10.1016/j.ccell.2022.10.008) · [Sorin 原文](https://doi.org/10.1038/s41586-022-05672-3)
 
-## 重大论文横向时间线
+## 把虚构报告放回就诊路径
 
-年份在横轴上。上方是病理、标志物与组学；下方是干预、预防、筛查策略和照护。相邻刻度并非实际年距。每个节点可追到正式来源，历史试验不代替当前指南。
-
-![非小细胞肺癌：2004–2011 横轴主要研究](images/non-small-cell-lung-cancer-timeline-1.svg)
-
-![非小细胞肺癌：2021–2024 横轴主要研究](images/non-small-cell-lung-cancer-timeline-2.svg)
-
-| 年份 | 主要发现与证据边界 | 论文入口 |
-| --- | --- | --- |
-| 2004 | **EGFR 变异与吉非替尼应答。** 发现特定的体细胞变异；不是所有 EGFR 检出都对应同一药物。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/15118073/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=15118073%20EGFR) |
-| 2007 | **EML4–ALK 融合。** 找到另一种分子驱动线索，不等于所有肺癌共有该融合。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/17625570/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=17625570%20EML4ALK) |
-| 2010 | **早期姑息照护随机研究。** 在转移性 NSCLC 中检验并行照护；不是停用抗癌治疗。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/20818875/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=20818875) |
-| 2011 | **NLST 低剂量 CT 筛查。** 比较的是适当风险人群的癌症死亡率，不是检出率。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/21714641/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=21714641%20NLST%20%20CT) |
-| 2021 | **KEYNOTE-024 五年随访。** 高 TPS 且无敏感 EGFR/ALK 人群，不能泛化到所有病例。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33872070/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=33872070%20KEYNOTE-024) |
-| 2022 | **PACIFIC 五年生存。** 不可切除 III 期同步放化疗后未进展者。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/35108059/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=35108059%20PACIFIC) |
-| 2023 | **肺腺癌空间免疫图谱。** 空间蛋白邻域与结局关联，不是已验证的用药检测。 | [正式原文](https://doi.org/10.1038/s41586-022-05672-3) · [PubMed 检索](https://pubmed.ncbi.nlm.nih.gov/?term=10.1038%2Fs41586-022-05672-3%5BAID%5D) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1038%2Fs41586-022-05672-3) |
-| 2023 | **ADAURA 总生存结果。** 完全切除并有特定 EGFR 变异者。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/37272535/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=37272535%20ADAURA) |
-| 2024 | **ALINA 术后 ALK 靶向。** 两年无病生存改善，初报总生存尚不成熟。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/38598794/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=38598794%20ALINA%20%20ALK) |
-| 2024 | **LAURA 放化疗后 EGFR 靶向。** 适用试验定义的不可切除 III 期人群。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/38828946/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=38828946%20LAURA%20%20EGFR) |
+**报告示例（虚构）**：「低剂量 CT 见右上叶结节，建议比较前片」。先区分筛查还是因症状完善的诊断检查；核对结节大小、实性成分及历次是否变化。随访提示不等于病理确诊，也不等于已经获得 TNM 分期。[专业来源](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq)
 
 **编辑状态：** 首版专题草稿，来源核对日期 2026-12-03。适应证以所在地当前正式说明书为准。图为自制教学示意，不展示可识别病人资料；未重跑原始多组学数据。

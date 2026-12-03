@@ -1,5 +1,9 @@
 # 结直肠腺癌：从息肉、病理分期到分子指导治疗
 
+先辨结肠和直肠 → 从 FIT、内镜病理走到分期 → 比较不同阶段与部位的治疗 → 深读 MMR/MSI、RAS、ctDNA 和单细胞／空间分类。
+
+[标志物专章](biomarker-research.md) · [多组学专章](omics-research.md) · [重大论文横向时间线](paper-discovery-timeline.md)
+
 [回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/colorectal-adenocarcinoma-workflow.svg)
@@ -28,26 +32,8 @@ DYNAMIC 随机分配 455 名术后 II 期患者，按术后 ctDNA 指导策略�
 
 TCGA 分析 276 例，建立高突变与非高突变等研究分层，不应当作后续个体用药算法。Pelka 等采集 62 名未经治疗患者的原发肿瘤和部分匹配癌旁组织，获得 371,223 个细胞转录谱，用空间信息观察肿瘤中免疫邻域。dMMR 更常见由活化 T 细胞、趋化因子相关的癌细胞和髓系细胞组成的邻域；空间富集提示机制，但不能以细胞数充当独立病例数，也未证明可替代来源清晰的 MSI/MMR 临床检测。复现至少应有患者、部位、样本和组织分区的明确对应。[TCGA 原始研究](https://pubmed.ncbi.nlm.nih.gov/22810696/) · [Pelka 原文与图](https://pmc.ncbi.nlm.nih.gov/articles/PMC8772395/)
 
-## 重大论文横向时间线
+## 把虚构报告放回就诊路径
 
-年份在横轴上。上方是病理、标志物与组学；下方是干预、预防、筛查策略和照护。相邻刻度并非实际年距。每个节点可追到正式来源，历史试验不代替当前指南。
-
-![结直肠腺癌：1988–2020 横轴主要研究](images/colorectal-adenocarcinoma-timeline-1.svg)
-
-![结直肠腺癌：2021–2025 横轴主要研究](images/colorectal-adenocarcinoma-timeline-2.svg)
-
-![结直肠腺癌：2026–2026 横轴主要研究](images/colorectal-adenocarcinoma-timeline-3.svg)
-
-| 年份 | 主要发现与证据边界 | 论文入口 |
-| --- | --- | --- |
-| 1988 | **多阶段病变与驱动改变。** 群体模型，不是每例固定演化顺序。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/2841597/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=2841597) |
-| 2012 | **TCGA 结直肠多组学。** 276 例分子研究；不是个人结局预测。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/22810696/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=22810696%20TCGA) |
-| 2013 | **PRIME 扩展 RAS 分析。** 筛选抗 EGFR 适用分子人群，需考虑侧别与阶段。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/24024839/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=24024839%20PRIME%20%20RAS) |
-| 2020 | **KEYNOTE-177 一线免疫试验。** MSI-H/dMMR 人群；不能套到 MSS。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33264544/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=33264544%20KEYNOTE-177) |
-| 2021 | **单细胞与空间免疫邻域。** 细胞空间关系和病理相关，不等于选药验证。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/34450029/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=34450029) |
-| 2022 | **DYNAMIC 术后 II 期策略。** 减少化疗使用，不是每位阳性患者获益证明。 | [正式原文](https://doi.org/10.1056/NEJMoa2200075) · [PubMed 检索](https://pubmed.ncbi.nlm.nih.gov/?term=10.1056%2FNEJMoa2200075%5BAID%5D) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1056%2FNEJMoa2200075) |
-| 2023 | **PROSPECT 选择性改变放疗路径。** 只适用于研究定义的直肠癌人群。 | [正式原文](https://doi.org/10.1056/NEJMoa2303269) · [PubMed 检索](https://pubmed.ncbi.nlm.nih.gov/?term=10.1056%2FNEJMoa2303269%5BAID%5D) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1056%2FNEJMoa2303269) |
-| 2025 | **DYNAMIC-III 降阶未达标准。** ctDNA 阴性不足以跨分期决定减量。 | [正式原文](https://doi.org/10.1038/s41591-025-04030-w) · [PubMed 检索](https://pubmed.ncbi.nlm.nih.gov/?term=10.1038%2Fs41591-025-04030-w%5BAID%5D) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1038%2Fs41591-025-04030-w) |
-| 2026 | **ATOMIC：III 期 dMMR 术后。** 三年无病生存证据，不外推不同部位和类型。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41880612/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=41880612%20ATOMICIII%20%20dMMR) |
+**报告示例（虚构）**：「直肠 MRI 提示病灶接近直肠系膜筋膜」。筋膜距离在治疗前 MRI 有助于评估局部风险；不等于病理切缘已经阳性。核对这是治疗前还是治疗后 MRI、报告给的具体距离和影像分期，再与组织病理分开讨论。[MERCURY 影像研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC1602032/)
 
 **编辑状态：** 首版专题草稿，来源核对日期 2026-12-03。适应证以所在地当前正式说明书为准。图为自制教学示意，不展示可识别病人资料；未重跑原始多组学数据。

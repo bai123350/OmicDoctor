@@ -1,5 +1,9 @@
 # 肝细胞癌（HCC）：从慢性肝病、影像到免疫治疗与空间组学
 
+先分清慢性肝病和肿瘤各自的风险 → 看超声、AFP 和增强影像 → 把肿瘤分期与肝功能放回治疗选择 → 追踪 GALAD 与单细胞、TCR 和空间证据。
+
+[标志物专章](biomarker-research.md) · [多组学专章](omics-research.md) · [重大论文横向时间线](paper-discovery-timeline.md)
+
 [回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/hepatocellular-carcinoma-workflow.svg)
@@ -48,29 +52,8 @@ STORM 在切除或消融后将 1,114 人随机分配至索拉非尼或安慰剂�
 
 **单细胞研究先回答“在哪类细胞”，空间研究再问“在哪里相遇”。** Zheng 等从 6 位 HCC 患者的外周血、肿瘤和邻近组织采集 5,063 个 T 细胞，结合转录和 TCR 信息区分细胞状态与克隆，而 T 细胞研究不能报告全部微环境组成。2024 年单细胞、空间与 bulk 联合研究在 6 个 HCC 病例和 1 个非癌肝供体上研究异质性，提供组织位置和癌细胞多样性线索。邻近和配体–受体推断不等于发生了功能性交互；肿瘤、近癌旁和远癌旁不能统称健康，数千个细胞也不等于数千位独立患者。验证候选髓系状态时，先核对抗体或探针是否覆盖靶标，再按患者及切片检验邻域，并做独立队列或功能验证。[Zheng 单细胞原文](https://pubmed.ncbi.nlm.nih.gov/28622514/) · [2024 空间与多组学原文](https://doi.org/10.1038/s41698-024-00752-1) · [空间单细胞蛋白研究](https://doi.org/10.1038/s43018-024-00824-y)
 
-## 重大论文横向时间线
+## 把虚构报告放回就诊路径
 
-年份在横轴上。上方是病理、标志物与组学；下方是干预、预防、筛查策略和照护。相邻刻度并非实际年距。每个节点可追到正式来源，历史试验不代替当前指南。
-
-![肝细胞癌：1981–2015 横轴主要研究](images/hepatocellular-carcinoma-timeline-1.svg)
-
-![肝细胞癌：2017–2021 横轴主要研究](images/hepatocellular-carcinoma-timeline-2.svg)
-
-![肝细胞癌：2024–2026 横轴主要研究](images/hepatocellular-carcinoma-timeline-3.svg)
-
-| 年份 | 主要发现与证据边界 | 论文入口 |
-| --- | --- | --- |
-| 1981 | **HBV 与 HCC 前瞻队列。** 22,707 名男性获得病因关联；不代表所有人群绝对风险。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/6118576/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=6118576%20HBV%20%20HCC) |
-| 1997 | **乙肝疫苗后儿童 HCC 下降。** 群体登记数据支持防控效应；不是成人治疗试验。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/9197213/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=9197213%20HCC) |
-| 2008 | **SHARP 建立索拉非尼生存证据。** 602 人随机，中位总生存 10.7 对 7.9 个月；不是术后辅助。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/18650514/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=18650514%20SHARP) |
-| 2015 | **STORM 术后辅助阴性。** 1,114 人随机，切除或消融后未提高无复发生存。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/26361969/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=26361969%20STORM) |
-| 2017 | **TCGA 肝癌多层分子图谱。** 363 例的基因组与部分病例整合；研究亚型不是用药适应证。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/28622513/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=28622513%20TCGA) |
-| 2017 | **人肝癌 T 细胞单细胞图谱。** 6 人、5,063 细胞；分母应以供体为主。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/28622514/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=28622514%20T) |
-| 2019 | **按 AFP 入选的 REACH-2。** 预选 AFP≥400 与索拉非尼后人群；不是诊断阈值。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/30665869/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=30665869%20AFP%20%20REACH-2) |
-| 2020 | **IMbrave150 免疫与抗血管联合。** 501 人随机，12 月 OS 67.2% 对 54.6%；注意出血风险。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/32402160/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=32402160%20IMbrave150) |
-| 2021 | **ORIENT-32 中国不可切除 HCC。** 571 人三期随机；队列构成需与其他试验分开读。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/34143971/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=34143971%20ORIENT-32%20%20HCC) |
-| 2024 | **单细胞、空间与 bulk 联合。** 6 个 HCC 病例加 1 个非癌供体，建立组织异质性线索。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/39548284/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=39548284%20bulk) |
-| 2025 | **CheckMate 9DW 一线双免疫。** 与仑伐替尼或索拉非尼比较；非其他免疫组合头对头。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/40349714/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=40349714%20CheckMate%209DW) |
-| 2026 | **IMbrave050 随访修正初始信号。** 同一术后试验延长随访；初始 RFS 优势未维持。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41580093/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=41580093%20IMbrave050) |
+**报告示例（虚构）**：「动脉期强化，未见明确洗脱」。一句强化描述不是完整定性。先核对检查是否为肝脏多期增强、病灶大小和报告末尾如何定性，再问自己是否属于能使用无创影像诊断规则的高危人群；两者不能跳步。[专业来源](https://doi.org/10.12025/j.issn.1008-6358.2026.20260465)
 
 **编辑状态：** 首版专题草稿，来源核对日期 2026-12-03。适应证以所在地当前正式说明书为准。图为自制教学示意，不展示可识别病人资料；未重跑原始多组学数据。

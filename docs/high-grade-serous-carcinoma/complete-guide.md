@@ -1,5 +1,9 @@
 # 高级别浆液性癌（HGSOC）：从输卵管起源到分子维持治疗
 
+先看来源与组织类型 → 分辨影像、病理、CA125 和分期 → 区分初治、维持和复发 → 沿 BRCA、HRD、甲基化及实体／腹水组学继续读。
+
+[标志物专章](biomarker-research.md) · [多组学专章](omics-research.md) · [重大论文横向时间线](paper-discovery-timeline.md)
+
 [回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/high-grade-serous-carcinoma-workflow.svg)
@@ -30,27 +34,8 @@ SOLO1 将 391 名初诊 III/IV 期、有 BRCA 变异且含铂治疗后缓解的�
 
 TCGA 2011 对 489 例肿瘤进行了表达、甲基化和拷贝数研究，其中 316 例还有外显子序列，描述了 TP53 高频突变等特征。Izar 等用 11 人的 22 份腹水样本做单细胞 RNA 测序，分辨恶性、免疫和基质状态，但腹水不能替代实体病灶，也不能把重复样本当独立患者。Stur 等用化疗前切片的空间表达比较后续应答分组，给出组织区域差异的线索。一个点位可能含多类细胞；配体受体预测和空间邻近不是功能验证。复现应保留供体、时间和部位，按患者做训练与验证。[TCGA](https://pubmed.ncbi.nlm.nih.gov/21720365/) · [Izar](https://doi.org/10.1038/s41591-020-0926-0) · [Stur](https://doi.org/10.1016/j.isci.2022.103923)
 
-## 重大论文横向时间线
+## 把虚构报告放回就诊路径
 
-年份在横轴上。上方是病理、标志物与组学；下方是干预、预防、筛查策略和照护。相邻刻度并非实际年距。每个节点可追到正式来源，历史试验不代替当前指南。
-
-![高级别浆液性癌：1996–2018 横轴主要研究](images/high-grade-serous-carcinoma-timeline-1.svg)
-
-![高级别浆液性癌：2019–2022 横轴主要研究](images/high-grade-serous-carcinoma-timeline-2.svg)
-
-![高级别浆液性癌：2023–2026 横轴主要研究](images/high-grade-serous-carcinoma-timeline-3.svg)
-
-| 年份 | 主要发现与证据边界 | 论文入口 |
-| --- | --- | --- |
-| 1996 | **铂类联合紫杉烷试验。** 历史基础；试验纳入术后有较大残留者。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/7494563/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=7494563) |
-| 2011 | **TCGA 高级别浆液性肿瘤图谱。** 区分全部组织检测分母与外显子子集。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/21720365/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=21720365%20TCGA) |
-| 2017 | **从输卵管前驱病变到转移灶。** 同一患者配对突变支持部分病例的起源。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/29061967/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=29061967) |
-| 2018 | **SOLO1 一线应答后维持。** 对初治、BRCA 变异且有含铂应答者的证据。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/30345884/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=30345884%20SOLO1) |
-| 2019 | **PAOLA-1 检验 HRD 分层。** 两组共有贝伐珠单抗，并非与奥拉帕利单药对比。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/31851799/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=31851799%20PAOLA-1%20%20HRD) |
-| 2020 | **腹水单细胞转录状态。** 腹水不能替代实体肿瘤，多份样本不等于多人。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/32572264/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=32572264) |
-| 2021 | **UKCTOCS 筛查死亡率未改善。** 早期检出更多未转化为死亡下降。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33991479/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=33991479%20UKCTOCS) |
-| 2022 | **化疗前空间组织与后续应答。** 组织相关不是临床耐药检测。 | [正式原文](https://doi.org/10.1016/j.isci.2022.103923) · [PubMed 检索](https://pubmed.ncbi.nlm.nih.gov/?term=10.1016%2Fj.isci.2022.103923%5BAID%5D) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1016%2Fj.isci.2022.103923) |
-| 2023 | **FRα 高表达复发人群 MIRASOL。** 对照化疗；不能推广到全部复发。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/38055253/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=38055253%20FR%20%20MIRASOL) |
-| 2026 | **KEYNOTE-B96 复发治疗分层。** 适用研究人群和监管限定，须核对辖区。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41974150/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=41974150%20KEYNOTE-B96) |
+**报告示例（虚构）**：「附件区肿块，伴腹水」。附件区是位置，不是组织学。影像可提示腹膜病灶范围，CA125 可提供辅助信息；手术或取材所得病理才回答组织类型。是否为高级别浆液性癌不能由腹水或一次 CA125 自行判断。[专业来源](https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq)
 
 **编辑状态：** 首版专题草稿，来源核对日期 2026-12-03。适应证以所在地当前正式说明书为准。图为自制教学示意，不展示可识别病人资料；未重跑原始多组学数据。

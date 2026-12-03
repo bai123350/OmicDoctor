@@ -29,11 +29,11 @@
     },
     {
       "name": "泌尿与男性生殖",
-      "scope": "前列腺、肾细胞、尿路上皮、睾丸生殖细胞及阴茎癌待扩"
+      "scope": "前列腺癌已有首版；肾细胞、尿路上皮、睾丸生殖细胞及阴茎癌待扩"
     },
     {
       "name": "皮肤",
-      "scope": "黑色素瘤、皮肤鳞癌、基底细胞癌、Merkel 细胞癌待扩"
+      "scope": "皮肤黑色素瘤已有首版；皮肤鳞癌、基底细胞癌、Merkel 细胞癌待扩"
     },
     {
       "name": "头颈",
@@ -67,55 +67,77 @@
   "written": [
     {
       "slug": "hepatocellular-carcinoma",
-      "language": "zh-CN",
       "title": "肝细胞癌",
-      "milestones": 12,
-      "status": "evidence-draft",
+      "language": "zh-CN",
       "directory": "docs/hepatocellular-carcinoma/",
-      "guide": "docs/hepatocellular-carcinoma/complete-guide.md"
+      "guide": "docs/hepatocellular-carcinoma/complete-guide.md",
+      "biomarkers": "docs/hepatocellular-carcinoma/biomarker-research.md",
+      "omics": "docs/hepatocellular-carcinoma/omics-research.md",
+      "timeline": "docs/hepatocellular-carcinoma/paper-discovery-timeline.md",
+      "milestones": 13,
+      "status": "evidence-draft"
     },
     {
       "slug": "non-small-cell-lung-cancer",
-      "language": "zh-CN",
       "title": "非小细胞肺癌",
-      "milestones": 10,
-      "status": "evidence-draft",
+      "language": "zh-CN",
       "directory": "docs/non-small-cell-lung-cancer/",
-      "guide": "docs/non-small-cell-lung-cancer/complete-guide.md"
+      "guide": "docs/non-small-cell-lung-cancer/complete-guide.md",
+      "biomarkers": "docs/non-small-cell-lung-cancer/biomarker-research.md",
+      "omics": "docs/non-small-cell-lung-cancer/omics-research.md",
+      "timeline": "docs/non-small-cell-lung-cancer/paper-discovery-timeline.md",
+      "milestones": 14,
+      "status": "evidence-draft"
     },
     {
       "slug": "high-grade-serous-carcinoma",
-      "language": "zh-CN",
       "title": "高级别浆液性癌",
-      "milestones": 10,
-      "status": "evidence-draft",
+      "language": "zh-CN",
       "directory": "docs/high-grade-serous-carcinoma/",
-      "guide": "docs/high-grade-serous-carcinoma/complete-guide.md"
+      "guide": "docs/high-grade-serous-carcinoma/complete-guide.md",
+      "biomarkers": "docs/high-grade-serous-carcinoma/biomarker-research.md",
+      "omics": "docs/high-grade-serous-carcinoma/omics-research.md",
+      "timeline": "docs/high-grade-serous-carcinoma/paper-discovery-timeline.md",
+      "milestones": 12,
+      "status": "evidence-draft"
     },
     {
       "slug": "colorectal-adenocarcinoma",
-      "language": "zh-CN",
       "title": "结直肠腺癌",
-      "milestones": 9,
-      "status": "evidence-draft",
+      "language": "zh-CN",
       "directory": "docs/colorectal-adenocarcinoma/",
-      "guide": "docs/colorectal-adenocarcinoma/complete-guide.md"
-    }
-  ],
-  "research_supplements": [
+      "guide": "docs/colorectal-adenocarcinoma/complete-guide.md",
+      "biomarkers": "docs/colorectal-adenocarcinoma/biomarker-research.md",
+      "omics": "docs/colorectal-adenocarcinoma/omics-research.md",
+      "timeline": "docs/colorectal-adenocarcinoma/paper-discovery-timeline.md",
+      "milestones": 11,
+      "status": "evidence-draft"
+    },
     {
       "slug": "cutaneous-melanoma",
       "title": "皮肤黑色素瘤",
-      "status": "research-supplement-only",
+      "language": "zh-CN",
       "directory": "docs/cutaneous-melanoma/",
-      "article": "docs/cutaneous-melanoma/melanoma-nf1-spatial-evidence.md"
+      "guide": "docs/cutaneous-melanoma/complete-guide.md",
+      "biomarkers": "docs/cutaneous-melanoma/biomarker-research.md",
+      "omics": "docs/cutaneous-melanoma/omics-research.md",
+      "timeline": "docs/cutaneous-melanoma/paper-discovery-timeline.md",
+      "milestones": 12,
+      "status": "evidence-draft",
+      "research_deep_dive": "docs/cutaneous-melanoma/melanoma-nf1-spatial-evidence.md"
     },
     {
       "slug": "prostate-cancer",
       "title": "前列腺癌",
-      "status": "research-supplement-only",
+      "language": "zh-CN",
       "directory": "docs/prostate-cancer/",
-      "article": "docs/prostate-cancer/prostate-prg4-psma-evidence.md"
+      "guide": "docs/prostate-cancer/complete-guide.md",
+      "biomarkers": "docs/prostate-cancer/biomarker-research.md",
+      "omics": "docs/prostate-cancer/omics-research.md",
+      "timeline": "docs/prostate-cancer/paper-discovery-timeline.md",
+      "milestones": 14,
+      "status": "evidence-draft",
+      "research_deep_dive": "docs/prostate-cancer/prostate-prg4-psma-evidence.md"
     }
   ]
 }
