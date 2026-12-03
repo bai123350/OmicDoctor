@@ -22,7 +22,10 @@ function renderDetail(focus){
  if(d.id==='alzheimers-disease'){
   const illustrated=el('a','查看患者读片图解（含 MRI、PET 原图）');
   illustrated.href='docs/alzheimers/imaging-gallery.html';
-  header.append(illustrated);
+  const papers=el('a','查看关键论文流程图（试验设计、结果与风险）');
+  papers.href='docs/alzheimers/paper-workflows.html';
+  const links=el('p');links.append(illustrated,' · ',papers);
+  header.append(links);
  }
  detail.append(header);
  const nav=el('nav',undefined,'toc');nav.setAttribute('aria-label','疾病章节');
