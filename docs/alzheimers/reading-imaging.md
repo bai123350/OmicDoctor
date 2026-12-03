@@ -4,6 +4,29 @@
 
 **先看放射科正式报告，不要拿一张截图给自己诊断。** 报告能帮你弄清医生看到了什么、哪些问题没回答、下一步该问谁。是否为阿尔茨海默病（AD），医生需结合症状经过、日常功能、查体、认知测评和必要化验。以下是理解报告的教学，不是个人诊断。[ACR/RSNA 脑 MRI 报告指南](https://www.radiologyinfo.org/en/info/article-brain-mri-report) · [AA 记忆专科诊断建议](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14337)
 
+
+## 对照看图
+
+可打开[图文版](imaging-gallery.html)（下载仓库后用浏览器打开），或直接在下方查看原图。**公开教学图不是自己的影像诊断模板。**
+
+### 图 1｜真实 MRI：辨认海马和内嗅皮层
+
+![冠状位 MRI 教学对照，右侧标出海马 HP 和内嗅皮层 ERC](images/mri-medial-temporal.jpg)
+
+从最右图箭头定位 HP（海马）和 ERC（内嗅皮层）。五幅为研究使用的视觉评分示例，不是同一个人五次复查。读者只需先认位置，不用照图给自己打分。来源：Duara、Loewenstein、Shen 等（2013），[原论文图 1](https://doi.org/10.3389/fnagi.2013.00047)，CC BY，使用出版方图像，未改动。
+
+### 图 2｜真实 PiB-PET：先看色标，而不是猜红色
+
+![PiB PET 历史对照图，左侧为阿尔茨海默病受试者、右侧为认知正常对照](images/amyloid-pet-pib.jpg)
+
+同一图内，暖色表示较强的 PiB 示踪信号。不同设备、示踪剂、配色和显示尺度不能凭肉眼直接横比。来源：[Klunkwe／University of Pittsburgh PET Amyloid Imaging Group](https://commons.wikimedia.org/wiki/File:PiB_PET_Images_AD.jpg)，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，原图未修改。
+
+### 图 3｜自己拿到报告：按四步整理
+
+![四步读报告：检查类型、结论、旧片比较、问医生](images/report-reading-map.svg)
+
+OmicDoctor 教学示意，无患者数据。依据：[ACR/RSNA 脑 MRI 报告指南](https://www.radiologyinfo.org/en/info/article-brain-mri-report)。
+
 ## 一、打开报告，按这个顺序读
 
 1. **看检查名和日期。** 是 MRI、CT，还是哪一种 PET？PET 必须看示踪对象（淀粉样蛋白、tau 或 FDG）。名字里都有 PET，不代表测的是同一件事。

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 556" role="img" aria-labelledby="title desc">
+<title id="title">看脑影像报告的顺序</title><desc id="desc">先确认检查类型，再读结论、核对所见和旧片，最后把问题带给医生。</desc>
+<rect x="0" y="0" width="760" height="556" rx="30" fill="#edf2ff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="44" y="65" font-size="35" fill="#172557" font-weight="700">先读报告，再看片</text>
+<text x="44" y="101" font-size="21" fill="#455677">患者与家属四步读片卡 ｜ 教学示意，非真实报告</text>
+<g fill="white" stroke="#cbd6f0" stroke-width="2">
+<rect x="44" y="125" width="672" height="91" rx="14"/><rect x="44" y="227" width="672" height="91" rx="14"/><rect x="44" y="329" width="672" height="91" rx="14"/><rect x="44" y="431" width="672" height="91" rx="14"/>
+</g>
+<g fill="#3149b1"><circle cx="82" cy="170" r="21"/><circle cx="82" cy="272" r="21"/><circle cx="82" cy="374" r="21"/><circle cx="82" cy="476" r="21"/></g>
+<g fill="white" font-weight="bold" text-anchor="middle" font-size="23"><text x="82" y="178">1</text><text x="82" y="280">2</text><text x="82" y="382">3</text><text x="82" y="484">4</text></g>
+<g fill="#172557" font-size="25" font-weight="bold"><text x="119" y="163">确认检查类型与日期</text><text x="119" y="265">先读结论和下一步建议</text><text x="119" y="367">核对所见及是否有旧片比较</text><text x="119" y="469">把一个具体问题带给医生</text></g>
+<g fill="#455677" font-size="20"><text x="119" y="193">MRI、CT、哪种 PET？测的是不同东西。</text><text x="119" y="295">记录放射科最希望医生注意的发现。</text><text x="119" y="397">记部位、程度；没有旧片不能判断是否加重。</text><text x="119" y="499">例如：这个发现能解释我现在的症状吗？</text></g>
+</g></svg>

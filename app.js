@@ -19,6 +19,11 @@ function renderDetail(focus){
  if(!d)return;
  const header=el('div',undefined,'detailhead');
  header.append(el('div',d.system+' / '+d.status,'eyebrow'),el('h2',d.name),el('p',d.english+' · 来源核对：'+d.checked));
+ if(d.id==='alzheimers-disease'){
+  const illustrated=el('a','查看患者读片图解（含 MRI、PET 原图）');
+  illustrated.href='docs/alzheimers/imaging-gallery.html';
+  header.append(illustrated);
+ }
  detail.append(header);
  const nav=el('nav',undefined,'toc');nav.setAttribute('aria-label','疾病章节');
  for(const [key,label] of Object.entries(sections)){
