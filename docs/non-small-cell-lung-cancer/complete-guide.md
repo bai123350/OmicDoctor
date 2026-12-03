@@ -1,6 +1,6 @@
 # 非小细胞肺癌（NSCLC）：从肺结节到精准治疗
 
-[回到肿瘤专题总入口](README.md)
+[回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/non-small-cell-lung-cancer-workflow.svg)
 

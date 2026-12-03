@@ -70,28 +70,52 @@
       "language": "zh-CN",
       "title": "肝细胞癌",
       "milestones": 12,
-      "status": "evidence-draft"
+      "status": "evidence-draft",
+      "directory": "docs/hepatocellular-carcinoma/",
+      "guide": "docs/hepatocellular-carcinoma/complete-guide.md"
     },
     {
       "slug": "non-small-cell-lung-cancer",
       "language": "zh-CN",
       "title": "非小细胞肺癌",
       "milestones": 10,
-      "status": "evidence-draft"
+      "status": "evidence-draft",
+      "directory": "docs/non-small-cell-lung-cancer/",
+      "guide": "docs/non-small-cell-lung-cancer/complete-guide.md"
     },
     {
       "slug": "high-grade-serous-carcinoma",
       "language": "zh-CN",
       "title": "高级别浆液性癌",
       "milestones": 10,
-      "status": "evidence-draft"
+      "status": "evidence-draft",
+      "directory": "docs/high-grade-serous-carcinoma/",
+      "guide": "docs/high-grade-serous-carcinoma/complete-guide.md"
     },
     {
       "slug": "colorectal-adenocarcinoma",
       "language": "zh-CN",
       "title": "结直肠腺癌",
       "milestones": 9,
-      "status": "evidence-draft"
+      "status": "evidence-draft",
+      "directory": "docs/colorectal-adenocarcinoma/",
+      "guide": "docs/colorectal-adenocarcinoma/complete-guide.md"
+    }
+  ],
+  "research_supplements": [
+    {
+      "slug": "cutaneous-melanoma",
+      "title": "皮肤黑色素瘤",
+      "status": "research-supplement-only",
+      "directory": "docs/cutaneous-melanoma/",
+      "article": "docs/cutaneous-melanoma/melanoma-nf1-spatial-evidence.md"
+    },
+    {
+      "slug": "prostate-cancer",
+      "title": "前列腺癌",
+      "status": "research-supplement-only",
+      "directory": "docs/prostate-cancer/",
+      "article": "docs/prostate-cancer/prostate-prg4-psma-evidence.md"
     }
   ]
 }

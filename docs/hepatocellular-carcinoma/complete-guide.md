@@ -1,6 +1,6 @@
 # 肝细胞癌（HCC）：从慢性肝病、影像到免疫治疗与空间组学
 
-[回到肿瘤专题总入口](README.md)
+[回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/hepatocellular-carcinoma-workflow.svg)
 

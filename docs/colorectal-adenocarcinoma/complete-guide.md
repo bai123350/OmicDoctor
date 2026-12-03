@@ -1,6 +1,6 @@
 # 结直肠腺癌：从息肉、病理分期到分子指导治疗
 
-[回到肿瘤专题总入口](README.md)
+[回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/colorectal-adenocarcinoma-workflow.svg)
 

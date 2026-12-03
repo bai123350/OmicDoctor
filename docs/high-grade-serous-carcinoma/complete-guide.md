@@ -1,6 +1,6 @@
 # 高级别浆液性癌（HGSOC）：从输卵管起源到分子维持治疗
 
-[回到肿瘤专题总入口](README.md)
+[回到肿瘤专题总入口](../oncology/README.md)
 
 ![所见与下一步的临床证据流程示意](images/high-grade-serous-carcinoma-workflow.svg)
 

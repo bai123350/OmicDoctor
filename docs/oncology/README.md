@@ -4,16 +4,18 @@
 
 [WHO/IARC 肿瘤分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types)
 
+每个癌种都在 `docs/` 下使用独立文件夹，与 `docs/alzheimers/` 同级。本目录仅维护总入口与覆盖进度。
+
 ## 首批全文：4 篇研究草稿
 
-- [肝细胞癌](hepatocellular-carcinoma.md)：中国 2026 指南、AFP 与影像、免疫和局部治疗、肿瘤单细胞与空间邻域。（12 个论文节点）
-- [非小细胞肺癌](non-small-cell-lung-cancer.md)：低剂量 CT、分期和取材、EGFR/ALK/PD-L1、手术至转移治疗、单细胞和空间免疫。（10 个论文节点）
-- [高级别浆液性癌](high-grade-serous-carcinoma.md)：卵巢、输卵管与原发腹膜的高级别浆液性癌：CA125、BRCA/HRD、分期和复发、单细胞与空转。（10 个论文节点）
-- [结直肠腺癌](colorectal-adenocarcinoma.md)：从筛查阳性、病理和 TNM 到结肠与直肠治疗分叉、MSI/MMR、ctDNA 和空间免疫。（9 个论文节点）
+- [肝细胞癌](../hepatocellular-carcinoma/README.md)：中国 2026 指南、AFP 与影像、免疫和局部治疗、肿瘤单细胞与空间邻域。（12 个论文节点）
+- [非小细胞肺癌](../non-small-cell-lung-cancer/README.md)：低剂量 CT、分期和取材、EGFR/ALK/PD-L1、手术至转移治疗、单细胞和空间免疫。（10 个论文节点）
+- [高级别浆液性癌](../high-grade-serous-carcinoma/README.md)：卵巢、输卵管与原发腹膜的高级别浆液性癌：CA125、BRCA/HRD、分期和复发、单细胞与空转。（10 个论文节点）
+- [结直肠腺癌](../colorectal-adenocarcinoma/README.md)：从筛查阳性、病理和 TNM 到结肠与直肠治疗分叉、MSI/MMR、ctDNA 和空间免疫。（9 个论文节点）
 
-**皮肤黑色素瘤研究补充（完整疾病专题待扩）：** [NF1 空间组学与复现边界](melanoma-nf1-spatial-evidence.md)，含 Xenium 组织芯分母与 INMC 长期证据。
+**皮肤黑色素瘤研究补充（完整疾病专题待扩）：** [NF1 空间组学与复现边界](../cutaneous-melanoma/README.md)，含 Xenium 组织芯分母与 INMC 长期证据。
 
-**前列腺癌研究补充（完整疾病专题待扩）：** [PRG4⁺ 空间验证与 PSMA 随机试验](prostate-prg4-psma-evidence.md)，区分空间邻域、外部预后与临床疗效。
+**前列腺癌研究补充（完整疾病专题待扩）：** [PRG4⁺ 空间验证与 PSMA 随机试验](../prostate-cancer/README.md)，区分空间邻域、外部预后与临床疗效。
 
 ## 全癌种覆盖索引
 
