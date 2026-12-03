@@ -26,6 +26,10 @@ function renderDetail(focus){
   papers.href='docs/alzheimers/paper-workflows.html';
   const map=el('a','1997–2026 研究进展流程图');
   map.href='docs/alzheimers/research-map-1997-2026.html';
+  const guide=el('a','完整专题正文：从疾病由来到诊疗、照护与研究');
+  guide.href='docs/alzheimers/complete-guide.html';
+  const primary=el('p');primary.append(guide);
+  header.append(primary);
   const links=el('p');links.append(illustrated,' · ',papers,' · ',map);
   header.append(links);
  }
