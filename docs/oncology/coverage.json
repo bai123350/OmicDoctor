@@ -3,7 +3,9 @@
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
-    "nci": "https://www.cancer.gov/types"
+    "nci": "https://www.cancer.gov/types",
+    "icdo4": "https://tumourclassification.iarc.who.int/icd-o-4/",
+    "regional_updates": "https://www.naaccr.org/icdo/"
   },
   "tier": "topic-index-not-complete",
   "families": [
@@ -147,6 +149,61 @@
       "status": "research-supplement-only",
       "directory": "docs/bladder-urothelial-carcinoma/",
       "article": "docs/bladder-urothelial-carcinoma/perioperative-biomarker-evidence.md"
+    },
+    {
+      "slug": "breast-cancer",
+      "title": "乳腺癌",
+      "status": "research-supplement-only",
+      "directory": "docs/breast-cancer/",
+      "article": "docs/breast-cancer/tailorx-spatial-cd8-evidence.md"
     }
-  ]
+  ],
+  "classification_coverage": {
+    "revision": "2026-12-03",
+    "scope": "editorial-pilot-not-a-registry-crosswalk",
+    "concepts": [
+      {
+        "concept_id": "tubo-ovarian-peritoneal-high-grade-serous-carcinoma",
+        "title": "卵巢、输卵管及原发腹膜高级别浆液性癌",
+        "primary_sites": [
+          "ovary",
+          "fallopian-tube",
+          "primary-peritoneum"
+        ],
+        "morphology": [
+          {
+            "edition": "ICD-O-3.2",
+            "code": "8461/3",
+            "label": "High-grade serous carcinoma",
+            "source": "https://www.iccr-cancer.org/docs/ICCR-Ovary-WHO.pdf"
+          }
+        ],
+        "chapter": "docs/high-grade-serous-carcinoma/README.md",
+        "status": "evidence-draft",
+        "receptor_facets": []
+      },
+      {
+        "concept_id": "invasive-breast-carcinoma-nst",
+        "title": "乳腺浸润性癌（非特殊型）",
+        "primary_sites": [
+          "breast"
+        ],
+        "morphology": [
+          {
+            "edition": "ICD-O-3.2",
+            "code": "8500/3",
+            "label": "Invasive breast carcinoma of no special type",
+            "source": "https://doi.org/10.1111/his.15191"
+          }
+        ],
+        "chapter": "docs/breast-cancer/README.md",
+        "status": "linked-to-research-supplement-only",
+        "receptor_facets": [
+          "HR-positive/HER2-negative",
+          "HER2-positive",
+          "triple-negative"
+        ]
+      }
+    ]
+  }
 }
