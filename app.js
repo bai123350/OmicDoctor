@@ -24,7 +24,9 @@ function renderDetail(focus){
   illustrated.href='docs/alzheimers/imaging-gallery.html';
   const papers=el('a','查看关键论文流程图（试验设计、结果与风险）');
   papers.href='docs/alzheimers/paper-workflows.html';
-  const links=el('p');links.append(illustrated,' · ',papers);
+  const map=el('a','1997–2026 研究进展流程图');
+  map.href='docs/alzheimers/research-map-1997-2026.html';
+  const links=el('p');links.append(illustrated,' · ',papers,' · ',map);
   header.append(links);
  }
  detail.append(header);
