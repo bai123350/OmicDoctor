@@ -37,3 +37,11 @@ Huang 等在新辅助治疗后的乳腺癌组织用空间转录组、空间蛋�
 蛋白质组归档 PXD063420 列有 24 个原始文件，不能写成 24 名患者，也不包含已经匹配好的 TCR—空间坐标。本文把这项研究作为空间互补案例，不据此推荐选药或把 TLS 当作已验证的疗效预测指标。
 
 [Huang 等原文摘要](https://pubmed.ncbi.nlm.nih.gov/42339989/) · [MS 数据 PXD063420](https://proteomecentral.proteomexchange.org/ui?pxid=PXD063420)
+
+## 05｜复现时从一位患者开始：先分清 TLS、普通聚集区与切片身份
+
+另有一套独立的乳腺癌 TLS 与高内皮微静脉（HEV）作者数据归档。它提供病理标注、处理后表达数据，并有单独的 H&E／免疫组化图像和配准入口。登记表列出 32 位患者的 33 张 Visium 原发癌切片、7 张匹配的未受累淋巴结切片，另有 4 份 Visium HD 肿瘤样本和 6 份 Xenium 肿瘤样本。不要把切片、平台和匹配淋巴结加在一起当成患者人数。数据库描述的 HEV 与 TLS 成熟度关系是观察性线索，此处以数据归档为来源，未核实对应的同行评审论文。
+
+用一位患者做最小检查：P29 有两张标准 Visium 切片（P29_Vis_Rep1、P29_Vis_Rep2），也有 P29_HD 和 P29_Xe5k。先用病人、组织部位、切片编号和配准信息核对对应关系，再分别把病理标记的 TLS 与普通淋巴聚集区叠在 H&E 上；在相同尺度解释同类区域，不直接把不同切片的坐标当作同一物理点，也不把同一人的跨平台结果算作独立重复。Visium 的 cell2location 值和 Xenium 的 Tangram 标签是模型结果，不是病理诊断标签。此处核对了档案入口和样本清单，未下载矩阵或重跑配准。
+
+[作者数据和标注清单](https://zenodo.org/records/18917100) · [GEO 处理数据入口](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE351850) · [图像与配准 BioImage Archive](https://doi.org/10.6019/S-BIAD3080) · [EGA 受控原始数据记录](https://ega-archive.org/studies/EGAS00001008558)
