@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+<title id="title">HER2 低及超低表达：临床证据与中国医保</title><desc id="desc">2022 至 2027，检测与指南在横轴上方，试验及政策在下方。</desc>
+<rect width="900" height="280" fill="#f7fafc"/><g font-family="sans-serif">
+<text x="28" y="30" font-size="21" fill="#172554">HER2 低及超低表达：研究、上市与医保</text>
+<text x="28" y="60" fill="#233c78">↑ 检测与报告</text><text x="28" y="259" fill="#64411f">↓ 试验、上市与支付　｜　按年份排列，非等比例</text>
+<path d="M26 132H871l-12 -6m12 6l-12 6" stroke="#334155" stroke-width="2" fill="none"/>
+<g text-anchor="middle"><circle cx="100" cy="132" r="4" fill="#334155"/><text x="100" y="156" fill="#0f172a">2022</text><path d="M100 166v20" stroke="#8a6543"/><rect x="20" y="186" rx="6" width="160" height="34" fill="#fae9d6"/><text x="100" y="208" fill="#64411f" font-size="14">DB04：既往治疗后</text></g>
+<g text-anchor="middle"><circle cx="274" cy="132" r="4" fill="#334155"/><text x="274" y="156" fill="#0f172a">2024</text><path d="M274 166v20" stroke="#8a6543"/><rect x="194" y="186" rx="6" width="160" height="34" fill="#fae9d6"/><text x="274" y="208" fill="#64411f" font-size="14">DB06：内分泌之后</text></g>
+<g text-anchor="middle"><circle cx="448" cy="132" r="4" fill="#334155"/><text x="448" y="156" fill="#0f172a">2025</text><path d="M448 166v20" stroke="#8a6543"/><rect x="368" y="186" rx="6" width="160" height="34" fill="#fae9d6"/><text x="448" y="208" fill="#64411f" font-size="14">12月：中国上市公告</text></g>
+<g text-anchor="middle"><circle cx="622" cy="132" r="4" fill="#334155"/><text x="622" y="156" fill="#0f172a">2026</text><path d="M622 166v20" stroke="#8a6543"/><rect x="542" y="186" rx="6" width="160" height="34" fill="#fae9d6"/><text x="622" y="208" fill="#64411f" font-size="14">11月：医保目录公布</text></g>
+<g text-anchor="middle"><circle cx="796" cy="132" r="4" fill="#334155"/><text x="796" y="156" fill="#0f172a">2027</text><path d="M796 166v20" stroke="#8a6543"/><rect x="716" y="186" rx="6" width="160" height="34" fill="#fae9d6"/><text x="796" y="208" fill="#64411f" font-size="14">1月：新版医保执行</text></g>
+<path d="M448 105v22" stroke="#233c78"/><rect x="367" y="72" rx="6" width="162" height="33" fill="#e2ebfb"/><text x="448" y="93" text-anchor="middle" fill="#233c78" font-size="14">中国指南摘要发表</text>
+</g></svg>
