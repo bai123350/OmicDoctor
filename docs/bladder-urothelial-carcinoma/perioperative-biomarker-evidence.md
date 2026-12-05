@@ -38,4 +38,5 @@ DUTRENEO 发布数据与脚本分别为：[WES PRJNA1458521](https://www.ncbi.nl
 - 2026｜横轴下：该适应证与伴随诊断在美国获批，为同一临床证据的监管转化，不另计一项随机试验。[FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-atezolizumab-adjuvant-treatment-muscle-invasive-bladder-cancer-patients-molecular)
 - 2026｜横轴上：DUTRENEO 先验证 bulk TIS 选人表现，再用多组学和空间邻域解释其局限。[PubMed](https://pubmed.ncbi.nlm.nih.gov/42335902/) · [Google Scholar](https://scholar.google.com/scholar?q=10.1016%2Fj.xcrm.2026.102878)
 
-编辑状态：论文深读草稿，来源核对于 2026-12-03；完整疾病专题、患者报告解读和长期横轴另补，不将本文计为已完成癌种。
+编辑状态：论文深读草稿，来源核对于 2026-12-03；本文仅是两项研究的深读。另见[疾病指南](complete-guide.md)、[标志物](biomarker-research.md)、[组学](omics-research.md)与[长期横轴](paper-discovery-timeline.md)。
+
