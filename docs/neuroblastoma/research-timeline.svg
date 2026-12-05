@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1590 306" role="img" aria-labelledby="title desc">
+<title id="title">神经母细胞瘤代表性研究时间线</title><desc id="desc">横轴为事件年份，非等比例。上方机制、标志物与组学，下方筛查、分层与治疗；同年上下使用同一刻度。</desc>
+<rect width="1590" height="306" fill="#f8fafc"/><text x="22" y="30" fill="#283d69" font-size="20">神经母细胞瘤：从 MYCN 到骨髓免疫</text>
+<text x="22" y="58" fill="#283d69">机制、标志物与多组学 ↑</text>
+<text x="22" y="284" fill="#684623">筛查、临床分层与治疗 ↓　｜　按事件年份排列，间距不代表持续时间</text>
+<path d="M20 151H1568l-12 -6m12 6l-12 6" stroke="#334155" stroke-width="2" fill="none"/>
+<g font-family="sans-serif" font-size="15" text-anchor="middle">
+<path d="M92 144v14" stroke="#334155"/><text x="92" y="174" fill="#0f172a">1985</text>
+<path d="M268 144v14" stroke="#334155"/><text x="268" y="174" fill="#0f172a">2002</text>
+<path d="M444 144v14" stroke="#334155"/><text x="444" y="174" fill="#0f172a">2009</text>
+<path d="M620 144v14" stroke="#334155"/><text x="620" y="174" fill="#0f172a">2010</text>
+<path d="M796 144v14" stroke="#334155"/><text x="796" y="174" fill="#0f172a">2021</text>
+<path d="M972 144v14" stroke="#334155"/><text x="972" y="174" fill="#0f172a">2022</text>
+<path d="M1148 144v14" stroke="#334155"/><text x="1148" y="174" fill="#0f172a">2023</text>
+<path d="M1324 144v14" stroke="#334155"/><text x="1324" y="174" fill="#0f172a">2024</text>
+<path d="M1500 144v14" stroke="#334155"/><text x="1500" y="174" fill="#0f172a">2026</text>
+<path d="M92 151V116" stroke="#283d69"/><rect x="11" y="86" width="162" height="30" rx="6" fill="#e1eafd"/><text x="92" y="106" fill="#283d69">MYCN 扩增与进展</text>
+<path d="M268 183V209" stroke="#684623"/><rect x="187" y="209" width="162" height="30" rx="6" fill="#f9ead7"/><text x="268" y="229" fill="#684623">人群筛查未降死亡</text>
+<path d="M444 183V209" stroke="#684623"/><rect x="363" y="209" width="162" height="30" rx="6" fill="#f9ead7"/><text x="444" y="229" fill="#684623">INRG 分期与风险</text>
+<path d="M620 183V209" stroke="#684623"/><rect x="539" y="209" width="162" height="30" rx="6" fill="#f9ead7"/><text x="620" y="229" fill="#684623">抗 GD2 随机试验</text>
+<path d="M796 151V116" stroke="#283d69"/><rect x="715" y="86" width="162" height="30" rx="6" fill="#e1eafd"/><text x="796" y="106" fill="#283d69">发育参照单细胞图谱</text>
+<path d="M796 183V209" stroke="#684623"/><rect x="715" y="209" width="162" height="30" rx="6" fill="#f9ead7"/><text x="796" y="229" fill="#684623">德国筛查长期随访</text>
+<path d="M972 151V116" stroke="#283d69"/><rect x="891" y="86" width="162" height="30" rx="6" fill="#e1eafd"/><text x="972" y="106" fill="#283d69">图谱样本和编号勘误</text>
+<path d="M1148 151V116" stroke="#283d69"/><rect x="1067" y="86" width="162" height="30" rx="6" fill="#e1eafd"/><text x="1148" y="106" fill="#283d69">骨髓单细胞与表观组</text>
+<path d="M1148 183V209" stroke="#684623"/><rect x="1067" y="209" width="162" height="30" rx="6" fill="#f9ead7"/><text x="1148" y="229" fill="#684623">美国批准 eflornithine</text>
+<path d="M1324 151V116" stroke="#283d69"/><rect x="1243" y="86" width="162" height="30" rx="6" fill="#e1eafd"/><text x="1324" y="106" fill="#283d69">配对原发与骨髓转移</text>
+<path d="M1500 151V116" stroke="#283d69"/><rect x="1419" y="86" width="162" height="30" rx="6" fill="#e1eafd"/><text x="1500" y="106" fill="#283d69">ATRX / ALCAM–CD6</text>
+</g></svg>
