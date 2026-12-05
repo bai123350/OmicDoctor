@@ -19,7 +19,7 @@
 
 - [膀胱尿路上皮癌](../bladder-urothelial-carcinoma/README.md)：从血尿、膀胱镜和 TURBT 走到分期与复查；区分 T1/T2、围手术期方案和术后分子残留，深读 FGFR3、ctDNA 和空间组学。（18 个论文节点）
 
-**待扩专题的论文深读：** [乳腺癌｜TAILORx 与空间 CD8](../breast-cancer/README.md)，从随机试验走到候选标志物的内部复核，未计入首版指南。
+**待扩专题的论文深读：** [乳腺癌｜早期复发评分、HER2 组织报告、ESR1 血浆检测和空间组学](../breast-cancer/README.md)，分别解释证据适用的人群与治疗时点，未计入首版指南。
 
 ## 全癌种覆盖索引
 
