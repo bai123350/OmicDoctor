@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肝细胞癌｜多组学：从组织到细胞和空间 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.7 system-ui,sans-serif}main{max-width:64rem;margin:auto;padding:1rem 1rem 4rem}a{color:#164e83;overflow-wrap:anywhere}nav{display:flex;gap:.6rem 1.2rem;flex-wrap:wrap;border-bottom:1px solid #c3d1e0;padding-bottom:.6rem}h1,h2{line-height:1.25}h2{margin-top:2rem}figure{max-width:100%;margin:1.25rem 0;overflow:auto}img{display:block;width:100%;height:auto}figure.timeline img{width:auto;max-width:none}figcaption{margin-top:.4rem;font-size:.9rem}.landmarks{display:grid;gap:.6rem;padding-left:1.5rem}article{background:#fff;padding:.7rem;border-left:4px solid #637baa;border-radius:.4rem}.notice{background:#fff4e5;padding:.7rem;border-radius:.4rem}</style></head><body><main><nav aria-label="专题导航"><a href="index.html">疾病指南</a><a href="biomarker-research.html">标志物</a><a href="omics-research.html" aria-current="page">多组学</a><a href="paper-discovery-timeline.html">重大论文横轴</a><a href="../oncology/index.html">肿瘤总目录</a></nav>
+<h1>肝细胞癌｜多组学：从组织到细胞和空间</h1>
+<p><a href="index.html">返回疾病指南</a> · <a href="paper-discovery-timeline.html">重大论文时间线</a></p>
+<h2>01｜体外一管组织，不能自动告诉我们信号来自哪一类细胞</h2>
+<p>TCGA 从 363 例肝细胞癌病例研究突变和拷贝数，部分样本有额外分子层数据。要区分“参加基因组研究”与“每种组学都已测”，并核对各层交集后再整合。混合组织中的信号既可能来自肿瘤细胞，也可能因免疫或基质比例变化而改变；这个设计适合提出分型线索，不能直接定位产生信号的细胞，更不能当作治疗标签。<a href="https://pubmed.ncbi.nlm.nih.gov/28622513/">TCGA</a></p>
+<h2>02｜单细胞和 TCR：把状态与克隆关系分开</h2>
+<p>2017 年研究在 6 名 HCC 患者中检测 5,063 个 T 细胞，并结合转录状态和 TCR 信息。耗竭标记描述转录状态，克隆扩增描述共享受体序列，两者支持不同推论。患者是生物学重复，不是 5,063 个独立病例；肿瘤、邻近组织与血液的比较要保留配对。即使共享克隆，也不能单靠该结果推断识别了哪个抗原。<a href="https://pubmed.ncbi.nlm.nih.gov/28622514/">Zheng 等</a></p>
+<h2>03｜把细胞放回切片后，仍然需要功能验证</h2>
+<p>整合研究将单细胞参考、组织空间信号和 bulk 表达放在一起，采样包括 6 个 HCC 病例与 1 个非癌供体。用参考估计空间位置的细胞组成，再与组织结构对照，得到的是空间分布和邻域假说；不等价于直接观察细胞接触或抗原递呈。检验巨噬细胞与 CD4 T 细胞的关系时，应先核对目标是否在检测面板内、用供体做重复，分别报告共现和正交蛋白／功能证据。<a href="https://pubmed.ncbi.nlm.nih.gov/39548284/">2024 原始研究</a></p>
+<h2>04｜同一张切片叠三层：先查坐标、细胞边界和检测面板</h2>
+<figure style="margin-inline:0"><img src="figures/same-section-rna-protein-histology.svg" alt="同一切片三层数据的核对顺序" style="max-width:100%;height:auto"><figcaption>原创示意，非患者病理图。</figcaption></figure>
+<p>Duchini 等的开放预印本用同一张 FFPE 实体切片依次测 Xenium 靶向 RNA、COMET 循环免疫荧光和 H&E。配准后，作者将 Xenium 默认细胞边界叠到蛋白图上，并按这些边界量化蛋白。这样能在同一个分割对象上对照形态、RNA 与蛋白；若边界错分或图层有偏移，同一个错误也会传到跨模态结果。</p>
+<p>公开肿瘤芯的目录列出约 152 MB 的 SpatialData 表示，含 8,283 个分割对象、5,001 个 RNA 特征和 16 个蛋白图像通道。它是一个组织芯的目录计数，不是 8,283 位患者，也不能凭通道数确认任何特定蛋白已测。目录目前标注暂停下载；若要重做，可从作者 Zenodo 的配准矩阵、默认掩膜和整合表入手。本专题未下载样本或核对基因探针。</p>
+<p>按下面顺序读图：先在低倍图看肿瘤边界和组织轮廓，再局部检查细胞核、RNA 点和蛋白图层是否使用同一坐标尺度；用切片与细胞 ID 连接表达表和分割图，不能假定表行顺序一致。研究特定靶标之前，先查该样本的特征列表以区别‘未测’与‘测了但未检出’。若要比较邻域，应按同一切片和组织区域做对照，再到独立供体验证；位置接近不证明接触、递呈或功能。</p>
+<p><a href="https://doi.org/10.64898/2026.08.17.742355">作者预印本</a> · <a href="https://zenodo.org/records/21713660">配准和整合数据</a> · <a href="https://www.spatialdata-db.com/datasets/10x-xenium-liver-abausm6e6cj4vpzp0000/">肿瘤芯目录</a></p>
+<p><strong>证据边界：</strong> 研究关联、独立验证、临床适用性分开标注；未重跑原始数据。</p>
+</main></body></html>
