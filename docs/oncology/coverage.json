@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-03",
+  "revision": "2026-12-07",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -15,7 +15,7 @@
     },
     {
       "name": "乳腺",
-      "scope": "HR 阳性、HER2 阳性、三阴性及罕见组织学类型待扩"
+      "scope": "常见 HR 阳性、HER2 阳性、三阴性已有首版；罕见组织学、男性、遗传性及妊娠相关细分待扩"
     },
     {
       "name": "肝胆胰",
@@ -23,7 +23,7 @@
     },
     {
       "name": "消化道",
-      "scope": "结直肠腺癌已写；食管鳞癌与腺癌、胃癌、小肠癌、肛管癌待扩"
+      "scope": "结直肠腺癌和胃腺癌已有首版；食管鳞癌与腺癌、小肠癌、肛管癌待扩"
     },
     {
       "name": "妇科",
@@ -31,7 +31,7 @@
     },
     {
       "name": "泌尿与男性生殖",
-      "scope": "前列腺癌已有首版；肾细胞、尿路上皮、睾丸生殖细胞及阴茎癌待扩"
+      "scope": "前列腺癌、膀胱尿路上皮癌已有首版；上尿路尿路上皮癌、肾细胞癌、睾丸生殖细胞及阴茎癌待扩"
     },
     {
       "name": "皮肤",
@@ -55,11 +55,11 @@
     },
     {
       "name": "造血和淋巴系统",
-      "scope": "急慢性白血病、不同 B/T/NK 细胞淋巴瘤、浆细胞肿瘤及髓系肿瘤待扩"
+      "scope": "急性髓系白血病已有 MRD 专章，未计入完整指南；白血病其余亚型、B/T/NK 细胞淋巴瘤、浆细胞及其他髓系肿瘤待扩"
     },
     {
       "name": "儿童专章",
-      "scope": "神经母细胞瘤、肾母细胞瘤、肝母细胞瘤等，及跨器官儿童特定分子亚型待扩"
+      "scope": "神经母细胞瘤已有分层、骨髓组学与 11 个代表性节点的证据专题，未计入首版完整指南；肾母细胞瘤、肝母细胞瘤及儿童特定分子亚型待扩"
     },
     {
       "name": "其他分层与交叉入口",
@@ -140,22 +140,71 @@
       "milestones": 14,
       "status": "evidence-draft",
       "research_deep_dive": "docs/prostate-cancer/prostate-prg4-psma-evidence.md"
-    }
-  ],
-  "research_supplements": [
+    },
     {
       "slug": "bladder-urothelial-carcinoma",
       "title": "膀胱尿路上皮癌",
-      "status": "research-supplement-only",
+      "language": "zh-CN",
       "directory": "docs/bladder-urothelial-carcinoma/",
-      "article": "docs/bladder-urothelial-carcinoma/perioperative-biomarker-evidence.md"
+      "guide": "docs/bladder-urothelial-carcinoma/complete-guide.md",
+      "biomarkers": "docs/bladder-urothelial-carcinoma/biomarker-research.md",
+      "omics": "docs/bladder-urothelial-carcinoma/omics-research.md",
+      "timeline": "docs/bladder-urothelial-carcinoma/paper-discovery-timeline.md",
+      "milestones": 18,
+      "status": "evidence-draft",
+      "research_deep_dive": "docs/bladder-urothelial-carcinoma/perioperative-biomarker-evidence.md",
+      "research_deep_dives": [
+        "docs/bladder-urothelial-carcinoma/perioperative-biomarker-evidence.md"
+      ]
     },
     {
       "slug": "breast-cancer",
       "title": "乳腺癌",
-      "status": "research-supplement-only",
+      "language": "zh-CN",
       "directory": "docs/breast-cancer/",
-      "article": "docs/breast-cancer/tailorx-spatial-cd8-evidence.md"
+      "guide": "docs/breast-cancer/complete-guide.md",
+      "biomarkers": "docs/breast-cancer/biomarker-research.md",
+      "omics": "docs/breast-cancer/omics-research.md",
+      "timeline": "docs/breast-cancer/paper-discovery-timeline.md",
+      "milestones": 26,
+      "status": "evidence-draft",
+      "research_deep_dive": "docs/breast-cancer/tailorx-spatial-cd8-evidence.md",
+      "research_deep_dives": [
+        "docs/breast-cancer/tailorx-spatial-cd8-evidence.md"
+      ]
+    },
+    {
+      "slug": "gastric-cancer",
+      "title": "胃腺癌",
+      "language": "zh-CN",
+      "directory": "docs/gastric-cancer/",
+      "guide": "docs/gastric-cancer/complete-guide.md",
+      "biomarkers": "docs/gastric-cancer/biomarker-research.md",
+      "omics": "docs/gastric-cancer/omics-research.md",
+      "timeline": "docs/gastric-cancer/paper-discovery-timeline.md",
+      "milestones": 37,
+      "status": "evidence-draft",
+      "research_deep_dive": "docs/gastric-cancer/cldn18-report-and-evidence.md",
+      "research_deep_dives": [
+        "docs/gastric-cancer/cldn18-report-and-evidence.md",
+        "docs/gastric-cancer/caf-omics-cohort-audit.md"
+      ]
+    }
+  ],
+  "research_supplements": [
+    {
+      "slug": "neuroblastoma",
+      "title": "神经母细胞瘤",
+      "status": "research-supplement-only",
+      "directory": "docs/neuroblastoma/",
+      "article": "docs/neuroblastoma/README.md"
+    },
+    {
+      "slug": "acute-myeloid-leukemia",
+      "title": "急性髓系白血病",
+      "status": "research-supplement-only",
+      "directory": "docs/acute-myeloid-leukemia/",
+      "article": "docs/acute-myeloid-leukemia/mrd-measure-evidence.md"
     }
   ],
   "classification_coverage": {
@@ -197,7 +246,7 @@
           }
         ],
         "chapter": "docs/breast-cancer/README.md",
-        "status": "linked-to-research-supplement-only",
+        "status": "evidence-draft",
         "receptor_facets": [
           "HR-positive/HER2-negative",
           "HER2-positive",
@@ -205,5 +254,9 @@
         ]
       }
     ]
+  },
+  "totals": {
+    "first_version_topics": 9,
+    "evidence_milestones": 157
   }
 }
