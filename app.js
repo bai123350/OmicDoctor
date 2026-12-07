@@ -19,6 +19,24 @@ function renderDetail(focus){
  if(!d)return;
  const header=el('div',undefined,'detailhead');
  header.append(el('div',d.system+' / '+d.status,'eyebrow'),el('h2',d.name),el('p',d.english+' · 来源核对：'+d.checked));
+ if(d.id==='alzheimers-disease'){
+  const illustrated=el('a','查看患者读片图解（含 MRI、PET 原图）');
+  illustrated.href='docs/alzheimers/imaging-gallery.html';
+  const papers=el('a','查看关键论文流程图（试验设计、结果与风险）');
+  papers.href='docs/alzheimers/paper-workflows.html';
+  const map=el('a','1997–2026 研究进展流程图');
+  map.href='docs/alzheimers/research-map-1997-2026.html';
+  const guide=el('a','完整专题正文：从疾病由来到诊疗、照护与研究');
+  guide.href='docs/alzheimers/complete-guide.html';
+  const primary=el('p');primary.append(guide);
+  header.append(primary);
+  const biomarkers=el('a','标志物论文专章：影像、脑脊液与血检');biomarkers.href='docs/alzheimers/biomarker-research.html';
+  const omics=el('a','多组学论文专章：遗传、单核、空间与蛋白代谢');omics.href='docs/alzheimers/omics-research.html';
+  const research=el('p');research.append(biomarkers,' · ',omics);header.append(research);
+  const timeline=el('a','阿尔茨海默病重大论文时间线');timeline.href='docs/alzheimers/paper-discovery-timeline.html';
+  const links=el('p');links.append(timeline,' · ',illustrated,' · ',papers,' · ',map);
+  header.append(links);
+ }
  detail.append(header);
  const nav=el('nav',undefined,'toc');nav.setAttribute('aria-label','疾病章节');
  for(const [key,label] of Object.entries(sections)){
