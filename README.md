@@ -2,6 +2,33 @@
 
 面向科研阅读的中文疾病知识库。以疾病为入口，贯穿流行病学、病因、病程、标志物、临床诊断、治疗、预防随访、试验和组学研究。**未核实不入库，未覆盖明确标注。**
 
+## 疾病专题
+
+每个专题都有独立入口。首版按「疾病指南 → 标志物 → 多组学 → 论文时间线」组织。以下链接直接打开 GitHub 上的草稿专题；正文尚未合并到 `main`。
+
+### 神经退行性疾病
+
+- [阿尔茨海默病](https://github.com/bai123350/OmicDoctor/blob/evidence/alzheimers-learning-path/docs/alzheimers/README.md)
+
+### 肿瘤
+
+[肿瘤专题总目录与覆盖进度](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oncology/README.md)
+
+- [肝细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hepatocellular-carcinoma/README.md)
+- [非小细胞肺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/non-small-cell-lung-cancer/README.md)
+- [高级别浆液性癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/high-grade-serous-carcinoma/README.md)
+- [结直肠腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/colorectal-adenocarcinoma/README.md)
+- [皮肤黑色素瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/cutaneous-melanoma/README.md)
+- [前列腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/prostate-cancer/README.md)
+- [膀胱尿路上皮癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/bladder-urothelial-carcinoma/README.md)
+- [乳腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/breast-cancer/README.md)
+- [胃腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/gastric-cancer/README.md)
+
+### 研究补充（非完整指南）
+
+- [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫
+- [急性髓系白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/acute-myeloid-leukemia/mrd-measure-evidence.md)：缓解后微小残留病（MRD）证据
+
 ## 运行
 
 解压后双击 `index.html`，不需要安装依赖或登录。也可执行 `python -m http.server 8000`，浏览 http://localhost:8000 。主页支持中文、英文及别名检索，疾病章节支持直接链接。
@@ -9,7 +36,6 @@
 - `catalog.js`：结构化证据条目、来源及空白；首版 3 种疾病。
 - `app.js` / `style.css`：检索与阅读界面。
 - `node --test`：条目结构、证据引用和检索测试（Node.js 18+）。
-- [肿瘤专题总入口与覆盖进度](docs/oncology/README.md)
 - [编辑规则与路线图](docs/editorial.md)
 
 当前不是全疾病数据库、临床决策支持工具或用药建议。不要用本站替代当地指南、监管标签或医生判断。未收录不表示没有研究或没有临床证据。
