@@ -1,0 +1,79 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "4S 试验",
+    "summary": "血脂干预与已确诊冠心病长期结局的历史起点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7968073/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "COURAGE",
+    "summary": "稳定期初始 PCI 不等同减少死亡或非致死心梗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17387127/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "SCOT-HEART",
+    "summary": "长期随访检验在稳定胸痛评估中加入冠脉 CTA 的策略。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30145934/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Wirka 单细胞",
+    "summary": "TCF21 与平滑肌的成纤维细胞样转变。",
+    "source": "https://doi.org/10.1038/s41591-019-0512-5"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "CorMicA 随访",
+    "summary": "冠脉功能引导分层可改善无阻塞性患者的症状。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31709984/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ISCHEMIA",
+    "summary": "选定稳定期人群的侵入与保守策略比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32227755/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "冠脉 GWAS",
+    "summary": "大样本定位常见遗传关联，非个体诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36474045/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "CAD-RADS 2.0",
+    "summary": "将 CTA 严重度、斑块及修饰标识分开。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9627235/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "ORBITA-2",
+    "summary": "假手术对照考察 PCI 的短期症状结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38015442/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ESC 慢性冠脉指南",
+    "summary": "整合概率评估、分层检查与 ANOCA/INOCA。",
+    "source": "https://doi.org/10.1093/eurheartj/ehae177"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ISCHEMIA 延伸",
+    "summary": "延伸随访来自同一随机队列，不重复计为独立证据。",
+    "source": "https://doi.org/10.1001/jama.2026.20375"
+  }
+]

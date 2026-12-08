@@ -1,0 +1,163 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "DASH 随机喂养",
+    "summary": "459 人；饮食模式改变血压，不是长期发病试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9099655/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "DASH-Sodium",
+    "summary": "412 人，拆开钠水平和饮食模式的短期效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11136953/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "ALLHAT",
+    "summary": "高危患者一线药物结局比较；主要冠心病终点未显示新药优于氯噻酮。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12479763/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "ACCORD-BP",
+    "summary": "糖尿病人群强化目标；主要心血管复合终点未达显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20228401/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "SPRINT",
+    "summary": "9,361 名高危无糖尿病者；注意累积事件与不良反应。",
+    "source": "https://doi.org/10.1056/NEJMoa1511939"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "PATHWAY-2",
+    "summary": "已接受多药的难治人群，比较螺内酯等加药对家庭血压。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26414968/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "血压 GWAS",
+    "summary": "逾百万比较，535 个新位点；位点不是致病基因。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30224653/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "中国高血压调查",
+    "summary": "2012–2015 年抽样估计；不能当今天患病率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29449338/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "NCD-RisC",
+    "summary": "1,201 项人群研究，约 1.04 亿人；年龄口径固定。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34450083/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "肾细胞型 eQTL",
+    "summary": "659 份显微分离样本连到细胞型调控；不是每份不同供体。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9338440/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "STEP",
+    "summary": "中国 60–80 岁：主要终点 3.5% 对 4.6%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34491661/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "SSaSS",
+    "summary": "中国农村 600 村，代用盐与卒中、心血管事件；不适用于所有高钾风险人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34459569/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国农村 CRHCP",
+    "summary": "整群随机：基层人员综合干预改善心血管结局，不归因于单药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36871573/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "人肾组学整合",
+    "summary": "最多约 700 份肾样本，遗传预测 RNA/蛋白与血压。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950894/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "百万级血压 PRS",
+    "summary": "发现 113 个新位点；临床迁移仍需外部校准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38689001/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ESPRIT",
+    "summary": "中国高危人群 11,255 人；主要事件 9.7% 对 11.1%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38945140/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "BPROAD 首次在线",
+    "summary": "2 型糖尿病且高危 12,821 人；次年卷期，勿当另一个试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39555827/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国基层指南",
+    "summary": "区分诊室、家庭和动态的诊断值与治疗目标。",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112148-20250401-00234"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "内分泌学会原醛指南",
+    "summary": "醛固酮、肾素及比值的筛查，结合检测和就诊背景。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40658480/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Science 三模型图谱",
+    "summary": "多器官单核 RNA/ATAC，动物层证据不等于临床标志物。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42594205/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA baxdrostat",
+    "summary": "美国加用标签；勿把降压终点当长期心血管益处。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219878Orig1s000lbl.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CRHCP 七年随访",
+    "summary": "同一试验的长期追踪，非外部复制。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42666029/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ISH 全球实践指南",
+    "summary": "国际专业指南新版，实施按资源和地区区别。",
+    "source": "https://doi.org/10.1097/hjh.0000000000004451"
+  }
+]

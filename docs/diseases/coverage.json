@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-12-08",
+  "status": "evidence-draft",
+  "topics": [
+    {
+      "slug": "hypertension",
+      "title": "高血压",
+      "path": "docs/hypertension/README.md",
+      "milestones": 23,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "type-2-diabetes",
+      "title": "2 型糖尿病",
+      "path": "docs/type-2-diabetes/README.md",
+      "milestones": 11,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "chronic-kidney-disease",
+      "title": "慢性肾脏病",
+      "path": "docs/chronic-kidney-disease/README.md",
+      "milestones": 12,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "chronic-coronary-syndrome",
+      "title": "慢性冠脉综合征（稳定期冠心病）",
+      "path": "docs/chronic-coronary-syndrome/README.md",
+      "milestones": 11,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "ischemic-stroke",
+      "title": "缺血性卒中（脑梗死）",
+      "path": "docs/ischemic-stroke/README.md",
+      "milestones": 11,
+      "coverage": "initial curated; update in place"
+    }
+  ]
+}

@@ -10,6 +10,16 @@
 
 - [阿尔茨海默病](https://github.com/bai123350/OmicDoctor/blob/evidence/alzheimers-learning-path/docs/alzheimers/README.md)
 
+### 常见慢病与心脑血管疾病
+
+[常见病专题总目录](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/diseases/README.md)
+
+- [高血压](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hypertension/README.md)
+- [2 型糖尿病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/type-2-diabetes/README.md)
+- [慢性肾脏病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-kidney-disease/README.md)
+- [慢性冠脉综合征（稳定期冠心病）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-coronary-syndrome/README.md)
+- [缺血性卒中（脑梗死）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/ischemic-stroke/README.md)
+
 ### 肿瘤
 
 [肿瘤专题总目录与覆盖进度](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oncology/README.md)
