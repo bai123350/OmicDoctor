@@ -19,6 +19,11 @@
 - [慢性肾脏病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-kidney-disease/README.md)
 - [慢性冠脉综合征（稳定期冠心病）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-coronary-syndrome/README.md)
 - [缺血性卒中（脑梗死）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/ischemic-stroke/README.md)
+- [慢性阻塞性肺疾病（慢阻肺）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/copd/README.md)
+- [哮喘](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/asthma/README.md)
+- [代谢相关脂肪性肝病（MASLD／MASH）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/masld-mash/README.md)
+- [心房颤动（房颤）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/atrial-fibrillation/README.md)
+- [成人阻塞性睡眠呼吸暂停（OSA）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/obstructive-sleep-apnea/README.md)
 
 ### 肿瘤
 

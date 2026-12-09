@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
-> 证据草稿 · 更新日期 2026-12-08。成人非妊娠 2 型糖尿病；1 型、妊娠期、单基因和胰腺疾病相关糖尿病另列。本文不替代医生诊断、个体化治疗或急诊评估。
+> 证据草稿 · 更新日期 2026-12-09。成人非妊娠 2 型糖尿病；1 型、妊娠期、单基因和胰腺疾病相关糖尿病另列。本文不替代医生诊断、个体化治疗或急诊评估。
 
 上方：机制、标志物及组学。下方：临床、治疗、预防与指南。时间从左到右，按有节点的年份等距排布，刻度间距不代表经过时长。节点采用确认的研究首发年、指南发布年或数据收录年；特别标明线上首发与卷期不一致的节点。图后列出每条的直接来源。
 
@@ -19,5 +19,6 @@
 - **2024｜FLOW**（临床）：2 型糖尿病合并 CKD 的结局。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/38785209/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=2%20%E5%9E%8B%E7%B3%96%E5%B0%BF%E7%97%85%20FLOW)
 - **2025｜中国基层指南**（临床）：确诊、随访与转诊。 [原始来源](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112138-20250924-00572) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=2%20%E5%9E%8B%E7%B3%96%E5%B0%BF%E7%97%85%20%E4%B8%AD%E5%9B%BD%E5%9F%BA%E5%B1%82%E6%8C%87%E5%8D%97)
 - **2026｜ADA/EASD 共识**（临床）：管理路径更新，不是新随机试验。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42825923/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=2%20%E5%9E%8B%E7%B3%96%E5%B0%BF%E7%97%85%20ADA%2FEASD%20%E5%85%B1%E8%AF%86)
+- **2026｜Bandesh 胰岛单细胞图谱**（发现／组学）：48 位供体，245,878 细胞；β 细胞 511 个基因同时达到 FDR 及效应量门槛，非临床诊断试验。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/41986506/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=2%20%E5%9E%8B%E7%B3%96%E5%B0%BF%E7%97%85%20Bandesh%20%E8%83%B0%E5%B2%9B%E5%8D%95%E7%BB%86%E8%83%9E%E5%9B%BE%E8%B0%B1)
 
 Google Scholar 链接为发现入口，不作为结论依据。节点是选编，不是系统综述。

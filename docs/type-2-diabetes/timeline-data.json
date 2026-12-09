@@ -71,6 +71,13 @@
   },
   {
     "year": 2026,
+    "lane": "up",
+    "title": "Bandesh 胰岛单细胞图谱",
+    "summary": "48 位供体，245,878 细胞；β 细胞 511 个基因同时达到 FDR 及效应量门槛，非临床诊断试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41986506/"
+  },
+  {
+    "year": 2026,
     "lane": "down",
     "title": "ADA/EASD 共识",
     "summary": "管理路径更新，不是新随机试验。",

@@ -1,0 +1,128 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "FACET 规则治疗强化",
+    "summary": "852 人在 ICS 导入后随机，评估规律加用福莫特罗与 ICS 剂量；不是现代按需 ICS-福莫特罗试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9358137/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "START 早期 ICS",
+    "summary": "7,241 人、近期起病的轻度持续哮喘；早期低剂量布地奈德降低严重哮喘相关事件，不能当成所有哮喘的单一处方",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12672309/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "MENSA 抗 IL-5",
+    "summary": "美泊利珠单抗作为既有治疗上的加用方案，随机证据来自有反复发作的重度嗜酸性哮喘，不外推到普通轻症",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25199059/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "SYGMA 1 按需抗炎缓解",
+    "summary": "轻症中按需布地奈德-福莫特罗比按需特布他林改善哮喘控制周数，但规律布地奈德的症状控制更好",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29768149/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "SYGMA 2 与每日 ICS 比较",
+    "summary": "按需组合对严重发作的指标达到非劣效，但不是症状控制等效；不同终点分别解读",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29768147/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Pividori 发病年龄 GWAS/TWAS",
+    "summary": "小儿起病与成人起病有共同及不同遗传信号，共用 UK Biobank 对照，不可当作独立验证",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31036433/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Vieira Braga 人肺单细胞图谱",
+    "summary": "下气道哮喘样本提示杯状/富黏液上皮及免疫状态改变；稳态横断面图谱不是挑战试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31209336/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "Novel START 成人轻症",
+    "summary": "开放标签随机试验，按需组合对比按需沙丁胺醇总发作率 0.195 比 0.400 次/人年；严重事件 9 比 23 是另一个终点",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1901963"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "中国成人 CPH 横断面",
+    "summary": "全国性横断面估计反映调查时期，不是当前患病率，也不能据此推断危险因素的因果",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31230828/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "NAVIGATOR 靶向 TSLP",
+    "summary": "特泽利尤单抗在成人及青少年重度未控制哮喘随机试验降低年化发作；不替代轻症基础方案",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2034975"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Alladina 人气道过敏挑战单细胞",
+    "summary": "8 供体、21 刷取文库；提示 IL9 表达的 Th2 等状态，不能把 52,152 个细胞当成受试者数量",
+    "source": "https://doi.org/10.1126/sciimmunol.abq6352"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SWIFT-1/2 德莫奇单抗",
+    "summary": "两项 3A 期试验在选定重度嗜酸性人群的年化发作率比为 0.42 和 0.52；入组血嗜酸粒细胞阈值不是国内医保处方条款",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39248309/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国专科指南（题名 2024 年版）",
+    "summary": "见刊年与题名版次分开；用于中国专科诊断与分级治疗",
+    "source": "https://doi.org/10.3760/cma.j.cn112147-20240724-00428"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "DIRECTION 亚洲 3 期",
+    "summary": "401 随机、400 治疗/分析，约 77% 在中国入组；52 周发作率比 0.26（95% CI 0.17–0.39）；<150/μL 四分组估计的 CI 跨 1，不宜宣称低值亚组效应已确证",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40782846/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "CD97/ADGRE5 与 2 型炎症",
+    "summary": "机制论文复用 Alladina GSE193816 人单细胞数据，不算独立人体复现",
+    "source": "https://www.nature.com/articles/s41467-026-76948-9"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国基层诊疗与管理指南",
+    "summary": "规范基层识别、监测和转诊，参考了 GINA 2025；与同年发布的新版 GINA 分开引述",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn114798-20250621-00792"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "GINA 策略更新",
+    "summary": "成人阳性舒张反应使用基线增加 ≥12% 且 ≥200 mL；炎症指标和肺功能回答不同问题",
+    "source": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=29"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "国家医保目录公布",
+    "summary": "11 月 14 日公布，2027 年 1 月 1 日执行；重度哮喘与重度嗜酸性哮喘支付范围不同，付款规则不是批准或疗效结论",
+    "source": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html"
+  }
+]

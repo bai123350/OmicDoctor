@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>代谢相关脂肪性肝病（MASLD／MASH）｜多组学：发现、验证与数据复用｜OmicDoctor</title><style>body{margin:0;background:#f1f5f9;color:#142844;font:16px/1.75 system-ui,sans-serif}main{margin:auto;max-width:1040px;background:white;padding:clamp(1rem,4vw,2.4rem)}h1{line-height:1.3}h2,h3{margin-top:1.55rem;line-height:1.45}a{color:#195599;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7c50a8;outline-offset:2px}blockquote{padding:.5rem 1rem;margin-inline:0;border-left:4px solid #7457a6;background:#f4f0fa}blockquote p{margin:.2rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aebbd1;padding:.55rem}li{margin:.4rem 0}.scroll{overflow-x:auto;margin:1rem 0;border:1px solid #bdcce0;border-radius:.5rem}.scroll img{display:block;max-width:none}.route img{width:100%;min-width:820px}.axis img{width:auto}</style></head><body><main><h1>代谢相关脂肪性肝病（MASLD／MASH）｜多组学：发现、验证与数据复用</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-09。成人 MASLD 谱系；MASH 是其中的炎症亚型，不另计一病。 本页不替代诊断、处方或急诊评估。</p>
+</blockquote>
+<p>研究路径：人群遗传关联 → 组织和细胞类型定位 → 同一供者多模态或独立队列核验 → 功能实验 → 前瞻性临床效用。PNPLA3 I148M 与肝脂肪表型的关联提供遗传线索，不是通用诊断或选药依据；机制解释须考虑祖源、代谢共病和饮酒构成。<a href="https://pubmed.ncbi.nlm.nih.gov/18820647/">Romeo 等原始研究</a>。</p>
+<table>
+<thead>
+<tr>
+<th>研究</th>
+<th>可用于什么</th>
+<th>复现与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.nature.com/articles/s41588-025-02407-8">人 MASLD 空间图谱，Nature Genetics</a></td>
+<td>全研究 61 人（10 对照、17 MASL、34 MASH）；scRNA-seq 子集 29 人（6、7、16），可比较病程分层的细胞状态及区域。</td>
+<td>61 不是每种模态的分母；<a href="https://ngdc.cncb.ac.cn/omix/release/OMIX010136">OMIX010136</a> 的 scRNA 和空间处理文件为受控访问，<a href="https://ngdc.cncb.ac.cn/omix/release/OMIX009117">蛋白质组</a>、<a href="https://ngdc.cncb.ac.cn/omix/release/OMIX009098">代谢组</a>也需核对权限。勿默认模态全为同一供者或门户支持导出。</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41588-026-02600-3">Boesch 等，Nature Genetics</a></td>
+<td>CosMx 取 8 份活检及 2 份终末期移植切除标本，基本面板 1,000 个靶标、另扩 14 个基因；可审视 GPNMB、HLA-DRA、LPL 相关髓系状态。</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312698">GSE312698</a> 有约 6.1 GB 空间包，snRNA 受控。GeoMx 是另一个采样框架：8 份 F3 活检切片、77 个保留的区域，不是 77 个供者/单细胞。已有公开数据重用不算独立验证。</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40262132/">FibroNest 原始研究</a>及<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292268">GSE292268</a></td>
+<td>纤维形貌队列 94 份活检，12 份为合并 HCC；公开 CosMx 是 4 位 F2 MASLD 供者分布于 2 张玻片，可探索星状细胞与门周邻域。</td>
+<td>不是 94 位 CosMx 供者，不验证 HCC 机制。先核对目标基因实际面板、供者 ID 和细胞标签；HLA-DRA 不能代替 PLA2G2D，面板未测也不代表生物学不表达。</td>
+</tr>
+</tbody>
+</table>
+<p>统计单位用供者而非细胞或 FOV；分开看病理分期、治疗、糖尿病、取材和平台批次。空间相邻不等于有功能性相互作用。已公开的是上述存档入口，不声称已下载重跑。</p>
+</main></body></html>

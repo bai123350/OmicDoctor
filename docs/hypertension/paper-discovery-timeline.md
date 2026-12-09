@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
-> 证据草稿 · 更新日期 2026-12-08。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
+> 证据草稿 · 更新日期 2026-12-09。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
 
 上方：机制、标志物及组学。下方：临床、治疗、预防与指南。时间从左到右，按有节点的年份等距排布，刻度间距不代表经过时长。节点采用确认的研究首发年、指南发布年或数据收录年；特别标明线上首发与卷期不一致的节点。图后列出每条的直接来源。
 
@@ -31,5 +31,6 @@
 - **2026｜FDA baxdrostat**（临床）：美国加用标签；勿把降压终点当长期心血管益处。 [原始来源](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219878Orig1s000lbl.pdf) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20FDA%20baxdrostat)
 - **2026｜CRHCP 七年随访**（临床）：同一试验的长期追踪，非外部复制。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42666029/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20CRHCP%20%E4%B8%83%E5%B9%B4%E9%9A%8F%E8%AE%BF)
 - **2026｜ISH 全球实践指南**（临床）：国际专业指南新版，实施按资源和地区区别。 [原始来源](https://doi.org/10.1097/hjh.0000000000004451) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20ISH%20%E5%85%A8%E7%90%83%E5%AE%9E%E8%B7%B5%E6%8C%87%E5%8D%97)
+- **2026｜中国基层高血压防治标准施行**（临床／预防）：WS/T 872—2025 第 8.3–8.4 节规范随访和转诊，不是新增诊断界值。 [原始来源](https://wsbz.nhc.gov.cn/wsbzw/article/7/2025/10/40900281991864f40199c6eddf0a0038.html) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20%E4%B8%AD%E5%9B%BD%E5%9F%BA%E5%B1%82%E9%AB%98%E8%A1%80%E5%8E%8B%E9%98%B2%E6%B2%BB%E6%A0%87%E5%87%86%E6%96%BD%E8%A1%8C)
 
 Google Scholar 链接为发现入口，不作为结论依据。节点是选编，不是系统综述。

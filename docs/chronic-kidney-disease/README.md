@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
-> 证据草稿 · 更新日期 2026-12-08。成人 CKD 总览。病因特异的肾小球病、遗传病、儿童和移植另列。本文不替代医生诊断、个体化治疗或急诊评估。
+> 证据草稿 · 更新日期 2026-12-09。成人 CKD 总览。病因特异的肾小球病、遗传病、儿童和移植另列。本文不替代医生诊断、个体化治疗或急诊评估。
 
 ## 阅读路线
 
@@ -13,7 +13,7 @@
 - [临床指南与报告](complete-guide.md)：疾病机制、诊断、治疗、虚构报告和随访路径。
 - [标志物](biomarker-research.md)：用途、证据、适用边界。
 - [多组学](omics-research.md)：关键研究、公开数据与解读局限。
-- [近 30 年研究时间线](paper-discovery-timeline.md)：12 条选编节点；少数更早节点作为前史，不代表全量收录。
+- [近 30 年研究时间线](paper-discovery-timeline.md)：13 条选编节点；少数更早节点作为前史，不代表全量收录。
 
 ## 维护状态
 

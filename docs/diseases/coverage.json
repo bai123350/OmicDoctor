@@ -1,26 +1,26 @@
 {
-  "review_date": "2026-12-08",
+  "review_date": "2026-12-09",
   "status": "evidence-draft",
   "topics": [
     {
       "slug": "hypertension",
       "title": "高血压",
       "path": "docs/hypertension/README.md",
-      "milestones": 23,
+      "milestones": 24,
       "coverage": "initial curated; update in place"
     },
     {
       "slug": "type-2-diabetes",
       "title": "2 型糖尿病",
       "path": "docs/type-2-diabetes/README.md",
-      "milestones": 11,
+      "milestones": 12,
       "coverage": "initial curated; update in place"
     },
     {
       "slug": "chronic-kidney-disease",
       "title": "慢性肾脏病",
       "path": "docs/chronic-kidney-disease/README.md",
-      "milestones": 12,
+      "milestones": 13,
       "coverage": "initial curated; update in place"
     },
     {
@@ -35,6 +35,41 @@
       "title": "缺血性卒中（脑梗死）",
       "path": "docs/ischemic-stroke/README.md",
       "milestones": 11,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "copd",
+      "title": "慢性阻塞性肺疾病（慢阻肺）",
+      "path": "docs/copd/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "asthma",
+      "title": "哮喘",
+      "path": "docs/asthma/README.md",
+      "milestones": 18,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "masld-mash",
+      "title": "代谢相关脂肪性肝病（MASLD／MASH）",
+      "path": "docs/masld-mash/README.md",
+      "milestones": 15,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "atrial-fibrillation",
+      "title": "心房颤动（房颤）",
+      "path": "docs/atrial-fibrillation/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "obstructive-sleep-apnea",
+      "title": "成人阻塞性睡眠呼吸暂停（OSA）",
+      "path": "docs/obstructive-sleep-apnea/README.md",
+      "milestones": 18,
       "coverage": "initial curated; update in place"
     }
   ]

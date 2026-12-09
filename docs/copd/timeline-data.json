@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "Lung Health Study 五年肺功能",
+    "summary": "5,887 名有早期气流阻塞的吸烟者；强化戒烟干预减慢 FEV1 下降。2005 年死亡随访来自同一试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7966841/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "Lung Health Study 戒烟干预长期随访",
+    "summary": "随机戒烟干预方案长期随访支持减少死亡风险；比较的是干预分组，不是个人能否成功戒烟的随机比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15710956/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "UPLIFT",
+    "summary": "噻托溴铵组肺功能水平、生活质量和加重结局改善，但四年主要肺功能下降速率无显著减缓",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18836213/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "ECLIPSE 队列",
+    "summary": "2,138 名 COPD 患者，既往加重历史是预测未来加重的重要线索，不能用一个 FEV1 分级代替",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20843247/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "肺功能生命轨迹",
+    "summary": "三个独立队列：COPD 可来自较低的早期肺功能水平，不是人人都有随后快速下降",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26154786/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "LOTT 中度低氧人群",
+    "summary": "稳定期伴中度静息或运动低氧，长期补氧未显著延长至死亡或首次住院的时间；不是重度低氧人群结论",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27783918/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "中国 Tie-COPD",
+    "summary": "841 名已确诊、GOLD 1–2 级；24 月用药前 FEV1 水平差 157 mL；用药前年斜率差 15 mL/年（−1 至 31），用药后年斜率差 22 mL/年（6 至 37），三个终点不能互换",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1700228"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "中国 CPH 人群调查",
+    "summary": "≥40 岁调查人群估计患病率 13.7%（95% CI 12.1%–15.5%），并非当前实时患病率",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29650248/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "IMPACT",
+    "summary": "10,355 人三联或二联对照；中重度加重率低于两个二联组，但含 ICS 需结合肺炎风险和入组人群解读",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29668352/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "COPD 大规模 GWAS",
+    "summary": "35,735 病例与 222,076 对照发现 82 个显著关联位点，遗传关联不等于因果",
+    "source": "https://www.nature.com/articles/s41588-018-0342-2"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "Adams 人肺单细胞图谱",
+    "summary": "18 个 COPD 肺样本进入分析、不是 24 名病例；24 是文库数，19 是采集期标注",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7439502/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Sauler COPD 肺泡生态位",
+    "summary": "复用 Adams 图谱的非 IPF 样本定位 HHIP 表达 AT2 状态，不能当作另一个单细胞发现队列",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8789871/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "RETHINC",
+    "summary": "535 名有症状、有烟草暴露且保留舒张后肺功能者随机；双支气管舒张在 12 周未取得预设症状获益，不能与已确诊 COPD 的 Tie-COPD 简单对照",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9741866/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "BOREAS",
+    "summary": "939 人，嗜酸粒细胞富集、已接受背景吸入治疗；中重度加重率比 0.70，不能外推所有 COPD",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37272521/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "NOTUS",
+    "summary": "935 人，嗜酸粒细胞富集；中重度加重率比 0.66，是独立试验，不能把二者合并分析再计为第三队列",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38767614/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国指南正式修订",
+    "summary": "诊断基于吸入支气管舒张剂后的气流阻塞及临床背景；近一年一次中重度加重即纳入高风险评估",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42933872/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "GOLD 2027 报告发布",
+    "summary": "版本名 2027，版本 1.1 发布于 2026 年 11 月；不把 2026 版新增的一次中重度加重阈值错记为 2027 创新",
+    "source": "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+  }
+]

@@ -82,5 +82,12 @@
     "title": "中国临床实践指南",
     "summary": "地区诊疗管理。",
     "source": "https://doi.org/10.3760/cma.j.cn441217-20251005-01003"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA 新增 1 型糖尿病 CKD 的 UACR 适应证",
+    "summary": "FINE-ONE 242 人，6 个月 UACR 几何均值比 0.75；监管用途非已实测透析获益",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215341s011lbl.pdf"
   }
 ]

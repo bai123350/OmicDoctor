@@ -120,17 +120,17 @@
   },
   {
     "year": 2025,
-    "lane": "down",
-    "title": "中国基层指南",
-    "summary": "区分诊室、家庭和动态的诊断值与治疗目标。",
-    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112148-20250401-00234"
-  },
-  {
-    "year": 2025,
     "lane": "up",
     "title": "内分泌学会原醛指南",
     "summary": "醛固酮、肾素及比值的筛查，结合检测和就诊背景。",
     "source": "https://pubmed.ncbi.nlm.nih.gov/40658480/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国基层指南",
+    "summary": "区分诊室、家庭和动态的诊断值与治疗目标。",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112148-20250401-00234"
   },
   {
     "year": 2026,
@@ -159,5 +159,12 @@
     "title": "ISH 全球实践指南",
     "summary": "国际专业指南新版，实施按资源和地区区别。",
     "source": "https://doi.org/10.1097/hjh.0000000000004451"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国基层高血压防治标准施行",
+    "summary": "WS/T 872—2025 第 8.3–8.4 节规范随访和转诊，不是新增诊断界值",
+    "source": "https://wsbz.nhc.gov.cn/wsbzw/article/7/2025/10/40900281991864f40199c6eddf0a0038.html"
   }
 ]
