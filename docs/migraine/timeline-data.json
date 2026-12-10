@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "家族性偏瘫型家系定位钙通道基因",
+    "summary": "历史 CACNL1A4，今 CACNA1A；在罕见家系成立，不能解释所有偏头痛",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8898206/"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "人视觉先兆的 fMRI",
+    "summary": "3 名视觉先兆者，高场 BOLD 时空变化和皮层扩散性去极化相容；并非普通偏头痛 MRI 诊断标记",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11287655/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "早期人体 CGRP 激发挑战",
+    "summary": "12 无先兆双盲交叉，对照安慰剂，可引起延迟偏头痛样发作，小样本；机制证据非化验诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11993614/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "非肽 CGRP 受体拮抗的人体概念验证",
+    "summary": "126 人、多中心随机双盲、静脉 BIBN4096BS 剂量探索 vs 安慰剂；不是此研究药的上市证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15014183/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "PREEMPT 试验证据",
+    "summary": "2 项慢性偏头痛随机试验合并，1,384 人，24 周头痛日基线变化 −8.4 vs −6.6 天；不是偏头痛日/每次疼痛时长，不能外推至全部发作性患者",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20487038/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "中国成人疾病负担基线",
+    "summary": "5,041 名18–65 岁，一年患病率 9.3%；历史入户调查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22590713/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "大型 GWAS 确定 38 个易感区域",
+    "summary": "59,674 病例+316,078 对照，GWAS 关联不会自动给出致病基因",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27322543/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "STRIVE 发作性偏头痛预防",
+    "summary": "955 随机，月4–6的月偏头痛日较基线下降 3.2/3.7 vs 1.8 天；≥50% 应答 43.3%/50.0% vs 26.6%，不等于治愈。NCT02456740",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29171821/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "ICHD-3 正式分类",
+    "summary": "区分先兆、慢性和并发症，临床分类不是影像/血检",
+    "source": "https://ichd-3.org/1-migraine/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "ACHIEVE II 急救口服 gepant 试验",
+    "summary": "50 mg 组与安慰剂 2h 最困扰症状消失 180/463 vs 125/456；单次发作，不能用作预防效应",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31742631/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ADVANCE 口服预防",
+    "summary": "910 人入组，873 mITT，12 周月偏头痛日；发作性人群，非慢性试验。NCT03777059",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34407343/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "123 个易感位点",
+    "summary": "102,084+771,257；亚型候选与药靶附近关联，不等于检测或处方",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35115687/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "三叉神经节人鼠单核图谱",
+    "summary": "人 3 供体、5 神经节、38,028 核与模型整合，非人病例对照，GSE197289",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35349784/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "PROGRESS 慢性偏头痛预防",
+    "summary": "778 随机，12 周月偏头痛日 −7.5/−6.9 vs −5.1；注意原文链接勘误 PMID37838438，和 ADVANCE 不是同一人群。NCT03855137",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37516125/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国急性期治疗单独更新",
+    "summary": "补 2022 版，覆盖急性用药、非药物、持续状态和特殊人群，不代替药品说明书",
+    "source": "https://jypl.pku.edu.cn/Article/info?aid=378243538"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "181 组候选与预测甲基化/转录调控",
+    "summary": "独立分析文章但复用 GWAS 的补充来源；细定位和预测关联不构成因果证明",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41526330/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国 AAN/AHS 联合成人预防更新",
+    "summary": "美国循证指南按发作性和慢性分开；Neurology / Headache 双刊是同一份指南，不双计，非中国审批",
+    "source": "https://doi.org/10.1212/WNL.0000000000214881"
+  }
+]

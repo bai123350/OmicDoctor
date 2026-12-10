@@ -5,7 +5,7 @@ const sections = {
  treatment:'药物、靶点与安全性', care:'非药物治疗、康复与照护',
  prevention:'预防、随访与预后', research:'研究进展、试验与组学'
 };
-const catalog = [
+const starterCatalog = [
  {
  id:'hypertension', name:'高血压', english:'Hypertension', aliases:['原发性高血压','血压','HTN'], system:'心血管',
  checked:'2026-12-03', status:'首版·未穷尽', lead:'从规范血压测量、靶器官评估，到跨器官单细胞研究。',
@@ -75,8 +75,26 @@ const catalog = [
  gaps:['人群负担、地区指南和审批对照','其他抗淀粉样蛋白及症状治疗','早发遗传亚型','血检跨检测平台、混合病理与真实世界验证']
  }
 ];
+
+const topicRecords=typeof module!=='undefined' ? require('./offline-catalog.js') : offlineDiseaseTopics;
+const byTopic=new Map(topicRecords.map(t=>[t.id,t]));
+const starterIds=new Set(starterCatalog.map(t=>t.id));
+const catalog=[
+ ...starterCatalog.map(t=>{
+  const topic=byTopic.get(t.id);
+  return topic?{...t,topicPath:topic.topicPath,aliases:[...new Set([...t.aliases,...topic.aliases])]}:t;
+ }),
+ ...topicRecords.filter(t=>!starterIds.has(t.id)).map(t=>({
+  ...t,system:'常见病专题',status:'持续更新',lead:'查看完整专题、标志物与研究时间线。'
+ }))
+];
+const normalize=s=>String(s).normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
 function search(query=''){
- const q=String(query).toLowerCase().trim().replace(/\s+/g,' ');
- return catalog.filter(d=>[d.name,d.english,d.id,d.system,...d.aliases].some(s=>s.toLowerCase().includes(q)));
+ const q=normalize(query);
+ if(!q)return catalog;
+ return catalog.map(d=>{
+  const terms=[d.name,d.english,d.id,d.system,...d.aliases].filter(Boolean).map(normalize);
+  return [d,terms.includes(q)?2:terms.some(s=>s.includes(q))?1:0];
+ }).filter(([,score])=>score).sort((a,b)=>b[1]-a[1]).map(([d])=>d);
 }
 if(typeof module !== 'undefined') module.exports={catalog,sections,search};

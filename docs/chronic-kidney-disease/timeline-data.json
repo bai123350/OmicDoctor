@@ -60,14 +60,19 @@
     "lane": "down",
     "title": "KDIGO",
     "summary": "CGA 和临床风险治疗路线。",
-    "source": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    "source": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "sourceId": "KDIGO:CKD:2024",
+    "evidenceType": "guideline"
   },
   {
     "year": 2024,
     "lane": "down",
     "title": "FLOW",
     "summary": "糖尿病合并 CKD 研究。",
-    "source": "https://pubmed.ncbi.nlm.nih.gov/38785209/"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38785209/",
+    "sourceId": "PMID:38785209",
+    "studyId": "NCT03819153",
+    "evidenceType": "randomized-trial"
   },
   {
     "year": 2026,

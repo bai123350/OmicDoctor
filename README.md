@@ -24,6 +24,11 @@
 - [代谢相关脂肪性肝病（MASLD／MASH）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/masld-mash/README.md)
 - [心房颤动（房颤）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/atrial-fibrillation/README.md)
 - [成人阻塞性睡眠呼吸暂停（OSA）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/obstructive-sleep-apnea/README.md)
+- [溃疡性结肠炎（UC）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/ulcerative-colitis/README.md)
+- [心力衰竭（心衰）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/heart-failure/README.md)
+- [偏头痛](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/migraine/README.md)
+- [类风湿关节炎（RA）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/rheumatoid-arthritis/README.md)
+- [成人肥胖症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adult-obesity/README.md)
 
 ### 肿瘤
 

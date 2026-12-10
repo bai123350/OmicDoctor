@@ -60,7 +60,10 @@
     "lane": "down",
     "title": "FLOW",
     "summary": "2 型糖尿病合并 CKD 的结局。",
-    "source": "https://pubmed.ncbi.nlm.nih.gov/38785209/"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38785209/",
+    "sourceId": "PMID:38785209",
+    "studyId": "NCT03819153",
+    "evidenceType": "randomized-trial"
   },
   {
     "year": 2025,

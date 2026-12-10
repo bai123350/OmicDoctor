@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-09",
+  "review_date": "2026-12-10",
   "status": "evidence-draft",
   "topics": [
     {
@@ -7,70 +7,214 @@
       "title": "高血压",
       "path": "docs/hypertension/README.md",
       "milestones": 24,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/hypertension/index.html",
+      "aliases": [
+        "原发性高血压",
+        "HTN",
+        "hypertension"
+      ]
     },
     {
       "slug": "type-2-diabetes",
       "title": "2 型糖尿病",
       "path": "docs/type-2-diabetes/README.md",
       "milestones": 12,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/type-2-diabetes/index.html",
+      "aliases": [
+        "二型糖尿病",
+        "T2D",
+        "type 2 diabetes",
+        "HbA1c"
+      ]
     },
     {
       "slug": "chronic-kidney-disease",
       "title": "慢性肾脏病",
       "path": "docs/chronic-kidney-disease/README.md",
       "milestones": 13,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-kidney-disease/index.html",
+      "aliases": [
+        "慢性肾病",
+        "CKD",
+        "chronic kidney disease",
+        "UACR",
+        "eGFR",
+        "肌酐",
+        "尿白蛋白",
+        "肾小球滤过率"
+      ]
     },
     {
       "slug": "chronic-coronary-syndrome",
       "title": "慢性冠脉综合征（稳定期冠心病）",
       "path": "docs/chronic-coronary-syndrome/README.md",
       "milestones": 11,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-coronary-syndrome/index.html",
+      "aliases": [
+        "冠心病",
+        "CCS",
+        "chronic coronary syndrome",
+        "稳定型心绞痛"
+      ]
     },
     {
       "slug": "ischemic-stroke",
       "title": "缺血性卒中（脑梗死）",
       "path": "docs/ischemic-stroke/README.md",
       "milestones": 11,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/ischemic-stroke/index.html",
+      "aliases": [
+        "脑梗死",
+        "脑梗",
+        "缺血性脑卒中",
+        "ischemic stroke"
+      ]
     },
     {
       "slug": "copd",
       "title": "慢性阻塞性肺疾病（慢阻肺）",
       "path": "docs/copd/README.md",
       "milestones": 17,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/copd/index.html",
+      "aliases": [
+        "慢阻肺",
+        "COPD",
+        "chronic obstructive pulmonary disease"
+      ]
     },
     {
       "slug": "asthma",
       "title": "哮喘",
       "path": "docs/asthma/README.md",
       "milestones": 18,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/asthma/index.html",
+      "aliases": [
+        "支气管哮喘",
+        "asthma",
+        "FeNO"
+      ]
     },
     {
       "slug": "masld-mash",
       "title": "代谢相关脂肪性肝病（MASLD／MASH）",
       "path": "docs/masld-mash/README.md",
       "milestones": 15,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/masld-mash/index.html",
+      "aliases": [
+        "MASLD",
+        "MASH",
+        "脂肪肝",
+        "代谢相关脂肪性肝炎"
+      ]
     },
     {
       "slug": "atrial-fibrillation",
       "title": "心房颤动（房颤）",
       "path": "docs/atrial-fibrillation/README.md",
       "milestones": 22,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/atrial-fibrillation/index.html",
+      "aliases": [
+        "房颤",
+        "AF",
+        "atrial fibrillation"
+      ]
     },
     {
       "slug": "obstructive-sleep-apnea",
       "title": "成人阻塞性睡眠呼吸暂停（OSA）",
       "path": "docs/obstructive-sleep-apnea/README.md",
       "milestones": 18,
-      "coverage": "initial curated; update in place"
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/obstructive-sleep-apnea/index.html",
+      "aliases": [
+        "阻塞性睡眠呼吸暂停",
+        "OSA",
+        "obstructive sleep apnea"
+      ]
+    },
+    {
+      "slug": "ulcerative-colitis",
+      "title": "溃疡性结肠炎（UC）",
+      "path": "docs/ulcerative-colitis/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/ulcerative-colitis/index.html",
+      "aliases": [
+        "溃结",
+        "溃疡性结肠炎",
+        "Ulcerative colitis",
+        "UC",
+        "钙卫蛋白"
+      ]
+    },
+    {
+      "slug": "heart-failure",
+      "title": "心力衰竭（心衰）",
+      "path": "docs/heart-failure/README.md",
+      "milestones": 19,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/heart-failure/index.html",
+      "aliases": [
+        "心力衰竭",
+        "心衰",
+        "heart failure",
+        "HFpEF",
+        "HFrEF",
+        "NT-proBNP"
+      ]
+    },
+    {
+      "slug": "migraine",
+      "title": "偏头痛",
+      "path": "docs/migraine/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/migraine/index.html",
+      "aliases": [
+        "偏头痛",
+        "migraine",
+        "CGRP",
+        "头痛日记"
+      ]
+    },
+    {
+      "slug": "rheumatoid-arthritis",
+      "title": "类风湿关节炎（RA）",
+      "path": "docs/rheumatoid-arthritis/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/rheumatoid-arthritis/index.html",
+      "aliases": [
+        "类风湿",
+        "类风湿关节炎",
+        "rheumatoid arthritis",
+        "抗CCP",
+        "ACPA"
+      ]
+    },
+    {
+      "slug": "adult-obesity",
+      "title": "成人肥胖症",
+      "path": "docs/adult-obesity/README.md",
+      "milestones": 23,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adult-obesity/index.html",
+      "aliases": [
+        "肥胖症",
+        "肥胖",
+        "obesity",
+        "BMI",
+        "腰围"
+      ]
     }
   ]
 }
