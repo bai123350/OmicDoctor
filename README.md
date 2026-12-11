@@ -12,6 +12,9 @@
 
 ### 常见慢病与心脑血管疾病
 
+- [下载常见病草稿 ZIP](https://github.com/bai123350/OmicDoctor/archive/refs/heads/evidence/common-disease-foundation.zip)：解压后打开根目录 `index.html`，可离线搜索草稿中的常见病专题。
+- [下载 main 起步版 ZIP](https://github.com/bai123350/OmicDoctor/archive/refs/heads/main.zip)：本地检索只含 3 个起步条目。完整阿尔茨海默病和肿瘤正文在各自的独立草稿分支，不在这两个 ZIP 的常见病导航范围内。
+
 [常见病专题总目录](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/diseases/README.md)
 
 - [高血压](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hypertension/README.md)
@@ -29,6 +32,11 @@
 - [偏头痛](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/migraine/README.md)
 - [类风湿关节炎（RA）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/rheumatoid-arthritis/README.md)
 - [成人肥胖症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adult-obesity/README.md)
+- [1 型糖尿病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/type-1-diabetes/README.md)
+- [成人抑郁障碍](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/major-depressive-disorder/README.md)
+- [原发性骨质疏松症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/primary-osteoporosis/README.md)
+- [克罗恩病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/crohns-disease/README.md)
+- [原发性开角型青光眼](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/primary-open-angle-glaucoma/README.md)
 
 ### 肿瘤
 
