@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-10",
+  "review_date": "2026-12-11",
   "status": "evidence-draft",
   "topics": [
     {
@@ -19,7 +19,7 @@
       "slug": "type-2-diabetes",
       "title": "2 型糖尿病",
       "path": "docs/type-2-diabetes/README.md",
-      "milestones": 12,
+      "milestones": 13,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/type-2-diabetes/index.html",
       "aliases": [
@@ -44,7 +44,8 @@
         "eGFR",
         "肌酐",
         "尿白蛋白",
-        "肾小球滤过率"
+        "肾小球滤过率",
+        "尿白蛋白/肌酐比"
       ]
     },
     {
@@ -198,7 +199,9 @@
         "类风湿关节炎",
         "rheumatoid arthritis",
         "抗CCP",
-        "ACPA"
+        "ACPA",
+        "RA",
+        "抗 CCP"
       ]
     },
     {
@@ -214,6 +217,88 @@
         "obesity",
         "BMI",
         "腰围"
+      ]
+    },
+    {
+      "slug": "type-1-diabetes",
+      "title": "1 型糖尿病",
+      "path": "docs/type-1-diabetes/README.md",
+      "milestones": 15,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/type-1-diabetes/index.html",
+      "aliases": [
+        "1型糖尿病",
+        "1 型糖尿病",
+        "T1D",
+        "type 1 diabetes",
+        "胰岛自身抗体",
+        "C 肽",
+        "C-peptide"
+      ]
+    },
+    {
+      "slug": "major-depressive-disorder",
+      "title": "成人抑郁障碍",
+      "path": "docs/major-depressive-disorder/README.md",
+      "milestones": 12,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/major-depressive-disorder/index.html",
+      "aliases": [
+        "成人抑郁障碍",
+        "抑郁症",
+        "重性抑郁障碍",
+        "major depressive disorder",
+        "MDD",
+        "PHQ-9"
+      ]
+    },
+    {
+      "slug": "primary-osteoporosis",
+      "title": "原发性骨质疏松症",
+      "path": "docs/primary-osteoporosis/README.md",
+      "milestones": 13,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/primary-osteoporosis/index.html",
+      "aliases": [
+        "原发性骨质疏松症",
+        "骨质疏松",
+        "osteoporosis",
+        "DXA",
+        "PINP",
+        "β-CTX"
+      ]
+    },
+    {
+      "slug": "crohns-disease",
+      "title": "克罗恩病",
+      "path": "docs/crohns-disease/README.md",
+      "milestones": 15,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/crohns-disease/index.html",
+      "aliases": [
+        "克罗恩病",
+        "Crohn",
+        "Crohn disease",
+        "Crohn’s disease",
+        "GIMATS",
+        "肠道瘘"
+      ]
+    },
+    {
+      "slug": "primary-open-angle-glaucoma",
+      "title": "原发性开角型青光眼",
+      "path": "docs/primary-open-angle-glaucoma/README.md",
+      "milestones": 14,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/primary-open-angle-glaucoma/index.html",
+      "aliases": [
+        "青光眼",
+        "开角型青光眼",
+        "原发性开角型青光眼",
+        "primary open-angle glaucoma",
+        "POAG",
+        "RNFL",
+        "GCIPL"
       ]
     }
   ]

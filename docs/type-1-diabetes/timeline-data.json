@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1993,
+    "lane": "down",
+    "title": "DCCT 强化治疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8366922/",
+    "summary": "1,441 名 1 型糖尿病患者随机比较传统与强化治疗，微血管结局获益与低血糖风险应一起读"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "DCCT/EDIC 心血管随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16371630/",
+    "summary": "原随机队列后续随访，不是新的独立随机试验"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "临床前分期框架",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26404926/",
+    "summary": "按多种胰岛抗体与糖代谢异常定义临床前阶段，不同于治疗适应证"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "TN-10 延缓进入 3 期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31180194/",
+    "summary": "76 名高危亲属；替利珠单抗对安慰剂，中位进展时间 48.4 对 24.4 个月"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "六个月闭环随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31618560/",
+    "summary": "168 人，闭环对传感器增强泵，目标区间时间差约 11 个百分点"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "TEDDY 抗体先后顺序",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7440899/",
+    "summary": "前瞻性高危儿童中观察早期自身抗体出现模式，不能套到任意成年人"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "T1D 遗传精细定位",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34012112/",
+    "summary": "人群关联与免疫调控元件定位，不是单基因诊断"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国 2021 版指南发表",
+    "source": "https://doi.org/10.3760/cma.j.cn115791-20220916-00474",
+    "summary": "中国临床路径，评估分型、治疗、安全与照护"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "HPAP 人胰岛单细胞",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588282/",
+    "summary": "65 供体、192,203 个细胞；组别之间按供体比较"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "PROTECT 新近确诊研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37861217/",
+    "summary": "患儿期早期 3 期随机试验；比较第 78 周刺激 C 肽，代理指标不是长期损害结局"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国筛查管理共识",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2025131664",
+    "summary": "面向高危人群的抗体、监测与转诊"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国替利珠单抗标签",
+    "source": "https://www.sanofi.cn/assets/dot-cn/pages/docs/products/prescription-products/tzield-cn-20251016.pdf",
+    "summary": "公开核准说明书覆盖 ≥8 岁 2 期患者，不能套用随后美国版本"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "PanKbase 胰岛整合",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42327171/",
+    "summary": "预印本，整合不等于独立复现"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA 新增儿童 3 期适应证",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3",
+    "summary": "加速批准，8–17 岁近期确诊；目标是延缓内源分泌下降"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ADA/EASD 成人共识更新",
+    "source": "https://doi.org/10.2337/dci26-0122",
+    "summary": "国际成人管理与分型共识，区别国家标签和中国基层路径"
+  }
+]

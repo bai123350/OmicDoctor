@@ -88,7 +88,7 @@ const catalog=[
   ...t,system:'常见病专题',status:'持续更新',lead:'查看完整专题、标志物与研究时间线。'
  }))
 ];
-const normalize=s=>String(s).normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ');
+const normalize=s=>String(s).normalize('NFKC').replace(/[\u2010\u2011]/g,'-').toLowerCase().trim().replace(/\s+/g,' ');
 function search(query=''){
  const q=normalize(query);
  if(!q)return catalog;

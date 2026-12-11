@@ -1,0 +1,93 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "FIT 阿仑膦酸",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8950879/",
+    "summary": "2,027 既往椎体骨折女性，3 年形态学新椎体骨折 8.0% 对 15.0%"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "PTH 与骨折试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11346808/",
+    "summary": "1,637 绝经后女性，促骨形成干预与安慰剂对照"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "HORIZON 唑来膦酸",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17476007/",
+    "summary": "绝经后骨质疏松人群，分别比较三年椎体与髋部骨折"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "FREEDOM 地舒单抗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19671655/",
+    "summary": "影像新椎体骨折与临床髋部/非椎体结局分别报告"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "ARCH 序贯抗骨折",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28892457/",
+    "summary": "活性对照，获益与心血管安全观察需一起解读"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "跟骨 eBMD 遗传图谱",
+    "source": "https://www.nature.com/articles/s41588-018-0302-x",
+    "summary": "426,824 人主表型，eBMD 不是标准临床 DXA"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "人原代成骨细胞芯片",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156508",
+    "summary": "手术取材和培养过程影响外推，不是 RNA 测序"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "人股骨头单细胞图谱",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221309/",
+    "summary": "发现性组织图谱，供体低分母不能解读为疾病确认"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国 2022 版指南刊载",
+    "source": "https://rs.yiigle.com/cmaid/1460072",
+    "summary": "本链接版本按指南题名标 2022，区分诊断与分层"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FDA 地舒单抗安全警示",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease",
+    "summary": "重度 CKD 特别是透析，与发生严重低血钙风险关联"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "PINP 与 β-CTX 共识",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40152990/",
+    "summary": "检测前条件和肾功能对骨周转指标解读重要"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "骨质疏松血浆蛋白预测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42252044/",
+    "summary": "UK Biobank 队列关联；临床干预时间须另验证"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "成骨候选与空间再分析",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604504/",
+    "summary": "公开数据重用，空间表达不等于独立诊断验证"
+  }
+]

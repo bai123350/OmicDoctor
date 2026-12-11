@@ -32,7 +32,8 @@ const offlineDiseaseTopics = [
       "eGFR",
       "肌酐",
       "尿白蛋白",
-      "肾小球滤过率"
+      "肾小球滤过率",
+      "尿白蛋白/肌酐比"
     ],
     "topicPath": "docs/chronic-kidney-disease/index.html"
   },
@@ -153,7 +154,9 @@ const offlineDiseaseTopics = [
       "类风湿关节炎",
       "rheumatoid arthritis",
       "抗CCP",
-      "ACPA"
+      "ACPA",
+      "RA",
+      "抗 CCP"
     ],
     "topicPath": "docs/rheumatoid-arthritis/index.html"
   },
@@ -168,6 +171,73 @@ const offlineDiseaseTopics = [
       "腰围"
     ],
     "topicPath": "docs/adult-obesity/index.html"
+  },
+  {
+    "id": "type-1-diabetes",
+    "name": "1 型糖尿病",
+    "aliases": [
+      "1型糖尿病",
+      "1 型糖尿病",
+      "T1D",
+      "type 1 diabetes",
+      "胰岛自身抗体",
+      "C 肽",
+      "C-peptide"
+    ],
+    "topicPath": "docs/type-1-diabetes/index.html"
+  },
+  {
+    "id": "major-depressive-disorder",
+    "name": "成人抑郁障碍",
+    "aliases": [
+      "成人抑郁障碍",
+      "抑郁症",
+      "重性抑郁障碍",
+      "major depressive disorder",
+      "MDD",
+      "PHQ-9"
+    ],
+    "topicPath": "docs/major-depressive-disorder/index.html"
+  },
+  {
+    "id": "primary-osteoporosis",
+    "name": "原发性骨质疏松症",
+    "aliases": [
+      "原发性骨质疏松症",
+      "骨质疏松",
+      "osteoporosis",
+      "DXA",
+      "PINP",
+      "β-CTX"
+    ],
+    "topicPath": "docs/primary-osteoporosis/index.html"
+  },
+  {
+    "id": "crohns-disease",
+    "name": "克罗恩病",
+    "aliases": [
+      "克罗恩病",
+      "Crohn",
+      "Crohn disease",
+      "Crohn’s disease",
+      "GIMATS",
+      "肠道瘘"
+    ],
+    "topicPath": "docs/crohns-disease/index.html"
+  },
+  {
+    "id": "primary-open-angle-glaucoma",
+    "name": "原发性开角型青光眼",
+    "aliases": [
+      "青光眼",
+      "开角型青光眼",
+      "原发性开角型青光眼",
+      "primary open-angle glaucoma",
+      "POAG",
+      "RNFL",
+      "GCIPL"
+    ],
+    "topicPath": "docs/primary-open-angle-glaucoma/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

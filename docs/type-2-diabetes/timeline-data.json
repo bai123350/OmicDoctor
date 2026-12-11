@@ -85,5 +85,14 @@
     "title": "ADA/EASD 共识",
     "summary": "管理路径更新，不是新随机试验。",
     "source": "https://pubmed.ncbi.nlm.nih.gov/42825923/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "饮食模式相关代谢指纹",
+    "summary": "5 个前瞻队列、21,474 名参与者；发病分析 14,060 人，记录 1,832 例。风险关联更强不等于临床预测增量或因果",
+    "source": "https://doi.org/10.1038/s42255-026-01671-0",
+    "sourceId": "DOI:10.1038/s42255-026-01671-0",
+    "evidenceType": "observational-cohort"
   }
 ]

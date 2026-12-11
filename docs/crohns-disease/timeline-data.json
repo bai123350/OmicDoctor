@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "抗 TNF 早期随机研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9321530/",
+    "summary": "英夫利西单抗对安慰剂用于活动性克罗恩病，短期应答与长期维持不是同一问题"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "NOD2 易感变异",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11385576/",
+    "summary": "人群易感和功能假说，不是单基因确诊"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "ACCENT I 维持",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0140673602085124",
+    "summary": "维持疗效在试验规定人群及应答者中解释"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "SONIC 治疗比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20393175/",
+    "summary": "英夫利西单抗、硫唑嘌呤与联合方案比较；入组和感染条件影响外推"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "CALM 达标路径",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29096949/",
+    "summary": "244 人，症状及生物标志物指导的干预与症状导向比较"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "回肠 GIMATS 单细胞",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31474370/",
+    "summary": "基质和免疫细胞同时出现的组织模块关联抗 TNF 抵抗"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "IBDMDB 肠微生物多组学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31142855/",
+    "summary": "132 人中多种材料和纵向采样，不能把 2,965 样本当人数"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "STRIDE-II 治疗目标",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33359090/",
+    "summary": "症状、炎症指标、内镜目标所处的时间与用途不同"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "乌帕替尼诱导及维持",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37224198/",
+    "summary": "口服 JAK 通路试验分诱导和应答者维持，不能与另一试验简单比百分比"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国 2023 版指南刊载",
+    "source": "https://csg.cma.org.cn/csg/a/yz1zhd",
+    "summary": "诊断需结合部位、活检、影像和鉴别"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SEQUENCE 头对头比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39018531/",
+    "summary": "抗 TNF 不充分或不耐受者，48 周内镜缓解与 24 周临床缓解分开"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ECCO 多模态诊断监测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40741688/",
+    "summary": "内镜、组织和影像各补一层，需符合临床场景"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ACG 成人指南更新",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40701562/",
+    "summary": "美国成人管理参考，不代表中国说明书"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "回肠与升结肠 scATAC",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42791370/",
+    "summary": "病例 23、对照 16；明确组织区与候选调控元件证据"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国外科指南 2025 版",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2026243515",
+    "summary": "中国围手术期及肛周并发症管理，按期刊发表年标注"
+  }
+]

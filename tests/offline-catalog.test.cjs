@@ -34,3 +34,10 @@ test('FLOW retains independent topic placements and shared source identity', () 
   }
   assert.equal(getTimeline('chronic-kidney-disease').find(x=>x.sourceId==='KDIGO:CKD:2024').evidenceType,'guideline');
 });
+test('specific report aliases resolve ahead of incidental substring matches', () => {
+  const qs = {'RA':'rheumatoid-arthritis','抗 CCP':'rheumatoid-arthritis','尿白蛋白／肌酐比':'chronic-kidney-disease','NT‑proBNP':'heart-failure'};
+  for (const [q,id] of Object.entries(qs)) {
+    assert.equal(search(q)[0]?.id,id,q);
+    assert.equal(search(q)[0]?.topicPath,`docs/${id}/index.html`,q);
+  }
+});
