@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1991,
+    "lane": "up",
+    "title": "Framingham 房颤与卒中",
+    "summary": "社区队列支持房颤与卒中风险相关；观察性结果不能定义某个患者的抗凝方案",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1866765/"
+  },
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "肺静脉异位触发",
+    "summary": "选入反复房颤患者的电生理研究识别肺静脉为常见触发来源，推动隔离策略；并非所有房颤只有肺静脉机制",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9725923/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "AFFIRM",
+    "summary": "当时的节律控制策略较心率控制未见生存优势；不能等同现代早期干预或消融策略",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12466506/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "ARISTOTLE",
+    "summary": "在入组临床房颤人群中阿哌沙班较华法林减少卒中或系统栓塞与大出血；不能据此治疗手表提示",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21870978/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "ABC 卒中分层",
+    "summary": "NT-proBNP、hs-cTn 联合年龄和病史研究卒中预测；不是房颤诊断指标",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26920728/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "多祖源房颤 GWAS",
+    "summary": "描述房颤易感位点；跨祖源关联不等于无需验证的个人风险预测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29892015/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "CASTLE-AF",
+    "summary": "选定射血分数降低心衰伴房颤人群的试验中，消融减少死亡或因心衰住院复合终点；不能外推至全部房颤",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29385358/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Apple Heart Study",
+    "summary": "大规模手表 PPG 筛查验证不规则脉搏提示的可行性，但提示不是心电诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31722151/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "CABANA",
+    "summary": "消融与药物比较，意向治疗分析的主要复合终点未显著减少；交叉治疗与对照条件要同时读",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30874766/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "EAST-AFNET 4",
+    "summary": "早期房颤且合并心血管疾病者，早期节律控制降低主要心血管复合事件；不是消融单药比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32865375/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "LOOP",
+    "summary": "植入式监测检出更多房颤并带来更多抗凝，未显示卒中或系统栓塞主要终点显著下降",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34469766/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "中国多地区调查",
+    "summary": "22 地区、114,039 名成人研究报告年龄标准化房颤患病率 1.6%；不能当作 2026 全国实时患病率",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252928/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "NOAH-AFNET 6",
+    "summary": "AHRE 人群中依度沙班未显著降低心血管死亡、卒中或系统栓塞复合终点，死亡或大出血复合终点增加；不等同已确诊临床房颤",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37622677/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "ARTESiA 在线发表",
+    "summary": "特定亚临床房颤人群中，阿哌沙班较阿司匹林减少卒中/系统栓塞，但增加大出血；2024 为期刊卷期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37952132/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "脂肪与心房交界空间转录组",
+    "summary": "心外膜脂肪与左心耳界面小样本 GeoMx，不代表大人群，也不提供单细胞距离",
+    "source": "https://doi.org/10.1038/s44161-024-00532-x"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "ATRNL1 单核图谱",
+    "summary": "心房单核测序加功能跟进，提出候选机制；供者分母需与 GEO 条形码核对",
+    "source": "https://doi.org/10.1038/s41467-024-54296-w"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ESC AF-CARE",
+    "summary": "系统整合合并症、防卒中、症状控制和动态重评；引用 CHA₂DS₂-VA 需注明出处",
+    "source": "https://doi.org/10.1093/eurheartj/ehae176"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 2025 房颤管理指南",
+    "summary": "中国成人管理框架；与中国 2023 源的 VASc-60 不混算，不能移植到仅有 PPG 提示",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn113859-20250716-00102"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ALONE-AF",
+    "summary": "840 人，消融后至少 1 年无记录复发；停止较继续抗凝的复合终点较低，主要由大出血驱动，不支持普遍自行停药",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40886309/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "OCEAN 在线发表",
+    "summary": "消融后利伐沙班对阿司匹林未证明优效，非无药对照；2026 为期刊卷期，不宣称等效",
+    "source": "https://doi.org/10.1056/NEJMoa2509688"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CHAMPION-AF 左心耳封堵",
+    "summary": "抗凝适用人群，3 年心血管死亡、卒中或系统栓塞复合结局 5.7% 对 4.8%，达非劣效；不是卒中单项优效",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41910347/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CLOSURE-AF 左心耳封堵",
+    "summary": "912 名高卒中和出血风险患者，含大出血的复合结局 16.8 对 13.3/100 人年，未达预设非劣效；不能与 CHAMPION-AF 直接比率",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41849741/"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "MPS：热激光的历史证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7512336/",
+    "summary": "旁中心凹脉络膜新生血管随机试验五年结果；代表现行抗 VEGF 之前的治疗节点，不是患者首选方案。"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "TAP：光动力疗法随机对照",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10532441/",
+    "summary": "特定中心凹下 CNV 入组；以减少视力损失为目标，不能泛化为所有新生血管病变的当代首选。"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "AREDS：高风险分期营养干预",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11594942/",
+    "summary": "有较高进展风险的受试者获益；不能推及一般人群服用补充剂来预防或治愈 AMD。"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "CFH：补体成为人类遗传线索",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15761122/",
+    "summary": "CFH 多态性与 AMD 关联；为机制研究提供依据，不是决定个人会否发病的单基因检测。"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "MARINA：抗 VEGF 改变治疗目标",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17021318/",
+    "summary": "雷珠单抗随机试验在特定 nAMD 患者中证实保护并部分改善视力；分清参与者范围与长期瘢痕等限制。"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "CATT：直接比较抗 VEGF",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21526923/",
+    "summary": "同给药频率下雷珠单抗与贝伐珠单抗一年视力疗效相当；试验结论不等同于各地眼内适应证。"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "Beckman：眼底特征统一分期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23332590/",
+    "summary": "以玻璃膜疣大小与AMD相关色素异常界定早/中期，晚期包含GA或新生血管性AMD。"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "AREDS2：添加和替换是两个问题",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23644932/",
+    "summary": "4,203 名高风险人群；原主要分析未证实加鱼油或加叶黄素/玉米黄质进一步降低总体进展。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "Fritsche：34 位点与 52 独立信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26691988/",
+    "summary": "2015 年网络发表（2016 卷期）；连锁不平衡、罕见变异和亚型差异推进精细定位。"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "CAM：OCT 萎缩标准",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11366072/",
+    "summary": "2017 年网络发表（2018 卷期）；以 RPE、光感受器退化与透射增强描述结构，而不只凭彩照。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "PHOENIX：中国 nAMD 随机研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30148987/",
+    "summary": "2018 年网络发表（2019 卷期）；提供康柏西普在中国人群 nAMD 的随机证据，不代表各地均批准。"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Menon：人视网膜单细胞连接 GWAS",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31653841/",
+    "summary": "人视网膜图谱和 GWAS 富集提出胶质、血管细胞、视锥候选，富集不等于因果来源。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "TENAYA/LUCERNE：法瑞西单抗Ⅲ期",
+    "source": "https://doi.org/10.1016/S0140-6736(22)00010-1",
+    "summary": "特定试验条件下视力终点达到对阿柏西普的非劣；不能把最长试验间隔套给所有患者。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Orozco：按人供体分期的多组学",
+    "source": "https://doi.org/10.1016/j.xgen.2023.100302",
+    "summary": "整合 bulk RNA/甲基化与单核 RNA/ATAC，提出 AMD 相关 Müller 状态等假设；供体数不是细胞数。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Voigt：人 MNV 病灶空间转录",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37878301/",
+    "summary": "一例病例供体和一例对照供体，定位局部候选程序；切片重复不能代替供体级验证。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国循证指南：分型、诊断与随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37032564/",
+    "summary": "中华眼底病学相关学组循证建议；与监管批准、医保和医院可及性分开。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "OAKS/DERBY：C3 与 GA 病灶面积",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37865470/",
+    "summary": "DERBY 12月主要终点未显著；24月两试验报告面积增长减慢，关键视功能次要终点无组间差异。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "GATHER2：C5 抑制与 GA",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37696275/",
+    "summary": "12 个月病灶面积增长减慢；不能推断视力恢复，评估治疗中 MNV 等风险。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EMA 对 Syfovre 最终拒绝",
+    "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/syfovre",
+    "summary": "与美国 FDA 标签不同，欧盟评估认为面积效应未建立有意义的功能获益，需同时权衡注射相关风险。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "Wang：RPE/脉络膜调控位点预印本",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11974679/",
+    "summary": "所引版本为预印本；单细胞多组学、染色质互作和报告实验优先排序候选调控变异。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国高剂量抗 VEGF 专家共识",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42855777/",
+    "summary": "围绕高剂量抗 VEGF 的八个临床问题给出专家共识；不等于新随机试验、监管说明书或普遍提高剂量。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Zouache：风险位点与首次 MNV 分型",
+    "source": "https://www.nature.com/articles/s41525-026-00634-4",
+    "summary": "260 眼/202 人的病例内比较；1 型与 CFH–CFHR5、3 型与 ARMS2/HTRA1 的关联不能替代影像分型或预测疗效。"
+  }
+]

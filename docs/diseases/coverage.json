@@ -1,0 +1,399 @@
+{
+  "review_date": "2026-12-12",
+  "status": "evidence-draft",
+  "topics": [
+    {
+      "slug": "hypertension",
+      "title": "高血压",
+      "path": "docs/hypertension/README.md",
+      "milestones": 24,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/hypertension/index.html",
+      "aliases": [
+        "原发性高血压",
+        "HTN",
+        "hypertension"
+      ]
+    },
+    {
+      "slug": "type-2-diabetes",
+      "title": "2 型糖尿病",
+      "path": "docs/type-2-diabetes/README.md",
+      "milestones": 13,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/type-2-diabetes/index.html",
+      "aliases": [
+        "二型糖尿病",
+        "T2D",
+        "type 2 diabetes",
+        "HbA1c"
+      ]
+    },
+    {
+      "slug": "chronic-kidney-disease",
+      "title": "慢性肾脏病",
+      "path": "docs/chronic-kidney-disease/README.md",
+      "milestones": 13,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-kidney-disease/index.html",
+      "aliases": [
+        "慢性肾病",
+        "CKD",
+        "chronic kidney disease",
+        "UACR",
+        "eGFR",
+        "肌酐",
+        "尿白蛋白",
+        "肾小球滤过率",
+        "尿白蛋白/肌酐比"
+      ]
+    },
+    {
+      "slug": "chronic-coronary-syndrome",
+      "title": "慢性冠脉综合征（稳定期冠心病）",
+      "path": "docs/chronic-coronary-syndrome/README.md",
+      "milestones": 12,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-coronary-syndrome/index.html",
+      "aliases": [
+        "冠心病",
+        "CCS",
+        "chronic coronary syndrome",
+        "稳定型心绞痛"
+      ]
+    },
+    {
+      "slug": "ischemic-stroke",
+      "title": "缺血性卒中（脑梗死）",
+      "path": "docs/ischemic-stroke/README.md",
+      "milestones": 11,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/ischemic-stroke/index.html",
+      "aliases": [
+        "脑梗死",
+        "脑梗",
+        "缺血性脑卒中",
+        "ischemic stroke"
+      ]
+    },
+    {
+      "slug": "copd",
+      "title": "慢性阻塞性肺疾病（慢阻肺）",
+      "path": "docs/copd/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/copd/index.html",
+      "aliases": [
+        "慢阻肺",
+        "COPD",
+        "chronic obstructive pulmonary disease"
+      ]
+    },
+    {
+      "slug": "asthma",
+      "title": "哮喘",
+      "path": "docs/asthma/README.md",
+      "milestones": 18,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/asthma/index.html",
+      "aliases": [
+        "支气管哮喘",
+        "asthma",
+        "FeNO"
+      ]
+    },
+    {
+      "slug": "masld-mash",
+      "title": "代谢相关脂肪性肝病（MASLD／MASH）",
+      "path": "docs/masld-mash/README.md",
+      "milestones": 15,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/masld-mash/index.html",
+      "aliases": [
+        "MASLD",
+        "MASH",
+        "脂肪肝",
+        "代谢相关脂肪性肝炎"
+      ]
+    },
+    {
+      "slug": "atrial-fibrillation",
+      "title": "心房颤动（房颤）",
+      "path": "docs/atrial-fibrillation/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/atrial-fibrillation/index.html",
+      "aliases": [
+        "房颤",
+        "AF",
+        "atrial fibrillation"
+      ]
+    },
+    {
+      "slug": "obstructive-sleep-apnea",
+      "title": "成人阻塞性睡眠呼吸暂停（OSA）",
+      "path": "docs/obstructive-sleep-apnea/README.md",
+      "milestones": 18,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/obstructive-sleep-apnea/index.html",
+      "aliases": [
+        "阻塞性睡眠呼吸暂停",
+        "OSA",
+        "obstructive sleep apnea"
+      ]
+    },
+    {
+      "slug": "ulcerative-colitis",
+      "title": "溃疡性结肠炎（UC）",
+      "path": "docs/ulcerative-colitis/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/ulcerative-colitis/index.html",
+      "aliases": [
+        "溃结",
+        "溃疡性结肠炎",
+        "Ulcerative colitis",
+        "UC",
+        "钙卫蛋白"
+      ]
+    },
+    {
+      "slug": "heart-failure",
+      "title": "心力衰竭（心衰）",
+      "path": "docs/heart-failure/README.md",
+      "milestones": 19,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/heart-failure/index.html",
+      "aliases": [
+        "心力衰竭",
+        "心衰",
+        "heart failure",
+        "HFpEF",
+        "HFrEF",
+        "NT-proBNP"
+      ]
+    },
+    {
+      "slug": "migraine",
+      "title": "偏头痛",
+      "path": "docs/migraine/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/migraine/index.html",
+      "aliases": [
+        "偏头痛",
+        "migraine",
+        "CGRP",
+        "头痛日记"
+      ]
+    },
+    {
+      "slug": "rheumatoid-arthritis",
+      "title": "类风湿关节炎（RA）",
+      "path": "docs/rheumatoid-arthritis/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/rheumatoid-arthritis/index.html",
+      "aliases": [
+        "类风湿",
+        "类风湿关节炎",
+        "rheumatoid arthritis",
+        "抗CCP",
+        "ACPA",
+        "RA",
+        "抗 CCP"
+      ]
+    },
+    {
+      "slug": "adult-obesity",
+      "title": "成人肥胖症",
+      "path": "docs/adult-obesity/README.md",
+      "milestones": 23,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adult-obesity/index.html",
+      "aliases": [
+        "肥胖症",
+        "肥胖",
+        "obesity",
+        "BMI",
+        "腰围"
+      ]
+    },
+    {
+      "slug": "type-1-diabetes",
+      "title": "1 型糖尿病",
+      "path": "docs/type-1-diabetes/README.md",
+      "milestones": 15,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/type-1-diabetes/index.html",
+      "aliases": [
+        "1型糖尿病",
+        "1 型糖尿病",
+        "T1D",
+        "type 1 diabetes",
+        "胰岛自身抗体",
+        "C 肽",
+        "C-peptide"
+      ]
+    },
+    {
+      "slug": "major-depressive-disorder",
+      "title": "成人抑郁障碍",
+      "path": "docs/major-depressive-disorder/README.md",
+      "milestones": 12,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/major-depressive-disorder/index.html",
+      "aliases": [
+        "成人抑郁障碍",
+        "抑郁症",
+        "重性抑郁障碍",
+        "major depressive disorder",
+        "MDD",
+        "PHQ-9"
+      ]
+    },
+    {
+      "slug": "primary-osteoporosis",
+      "title": "原发性骨质疏松症",
+      "path": "docs/primary-osteoporosis/README.md",
+      "milestones": 13,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/primary-osteoporosis/index.html",
+      "aliases": [
+        "原发性骨质疏松症",
+        "骨质疏松",
+        "osteoporosis",
+        "DXA",
+        "PINP",
+        "β-CTX"
+      ]
+    },
+    {
+      "slug": "crohns-disease",
+      "title": "克罗恩病",
+      "path": "docs/crohns-disease/README.md",
+      "milestones": 15,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/crohns-disease/index.html",
+      "aliases": [
+        "克罗恩病",
+        "Crohn",
+        "Crohn disease",
+        "Crohn’s disease",
+        "GIMATS",
+        "肠道瘘"
+      ]
+    },
+    {
+      "slug": "primary-open-angle-glaucoma",
+      "title": "原发性开角型青光眼",
+      "path": "docs/primary-open-angle-glaucoma/README.md",
+      "milestones": 14,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/primary-open-angle-glaucoma/index.html",
+      "aliases": [
+        "青光眼",
+        "开角型青光眼",
+        "原发性开角型青光眼",
+        "primary open-angle glaucoma",
+        "POAG",
+        "RNFL",
+        "GCIPL"
+      ]
+    },
+    {
+      "slug": "age-related-macular-degeneration",
+      "title": "年龄相关性黄斑变性",
+      "path": "docs/age-related-macular-degeneration/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/age-related-macular-degeneration/index.html",
+      "aliases": [
+        "AMD",
+        "nAMD",
+        "湿性黄斑变性",
+        "干性黄斑变性",
+        "老年性黄斑变性",
+        "地图样萎缩",
+        "GA",
+        "MNV",
+        "Age-related macular degeneration"
+      ]
+    },
+    {
+      "slug": "gout",
+      "title": "成人痛风",
+      "path": "docs/gout/README.md",
+      "milestones": 27,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/gout/index.html",
+      "aliases": [
+        "痛风",
+        "痛风性关节炎",
+        "痛风石",
+        "高尿酸血症",
+        "尿酸",
+        "Gout",
+        "MSU",
+        "SU",
+        "DECT"
+      ]
+    },
+    {
+      "slug": "parkinsons-disease",
+      "title": "帕金森病",
+      "path": "docs/parkinsons-disease/README.md",
+      "milestones": 24,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/parkinsons-disease/index.html",
+      "aliases": [
+        "帕金森",
+        "帕金森病",
+        "Parkinson disease",
+        "Parkinson’s disease",
+        "PD",
+        "运动迟缓",
+        "αSyn-SAA",
+        "DaT-SPECT"
+      ]
+    },
+    {
+      "slug": "psoriasis",
+      "title": "成人银屑病",
+      "path": "docs/psoriasis/README.md",
+      "milestones": 29,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/psoriasis/index.html",
+      "aliases": [
+        "银屑病",
+        "牛皮癣",
+        "成人银屑病",
+        "PsO",
+        "psoriasis",
+        "plaque psoriasis",
+        "寻常型银屑病",
+        "斑块状银屑病",
+        "PASI",
+        "DLQI"
+      ]
+    },
+    {
+      "slug": "endometriosis",
+      "title": "子宫内膜异位症",
+      "path": "docs/endometriosis/README.md",
+      "milestones": 26,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/endometriosis/index.html",
+      "aliases": [
+        "内异症",
+        "巧克力囊肿",
+        "巧囊",
+        "卵巢子宫内膜异位囊肿",
+        "endometriosis",
+        "endometrioma",
+        "深部内异症",
+        "DIE"
+      ]
+    }
+  ]
+}

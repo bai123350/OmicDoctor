@@ -7,18 +7,19 @@ function renderList(){
  results.replaceChildren();
  if(!found.length)results.append(el('p','未找到已收录的疾病。试试英文名或简称。'));
  for(const d of found){
-  const card=el('a',undefined,'card');card.href='#'+d.id;
-  card.append(el('span',d.system,'eyebrow'),el('h3',d.name),el('p',d.lead),el('small',d.status+' · 查看证据 →'));
+  const card=el('a',undefined,'card');card.href=d.topicPath || '#'+d.id;
+  card.append(el('span',d.system,'eyebrow'),el('h3',d.name),el('p',d.lead),el('small',d.status+(d.topicPath?' · 打开专题 →':' · 查看证据 →')));
   results.append(card);
  }
 }
 function renderDetail(focus){
  const id=location.hash.slice(1).split('--')[0],d=catalog.find(x=>x.id===id);
- detail.hidden=!d;
+ detail.hidden=!d?.entries;
  detail.replaceChildren();
- if(!d)return;
+ if(!d?.entries)return;
  const header=el('div',undefined,'detailhead');
  header.append(el('div',d.system+' / '+d.status,'eyebrow'),el('h2',d.name),el('p',d.english+' · 来源核对：'+d.checked));
+ if(d.topicPath){const a=el('a','打开完整疾病专题');a.href=d.topicPath;header.append(a)}
  detail.append(header);
  const nav=el('nav',undefined,'toc');nav.setAttribute('aria-label','疾病章节');
  for(const [key,label] of Object.entries(sections)){

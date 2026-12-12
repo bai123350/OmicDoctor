@@ -1,0 +1,135 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "卡维地洛随机试验",
+    "summary": "卡维地洛临床试验计划（4个方案合计1,094名慢性心衰；卡维地洛vs安慰剂，合并观察死亡3.2% vs7.8%，早期中止与当年标准治疗背景是限制）",
+    "source": "https://doi.org/10.1056/NEJM199605233342101"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "RALES 螺内酯试验",
+    "summary": "RALES，严重心衰、LVEF≤35%，1,663例，螺内酯加标准治疗vs安慰剂，死亡35% vs46%；不能跳过血钾/肾功能监测",
+    "source": "https://doi.org/10.1056/NEJM199909023411001"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "急诊气促中的 BNP",
+    "summary": "Maisel 急诊急性呼吸困难前瞻诊断研究1,586人；血BNP提高诊断信息，不等价于无症状人群筛查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12124404/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "CARE-HF 心脏再同步治疗",
+    "summary": "CARE-HF，813名有收缩功能不全和心室不同步者；CRT+药物vs药物，死亡或主要心血管原因非计划住院39% vs55%，HR0.63，不能外推至窄QRS所有心衰",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15753115/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "PARADIGM-HF ARNI 试验",
+    "summary": "PARADIGM-HF，8,442名NYHA II–IV（LVEF 门槛最初 ≤40%，修订后 ≤35%），LCZ696 vs依那普利，心血管死亡或首次心衰住院21.8%vs26.5%（HR0.80），有导入期限制",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25176015/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "DAPA-HF 达格列净",
+    "summary": "DAPA-HF，4,744名LVEF≤40%，达格列净vs安慰剂，心衰恶化/心血管死亡16.3% vs21.2%，HR0.74；非全病因全分期普适",
+    "source": "https://doi.org/10.1056/NEJMoa1911303"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "HERMES 心衰 GWAS",
+    "summary": "HERMES 47,309病例+930,014对照，11个位点；共现冠心病、房颤、左室功能信号，整体HF混表型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31919418/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "人类心脏单细胞参考图",
+    "summary": "Litviňuková 14供体6解剖区域，487,106人类心脏细胞/细胞核，参考图谱不是HF病例对照，细胞和核提取及区域造成组成差异。原文图1与补表1",
+    "source": "https://doi.org/10.1038/s41586-020-2797-4"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "EMPEROR-Preserved",
+    "summary": "EMPEROR-Preserved，5,988名 LVEF>40% NYHA II–IV随机恩格列净vs安慰剂，心血管死亡/心衰住院13.8%vs17.1%（HR0.79），主要由住院驱动，非死亡单项阳性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34449189/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "DELIVER 达格列净",
+    "summary": "DELIVER，6,263名LVEF>40%，达格列净vs安慰剂，心衰恶化或心血管死亡16.4%vs19.5%，HR0.82，不与EMPEROR直接头对头比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36027570/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "STRONG-HF 出院后优化",
+    "summary": "STRONG-HF，随机1,078，强化早期随访/剂量优化 vs常规；180天心衰再住院或全因死亡调整后15.2% vs23.3%；90天任何不良事件41%vs29%，开放、早停、不能写成家庭自行滴定",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36356631/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "心肌病左室单核研究",
+    "summary": "Chaffin，11 DCM、15 HCM、16非衰竭左室，约60万核；有激活成纤维细胞亚群，体外TGFβ1刺激下干预仅部分候选基因影响肌成纤维转换，并非药效试验。图3–4、按人作pseudobulk、关注末期与正常组组织来源差异",
+    "source": "https://doi.org/10.1038/s41586-022-04817-8"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "正常心脏多模态图谱",
+    "summary": "Kanemaru 25名无已知心脏病/心律失常的移植供体、8区域、sc/snRNA、snATAC、空间转录组，窦房结/房室结生态位及开放染色质仅作为正常对照，不是HF患者空间验证。图1/ED2；项目入口",
+    "source": "https://www.heartcellatlas.org/index.html"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国心衰指南 2024",
+    "summary": "中国心衰指南更新，明确中国标准、四联和长期管理分层",
+    "source": "https://rs.yiigle.com/cmaid/1495488"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FINEARTS-HF 非奈利酮",
+    "summary": "FINEARTS-HF，6,001名LVEF≥40%，非奈利酮vs安慰剂，32个月，复合终点为反复心衰恶化+心血管死亡，1083事件/624人vs1283事件/719人，率比0.84 (0.74–0.95)；死亡单独未证实显著，高钾更多",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39225278/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SUMMIT 肥胖相关 HFpEF",
+    "summary": "SUMMIT，731例EF≥50%且BMI≥30，替尔泊肽vs安慰剂，心血管死亡或恶化36/364 vs56/367（HR0.62），不能外推非肥胖HFpEF，事件组成与单独死亡分开",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39555826/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "老年队列血浆蛋白组",
+    "summary": "Njoroge 两个老年人群CHS/AGES-RS，血浆蛋白前瞻性分析，关联到未来HF及亚型，不是已验证临床检测；统计学关联和遗传工具推断分开，不把不同组学当外部检验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41636061/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "HeartMap 整合图谱",
+    "summary": "HeartMap 9项研究、209人/485标本、240万核，8解剖区、7健康/疾病状态；评估跨研究DCM一致信号，不把整合原队列与SCP1303同时当“独立验证”。processed text/metadata",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42362693/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ESC 2026 心衰指南",
+    "summary": "ESC指南新EF分型、失代偿与药物证据分层，参照上文",
+    "source": "https://doi.org/10.1093/eurheartj/ehag100"
+  }
+]

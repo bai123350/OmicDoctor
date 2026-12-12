@@ -1,0 +1,98 @@
+[
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "RENAAL",
+    "summary": "糖尿病肾病人群治疗证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11565518/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "CKD-EPI 肌酐公式",
+    "summary": "滤过估计与分期的测量历史。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19414839/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "中国 CKD 调查",
+    "summary": "横断面人群研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22386035/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "DAPA-CKD",
+    "summary": "有或无糖尿病的蛋白尿 CKD。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32970396/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "FIDELIO-DKD",
+    "summary": "2 型糖尿病合并 CKD。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33264825/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "新 eGFR 公式",
+    "summary": "肌酐与胱抑素 C，不加种族变量。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34554658/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "EMPA-KIDNEY",
+    "summary": "在线首发，次年卷期；扩大肾功能覆盖。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614055/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "人肾单细胞空间图谱",
+    "summary": "供体、细胞和空间验证不同层级。",
+    "source": "https://www.nature.com/articles/s41586-023-05769-3"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "KDIGO",
+    "summary": "CGA 和临床风险治疗路线。",
+    "source": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "sourceId": "KDIGO:CKD:2024",
+    "evidenceType": "guideline"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FLOW",
+    "summary": "糖尿病合并 CKD 研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38785209/",
+    "sourceId": "PMID:38785209",
+    "studyId": "NCT03819153",
+    "evidenceType": "randomized-trial"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FIND-CKD",
+    "summary": "无糖尿病 CKD 的滤过率斜率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42246672/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国临床实践指南",
+    "summary": "地区诊疗管理。",
+    "source": "https://doi.org/10.3760/cma.j.cn441217-20251005-01003"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA 新增 1 型糖尿病 CKD 的 UACR 适应证",
+    "summary": "FINE-ONE 242 人，6 个月 UACR 几何均值比 0.75；监管用途非已实测透析获益",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215341s011lbl.pdf"
+  }
+]

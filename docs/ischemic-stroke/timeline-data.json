@@ -1,0 +1,79 @@
+[
+  {
+    "year": 1995,
+    "lane": "down",
+    "title": "NINDS 溶栓（前史）",
+    "summary": "早期随机试验建立发病时间与静脉溶栓研究路径。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7477192/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "CHANCE",
+    "summary": "选定人群 90 天卒中 8.2% 对 11.7%，不能推为长期双抗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23803136/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "MR CLEAN",
+    "summary": "大血管闭塞介入随机证据；按线上首发标 2014。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25517348/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "DAWN",
+    "summary": "受试者按临床缺损与核心差异选择；按线上首发标 2017。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29129157/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "WAKE-UP",
+    "summary": "研究 MRI 不匹配选择的未知起病时间人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29766770/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "CHANCE-2",
+    "summary": "检验特定基因型人群的抗血小板策略。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34708996/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "GIGASTROKE",
+    "summary": "跨祖源研究揭示卒中及亚型的遗传关联。",
+    "source": "https://www.nature.com/articles/s41586-022-05165-3"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "ANGEL-ASPECT",
+    "summary": "研究中国选定大核心患者的取栓效果与伤害。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36762852/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国急性期指南",
+    "summary": "将急救、检查、再灌注与住院处置纳入流程。",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn113694-20240410-00221"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "人颅骨骨髓单细胞",
+    "summary": "公共数据入口，未据标本异同推断迁移。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331114"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "AHA/ASA 急性期指南",
+    "summary": "对照指南所列入选条件与当地临床路径。",
+    "source": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+  }
+]

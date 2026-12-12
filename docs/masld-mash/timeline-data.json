@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1980,
+    "lane": "down",
+    "title": "命名 NASH",
+    "summary": "Mayo Clinic 病例系列识别可呈脂肪性肝炎病理表现但无明显饮酒暴露的患者；不是现代 MASLD 的筛查标准",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7382552/"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "NASH CRN 病理计分",
+    "summary": "分开记录脂肪变、炎症、气球样变和纤维化；适合试验标准化，不等于 NAS 可单独诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15915461/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "PNPLA3 I148M",
+    "summary": "人群遗传分析把变异与肝脂肪含量联系起来；关联不能直接指导选药",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18820647/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "PIVENS",
+    "summary": "非糖尿病 NASH 成人比较维生素 E、吡格列酮和安慰剂，需遵循预设显著性标准及入组边界",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20427778/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "配对活检减重研究",
+    "summary": "前瞻生活方式队列显示体重下降幅度与组织学改善相关；非随机、不能保证个体达到对应疗效",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25865049/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "NASH CRN 临床结局",
+    "summary": "前瞻队列将 F3、F4 与更高肝相关并发症和死亡风险关联，支持重视纤维化而不只看肝脂肪",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34670043/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "MASLD / MASH 新命名",
+    "summary": "多学会 Delphi 共识引入代谢条件及 MetALD 分类；与旧队列的定义不能简单等置",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37363821/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "肝硬化中的司美格鲁肽试验",
+    "summary": "F4 代偿期的Ⅱ期试验未显示主要纤维化终点显著改善；不能套用后续 F2–F3 的结果",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36934740/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "Resmetirom Ⅲ期",
+    "summary": "MAESTRO-NASH 组织学双终点阳性，试验 F1B–F3 不等于 FDA 标签 F2–F3，仍不代表长期临床结局",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38324483/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国专科指南",
+    "summary": "建立本地词义、分层与专科评估流程；2024 年版与基层服务版并用",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12677420/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "人 MASLD 空间图谱",
+    "summary": "单细胞和空间等不同模态分母不等，描绘疾病状态相关细胞与区域，不能推出临床检测",
+    "source": "https://www.nature.com/articles/s41588-025-02407-8"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ESSENCE 中期组织学",
+    "summary": "首 800 例的 72 周分析双终点改善；240 周试验并非已完成长期终点",
+    "source": "https://doi.org/10.1056/NEJMoa2413258"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "纤维化与巨噬细胞空间",
+    "summary": "CosMx、GeoMx 与其他模态提出髓系空间状态；病例、区域及技术重复不能混作独立单位",
+    "source": "https://www.nature.com/articles/s41588-026-02600-3"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "欧洲 F2–F3 靶向治疗指导",
+    "summary": "区分两个药物的适用人群、风险评估与生活方式基础，不是头对头比较，也非本地监管批准",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42805503/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "REGENERATE 最终结果",
+    "summary": "12 月 4 日在线；奥贝胆酸研究未达到主要临床复合终点，失代偿、移植、死亡事件不足以比较；不能以中期组织学替代",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43139210/"
+  }
+]

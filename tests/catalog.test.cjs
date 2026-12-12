@@ -3,7 +3,14 @@ const {catalog,sections,search}=require('../catalog.js');
 test('stable unique disease records with all coverage areas explicit',()=>{
  assert(catalog.length>=3); assert.equal(new Set(catalog.map(d=>d.id)).size,catalog.length);
  for(const d of catalog){
-  assert.match(d.id,/^[a-z0-9-]+$/);assert.match(d.checked,/^\d{4}-\d{2}-\d{2}$/);
+  assert.match(d.id,/^[a-z0-9-]+$/);
+  if (!d.entries) {
+   assert.match(d.topicPath,/^docs\/[a-z0-9-]+\/index\.html$/);
+   assert.equal(d.status,'持续更新');
+   assert.ok(require('node:fs').existsSync(d.topicPath),d.id);
+   continue;
+  }
+  assert.match(d.checked,/^\d{4}-\d{2}-\d{2}$/);
   assert.equal(d.status,'首版·未穷尽'); assert(d.sources.length>=2);
   assert.deepEqual(Object.keys(d.entries),Object.keys(sections));
   for(const [key,rows] of Object.entries(d.entries)){

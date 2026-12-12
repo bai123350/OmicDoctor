@@ -1,0 +1,184 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "rASRM 解剖分期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9130884/",
+    "summary": "1996 修订版于 1997 刊行；手术评分不直接量化疼痛或生育前景。"
+  },
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "Marcoux 轻型不孕随机研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9227926/",
+    "summary": "341 名轻/微型合并不孕，持续至至少 20 周妊娠累计概率 30.7% 对 17.7%；不等同于活产，也不外推至深部病灶。"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "意大利轻型不孕试验未检出获益",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10325288/",
+    "summary": "101 名随机，分析完成随访者时两组各有 10 人分娩；不能把较小阴性试验视为手术在所有人群均无效。"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "早期 ESHRE 欧洲指引",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15980014/",
+    "summary": "区分经验性疼痛治疗与手术诊断，并将不孕和复发放入决策；后续指南替代临床建议。"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "EFI 术后预测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19931076/",
+    "summary": "579 人建模、另 222 人前瞻检验；用于适合人群术后妊娠预后，不是解剖严重度。"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "日本首批 GWAS 易感信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20601957/",
+    "summary": "1,907 例与 5,292 对照发现 CDKN2BAS 区域信号；是群体关联，不是单基因诊断。"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "日欧 GWAS 荟萃扩展风险位点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23104006/",
+    "summary": "4,604 例与 9,393 对照；分层纳入与病例定义影响位点检出。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "IDEA 标准化超声地图",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27349699/",
+    "summary": "统一临床疑似者超声术语、滑动征与病灶定位，方便结构化报告。"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "良性病灶检出体细胞变异",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28489996/",
+    "summary": "深部病灶测序检出部分癌相关变异；并非恶性诊断。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "Elaris 两项 III 期疼痛试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28525302/",
+    "summary": "口服 GnRH 拮抗剂改善选定中重度人群的疼痛终点，关注低雌激素不良影响；不替代中国适应证。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "中国第三版诊治指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34954958/",
+    "summary": "把临床识别、疼痛和不孕的分层治疗、复发防控与长期管理纳入同一框架。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "#Enzian 跨影像与手术记图",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33483970/",
+    "summary": "用分区与器官受累统一记录，不能从评分推痛感或生育概率。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ESHRE 更新无创诊断路径",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35350465/",
+    "summary": "影像阴性不排除；结合经验治疗是否合适/是否失败讨论腹腔镜。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "SPIRIT 1/2 复方 III 期疼痛试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+    "summary": "24 周痛经应答均约 75%，安慰剂约 27%/30%；是疼痛应答非治愈或生育获益。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Fonseca 多组织单细胞图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36624343/",
+    "summary": "超过 37 万细胞，覆盖在位内膜、病灶及对应组织；GSE213216 可再利用。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Rahmioglu 大规模遗传荟萃分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36914876/",
+    "summary": "60,674 病例与 701,926 对照，42 位点、49 信号；表型分层影响效应。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "NICE 更新影像及转诊路径",
+    "source": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+    "summary": "疑似即提供经阴道超声；正常影像不排除；深部疾病重视有经验影像团队。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国疼痛管理实践指南",
+    "source": "https://opaj.napstic.cn/periodicalArticle/0120240305675379",
+    "summary": "聚焦疼痛评估、药物与手术风险和术后复发管理，不等同全部生育指引。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "Liu 单细胞与空间病灶分区",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39788102/",
+    "summary": "囊肿壁存在不同卵巢间质状态的分区；有 GSE213216 重分析，勿重复计作独立队列。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "唾液 miRNA 多中心外部验证",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41147827/",
+    "summary": "971 名有症状者，患病比例 77%；灵敏度 97.3%、特异度 94.1%，不能外推体检。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ESUR MRI 词汇与分区指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40425755/",
+    "summary": "明确 MRI 序列、解剖分区及报告术语；用于定位而非自判。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ACOG 内异症诊断指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41712950/",
+    "summary": "覆盖青少年及成人，区分临床、影像和手术评估；该篇聚焦诊断。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "跨祖源关联、症状与多组学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42056605/",
+    "summary": "报告 80 个风险相关区域，整合多组织分子组学及临床表型；不是诊断基因表。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "单中心唾液性能与早期队列不一致",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42574934/",
+    "summary": "特异度 33%，阴性对照 14 名，极度预筛且属不同应用场景；不可据此直接换算普通门诊准确度。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Visium HD/Xenium 神经免疫空间图",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42988828/",
+    "summary": "比较浅表腹膜与卵巢病灶中的腺体周间质和神经免疫分布；不能直接解释个体疼痛。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "GBMI 更新跨祖源遗传和细胞线索",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43064779/",
+    "summary": "逾 100 万参与者（32% 非欧洲祖源）、报告 58 区域；与其他 GWAS 不作简单相加。"
+  }
+]
