@@ -2,7 +2,7 @@
 
 [返回疾病指南](complete-guide.md) · [多组学专题](omics-research.md)
 
-这篇深读补充前列腺癌指南的多组学与治疗两条路线。两条证据解决不同问题：一条从肿瘤基质发现候选机制，一条用随机临床试验评价放射配体治疗。不能从基质空间结果推定适合 PSMA 治疗。核对日期：2026-12-03。
+这篇深读补充前列腺癌指南的多组学与治疗两条路线。两条证据解决不同问题：一条从肿瘤基质发现候选机制，一条用随机临床试验评价放射配体治疗。不能从基质空间结果推定适合 PSMA 治疗。核对日期：2026-12-12。
 
 [返回肿瘤专题总入口](../oncology/README.md)
 
@@ -20,13 +20,13 @@ Zhang 等在 2026 年 10 月 30 日在线发表的正式论文中，将 GSE14144
 
 ### 另一个证据层：两份标本的单细胞 RNA 对照
 
-另有一层独立于外部空间切片的 RNA 比较。按 Zhang 等最终 Methods，作者从 GSE157703 的两份标本纳入 389 个原先广义标注为成纤维细胞的细胞，计算按供体平衡的表达相关，并把 PRG4 本身从相关计算中排除。这减少了用分组基因给自己打分的影响，但仍是 RNA 比较，389 个细胞不能当成 389 位患者。具体标本号和关联效应量在这里不作确认；也不能代替蛋白定位、功能实验或临床结局验证。 [Zhang 等方法](https://tau.amegroups.org/article/view/162525/html) · [外部 RNA 系列 GSE157703](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157703)
+另有一层与上述空间切片不同的单细胞 RNA 对照。[GSE157703](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157703) 包含两位前列腺癌患者的标本（GSM4773521、GSM4773522）。389 个原先广义标注为成纤维细胞的细胞中，外部第 0 群有 97 个，两份标本分别贡献 44 和 53 个。作者按供体平衡，排除 PRG4 本身后，在 270 个共有签名基因上计算 Spearman 相关：**第 0 群**与 PRG4⁺ 状态为 0.837，与次高 DKK1⁺ 状态为 0.722。这是跨基因的表达谱相似度，不是跨患者的临床预测性能；两人 RNA 对照也不能证实蛋白定位、囊泡运输或 MIF 功能。[原始补图 S6](https://cdn.amegroups.cn/star/documents/b3eb8173-8ffe-4613-986b-ed997c9191be/tau-2026-0822-Supplementary.pdf#page=6)
 
 比较图谱时另查[scTME 数据来源](../oncology/shared-sctme-reference.md)，不要把发现系列的重复出现算成新样本。
 
 ## 03｜读正式版 Figure 7C、S15：内部生存分层不等于外部验证
 
-Figure 7C 的 TCGA-PRAD 分层属于模型开发端；S15 中 GSE116918 只呈不显著趋势，GSE46602 未见一致分离。GSE116918 原始归档描述放疗后的生化失败、转移结局；GSE46602 原始归档强调生化复发。原队列有哪些终点，不等于 Zhang 的外部曲线一定用了这些终点；曲线实际使用的事件字段尚未核实。方法段列出 TCGA-PRAD 与两个外部队列，却写用四个队列的平均 C-index 选模。第四个队列及各队列在选模中的角色尚未核实。在弄清哪些队列参与选模、固定系数后在哪些人测试之前，不把这两个队列称作完全独立的验证。如果要称为外部总生存（OS）验证，还需核对每例的事件含义、随访起点、删失与平台；不能把生化复发、转移和死亡混成同一结局。本次未下载个体级数据或重跑风险评分。[正式论文模型方法与 Figure 7/S15](https://tau.amegroups.org/article/view/162525/html) · [GSE116918](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116918) · [GSE46602](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46602)
+Figure 7C 的 TCGA-PRAD 分层属于模型开发端；S15 中 GSE116918 只呈不显著趋势，GSE46602 未见一致分离。GSE116918 原始归档描述放疗后的生化失败、转移结局；GSE46602 原始归档强调生化复发。原队列有哪些终点，不等于 Zhang 的外部曲线一定用了这些终点；曲线实际使用的事件字段尚未核实。方法段列出 TCGA-PRAD 与两个外部队列，却写用四个队列的平均 C-index 选模。 [图 S15A](https://cdn.amegroups.cn/star/documents/b3eb8173-8ffe-4613-986b-ed997c9191be/tau-2026-0822-Supplementary.pdf#page=13) 的热图及图注只列出上述三个队列。S15B/C 虽将纵轴标为 Overall survival，标签本身不能核实事件字段；S15B 时间轴标作年却达到约 1250，实际单位暂不推断。第四个队列及各队列在选模中的角色尚未核实。在弄清哪些队列参与选模、固定系数后在哪些人测试之前，不把这两个队列称作完全独立的验证。如果要称为外部总生存（OS）验证，还需核对每例的事件含义、随访起点、删失与平台；不能把生化复发、转移和死亡混成同一结局。本次未下载个体级数据或重跑风险评分。[正式论文模型方法与 Figure 7/S15](https://tau.amegroups.org/article/view/162525/html) · [GSE116918](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116918) · [GSE46602](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46602)
 
 ## 04｜平行的临床节点：PSMAddition 验证的是治疗策略，而非 CAF 候选机制
 
