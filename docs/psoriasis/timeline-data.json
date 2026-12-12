@@ -1,0 +1,205 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "全基因组家系扫描定位易感区域",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9259283/",
+    "summary": "连锁发现 HLA 并支持 17q，候选区域不是已确定的致病位点。"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "依那西普验证 TNF 靶向",
+    "source": "https://doi.org/10.1056/NEJMoa030409",
+    "summary": "672 人随机，双盲期使用 PASI 评估；支持 TNF 抑制对成人斑块有效，而非治愈。"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "PSORS1 单倍型定位到 HLA‑C",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16642438/",
+    "summary": "678 个早发病例家系接受风险等位基因分型；支持 HLA‑Cw6 易感。"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "汉族家系精细定位 HLA‑C",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18369457/",
+    "summary": "HLA‑Cw6 为主要信号但不能解释全部连锁；非临床单基因诊断。"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "PHOENIX 1 验证 IL‑12/23 p40 靶向",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18486739/",
+    "summary": "12 周 PASI 75 为 67.1%/66.4%（两干预组）与 3.1%（安慰剂）。"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "中国 GWAS 发现 LCE 基因簇信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19169255/",
+    "summary": "病例对照发现 1q21 信号，连接表皮屏障相关基因区域，并非得病判定。"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "HLA‑C 与 ERAP1 的 GWAS 互作",
+    "source": "https://www.nature.com/articles/ng.694",
+    "summary": "关联支持抗原加工与呈递机制；统计互作不等于验证细胞过程。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "部分泛发性脓疱型病例的 IL36RN 缺陷",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21848462/",
+    "summary": "家系发现受体拮抗功能缺失，支持脓疱型与普通斑块型不同的机制。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "英国 NICE 发布 CG153",
+    "source": "https://www.nice.org.uk/guidance/CG153",
+    "summary": "从皮损与生活负担评估到光疗、系统治疗、共病；英国支付条件另见当地技术评估。"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "ERASURE / FIXTURE 验证 IL‑17A 靶向",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25007392/",
+    "summary": "两项三期研究分别随机 738 和 1,306 人；以第12周 PASI 75 和 IGA 为关键终点，FIXTURE 含依那西普对照。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "黑素细胞抗原 ADAMTSL5 的机制证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26621454/",
+    "summary": "HLA‑C*06:02 限制性抗原呈递可激发特定 CD8⁺ T 细胞反应，非通用血检。"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "欧洲祖源 GWAS 总计 63 个易感位点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28537254/",
+    "summary": "荟萃分析新发现 16 个显著位点，强调 IL‑23/免疫调控等通路。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "VOYAGE 1 验证选择性 IL‑23 p19 靶向",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28057360/",
+    "summary": "古塞奇尤单抗对比安慰剂及阿达木单抗，不能与无直接比较的其他药作确定排序。"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "HLA‑C*06:02 探索生物制剂反应分层",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30578879/",
+    "summary": "2018 在线、2019 卷期；观察性疗效差异不是已验证的用药伴随诊断。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "Reynolds 以单细胞追踪发育与炎症皮肤",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33479125/",
+    "summary": "跨胎儿、成人健康和不同皮炎的 50 万以上细胞图谱显示部分炎症程序与发育状态相似。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "BE RADIANT：IL‑17A/F 双阻断头对头",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
+    "summary": "16 周 PASI 100 为 61.7% 对 48.9%；口腔念珠菌病在双阻断组更多。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "Effisayil 1：泛发性脓疱型 IL‑36R 随机研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34936739/",
+    "summary": "53 人小样本，1 周脓疱消失 19/35 对 1/18；不用于推断常规斑块型疗效。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "POETYK PSO‑1：口服 TYK2 抑制剂",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35820547/",
+    "summary": "2022 在线、2023 卷期；第16周 PASI 75 为 58.4%，安慰剂 12.7%，阿普米司特 35.1%。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Ma：角质形成细胞与成纤维细胞放大炎症",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37308489/",
+    "summary": "scRNA、空间和实验关联 IL‑17A/TNF、IL‑36γ 和 SFRP2⁺炎症成纤维细胞。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Fries：单细胞/TCR/空间解析 IL‑26⁺ Th17",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37391412/",
+    "summary": "观察 IL‑26 高表达中间态，在特定暴露条件下呈更强 IL‑17A 程序。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国银屑病诊疗指南更新",
+    "source": "https://doi.org/10.35541/cjd.20220839",
+    "summary": "系统梳理诊断、分型、严重程度、综合治疗和共病。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国生物制剂及小分子指南",
+    "source": "https://doi.org/10.35541/cjd.20240294",
+    "summary": "在中国适用背景下整理疗效、安全、治疗前筛查与随访。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "Dand：GWAS 与 TWAS 纳入 18 个 GWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40021644/",
+    "summary": "36,466 病例及 458,078 对照，报告 109 独立风险位点；基因归因待功能检验。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 NMPA 批准依若奇单抗",
+    "source": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20250418171520192.html",
+    "summary": "限公告所列既往系统治疗或 PUVA 不应答、有禁忌或无法耐受的中重度成人。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ICONIC‑LEAD 报告口服 IL‑23R 肽三期",
+    "source": "https://doi.org/10.1056/NEJMoa2504187",
+    "summary": "中重度斑块型随机对照试验；需把试验纳入值与各地标签和支付区分。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Jo：欧洲祖源 GWAS 与细胞状态联用",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42802183/",
+    "summary": "1,131,685 人，125 个位点；整合单细胞定位候选细胞与靶基因，不是临床检验。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Steele：皮肤炎症跨模态空间邻域图谱",
+    "source": "https://doi.org/10.1038/s41591-026-04738-3",
+    "summary": "338 份 scRNA 样本和 129 张 Xenium 切片，另有 53 张 Visium；特应性皮炎 EASI 不是银屑病终点。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国共病管理共识",
+    "source": "https://doi.org/10.35541/cjd.20240495",
+    "summary": "涵盖关节、代谢与心血管及其他共病的筛查管理，与单独的药物疗效试验区分。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA 核准特定斑块适应证下口服 IL‑23R 肽",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220149Orig1s000Approv.pdf",
+    "summary": "3 月 18 日批准 icotrokinra；属美国监管决定，大陆批准及医保需另核。"
+  }
+]

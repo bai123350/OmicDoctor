@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-11",
+  "review_date": "2026-12-12",
   "status": "evidence-draft",
   "topics": [
     {
@@ -52,7 +52,7 @@
       "slug": "chronic-coronary-syndrome",
       "title": "慢性冠脉综合征（稳定期冠心病）",
       "path": "docs/chronic-coronary-syndrome/README.md",
-      "milestones": 11,
+      "milestones": 12,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/chronic-coronary-syndrome/index.html",
       "aliases": [
@@ -299,6 +299,100 @@
         "POAG",
         "RNFL",
         "GCIPL"
+      ]
+    },
+    {
+      "slug": "age-related-macular-degeneration",
+      "title": "年龄相关性黄斑变性",
+      "path": "docs/age-related-macular-degeneration/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/age-related-macular-degeneration/index.html",
+      "aliases": [
+        "AMD",
+        "nAMD",
+        "湿性黄斑变性",
+        "干性黄斑变性",
+        "老年性黄斑变性",
+        "地图样萎缩",
+        "GA",
+        "MNV",
+        "Age-related macular degeneration"
+      ]
+    },
+    {
+      "slug": "gout",
+      "title": "成人痛风",
+      "path": "docs/gout/README.md",
+      "milestones": 27,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/gout/index.html",
+      "aliases": [
+        "痛风",
+        "痛风性关节炎",
+        "痛风石",
+        "高尿酸血症",
+        "尿酸",
+        "Gout",
+        "MSU",
+        "SU",
+        "DECT"
+      ]
+    },
+    {
+      "slug": "parkinsons-disease",
+      "title": "帕金森病",
+      "path": "docs/parkinsons-disease/README.md",
+      "milestones": 24,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/parkinsons-disease/index.html",
+      "aliases": [
+        "帕金森",
+        "帕金森病",
+        "Parkinson disease",
+        "Parkinson’s disease",
+        "PD",
+        "运动迟缓",
+        "αSyn-SAA",
+        "DaT-SPECT"
+      ]
+    },
+    {
+      "slug": "psoriasis",
+      "title": "成人银屑病",
+      "path": "docs/psoriasis/README.md",
+      "milestones": 29,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/psoriasis/index.html",
+      "aliases": [
+        "银屑病",
+        "牛皮癣",
+        "成人银屑病",
+        "PsO",
+        "psoriasis",
+        "plaque psoriasis",
+        "寻常型银屑病",
+        "斑块状银屑病",
+        "PASI",
+        "DLQI"
+      ]
+    },
+    {
+      "slug": "endometriosis",
+      "title": "子宫内膜异位症",
+      "path": "docs/endometriosis/README.md",
+      "milestones": 26,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/endometriosis/index.html",
+      "aliases": [
+        "内异症",
+        "巧克力囊肿",
+        "巧囊",
+        "卵巢子宫内膜异位囊肿",
+        "endometriosis",
+        "endometrioma",
+        "深部内异症",
+        "DIE"
       ]
     }
   ]

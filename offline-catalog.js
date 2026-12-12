@@ -238,6 +238,85 @@ const offlineDiseaseTopics = [
       "GCIPL"
     ],
     "topicPath": "docs/primary-open-angle-glaucoma/index.html"
+  },
+  {
+    "id": "age-related-macular-degeneration",
+    "name": "年龄相关性黄斑变性",
+    "aliases": [
+      "AMD",
+      "nAMD",
+      "湿性黄斑变性",
+      "干性黄斑变性",
+      "老年性黄斑变性",
+      "地图样萎缩",
+      "GA",
+      "MNV",
+      "Age-related macular degeneration"
+    ],
+    "topicPath": "docs/age-related-macular-degeneration/index.html"
+  },
+  {
+    "id": "gout",
+    "name": "成人痛风",
+    "aliases": [
+      "痛风",
+      "痛风性关节炎",
+      "痛风石",
+      "高尿酸血症",
+      "尿酸",
+      "Gout",
+      "MSU",
+      "SU",
+      "DECT"
+    ],
+    "topicPath": "docs/gout/index.html"
+  },
+  {
+    "id": "parkinsons-disease",
+    "name": "帕金森病",
+    "aliases": [
+      "帕金森",
+      "帕金森病",
+      "Parkinson disease",
+      "Parkinson’s disease",
+      "PD",
+      "运动迟缓",
+      "αSyn-SAA",
+      "DaT-SPECT"
+    ],
+    "topicPath": "docs/parkinsons-disease/index.html"
+  },
+  {
+    "id": "psoriasis",
+    "name": "成人银屑病",
+    "aliases": [
+      "银屑病",
+      "牛皮癣",
+      "成人银屑病",
+      "PsO",
+      "psoriasis",
+      "plaque psoriasis",
+      "寻常型银屑病",
+      "斑块状银屑病",
+      "PASI",
+      "DLQI"
+    ],
+    "topicPath": "docs/psoriasis/index.html"
+  },
+  {
+    "id": "endometriosis",
+    "name": "子宫内膜异位症",
+    "aliases": [
+      "内异症",
+      "巧克力囊肿",
+      "巧囊",
+      "卵巢子宫内膜异位囊肿",
+      "endometriosis",
+      "endometrioma",
+      "深部内异症",
+      "DIE"
+    ],
+    "topicPath": "docs/endometriosis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

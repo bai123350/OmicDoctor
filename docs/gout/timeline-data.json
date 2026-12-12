@@ -1,0 +1,191 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "MSU 与 CPP 晶体可共存",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8789878/",
+    "summary": "关节液观察性病例系列；不能看见一类晶体就自动排除另一类"
+  },
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "间歇期关节液的诊断价值",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10577299/",
+    "summary": "原始穿刺研究，症状消失后仍可能找得到晶体"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "确定 URAT1 尿酸转运体",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12024214/",
+    "summary": "功能与遗传证据联系近端小管重吸收，SLC22A12 编码 URAT1"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "饮食与痛风前瞻队列",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15014182/",
+    "summary": "男性队列评估食物与新发痛风；观察关联并非个人病因或饮食干预试验"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "别嘌醇药物遗传学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15743917/",
+    "summary": "HLA-B*58:01 与严重皮肤反应有关，属于用药安全标志物"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "晶体可激活 NLRP3 炎症小体",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16407889/",
+    "summary": "机制实验将晶体沉积连接到 IL-1 相关炎症"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "SLC2A9 和尿酸排泄",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18327257/",
+    "summary": "人群遗传与功能实验交叉支持尿酸转运机制"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "AGREE 急性秋水仙碱试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20131255/",
+    "summary": "比较低剂量、高剂量及安慰剂短期疗效与耐受，不是自用剂量表"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "难治痛风聚乙二醇尿酸酶随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21846852/",
+    "summary": "常规治疗失败群体中的证据，不支持作为初始常规用药"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "ACR/EULAR 痛风分类标准",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26359487/",
+    "summary": "加入晶体、临床和影像以服务研究入组；不替代临床鉴别"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "CARES 心血管安全性试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29527974/",
+    "summary": "已患心血管病人群：复合终点非劣，死亡信号仍需看"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "护理主导达标治疗随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30343856/",
+    "summary": "517 人；2 年降尿酸达标 95% 对 30%，是整体管理策略的效果"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "EULAR 更新诊断路径",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31167758/",
+    "summary": "2018 版在线发表于 2019 年；晶体、临床、影像按可获得性使用"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "FAST 心血管安全性试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33181081/",
+    "summary": "人群与 CARES 不同；主要心血管终点非劣，未见死亡增加"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ACR 整合达标、预防与监测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32390306/",
+    "summary": "明确常规治疗目标、治疗指征和无症状高尿酸边界"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "CKD-FIX 肾功能终点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32579811/",
+    "summary": "无痛风史的高风险 CKD 人群，别嘌醇未减缓 eGFR 下降"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "STOP Gout 达标滴定比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35434725/",
+    "summary": "940 人；按目标滴定时别嘌醇在预防后期发作上不劣于非布司他"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "急性痛风血与关节液单细胞",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36550178/",
+    "summary": "不同组织细胞状态值得分开；局部样本小，非临床分型"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "缓解期 PBMC 单细胞加代谢",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37756161/",
+    "summary": "GSE217561；区分经典单核细胞、样本数和流式验证"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EULAR 晶体性关节病影像建议",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38320811/",
+    "summary": "2023 版发表于 2024 年；超声与 DECT 可支持诊断，不能排感染"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "发作—缓解 PBMC 免疫图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38329132/",
+    "summary": "GSE211783；报告非经典单核细胞和 Treg 线索"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "跨祖源痛风 GWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39406924/",
+    "summary": "约 260 万人；尿酸转运和炎症候选需区分关联与因果"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国指南 2024 更新第一部分",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12280528/",
+    "summary": "2025 年发表，区分无症状高尿酸、反复发作及慢性痛风"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国指南更新合并症部分",
+    "source": "https://doi.org/10.3760/cma.j.cn311282-20250903-00430",
+    "summary": "分别评估心血管、肾病、糖尿病等共病的管理约束"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国多替诺雷对非布司他Ⅲ期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40417858/",
+    "summary": "451 人随机；血尿酸终点优势限试验规定的方案"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "PBMC circMAN1A2 探索标志物",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42273075/",
+    "summary": "发现与小样本临床比较，不可替代晶体或感染鉴别"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国多替诺雷短期真实世界比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42538516/",
+    "summary": "单中心回顾性 70 人、4 周；不足以确定长期安全性或因果"
+  }
+]
