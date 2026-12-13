@@ -1,0 +1,142 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "病灶不只损害髓鞘",
+    "summary": "Trapp 等尸检比较 11 名 MS 和 4 名无脑病者；47 个检查的 MS 病灶均发现轴突断裂，定量只在 18 灶。病理相关不是纵向预后工具",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9445407/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "McDonald 标准与 MRI",
+    "summary": "国际诊断组将 MRI 与病史、查体等客观证据结合，强调空间与时间多发，不是以影像代替患者评估",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11456302/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "AFFIRM：靶向细胞迁移",
+    "summary": "942 名复发型 MS 随机接受纳他珠单抗或安慰剂；相对降低 1 年复发率 68%，2 年持续残疾进展 HR 0.58。历史试验不能忽略当前 PML/JCV 风险管理",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16510744/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "FREEDOMS：口服治疗",
+    "summary": "1,272 名复发缓解型 MS 入组，24 个月试验中芬戈莫德研究低剂量组年复发率 0.18，安慰剂 0.40；药物风险与适用人群不可省略",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20089952/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "OPERA：复发型抗 CD20",
+    "summary": "2016 年 12 月在线、2017 年刊期；两项随机试验分别纳入 821 和 835 人，奥瑞利珠单抗对干扰素 β-1a，96 周年复发率各为约 0.16 对 0.29。限复发型人群",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28002679/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "ORATORIO：原发进展型",
+    "summary": "2016 年 12 月在线、2017 年刊期；732 名 PPMS 患者随机，奥瑞利珠单抗组 12 周确认残疾进展 32.9%，安慰剂 39.3%（HR 0.76）。不同于 OPERA 的复发率终点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28002688/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "2017 McDonald 修订",
+    "summary": "2017 年在线、2018 年刊期；典型 CIS 已有空间多发时，可在排除其他解释后以脑脊液特异性 OCB 代替时间多发。不是全部白质信号患者适用",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29275977/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "EXPAND：继发进展型",
+    "summary": "1,651 人随机，主要分析 1,641 人，西尼莫德组 3 月确认残疾进展 26%，安慰剂 32%（HR 0.79）；不将试验入组定义当作所有地区的适应证",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29576505/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "易感遗传与细胞背景",
+    "summary": "IMSGC 47,429 病例和 68,374 对照，外周免疫相关以及小胶质表达富集支持机制线索，不能把常见风险变异用作个体诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31604244/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "皮质与病灶单核图谱",
+    "summary": "Schirmer 团队从 10 名进展型病人取 12 块组织，另有 9 名对照，保留 48,919 核；观察到皮质上层 CUX2 兴奋性神经元易损并用原位杂交定位",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31316211/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ASCLEPIOS：另一种抗 CD20",
+    "summary": "两项试验合计随机 1,882 名复发型受试者；奥法妥木单抗和特立氟胺比较年复发率，分别为 0.11 对 0.22 和 0.10 对 0.25。非自我选药排名",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32757523/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "慢性活动边缘的免疫胶质轴",
+    "summary": "Absinta 从 5 名进展型 MS 和 3 名对照尸检脑的多区域获得 66,432 核；局部补体和细胞状态是候选机制，不是临床疗效证实",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34497421/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "EBV 与风险的纵向证据",
+    "summary": "美国军人逾千万队列随访期间有 955 人诊断 MS；病例对照血清分析中，EBV 感染后 MS 相对风险约升高 32 倍。不等同 EBV 阳性个体会发病，不用于筛查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35025605/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "进展严重度遗传关联",
+    "summary": "12,584 病例发现、9,805 病例复制，DYSF–ZNF638 区域 rs10191329 与更快达到行走辅助相关；病例内严重度结局不同于易感性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37380766/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国 2023 版指南刊出",
+    "summary": "中华医学会神经病学分会神经免疫学组结合中国诊疗实践，按 2017 McDonald 框架讨论诊断、鉴别、急性处理与长期管理。不能写成已纳入 2024 国际修订",
+    "source": "https://doi.org/10.3760/cma.j.cn113694-20230918-00173"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "国际 2024 版正式发表",
+    "summary": "将视神经纳入第五个部位，特定分支增加 κ-FLC、CVS、PRL 或涵盖选定 RIS。病例仍要求无更好的解释，专科使用时同时核对更正 41005340",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40975101/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "HERCULES：非复发性 SPMS",
+    "summary": "1,131 人随机，至少持续 6 个月的确认残疾进展为 tolebrutinib 22.6% 对安慰剂 30.7%（HR 0.69，95% CI 0.55–0.88）；获益与严重肝损伤风险须合看",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40202696/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "病灶边缘空间免疫生态位",
+    "summary": "Feng 等联合人尸检 MERFISH 与单核数据，观察 CD8 T 细胞邻近具干扰素应答和脂质代谢状态的小胶质；图 1 的 401,794 是空间细胞不是供体",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41167189/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "欧盟批准限定人群",
+    "summary": "EMA 记载 6 月 19 日授权 Cenrifki，用于近两年无复发的成人 SPMS；强调肝功能监测。不能将其外推为美国或中国批准",
+    "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "跨祖源遗传接入空间组织",
+    "summary": "Fujimoto 等日本 688 病例，跨四祖源汇总 29,374 病例，报告 22 个新易感位点，并在多模态转录组观察 T 细胞与内皮相关富集；未验证中国个体 PRS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42706308/"
+  }
+]

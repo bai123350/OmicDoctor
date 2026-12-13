@@ -1,0 +1,142 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "确认组织转谷氨酰胺酶是自身抗原",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9212111/",
+    "summary": "Dieterich 等通过免疫生化实验识别组织转谷氨酰胺酶，帮助解释 EMA 并奠定 tTG 抗体检测基础；不代表所有患者都能用一项抗体确诊"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "难消化的 33 肽解释部分麸质免疫原性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12351792/",
+    "summary": "在小麦麸质蛋白中找到富含表位且不易被消化的 33 氨基酸肽；一个肽不囊括所有疾病相关麸质表位"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "GWAS 将风险扩展到 HLA 之外",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17558408/",
+    "summary": "发现 HLA 外 IL2/IL21 所在 4q27 连锁区关联并做独立复核，不可从区域关联直接判定唯一因果基因"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "密集免疫区域分型拆解多信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22057235/",
+    "summary": "免疫相关区加密分型报告 13 个新易感位点；祖源、连锁与候选基因归因限制临床迁移"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "持续绒毛萎缩与长期风险相关",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23922062/",
+    "summary": "瑞典有复查活检的 7,625 位乳糜泻患者，3,308 位持续萎缩；与黏膜愈合者相比，淋巴增殖恶性病风险较高。观察性关联不证明常规活检能预防恶变"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "PreventCD 未证实早期少量麸质可预防",
+    "source": "https://doi.org/10.1056/NEJMoa1404172",
+    "summary": "944 名有 HLA 易感且有一级患病亲属婴儿随机；3 岁累计 5.9% 对 4.5%，HR 1.23（95% CI 0.79–1.91）。不能以此推荐家庭调整喂养来预防"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "CELIPREV 区分发病时间与累积风险",
+    "source": "https://doi.org/10.1056/NEJMoa1400697",
+    "summary": "高风险婴儿按不同月龄添加，推迟可改变早期诊断时间，五岁累积风险并无显著差异；不是对普通人群长期忌口的试验"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "急性麸质激发提示 IL-2 研究价值",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31457091/",
+    "summary": "受控人体激发下观察到急性系统细胞因子反应与胃肠道症状联系，尚非日常自测"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "IL-15、HLA-DQ8 和麸质动物机制",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32051586/",
+    "summary": "在人源 HLA 相关动物模型厘清多因素对肠损伤的贡献，不是人群治疗试验"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ESPGHAN 儿童选择性免活检",
+    "source": "https://doi.org/10.1097/MPG.0000000000002497",
+    "summary": "儿童首份 tTG-IgA ≥10× ULN，独立第二份 EMA-IgA 阳性且家庭同意时可讨论；不套用于所有成人或 IgA 缺乏"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ZED1227 抑制 TG2 概念验证",
+    "source": "https://doi.org/10.1056/NEJMoa2032441",
+    "summary": "163 名成人随机，在六周麸质激发中主要组织学指标改善；不代表一般饮食下长期安全有效"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "TAK-101 免疫耐受早期信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33722583/",
+    "summary": "在人群短期麸质激发模型下，抗原特异性 T 细胞终点提示活性；不是恢复含麸质饮食或上市许可"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "单细胞追踪 αβ 和 γδ IEL 状态",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37450575/",
+    "summary": "十二指肠与激发后外周血的单细胞/受体组学显示特定 IEL 细胞毒状态变化；GSE252762 库不是人"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "Nexvax2 Ⅱ期未见症状获益",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36898393/",
+    "summary": "提前终止的随机双盲试验中期分析未显示预设症状获益；机制假说不能代替疗效比较"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "TG2 试验组织转录组追踪",
+    "source": "https://doi.org/10.1038/s41590-024-01867-0",
+    "summary": "ZED1227 相关黏膜转录组与组织学改变相联系；同基础试验的探索分析，不计独立验证"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "人十二指肠单细胞及空间图谱",
+    "source": "https://doi.org/10.1038/s41590-025-02146-2",
+    "summary": "scRNA 35 人 86,442 个细胞、空间 20 人；两模态样本不能当作互相独立，空间配体–受体模型不是因果证明"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ESsCD 成人诊断路径可条件免活检",
+    "source": "https://doi.org/10.1002/ueg2.70119",
+    "summary": "合适的 <45 岁成人，经专科评估、首份 tTG-IgA ≥10× ULN 与独立第二份验证才可考虑；不适用于一般人群自我判断"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "细胞毒 IEL 的上皮识别出现 HLA-E/B 证据",
+    "source": "https://doi.org/10.1073/pnas.2525433123",
+    "summary": "人组织和实验支持部分 IEL 的 TCR 识别肠上皮 HLA-E/B；不是所有患者的单一机制或可用检测"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国西北地区报告活检诊断实测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42437818/",
+    "summary": "4,602 名常住居民中 47 名活检诊断，1.02%（95% CI 0.75%–1.36%）；地区横断面而非全国率"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "BSG 区分诊断和筛查人群的免活检选择",
+    "source": "https://doi.org/10.1136/gutjnl-2025-337747",
+    "summary": "仅在二级医疗对有症状且高度怀疑的成人可选用 tTG-IgA ≥10× ULN；第二份血样可考虑而非强制，有警讯或新诊断 1 型糖尿病等情形需审慎考虑活检"
+  }
+]

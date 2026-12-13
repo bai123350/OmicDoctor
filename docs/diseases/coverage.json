@@ -396,6 +396,111 @@
         "深部内异症",
         "DIE"
       ]
+    },
+    {
+      "slug": "epilepsy",
+      "title": "癫痫",
+      "path": "docs/epilepsy/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/epilepsy/index.html",
+      "aliases": [
+        "癫痫",
+        "成人癫痫",
+        "癫痫发作",
+        "首次发作",
+        "羊癫疯",
+        "局灶性癫痫",
+        "颞叶癫痫",
+        "癫痫持续状态",
+        "epilepsy",
+        "temporal lobe epilepsy",
+        "drug-resistant epilepsy"
+      ]
+    },
+    {
+      "slug": "systemic-lupus-erythematosus",
+      "title": "系统性红斑狼疮（SLE）",
+      "path": "docs/systemic-lupus-erythematosus/README.md",
+      "milestones": 31,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/systemic-lupus-erythematosus/index.html",
+      "aliases": [
+        "系统性红斑狼疮",
+        "红斑狼疮",
+        "狼疮",
+        "SLE",
+        "Systemic Lupus Erythematosus",
+        "lupus nephritis",
+        "狼疮肾炎",
+        "LN",
+        "ANA",
+        "抗双链DNA抗体",
+        "anti-dsDNA",
+        "抗Sm",
+        "C3",
+        "C4",
+        "UPCR",
+        "泰它西普"
+      ]
+    },
+    {
+      "slug": "multiple-sclerosis",
+      "title": "多发性硬化（MS）",
+      "path": "docs/multiple-sclerosis/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/multiple-sclerosis/index.html",
+      "aliases": [
+        "多发性硬化",
+        "多发性硬化症",
+        "MS",
+        "multiple sclerosis",
+        "RRMS",
+        "SPMS",
+        "PPMS",
+        "McDonald标准",
+        "脑脊液寡克隆带"
+      ]
+    },
+    {
+      "slug": "polycystic-ovary-syndrome",
+      "title": "多囊卵巢综合征",
+      "path": "docs/polycystic-ovary-syndrome/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/polycystic-ovary-syndrome/index.html",
+      "aliases": [
+        "多囊卵巢综合征",
+        "多囊卵巢",
+        "多囊",
+        "PCOS",
+        "PMOS",
+        "polycystic ovary syndrome",
+        "polyendocrine metabolic ovarian syndrome",
+        "高雄激素",
+        "PCOM"
+      ]
+    },
+    {
+      "slug": "celiac-disease",
+      "title": "乳糜泻（麦胶敏感性肠病）",
+      "path": "docs/celiac-disease/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/celiac-disease/index.html",
+      "aliases": [
+        "乳糜泻",
+        "麸质敏感性肠病",
+        "麦胶敏感性肠病",
+        "麦胶性肠病",
+        "celiac disease",
+        "coeliac disease",
+        "CeD",
+        "tTG-IgA",
+        "EMA-IgA",
+        "无麸质饮食"
+      ]
     }
   ]
 }

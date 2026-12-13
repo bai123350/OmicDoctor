@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "二甲双胍与排卵",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9637806/",
+    "summary": "小型试验观察自发或氯米芬诱导排卵；排卵是替代结局，未证明活产增加。"
+  },
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "糖耐量风险表型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9920077/",
+    "summary": "纳入 254 名病例；旧临床队列糖耐量异常 31.1%、糖尿病 7.5%，不可当现时中国率。"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "鹿特丹标准刊行",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14688154/",
+    "summary": "2003 年会议修订共识于 2004 年刊行，成人三选二并排除模拟病因；现代影像阈值和青春期不直接沿用。"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "活产验证促排方案",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17287476/",
+    "summary": "626 人随机；氯米芬 22.5%、二甲双胍 7.2%、合用 26.8%，比较的是此试验促排场景，不否定二甲双胍的代谢用途。"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "汉族首批 GWAS 信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21151128/",
+    "summary": "首次在线 2010，卷期 2011；2p16.3、2p21、9q33.3 是易感关联位点。"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "汉族遗传信号扩展",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22885925/",
+    "summary": "扩展新病例和对照，报告八个新增风险位点；有早期数据延续。"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "内分泌学会指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24151290/",
+    "summary": "历史指南强化排除模拟病因及糖代谢评估；具体诊断以所引用版本和情境为准。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "DENND1A.V2 功能",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24706793/",
+    "summary": "培养的人卵泡膜细胞过表达/敲低，检验雄激素生成方向；并非临床治疗研究。"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "来曲唑的活产证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25006718/",
+    "summary": "750 人双盲随机；累计活产 103/374 对 72/376，不是所有不孕病因的比较。"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "脂肪转录与甲基化",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26975253/",
+    "summary": "64 例、30 对照的脂肪组织比较，提供表达/表观遗传关联，不等于血测。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "冻胚与鲜胚首次移植",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27509101/",
+    "summary": "中国 1,508 人随机；首次移植活产 49.3% 对 42.0%，冻胚过度刺激较少但子痫前期较多。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "中国专项诊疗指南",
+    "source": "https://cmab.yiigle.com/uploads/guide_html/%E5%A4%9A%E5%9B%8A%E5%8D%B5%E5%B7%A2%E7%BB%BC%E5%90%88%E5%BE%81%E4%B8%AD%E5%9B%BD%E8%AF%8A%E7%96%97%E6%8C%87%E5%8D%97.html",
+    "summary": "成人以月经稀发、闭经或不规则出血作为必要项；不与国际三选二混写。"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "跨定义的遗传荟萃",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30566500/",
+    "summary": "欧洲祖源 10,074 例、103,164 对照；三种表型定义的共享不等于临床口径互换。"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "PregMet2 孕期试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30792154/",
+    "summary": "随机 487 人；主要复合终点 OR 0.50、95% CI 0.22–1.08；未证实预防妊娠糖尿病。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国两轮患病率调查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35669932/",
+    "summary": "2020 年 20–49 岁女性的加权估计 7.8%，是调查估计而非今天的现患率。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "国际更新与成人 AMH",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37580037/",
+    "summary": "成人允许 AMH 替代超声定义 PCOM；不单用、青春期不套用。同年中国诊治路径共识与其并列。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "人内膜单核与空间图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40114027/",
+    "summary": "17 位基线供者、27 份活检、247,791 核与 6 份 Stereo-seq；分子改变不等于活产改善。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "跨祖源 94 个关联位点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41188533/",
+    "summary": "中国 12,419 例，并加入欧洲祖源数据；不将候选基因当作已知致病基因。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国青春期共识",
+    "source": "https://rs.yiigle.com/cmaid/1607421",
+    "summary": "采用持续月经异常或闭经、高雄表现/血症和超声 PCOM 三项口径，与国际算法不同。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "卵泡液 CITE-seq",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41766605/",
+    "summary": "8 名受试者配对血与取卵卵泡液；髓系信号为观察和推断，不外推自然排卵。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "遗传到激素代谢候选",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42026183/",
+    "summary": "20,818 例、523,695 对照；约 93% 欧洲祖源，29 个关联位点；跨研究不相加。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "国际改名为 PMOS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42119588/",
+    "summary": "5 月正式发布国际改名共识，旧名仍用于历史指南和检索；命名更新不是诊断阈值改版。"
+  }
+]

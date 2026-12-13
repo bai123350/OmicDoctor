@@ -319,6 +319,96 @@ const offlineDiseaseTopics = [
       "DIE"
     ],
     "topicPath": "docs/endometriosis/index.html"
+  },
+  {
+    "id": "epilepsy",
+    "name": "癫痫",
+    "aliases": [
+      "癫痫",
+      "成人癫痫",
+      "癫痫发作",
+      "首次发作",
+      "羊癫疯",
+      "局灶性癫痫",
+      "颞叶癫痫",
+      "癫痫持续状态",
+      "epilepsy",
+      "temporal lobe epilepsy",
+      "drug-resistant epilepsy"
+    ],
+    "topicPath": "docs/epilepsy/index.html"
+  },
+  {
+    "id": "systemic-lupus-erythematosus",
+    "name": "系统性红斑狼疮（SLE）",
+    "aliases": [
+      "系统性红斑狼疮",
+      "红斑狼疮",
+      "狼疮",
+      "SLE",
+      "Systemic Lupus Erythematosus",
+      "lupus nephritis",
+      "狼疮肾炎",
+      "LN",
+      "ANA",
+      "抗双链DNA抗体",
+      "anti-dsDNA",
+      "抗Sm",
+      "C3",
+      "C4",
+      "UPCR",
+      "泰它西普"
+    ],
+    "topicPath": "docs/systemic-lupus-erythematosus/index.html"
+  },
+  {
+    "id": "multiple-sclerosis",
+    "name": "多发性硬化（MS）",
+    "aliases": [
+      "多发性硬化",
+      "多发性硬化症",
+      "MS",
+      "multiple sclerosis",
+      "RRMS",
+      "SPMS",
+      "PPMS",
+      "McDonald标准",
+      "脑脊液寡克隆带"
+    ],
+    "topicPath": "docs/multiple-sclerosis/index.html"
+  },
+  {
+    "id": "polycystic-ovary-syndrome",
+    "name": "多囊卵巢综合征",
+    "aliases": [
+      "多囊卵巢综合征",
+      "多囊卵巢",
+      "多囊",
+      "PCOS",
+      "PMOS",
+      "polycystic ovary syndrome",
+      "polyendocrine metabolic ovarian syndrome",
+      "高雄激素",
+      "PCOM"
+    ],
+    "topicPath": "docs/polycystic-ovary-syndrome/index.html"
+  },
+  {
+    "id": "celiac-disease",
+    "name": "乳糜泻（麦胶敏感性肠病）",
+    "aliases": [
+      "乳糜泻",
+      "麸质敏感性肠病",
+      "麦胶敏感性肠病",
+      "麦胶性肠病",
+      "celiac disease",
+      "coeliac disease",
+      "CeD",
+      "tTG-IgA",
+      "EMA-IgA",
+      "无麸质饮食"
+    ],
+    "topicPath": "docs/celiac-disease/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;
