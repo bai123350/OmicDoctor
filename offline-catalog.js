@@ -17,7 +17,8 @@ const offlineDiseaseTopics = [
       "二型糖尿病",
       "T2D",
       "type 2 diabetes",
-      "HbA1c"
+      "HbA1c",
+      "2型糖尿病"
     ],
     "topicPath": "docs/type-2-diabetes/index.html"
   },
@@ -33,7 +34,8 @@ const offlineDiseaseTopics = [
       "肌酐",
       "尿白蛋白",
       "肾小球滤过率",
-      "尿白蛋白/肌酐比"
+      "尿白蛋白/肌酐比",
+      "U-ACR"
     ],
     "topicPath": "docs/chronic-kidney-disease/index.html"
   },

@@ -133,11 +133,11 @@
     "summary": "与美国 FDA 标签不同，欧盟评估认为面积效应未建立有意义的功能获益，需同时权衡注射相关风险。"
   },
   {
-    "year": 2025,
+    "year": 2026,
+    "title": "Wang：RPE／脉络膜联合多组学",
     "lane": "up",
-    "title": "Wang：RPE/脉络膜调控位点预印本",
-    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11974679/",
-    "summary": "所引版本为预印本；单细胞多组学、染色质互作和报告实验优先排序候选调控变异。"
+    "summary": "2026-01-12 正式发表，替换 2025 年同一研究的预印本。14 只供体眼来自 9 人（干性 AMD 为 3 人的 4 只眼），保留 39,326 个观察单位；结合 RNA、ATAC、染色质互作和报告实验优先排序位点。不是针对特定临床亚型的遗传或功能验证",
+    "source": "https://doi.org/10.1016/j.celrep.2025.116814"
   },
   {
     "year": 2026,
@@ -152,5 +152,12 @@
     "title": "Zouache：风险位点与首次 MNV 分型",
     "source": "https://www.nature.com/articles/s41525-026-00634-4",
     "summary": "260 眼/202 人的病例内比较；1 型与 CFH–CFHR5、3 型与 ARMS2/HTRA1 的关联不能替代影像分型或预测疗效。"
+  },
+  {
+    "year": 2026,
+    "title": "老龄 Bruch 膜的基质蛋白质组",
+    "lane": "up",
+    "summary": "Molins 等 4 位年轻与 4 位老龄非视网膜病供体的去细胞基质 LC–MS/MS，表 5 TIMP3 老龄／年轻 16.81 倍，P=0.015；基质蛋白残留可以影响结果，不能确定其来源细胞或证明 AMD 特异性",
+    "source": "https://doi.org/10.1111/acel.70501"
   }
 ]

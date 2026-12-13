@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-12。以成人寻常型斑块状银屑病为主；合并关节炎、泛发性脓疱及红皮型作识别/转诊说明。 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 核对 2026-12-13。以成人寻常型斑块状银屑病为主；合并关节炎、泛发性脓疱及红皮型作识别/转诊说明。 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 ## 阅读路线
 
@@ -13,7 +13,7 @@
 - [临床指南与报告读法](complete-guide.md)：病因、鉴别、报告示例、治疗和随诊。
 - [标志物专章](biomarker-research.md)：临床指标、应用场景和尚未验证的候选。
 - [多组学专章](omics-research.md)：研究设计、原始入口、样本单位和验证边界。
-- [横轴研究时间线](paper-discovery-timeline.md)：1997–2026 年、29 个已选编节点。
+- [横轴研究时间线](paper-discovery-timeline.md)：1997–2026 年、31 个已选编节点。
 
 相关专题：[类风湿关节炎（RA）](../rheumatoid-arthritis/README.md) · [成人肥胖症](../adult-obesity/README.md) · [高血压](../hypertension/README.md)。
 

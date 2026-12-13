@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-12。成人 AMD：非新生血管性、地图样萎缩与新生血管性分型 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 核对 2026-12-13。成人 AMD：非新生血管性、地图样萎缩与新生血管性分型 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 上方为机制、标志物或组学，下方为临床研究、预防、指南或监管。**同一年共用刻度，仅列有记录的年份，格距不代表实际时长。**
 
@@ -27,6 +27,7 @@
 - **17 · 2023｜OAKS/DERBY：C3 与 GA 病灶面积**（临床／预防）：DERBY 12月主要终点未显著；24月两试验报告面积增长减慢，关键视功能次要终点无组间差异。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/37865470/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20OAKS/DERBY%EF%BC%9AC3%20%E4%B8%8E%20GA%20%E7%97%85%E7%81%B6%E9%9D%A2%E7%A7%AF)
 - **18 · 2023｜GATHER2：C5 抑制与 GA**（临床／预防）：12 个月病灶面积增长减慢；不能推断视力恢复，评估治疗中 MNV 等风险。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/37696275/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20GATHER2%EF%BC%9AC5%20%E6%8A%91%E5%88%B6%E4%B8%8E%20GA)
 - **19 · 2024｜EMA 对 Syfovre 最终拒绝**（临床／预防）：与美国 FDA 标签不同，欧盟评估认为面积效应未建立有意义的功能获益，需同时权衡注射相关风险。 [原始来源](https://www.ema.europa.eu/en/medicines/human/EPAR/syfovre) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20EMA%20%E5%AF%B9%20Syfovre%20%E6%9C%80%E7%BB%88%E6%8B%92%E7%BB%9D)
-- **20 · 2025｜Wang：RPE/脉络膜调控位点预印本**（发现／组学）：所引版本为预印本；单细胞多组学、染色质互作和报告实验优先排序候选调控变异。 [原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11974679/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20Wang%EF%BC%9ARPE/%E8%84%89%E7%BB%9C%E8%86%9C%E8%B0%83%E6%8E%A7%E4%BD%8D%E7%82%B9%E9%A2%84%E5%8D%B0%E6%9C%AC)
+- **20 · 2026｜Wang：RPE／脉络膜联合多组学**（发现／组学）：2026-01-12 正式发表，替换 2025 年同一研究的预印本。14 只供体眼来自 9 人（干性 AMD 为 3 人的 4 只眼），保留 39,326 个观察单位；结合 RNA、ATAC、染色质互作和报告实验优先排序位点。不是针对特定临床亚型的遗传或功能验证。 [原始来源](https://doi.org/10.1016/j.celrep.2025.116814) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20Wang%EF%BC%9ARPE%EF%BC%8F%E8%84%89%E7%BB%9C%E8%86%9C%E8%81%94%E5%90%88%E5%A4%9A%E7%BB%84%E5%AD%A6)
 - **21 · 2026｜中国高剂量抗 VEGF 专家共识**（临床／预防）：围绕高剂量抗 VEGF 的八个临床问题给出专家共识；不等于新随机试验、监管说明书或普遍提高剂量。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42855777/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20%E4%B8%AD%E5%9B%BD%E9%AB%98%E5%89%82%E9%87%8F%E6%8A%97%20VEGF%20%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86)
 - **22 · 2026｜Zouache：风险位点与首次 MNV 分型**（发现／组学）：260 眼/202 人的病例内比较；1 型与 CFH–CFHR5、3 型与 ARMS2/HTRA1 的关联不能替代影像分型或预测疗效。 [原始来源](https://www.nature.com/articles/s41525-026-00634-4) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20Zouache%EF%BC%9A%E9%A3%8E%E9%99%A9%E4%BD%8D%E7%82%B9%E4%B8%8E%E9%A6%96%E6%AC%A1%20MNV%20%E5%88%86%E5%9E%8B)
+- **23 · 2026｜老龄 Bruch 膜的基质蛋白质组**（发现／组学）：Molins 等 4 位年轻与 4 位老龄非视网膜病供体的去细胞基质 LC–MS/MS，表 5 TIMP3 老龄／年轻 16.81 倍，P=0.015；基质蛋白残留可以影响结果，不能确定其来源细胞或证明 AMD 特异性。 [原始来源](https://doi.org/10.1111/acel.70501) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%B9%B4%E9%BE%84%E7%9B%B8%E5%85%B3%E6%80%A7%E9%BB%84%E6%96%91%E5%8F%98%E6%80%A7%20%E8%80%81%E9%BE%84%20Bruch%20%E8%86%9C%E7%9A%84%E5%9F%BA%E8%B4%A8%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%84)

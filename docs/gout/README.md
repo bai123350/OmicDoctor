@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-12。成人尿酸单钠晶体性关节炎：急性发作、间歇期、痛风石与共病；单列无症状高尿酸血症鉴别 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 核对 2026-12-13。成人尿酸单钠晶体性关节炎：急性发作、间歇期、痛风石与共病；单列无症状高尿酸血症鉴别 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 ## 阅读路线
 
@@ -13,7 +13,7 @@
 - [临床指南与报告读法](complete-guide.md)：病因、鉴别、报告示例、治疗和随诊。
 - [标志物专章](biomarker-research.md)：临床指标、应用场景和尚未验证的候选。
 - [多组学专章](omics-research.md)：研究设计、原始入口、样本单位和验证边界。
-- [横轴研究时间线](paper-discovery-timeline.md)：1996–2026 年、27 个已选编节点。
+- [横轴研究时间线](paper-discovery-timeline.md)：1996–2026 年、28 个已选编节点。
 
 相关专题：[慢性肾脏病](../chronic-kidney-disease/README.md) · [高血压](../hypertension/README.md) · [2 型糖尿病](../type-2-diabetes/README.md) · [成人肥胖症](../adult-obesity/README.md)。
 

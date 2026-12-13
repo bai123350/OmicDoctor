@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-12。成人尿酸单钠晶体性关节炎：急性发作、间歇期、痛风石与共病；单列无症状高尿酸血症鉴别 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 核对 2026-12-13。成人尿酸单钠晶体性关节炎：急性发作、间歇期、痛风石与共病；单列无症状高尿酸血症鉴别 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 上方为机制、标志物或组学，下方为临床研究、预防、指南或监管。**同一年共用刻度，仅列有记录的年份，格距不代表实际时长。**
 
@@ -33,5 +33,6 @@
 - **23 · 2025｜中国指南 2024 更新第一部分**（临床／预防）：2025 年发表，区分无症状高尿酸、反复发作及慢性痛风。 [原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12280528/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20%E4%B8%AD%E5%9B%BD%E6%8C%87%E5%8D%97%202024%20%E6%9B%B4%E6%96%B0%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86)
 - **24 · 2025｜中国指南更新合并症部分**（临床／预防）：分别评估心血管、肾病、糖尿病等共病的管理约束。 [原始来源](https://doi.org/10.3760/cma.j.cn311282-20250903-00430) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20%E4%B8%AD%E5%9B%BD%E6%8C%87%E5%8D%97%E6%9B%B4%E6%96%B0%E5%90%88%E5%B9%B6%E7%97%87%E9%83%A8%E5%88%86)
 - **25 · 2025｜中国多替诺雷对非布司他Ⅲ期**（临床／预防）：451 人随机；血尿酸终点优势限试验规定的方案。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/40417858/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20%E4%B8%AD%E5%9B%BD%E5%A4%9A%E6%9B%BF%E8%AF%BA%E9%9B%B7%E5%AF%B9%E9%9D%9E%E5%B8%83%E5%8F%B8%E4%BB%96%E2%85%A2%E6%9C%9F)
-- **26 · 2026｜PBMC circMAN1A2 探索标志物**（发现／组学）：发现与小样本临床比较，不可替代晶体或感染鉴别。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42273075/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20PBMC%20circMAN1A2%20%E6%8E%A2%E7%B4%A2%E6%A0%87%E5%BF%97%E7%89%A9)
-- **27 · 2026｜中国多替诺雷短期真实世界比较**（临床／预防）：单中心回顾性 70 人、4 周；不足以确定长期安全性或因果。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42538516/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20%E4%B8%AD%E5%9B%BD%E5%A4%9A%E6%9B%BF%E8%AF%BA%E9%9B%B7%E7%9F%AD%E6%9C%9F%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%AF%94%E8%BE%83)
+- **26 · 2025｜人体痛风石：SPP1⁺ 巨噬细胞空间定位**（发现／组学）：Xu 等在间歇无痛风石组及痛风石组各收集 5 人滑膜，按活性各选 3 份做单细胞分析，得到 44,221 个细胞；用人体空间转录组和组织验证，在痛风石冠层定位 SPP1、MMP9 与 CHI3L1 相关信号。不能据此判定任何人的治疗选择。 [原始来源](https://doi.org/10.1016/j.ard.2025.09.003) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20%E4%BA%BA%E4%BD%93%E7%97%9B%E9%A3%8E%E7%9F%B3%EF%BC%9ASPP1%E2%81%BA%20%E5%B7%A8%E5%99%AC%E7%BB%86%E8%83%9E%E7%A9%BA%E9%97%B4%E5%AE%9A%E4%BD%8D)
+- **27 · 2026｜PBMC circMAN1A2 探索标志物**（发现／组学）：发现与小样本临床比较，不可替代晶体或感染鉴别。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42273075/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20PBMC%20circMAN1A2%20%E6%8E%A2%E7%B4%A2%E6%A0%87%E5%BF%97%E7%89%A9)
+- **28 · 2026｜中国多替诺雷短期真实世界比较**（临床／预防）：单中心回顾性 70 人、4 周；不足以确定长期安全性或因果。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42538516/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E7%97%9B%E9%A3%8E%20%E4%B8%AD%E5%9B%BD%E5%A4%9A%E6%9B%BF%E8%AF%BA%E9%9B%B7%E7%9F%AD%E6%9C%9F%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E6%AF%94%E8%BE%83)

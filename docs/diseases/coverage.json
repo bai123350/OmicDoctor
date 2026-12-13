@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-12",
+  "review_date": "2026-12-13",
   "status": "evidence-draft",
   "topics": [
     {
@@ -26,7 +26,8 @@
         "二型糖尿病",
         "T2D",
         "type 2 diabetes",
-        "HbA1c"
+        "HbA1c",
+        "2型糖尿病"
       ]
     },
     {
@@ -45,7 +46,8 @@
         "肌酐",
         "尿白蛋白",
         "肾小球滤过率",
-        "尿白蛋白/肌酐比"
+        "尿白蛋白/肌酐比",
+        "U-ACR"
       ]
     },
     {
@@ -305,7 +307,7 @@
       "slug": "age-related-macular-degeneration",
       "title": "年龄相关性黄斑变性",
       "path": "docs/age-related-macular-degeneration/README.md",
-      "milestones": 22,
+      "milestones": 23,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/age-related-macular-degeneration/index.html",
       "aliases": [
@@ -324,7 +326,7 @@
       "slug": "gout",
       "title": "成人痛风",
       "path": "docs/gout/README.md",
-      "milestones": 27,
+      "milestones": 28,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/gout/index.html",
       "aliases": [
@@ -361,7 +363,7 @@
       "slug": "psoriasis",
       "title": "成人银屑病",
       "path": "docs/psoriasis/README.md",
-      "milestones": 29,
+      "milestones": 31,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/psoriasis/index.html",
       "aliases": [

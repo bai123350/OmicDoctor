@@ -57,7 +57,7 @@ const starterCatalog = [
  sources:[
  ['NIA：阿尔茨海默病概览','https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet'],
  ['NIA：阿尔茨海默病诊断','https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed'],
- ['美国 FDA：Lumipulse 血检授权用途','https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease'],
+ ['美国 FDA：Lumipulse 血检授权用途','https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242706.pdf#page=4'],
  ['美国 FDA：donanemab 批准与适用人群','https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-adults-alzheimers-disease'],
  ['TRAILBLAZER-ALZ 2 随机试验，PMID 37459141','https://pubmed.ncbi.nlm.nih.gov/37459141/']],
  entries:{
@@ -65,7 +65,7 @@ const starterCatalog = [
  epidemiology:[],
  mechanisms:[['遗传风险不是确诊','病理特征包括淀粉样蛋白沉积和 tau 缠结。APOE ε4 影响风险，但不是拿到基因型就能确诊。','权威概览',[1]]],
  course:[['症状和功能从不同角度刻画','近期记忆受损较常见，语言、视觉空间及判断力也可能变化。随时间可能影响复杂日常事务和基本自理，进展速度并不一致。','权威概览',[1,2]]],
- biomarkers:[['血液、PET 与脑脊液不能混写','美国 FDA 授权的 Lumipulse G pTau217/Aβ1-42 比值用于辅助评估出现认知症状的 55 岁及以上人群，不用于无症状筛查，也不能独立确诊。不要把该结论套给所有 p-tau 检测。','监管',[3]]],
+ biomarkers:[['血液、PET 与脑脊液不能混写','美国 FDA 授权的 Lumipulse G pTau217/Aβ1-42 比值适用于在专科环境就诊、有认知下降体征或症状的 50 岁及以上成人，用于辅助评估，不用于无症状筛查，也不能独立确诊。不要把该结论套给所有 p-tau 检测。','监管',[3]]],
  diagnosis:[['认知问题 → 临床评估 → 必要时病理检测','结合知情者病史、认知和日常功能评估；根据情形选用化验、影像或病理标志物，排查药物、睡眠、血管及其他神经系统病因。','权威概览',[1,2]]],
  treatment:[['美国 FDA 批准实例：donanemab','适用于特定早期症状人群，启动治疗要求确认淀粉样病理。重要风险是 ARIA（淀粉样蛋白相关影像学异常），需依当地最新版标签及专科评估管理。不能解释为逆转疾病。','监管',[4,5]]],
  care:[['照护与安全计划','根据功能变化调整日常支持，和患者、家庭共同规划照护。实际支持重点随症状、家庭条件与疾病阶段而变。','权威概览',[1,2]]],
@@ -88,7 +88,7 @@ const catalog=[
   ...t,system:'常见病专题',status:'持续更新',lead:'查看完整专题、标志物与研究时间线。'
  }))
 ];
-const normalize=s=>String(s).normalize('NFKC').replace(/[\u2010\u2011]/g,'-').toLowerCase().trim().replace(/\s+/g,' ');
+const normalize=s=>String(s).normalize('NFKC').replace(/[\u2010\u2011]/g,'-').replace(/[‘’]/g,"'").toLowerCase().trim().replace(/\s+/g,' ');
 function search(query=''){
  const q=normalize(query);
  if(!q)return catalog;

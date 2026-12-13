@@ -175,6 +175,13 @@
     "summary": "中重度斑块型随机对照试验；需把试验纳入值与各地标签和支付区分。"
   },
   {
+    "year": 2025,
+    "title": "Ho：CD4 T 细胞中的易感区域扰动",
+    "lane": "up",
+    "summary": "图 4 中，抑制 rs887314 所在区域影响 BAD、GPR137、OTUB1，抑制 rs61907765 所在区域影响 ETS1；是健康供体激活 CD4 T 细胞的区域干预，不是逐等位基因置换，也未在皮损中验证",
+    "source": "https://doi.org/10.1038/s41588-025-02301-3"
+  },
+  {
     "year": 2026,
     "lane": "up",
     "title": "Jo：欧洲祖源 GWAS 与细胞状态联用",
@@ -201,5 +208,12 @@
     "title": "FDA 核准特定斑块适应证下口服 IL‑23R 肽",
     "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220149Orig1s000Approv.pdf",
     "summary": "3 月 18 日批准 icotrokinra；属美国监管决定，大陆批准及医保需另核。"
+  },
+  {
+    "year": 2026,
+    "title": "跨模态 QTL：银屑病信号的证据链",
+    "lane": "up",
+    "summary": "CASCADE 的 FinnGen R12 广义银屑病标签为 55 个可信集中的 36 个统计共定位；TNRC18 候选只作位置和统计线索。区域内有 caQTL 不等于同一峰、同一分子链或因果",
+    "source": "https://doi.org/10.1038/s41586-026-11078-2"
   }
 ]
