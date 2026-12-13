@@ -1,0 +1,233 @@
+[
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "反流与腺癌",
+    "summary": "瑞典人群病例对照支持症状性胃食管反流与食管腺癌关联；病因线索而非个体诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10080844/"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "RTOG 85-01 随访",
+    "summary": "对局部食管癌比较同步放化疗与放疗单用，长期支持联合；历史分期和支持治疗与现在不同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10235156/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "CROSS",
+    "summary": "366 人分析，混合鳞癌和腺癌；新辅助 CRT＋手术优于手术单用；原始试验非与 FLOT 直接比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22646630/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "AJCC 第八版分流",
+    "summary": "专家解读 2016 在线、2017 卷期；食管、胃交界分界及 c/p/yp 不同，不能代替标签或试验入组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27810391/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "TCGA-ESCA",
+    "summary": "164 个肿瘤含 90 ESCC、72 EAC、2 未分化；鳞癌与腺癌的拷贝数/转录/甲基化分开，不能把其他胃/交界比较者算入。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28052061/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "NEOCRTEC5010",
+    "summary": "451 位中国胸段局部进展 ESCC，随机比较新辅助 CRT＋手术和手术单用；2021 同组长期 5 年 OS 59.9% 对 49.1%、HR 0.74。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30089078/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "ESCC 单细胞生态",
+    "summary": "60 人、60 肿瘤和 4 邻近、208,659 细胞；特征和临床关联仍需前瞻验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34489433/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "CheckMate 577",
+    "summary": "794 随机，新辅助 CRT 后 R0 但残余食管/GEJ 癌，DFS 中位 22.4 对 11.0 月；不是 pCR 或仅术前化疗者。2025 同试验会议 OS HR 0.85，CI 0.70–1.04。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33789008/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "KEYNOTE-590",
+    "summary": "749 人随机（非 1,020 筛查数），食管癌及 Siewert I 混合；ITT OS 12.4 对 9.8 月，ESCC CPS≥10 的 13.9 对 8.8 月另记，不能移作全 EAC 疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34454674/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ESCORT-1st",
+    "summary": "中国 596 位晚期 ESCC，卡瑞利珠加紫杉/顺铂 OS 15.3 对 12.0 月；不可用不同试验中位数给 PD-1 排名。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34519801/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "CheckMate 649",
+    "summary": "1,581 位胃/GEJ/食管腺癌，主要 CPS≥5 人群 OS 14.4 对 11.1 月；并非 ESCC 或一条通用标签门槛。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34102137/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "CheckMate 648",
+    "summary": "970 位初治晚期 ESCC；TC PD-L1≥1% 时纳武利尤单抗+化疗 OS 15.4 vs 9.1 月，双免疫比较是另一臂。以当前当地标签，而非旧 FDA 公告作资格依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35108470/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "JUPITER-06 初报",
+    "summary": "514 位初治晚期 ESCC，特瑞普利加 TP 较安慰剂加 TP 的 OS 预设中期 HR .58；2026 同组终报 17.7 对 12.9 月、HR 0.72，非独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35245446/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国食管癌诊疗指南",
+    "summary": "更新症状评价、内镜和病理、分期及治疗；不要用该文旧筛查年龄替代 2024 筛查方案。",
+    "source": "https://doi.org/10.3760/cma.j.cn115610-20220726-00433"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ACG Barrett 指南",
+    "summary": "对反流伴额外危险因素选择性筛查，异型增生的复核与内镜管理按相应分类；不是鳞癌筛查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35354777/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RATIONALE-306",
+    "summary": "649 人随机，替雷利珠联合化疗用于未治晚期 ESCC，OS 17.2 对 10.6 月、HR 0.66；2026 最少 3 年随访为同队列，TAP/CPS 分析不等阈值互换。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37080222/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "Neo-AEGIS",
+    "summary": "377 随机、362 入分析；围手术化疗与 CROSS 三联治疗未见 OS 分离；围手术组多为较旧 MAGIC 型，不能当 FLOT 与 CROSS 的直接成熟比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37734399/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ESECC 九年随访",
+    "summary": "中国高发地区集群随机；筛查对发病 aHR 0.81（0.60–1.09），对死亡 0.82（0.53–1.26）；两者 CI 均跨 1。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38457759/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国风险分层筛查",
+    "summary": "国家方案高风险识别从 ≥45 岁，适龄一般 45–74 岁，结合筛查适宜性和内镜，不是普筛。",
+    "source": "https://www.jyg.gov.cn/wjw/zwxxgk/fdzdgknr/zdly/art/2024/art_e7e768aefb1a4322921d01525beaf3bf.html"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "JCOG1109 NExT",
+    "summary": "日本第 III 期；新辅助 DCF 对照 CF 3 年 OS 72.1% vs 62.6%，同试验 CF+CRT 与 CF 的结果并非 DCF 与 CRT 直接互证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38876133/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ESCORT-NEO",
+    "summary": "391 中国可切除胸段 ESCC，pCR 28.0%/15.4% vs 4.7%；初报 EFS 未成熟、无 CRT 对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38956195/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ESOPEC",
+    "summary": "438 人可切除腺癌，围手术 FLOT 对 CROSS 的 3 年 OS 57.4% vs 50.7%，死亡 HR .70（.53–.92），未直接比较现今的 CROSS+术后纳武利尤。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39842010/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "SANO 初报",
+    "summary": "1,115 筛查、309 达条件入组，临床完全应答后主动监测 vs 手术 2 年 OS 74% vs 71% 达预设非劣，但需专门监测/挽救体系。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40112851/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "多阶段 ESCC 空间",
+    "summary": "43 人 127 视野、CAF–上皮邻域与阶段相关；不是 127 人或前瞻轨迹。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40068596/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "GPR116⁺ 周细胞",
+    "summary": "16 份单细胞多组学及 5 份空间；EGFL6/整合素 β1/NF-κB 实验机制不是用药伴随诊断；重复利用公共 ESCC 队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41073785/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "EAC 多模态图谱",
+    "summary": "正式版 13 份组织，snRNA/snATAC/空间区分 5 种恶性程序；预印本和正式版标本数不能混。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40499545/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Barrett 与 EAC 谱系",
+    "summary": "3,100 EAC 前瞻临床，710 人 WGS、87 人 380 标本多区域 WES；未检出 Barrett 仍可有其分子特征，与晚期有关。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41991688/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "免疫排斥边界",
+    "summary": "ESCC 侵袭前沿 COL11A1⁺ CAF 和 SPP1⁺ TAM 空间关联，T 细胞少；不能按单个标志物临床决定谁耐药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41539687/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "PD-L1 阻断研究",
+    "summary": "ESCC 210,978 单细胞、5 人 20 张空间切片发现响应相关细胞组合；spot 是推断，LAG3 为候选不是获批策略。",
+    "source": "https://doi.org/10.1136/gutjnl-2026-339071"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "EAC 的 T 细胞排斥",
+    "summary": "12 份治疗前 EAC 做空间，另 5 份鲜样用代谢分析；脂质/呼吸信号与低 CD8 相关，不等于药物有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42907489/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "SANO 五年同组随访",
+    "summary": "5 年 OS 50% vs 54%，HR 1.17（0.77–1.77）；远处转移 46% vs 29%，同一 309，不可写成长期等效或自行延后手术。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42918421/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "HERIZON-GEA-01",
+    "summary": "914 人三组；含 tislelizumab 的临床比较臂与对照共 610，其中真性 EAC 42；总体中位 OS 26.4 vs 19.2 月，不冒充 EAC 单亚组效应，无 tislelizumab 臂中期 OS 未显著。",
+    "source": "https://doi.org/10.1056/NEJMoa2517729"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国 HER2 新标签",
+    "summary": "8 月 25 日 FDA 批包括真性 EAC 的组合；含 tislelizumab 为 3+ 或 2+/ISH+，无该免疫药为 3+，其他国家和医保分开。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761416s002lbl.pdf"
+  }
+]

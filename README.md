@@ -14,6 +14,8 @@
 
 [肿瘤专题总目录与覆盖进度](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oncology/README.md)
 
+[下载肿瘤专题草稿 ZIP](https://github.com/bai123350/OmicDoctor/archive/refs/heads/evidence/oncology-foundation.zip)：解压后打开 `docs/oncology/index.html`，可离线阅读专题、图和时间线。
+
 - [肝细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hepatocellular-carcinoma/README.md)
 - [非小细胞肺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/non-small-cell-lung-cancer/README.md)
 - [高级别浆液性癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/high-grade-serous-carcinoma/README.md)
@@ -24,10 +26,16 @@
 - [乳腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/breast-cancer/README.md)
 - [胃腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/gastric-cancer/README.md)
 
+- [小细胞肺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/small-cell-lung-cancer/README.md)
+- [胰腺导管腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/pancreatic-ductal-adenocarcinoma/README.md)
+- [食管癌（鳞癌与腺癌）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/esophageal-cancer/README.md)
+- [浸润性宫颈癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/cervical-cancer/README.md)
+- [肾细胞癌（以透明细胞型为主）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/renal-cell-carcinoma/README.md)
+- [成人急性髓系白血病（非 APL）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/acute-myeloid-leukemia/README.md)
+
 ### 研究补充（非完整指南）
 
 - [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫
-- [急性髓系白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/acute-myeloid-leukemia/mrd-measure-evidence.md)：缓解后微小残留病（MRD）证据
 
 ## 运行
 

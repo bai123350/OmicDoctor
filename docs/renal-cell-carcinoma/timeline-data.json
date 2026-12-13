@@ -1,0 +1,254 @@
+[
+  {
+    "year": 1993,
+    "lane": "up",
+    "title": "VHL 抑癌基因定位克隆",
+    "summary": "遗传易感的因果机制入口；肿瘤体细胞变异不是胚系诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8493574/"
+  },
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "遗传及散发乳头状肾癌的 MET 变异",
+    "summary": "Schmidt 等；不能外推每个乳头状病例都由 MET 驱动",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9140397/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "VEGFR-TKI 舒尼替尼对干扰素",
+    "summary": "一线随机约 750 人，PFS 11 对 5 月，标志细胞因子到 VEGFR 靶向；历史对照",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17215529/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "PBRM1 及染色质重塑",
+    "summary": "Varela 的外显子发现；无通用用药预测",
+    "source": "https://doi.org/10.1038/nature09639"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "肿瘤区域内分支演进",
+    "summary": "同一肿瘤 63–69% 体细胞突变没有在每区均检出；多区域不是独立患者",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22397650/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "TCGA-KIRC 多组学",
+    "summary": "透明型基因组和低氧/代谢重塑；bulk 群体分型非临床检测",
+    "source": "https://gdc.cancer.gov/about-data/publications/kirc_2013"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "TCGA-KICH 嫌色性 66 肿瘤",
+    "summary": "染色体丢失和线粒体改变；不可套透明细胞分型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25155756/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "CheckMate 025 后线 nivolumab",
+    "summary": "既往抗血管生成治疗后；OS 25.0 vs 19.6 月，PFS 不等同 OS；不按 PD-L1 单项选",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26406148/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "TCGA-KIRP 161 原发灶",
+    "summary": "2015 线上/2016 卷期；旧型别与 MET、NRF2、FH 等异质；未沿用为 WHO 2022 分类",
+    "source": "https://doi.org/10.1056/NEJMoa1505917"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "TRACERx Renal：101 人 1,206 区",
+    "summary": "原发的克隆演化轨迹；绝非 1,206 患者",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29656894/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "CheckMate 214 免疫双联",
+    "summary": "1,096 随机；主要疗效看 IMDC 中高危，不能把低危探索结果同等级",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29562145/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "CARMENA 减瘤肾切除",
+    "summary": "450 人舒尼替尼单药对先切除后舒尼替尼非劣；不能推断免疫时代任一病人免切除",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29860937/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "KEYNOTE-426 免疫＋靶向一线",
+    "summary": "861 人，帕博利珠单抗＋阿昔替尼相对舒尼替尼改善试验终点；跨试验勿排序",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30779529/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "CPTAC 肾透明细胞癌蛋白质基因组",
+    "summary": "103 位未经治疗 ccRCC 肿瘤；不同测量层独立，须用同一人材料核数",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31675502/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "Bi 免疫治疗暴露重编程",
+    "summary": "8 人（7 转移+1 局限，5 ICB 暴露），肿瘤/免疫状态，不是随机",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33711272/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "Krishna 多区域 scRNA＋TCR",
+    "summary": "6 人/167,283 细胞，样本来源/治疗/患者差异明显",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33861994/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "PAPMET 晚期乳头状 RCC",
+    "summary": "147 合格，4 臂设计；cabozantinib vs sunitinib PFS 9.0 vs 5.6 月 HR 0.60；最终 OS 未显著（PMID39255440）",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33592176/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "CheckMate 9ER",
+    "summary": "nivolumab＋cabozantinib 一线 n=651，PFS 16.6 vs 8.3 月，与舒尼替尼比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33657295/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "CLEAR",
+    "summary": "3 臂 1,069；lenvatinib＋pembrolizumab vs sunitinib，PFS 23.9 vs 9.2 月；不能横向比较 9ER",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33616314/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "KEYNOTE-564 辅助",
+    "summary": "994 人，高风险手术后 pembrolizumab vs placebo；24m DFS 77.3% vs 68.1%；不能用于无选择低危所有人",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34407342/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "TLS 的 B/浆细胞空间图",
+    "summary": "组织 B 细胞成熟与抗体产生；非成熟临床预测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35231421/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Li 肿瘤中心-界面图谱",
+    "summary": "12 人、多区域 >27 万细胞/100 WES，11 界面切片，非所有都是 ccRCC",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36423636/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "WHO 第五版病理分型",
+    "summary": "pRCC 不再使用 type 1/2 常规划分；分出多种罕见分子型",
+    "source": "https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/epidemiology-aetiology-and-pathology"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RENOTORCH 中国 III 期",
+    "summary": "421 人，特瑞普利＋阿昔替尼对舒尼替尼，中/高危晚期一线，PFS 18.0 vs 9.8 月，HR 0.65；2023 线上/2024 卷期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37872020/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "FDA 晚期 belzutifan 单药",
+    "summary": "既往 PD-(L)1 和 VEGF-TKI 均经治；LITESPARK-005 746，PFS 两组中位数均 5.6 月但时间曲线不同（18 月 24.0 vs 8.3%；OS 不显著）；原始论文 PMID39167807",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-advanced-renal-cell-carcinoma"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "KEYNOTE-564 总生存",
+    "summary": "同一 994 人更新，48 月 OS 91.2% 对 86.0%，死亡 HR 0.62（0.44–0.87）；非独立新试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38631003/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ZIRCON CAIX 靶向 PET",
+    "summary": "cT1≤7 cm 计划切除的未定性肾肿块，均敏 85.5%、均特 87.0%；非普筛、非审批证明",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39270701/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国 VHL 相关贝组替凡",
+    "summary": "2024-11-15 说明书批准，成人无需立即手术的 VHL 相关疾病；与散发进展和术后加法分开",
+    "source": "https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500467/YPSW202500467.pdf"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "肾静脉瘤栓 FAP+ 间质图谱",
+    "summary": "36 人，71 组织、48 切片；发现 22 人/163,762 细胞，空间 8 作者新增＋40 复用，FAP+ 与侵袭邻域，不是谱系追踪或临床伴诊",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41130981/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "一线未治 mRCC 空间 RNA",
+    "summary": "12 人基线，Visium 与 CosMx、外部 bulk；临床预测待前瞻",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41043857/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "LITESPARK-022：术后加入 HIF-2α 抑制",
+    "summary": "1,841 人，24 月 DFS 80.7% vs 73.7%，HR 0.72（0.59–0.87），≥3 级事件 52.1% vs 30.2%，OS 不成熟，非中国审批",
+    "source": "https://doi.org/10.1056/NEJMoa2518245"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "APOE 巨噬/内皮/CXCL14 空间程序",
+    "summary": "59 样本非 59 患者；8 公共切片、机制验证；非可开具分型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42481778/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "KEYNOTE-564 五年更新",
+    "summary": "994 同一人群，随访中位 69.5 月，5 年 DFS 60.9% vs 52.2%，HR .71；无复制计数",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42648402/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国 9 月免疫经治后 belzutifan＋lenvatinib",
+    "summary": "LITESPARK-011 747 人，FDA 最终口径 PFS 14.6 vs10.6 月 HR .74（.61–.89），OS 33.7 vs28.6 月 HR .85（.70–1.03）未显著，不能混第二次期中数值",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FRUSICA-2 中国经 VEGFR-TKI 失败",
+    "summary": "47 中国中心 234 人 119/115，PFS 22.2 vs 6.9 月 HR .37（.26–.54），对照阿昔替尼或依维莫司，严重不良事件 49% vs 30%；一线未用 PD-(L)1 的医保条件另查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43112885/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国 NHSA 2026 目录，2027 生效",
+    "summary": "公布于 11-14，VHL 相关贝组替凡与经 TKI 未免疫的呋喹替尼/信迪利单抗为不同适应范围；文献证据不等于支付",
+    "source": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html"
+  }
+]

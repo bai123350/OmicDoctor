@@ -1,0 +1,330 @@
+[
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "Turrisi：胸部每日两次放疗",
+    "summary": "417 名局限期随同步顺铂依托泊苷随机；五年生存 26% vs 16%，3 级食管炎较高。 两组均 45 Gy、总时间不同，不能说任意一次/日处方都较差。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9920950/",
+    "type": "clinical"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "Aupérin：PCI 汇总",
+    "summary": "7 个试验 987 名完全缓解患者，3 年 OS 20.7% vs 15.3%，脑转移相对风险 0.46。 历史影像时代，不是任何现代 ES 病人均接受 PCI 的依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10441603/",
+    "type": "clinical"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "拓扑替康与 CAV",
+    "summary": "复发 ≥60 天的 211 名患者中，ORR 24.3% vs 18.3%，中位生存 25.0 vs 24.7 周，未见显著差异；若干症状指标改善。 历史试验与后来的复发时间阈值/现代一线不同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10080612/",
+    "type": "clinical"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "EORTC：广泛期 PCI",
+    "summary": "286 位化疗有反应患者，1 年有症状脑转移风险 14.6% vs 40.4%，OS 6.7 vs 5.4 月。 非基线与重复 MRI 常规时代；与 Takahashi 设计对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17699816/",
+    "type": "clinical"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "CREST：广泛期胸部放疗",
+    "summary": "2014 在线、2015 卷期。 标准化疗有效且接受 PCI 的人群，1 年 OS 33% vs 28%，主要终点未显著；2 年 OS 13% vs 3% 为次要分析。 2014 在线/2015 卷期；不直接证明现代免疫诱导后人人获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25230595/",
+    "type": "clinical"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "全基因组图谱",
+    "summary": "110 个肿瘤，以 TP53/RB1 失活及 NOTCH 异常等建立分子框架。 非伴随诊断；手术/高质量组织可带来选择性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26168399/",
+    "type": "omics"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "日本 MRI 时代 PCI 随机试验",
+    "summary": "224 人、入组 MRI 未发现脑转移，PCI 较观察 OS 11.6 vs 13.7 月，HR 1.27（0.96–1.68），无 OS 获益。 观察依赖连续 MRI；不是反驳局限期证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28343976/",
+    "type": "clinical"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "CONVERT：每日一次高剂量未优于每日两次",
+    "summary": "547 名 LS-SCLC 随机比较，组间 OS 未见显著差异；每日两次仍是基础参考。 优效设计，不能据阴性证明等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28642008/",
+    "type": "clinical"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "SLFN11 与候选 PARP 抑制剂分层",
+    "summary": "随机二期比较替莫唑胺加/不加维利帕尼，SLFN11 探索性分析提供疗效分层假说。 全体主要 PFS 指标非显著；小样本回顾标记不能作伴随诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29906251/",
+    "type": "omics"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "IMpower133：广泛期一线免疫",
+    "summary": "n=403，阿替利珠单抗联合卡铂/依托泊苷 vs 安慰剂加化疗，OS 12.3 vs 10.3 月，HR 0.70；PFS 5.2 vs 4.3 月。 OS 从入组随机算，不能与维持试验直接排榜。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+    "type": "clinical"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "CASPIAN：度伐利尤单抗一线",
+    "summary": "主要分析的两臂 268 vs 269；OS 13.0 vs 10.3 月，HR 0.73，含铂/依托泊苷基础。 双臂主要比较不等于三臂总例数或所有免疫组合。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31590988/",
+    "type": "clinical"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "芦比替定后线单臂研究",
+    "summary": "105 名经治成人，研究者评估确认缓解 35.2%（26.2–45.2）。 非随机 OS 证据；FDA 2026 移除这项后线单药适应证，见下。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32224306/",
+    "type": "clinical"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "KEYNOTE-604：联合一线帕博利珠单抗",
+    "summary": "453 人；PFS 达预设显著性，OS 未跨过方案规定的统计界限。 不应用普通 P<0.05 重判预设多重性；与其他 PD-(L)1 药和曾有后线加速批准是不同事。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32468956/",
+    "type": "clinical"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "A/N/P/I 表达分型",
+    "summary": "表达程序提出四分型及候选靶点，试验回顾亚组提示免疫获益差异。 亚组/模型不是临床伴随诊断，不把 YAP1 单指标当 I。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33482121/",
+    "type": "omics"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "SCLC 患者单细胞图谱",
+    "summary": "Chan 团队 21 个 SCLC 标本、19 人，结合成像见 PLCG2-high 状态及髓系关联。 155,098 是表达谱，不是患者，预后相关不等于临床可用。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34653364/",
+    "type": "omics"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "TAHOE：DLL3 高表达 ADC 阴性",
+    "summary": "444 人，Rova-T OS 6.3 月 vs 拓扑替康 8.6 月（HR 1.46）。 靶点相同不代表药物形式/安全性/疗效相同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33607312/",
+    "type": "clinical"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "手术局限期组织单细胞",
+    "summary": "11 名局限期患者，分析原发与匹配邻近等组织，提交 scRNA/WGS 数据。 术可切患者不代表广泛期群体。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36195615/",
+    "type": "omics"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "CAPSTONE-1：阿得贝利单抗",
+    "summary": "中国随机 462 人，OS 15.3 vs 12.8 月，HR 0.72（0.58–0.90）。 是对本试验对照，不与别的一线试验作疗效排名。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35576956/",
+    "type": "clinical"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ASTRUM-005：斯鲁利单抗",
+    "summary": "随机 585 人，初报 OS 15.4 vs 10.9 月，HR 0.63（0.49–0.82）。 后续截点数值不可替代初报，不能与 CAPSTONE 直接比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36166026/",
+    "type": "clinical"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ATLANTIS：芦比替定 + 多柔比星",
+    "summary": "2022 在线、2023 卷期。 613 名复发者随机，OS 8.6 vs 7.6 月、HR 0.97（0.82–1.15），未达到 OS 终点。 2022 在线/2023 刊期，与单药和一线维持不是同一疗法。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36252599/",
+    "type": "clinical"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "DeLLphi-301：DLL3×CD3 单药早期证据",
+    "summary": "220 人入两剂量组，较低试验剂量组 ORR 40%，较高剂量组 32%。 两队列的缓解率不是随机治疗优效比较或 OS；后续 DeLLphi-304 为三期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37861218/",
+    "type": "clinical"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "治疗前后多区域演化",
+    "summary": "65 人 160 肿瘤样本显示铂后克隆分支和复发演化，TP53/RB1 常在共有祖先。 按患者/时点追踪，不用 160 当独立患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38480884/",
+    "type": "omics"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "RATIONALE-312：替雷利珠单抗联合一线化疗",
+    "summary": "457 人，OS 15.5 vs 13.5 月，HR 0.75（0.61–0.93）。 只与本试验匹配对照比较；地区标签另核。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+    "type": "clinical"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ETER701：中国三臂广泛期一线",
+    "summary": "n=738，贝莫苏拜单抗+安罗替尼+卡铂/依托泊苷 vs 化疗，OS 19.3 vs 11.9 月，HR 0.61；安罗替尼加化疗 vs 化疗的 OS 差异不显著。 不能把多药试验的整体效果单独归给一个组分，也不能直接胜过其他免疫组合。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38992123/",
+    "type": "clinical"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EXTENTORCH：中国特瑞普利单抗一线",
+    "summary": "n=442，OS 14.6 vs 13.3 月，HR 0.80（0.65–0.98）；300 人可用 WES 有 HLA、KMT2D 等候选关联。 WES 子集是探索，不能改用药标准；全球监管状态另核。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39541202/",
+    "type": "clinical"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ADRIATIC：局限期巩固",
+    "summary": "730 人三臂，首报度伐利尤单抗 n=264 vs 安慰剂 n=266；OS 55.9 vs 33.4 月，HR 0.73；PFS 16.6 vs 9.2 月。 从已同步放化疗未进展随机计算；双免疫臂非此比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39268857/",
+    "type": "clinical"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "IMforte：特定诱导后的维持",
+    "summary": "483 人，阿替利珠单抗+芦比替定 vs 阿替利珠单抗；自维持随机起 OS 13.2 vs 10.6 月，PFS 5.4 vs 2.1 月。 不适用于已进展或其他诱导方案；不是后线单药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40473449/",
+    "type": "clinical"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "DeLLphi-304：铂后塔拉妥单抗三期",
+    "summary": "509 人，OS 13.6 vs 8.3 月（HR 0.60，95% CI 0.47–0.77）；FDA常规批准。 二线人群；CRS、ICANS 需要专业监测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40454646/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "LU005：同步加阿替利珠单抗阴性",
+    "summary": "同步放化疗加阿替利珠单抗及其后继续 vs 单放化疗，OS HR 1.03（0.80–1.32）。 不能替代 ADRIATIC 放化疗后度伐利尤单抗；问题、时间点和药物不同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41529214/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ADRIATIC 中国预设亚组",
+    "summary": "主比较两臂 530 人中的中国 95 人（49 vs 46）；OS HR 0.71（95% CI 0.37–1.37），PFS 22.9 vs 14.3 月，HR 0.67（0.39–1.14）。 同一 RCT 亚组，区间跨 1；不能当中国独立阳性复现。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42529258/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "CosMx 对照原发和转移淋巴结",
+    "summary": "75 人 105 标本、384 FOV，约 60 万细胞；PIHs-1 是候选预后生态位。 相邻非相互作用，多 FOV 非独立患者，不作临床伴随诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41916294/",
+    "type": "omics"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "联合型 SCLC 空间多组学",
+    "summary": "19 个未经治疗联合型肿瘤，空间 WES、表达与 snRNA 支持共同起源、表型可塑性。 适用联合型研究队列；不能外推所有转化型和原发型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41966692/",
+    "type": "omics"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国塔拉妥单抗获批变更",
+    "summary": "4 月申请人披露 ≥2 线后的附条件批准；5 月申请人披露扩至含铂一线失败，欧盟也于 5 月 29 日签发。 中国扩线日期另见正文来源；医保、其他国家及联合维持分开。",
+    "source": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20260414/f42476f9d37a4cf3934609fb66a20aef.PDF#page=7",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "TAISHAN-302：国产 B7-H3 ADC 随机研究",
+    "summary": "451 位铂后进展患者，依康坦博妥塔单抗 vs 拓扑替康 OS 13.3 vs 9.4 月（HR 0.46），PFS 7.4 vs 2.8 月。 中国申请已披露受理号 CXSS2600135，受理不是批准；不是与塔拉妥单抗头对头。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42734213/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国肺癌规范与保障更新",
+    "summary": "中华医学会肿瘤学分会发布 2026 肺癌指南；2026 基本医保目录列斯鲁利单抗、贝莫苏拜单抗特定广泛期一线联合，2027 起生效。 属指南与政策，不是独立原始临床研究；分开核对说明书和医保项。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42764215/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "I-DXd 的美国加速上市申请撤回",
+    "summary": "B7-H3 ADC ifinatamab deruxtecan 的经治 ES-SCLC 申请被持有人主动撤回。 撤回申请不同于撤销批准，也不同于另一个 B7-H3 ADC 的结果。",
+    "source": "https://www.merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-certain-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-voluntarily-withdrawn/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA 移除芦比替定后线单药适应证",
+    "summary": "09-30 FDA S-013 确认持有人主动撤回且移除标签，联合一线维持未撤销。 不是美国整个产品退市，也不能推断中国撤销。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213702Orig1s013ltr.pdf",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Xenium：MMP12+ 巨噬细胞生态位",
+    "summary": "16 SCLC+2对照标本，947,230 细胞，提示肿瘤存活区与坏死/缺氧邻界富集。 表达与邻界并不证明临床可用，48 是组织总体，不是 Xenium 人数。",
+    "source": "https://doi.org/10.1111/cas.70555",
+    "type": "omics"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "DeLLphi-304 随访更新",
+    "summary": "同一 509 人队列延长随访后 OS 13.6 vs 8.4 月，HR 0.62（0.51–0.76），此前 8.3 是主分析。 不是新增独立复现。首在线 10 月，12 月卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42933636/",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "DeLLphi-305：一线维持随机试验",
+    "summary": "563 人在度伐利尤单抗+铂/依托泊苷诱导无进展后，塔拉妥单抗+度伐利尤单抗 vs 单度伐利尤单抗；预设中期 OS 21.1 vs 12.7 月（HR 0.42），PFS 7.4 vs 1.9 月。 同一随机起点才可比较；不是直接升级 FDA 在铂后进展适应证，未证实此维持方案各地已获批。",
+    "source": "https://www.nejm.org/doi/10.1056/NEJMoa2609482",
+    "type": "clinical"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "LAGOON：芦比替定后线三期阴性",
+    "summary": "n=724，芦比替定单药 8.7 vs 对照 10.7 月；与伊立替康联用 10.9 vs 对照 10.7 月，都未提高 OS。 12-05 在线；不否定 IMforte 的另一个用药场景。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43143305/",
+    "type": "clinical"
+  }
+]

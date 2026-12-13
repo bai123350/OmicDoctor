@@ -1,0 +1,11 @@
+# 食管癌（鳞癌与腺癌）｜标志物
+
+[专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
+
+> 核对 2026-12-13。成人原发食管鳞癌（ESCC）和食管腺癌（EAC）分轨；食管胃结合部按病理中心位置和试验定义确认。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
+
+## 标志物
+- **定性与辅助鉴别：** 病理组织学优先。ESCC 的鳞状分化可用 p40、CK5/6 等作辅助，不借该阳性断定器官原发；EAC 看腺体/黏液形态及部位，异质性和既往治疗影响取样。血液 SCC 抗原、CEA、CYFRA21-1 不能替代内镜活检或用于确诊，正常值也不排除癌。[中国指南英文原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9468017/)。
+- **PD-L1 有三种分母：** CPS=(标记阳性肿瘤细胞及可计入免疫细胞)/活肿瘤细胞数×100；TC/TPS＝阳性肿瘤细胞比例；TAP＝阳性肿瘤及肿瘤相关免疫细胞占相应肿瘤区域的面积比例。记载克隆/平台、评分制、肿瘤量、标本/日期和治疗阶段；不能用某种 1 替换另一种 1 或假定相同阈值下各药等效。现行美国 KEYTRUDA §1.11 铂+氟尿嘧啶组合要求 CPS≥1，后线 ESCC 单药 CPS≥10；CheckMate 648 试验预设 TC≥1%，OPDIVO 2026 美国现行两种一线组合标 PD-L1≥1、trial 段按 TC，而同一品牌 CheckMate 649 腺癌一线系 CPS、主研究群=≥5、现行标签 PD-L1≥1；TEVIMBRA 美国首线 ESCC PD-L1≥1、试验 SP263 TAP；美国二线替雷利珠单药在既往系统化疗未纳入 PD-(L)1 时讨论，不套首线 TAP 门槛。老批准新闻和现行标签冲突时以后者为准。[KEYTRUDA §1.11](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287) · [OPDIVO §1.13–14](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394) · [TEVIMBRA §§1, 14](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761232s018lbl.pdf)。
+- **HER2 与 MMR/MSI：** HER2 依据该肿瘤类型验证过的 IHC/ISH 与具体标签，IHC 2+需补做 ISH；病灶差异和治疗后改变时，临床可按适用路径考虑复检。MSI（DNA 层）与 MMR（MLH1/PMS2/MSH2/MSH6 免疫染色）相关而不完全同义，结果不一致由病理与分子实验室复核。美国 2026 zanidatamab+化疗+tislelizumab 允许 IHC3+ 或 2+/ISH+；无 tislelizumab 的组合只 IHC3+。ASCO 2026.1.2 对 PD-L1<1 三联证据不足的评判和 FDA 无 PD-L1 门槛是指南与批准两个维度，不应互相抹去。[FDA 标签](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761416s002lbl.pdf) · [ASCO](https://doi.org/10.1200/JCO-26-01944) · [2022 中国指南](https://pmc.ncbi.nlm.nih.gov/articles/PMC9468017/)。
+- **CLDN18.2、ctDNA 和微环境标志不混写：** CLDN18.2 的美国 zolbetuximab 伴随适用范围为 HER2 阴性胃/GEJ，不是全部原发 EAC，更不是 ESCC。术后血浆 ctDNA 可做复发风险研究，临床价值须有指定采血时点、检出限、假阴性、克隆性造血筛除，以及按结果改变干预的前瞻验证。COL11A1⁺ CAF、SPP1⁺ 巨噬、GPR116⁺ 周细胞与缺氧/免疫生态是候选机制，不是现在替患者选药或排除免疫的检测。[FDA zolbetuximab](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-zolbetuximab-clzb-chemotherapy-gastric-or-gastroesophageal-junction-adenocarcinoma) · [ESCC 空间研究](https://pubmed.ncbi.nlm.nih.gov/41539687/) · [GPR116](https://pubmed.ncbi.nlm.nih.gov/41073785/)。

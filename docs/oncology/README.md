@@ -1,58 +1,379 @@
 # OmicDoctor 肿瘤专题
 
-中文肿瘤证据系列。一级按原发部位或肿瘤家族浏览，二级按组织学与有临床意义的分子亚型展开。使用 WHO/IARC 肿瘤分类作为病理命名参照，ICD-O 区分原发部位和组织学，NCI A–Z 用来查正式疾病页及补查漏项。本目录是分批覆盖路线，不是已经逐项录入的完整分类，也不自行猜测编码。
+核对 2026-12-13：14 个目录分组，117 个编辑单元。**15 个证据首版、1 个研究补充、101 个待写**。首版共有 351 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
-[WHO/IARC 肿瘤分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types)
+[OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
-每个癌种都在 `docs/` 下使用独立文件夹，与 `docs/alzheimers/` 同级。本目录仅维护总入口与覆盖进度。
+这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
-## 已有首版证据专题：9 个
+## 本轮新增／升级
 
-九个癌种共 157 个证据节点。每个专题各有四条连续阅读入口：疾病指南、标志物、组学、重大论文横向时间线。正文与专章已按相同证据结构组织，仍是阶段性草稿。
+- [小细胞肺癌](../small-cell-lung-cancer/README.md)：41 个证据节点。
 
-- [肝细胞癌](../hepatocellular-carcinoma/README.md)：先分清慢性肝病和肿瘤各自的风险 → 看超声、AFP 和增强影像 → 把肿瘤分期与肝功能放回治疗选择 → 追踪 GALAD 与单细胞、TCR 和空间证据。（13 个论文节点）
-- [非小细胞肺癌](../non-small-cell-lung-cancer/README.md)：先区别肺结节和组织诊断 → 从筛查 CT 到病理、分期与基因检测 → 区分术后、不可切除局部晚期和转移治疗 → 深读 ctDNA、演化与空间免疫。（14 个论文节点）
-- [高级别浆液性癌](../high-grade-serous-carcinoma/README.md)：先看来源与组织类型 → 分辨影像、病理、CA125 和分期 → 区分初治、维持和复发 → 沿 BRCA、HRD、甲基化及实体／腹水组学继续读。（12 个论文节点）
-- [结直肠腺癌](../colorectal-adenocarcinoma/README.md)：先辨结肠和直肠 → 从 FIT、内镜病理走到分期 → 比较不同阶段与部位的治疗 → 深读 MMR/MSI、RAS、ctDNA 和单细胞／空间分类。（11 个论文节点）
-- [皮肤黑色素瘤](../cutaneous-melanoma/README.md)：先区分原位、浸润和转移 → 看皮肤病理、厚度、切缘与淋巴结 → 分开手术、术前术后与晚期方案 → 深读 BRAF、NF1、单细胞和空间免疫。（12 个论文节点）
-- [前列腺癌](../prostate-cancer/README.md)：先区分前列腺癌的病理分级与扩散范围 → 从 PSA、MRI、穿刺到有指征的 PSMA PET → 分开局限、复发和转移状态 → 追踪分子分型与 PRG4⁺ 空间证据。（14 个论文节点）
+- [胰腺导管腺癌](../pancreatic-ductal-adenocarcinoma/README.md)：30 个证据节点。
 
-- [膀胱尿路上皮癌](../bladder-urothelial-carcinoma/README.md)：从血尿、膀胱镜和 TURBT 走到分期与复查；区分 T1/T2、围手术期方案和术后分子残留，深读 FGFR3、ctDNA 和空间组学。（18 个论文节点）
+- [食管癌（鳞癌与腺癌）](../esophageal-cancer/README.md)：33 个证据节点。
 
-- [乳腺癌](../breast-cancer/README.md)：从影像、组织病理和受体分型读到早期、围手术期及晚期证据；深读 HER2、血浆 ESR1、复发评分及单细胞和空间组学。（26 个证据节点，含 1 个监管节点）
+- [浸润性宫颈癌](../cervical-cancer/README.md)：31 个证据节点。
 
-- [胃腺癌](../gastric-cancer/README.md)：从胃镜活检、影像分期、内镜／手术／药物路线读到 HER2、MSI、PD-L1、CLDN18.2 与单细胞、空间及代谢组证据。（37 个证据节点，含 1 个监管节点）
+- [肾细胞癌（以透明细胞型为主）](../renal-cell-carcinoma/README.md)：36 个证据节点。
 
-## 全癌种覆盖索引
+- [成人急性髓系白血病（非 APL）](../acute-myeloid-leukemia/README.md)：23 个证据节点。
 
-[版本与计数口径](classification-coverage.md)：新增 ICD-O-4 正式表资料和两个疾病概念试点，不改已有章节路径或完成数。
 
-同一处发现的病灶不一定是同一种癌：结肠癌转移至肝仍按结肠原发，肝细胞癌与肝内胆管癌分开。白血病、淋巴瘤及肉瘤不属于狭义的上皮性癌，但纳入本系列的恶性肿瘤范围；儿童肿瘤不按成人治疗路线代写。对跨部位分子亚型做互链，不把靶点当新癌种。
 
-多组学共用参考：[跨癌种 scTME 图谱与数据复用核对](shared-sctme-reference.md)。
+## 按组织系统与肿瘤家族查找
 
-| 器官／肿瘤家族 | 当前覆盖与待补范围 |
-| --- | --- |
-| 胸部 | 非小细胞肺癌已写；小细胞肺癌、肺神经内分泌肿瘤、胸腺肿瘤、胸膜间皮瘤待扩 |
-| 乳腺 | 常见 HR 阳性、HER2 阳性、三阴性已有首版；罕见组织学、男性、遗传性及妊娠相关细分待扩 |
-| 肝胆胰 | 肝细胞癌已写；肝内胆管、肝外胆管、胆囊、混合型肝癌、胰腺导管腺癌待扩 |
-| 消化道 | 结直肠腺癌和胃腺癌已有首版；食管鳞癌与腺癌、小肠癌、肛管癌待扩 |
-| 妇科 | 高级别浆液性癌已写；其他卵巢亚型、子宫内膜癌、宫颈癌、阴道和外阴癌待扩 |
-| 泌尿与男性生殖 | 前列腺癌、膀胱尿路上皮癌已有首版；上尿路尿路上皮癌、肾细胞癌、睾丸生殖细胞及阴茎癌待扩 |
-| 皮肤 | 皮肤黑色素瘤已有首版；皮肤鳞癌、基底细胞癌、Merkel 细胞癌待扩 |
-| 头颈 | 口腔、口咽、鼻咽、下咽、喉、鼻腔鼻窦、唾液腺待扩 |
-| 内分泌与神经内分泌 | 甲状腺、肾上腺皮质及各器官神经内分泌肿瘤待扩 |
-| 眼和中枢神经系统 | 眼内黑色素瘤、视网膜母细胞瘤；胶质瘤、脑膜瘤恶性类型及其他中枢病种待扩 |
-| 骨、软组织和间叶肿瘤 | 骨肉瘤、尤文肉瘤、脂肪肉瘤、平滑肌肉瘤、胃肠间质瘤等待扩 |
-| 造血和淋巴系统 | 急性髓系白血病已有 [MRD 专章](../acute-myeloid-leukemia/mrd-measure-evidence.md)，未计入完整指南；白血病其余亚型、B/T/NK 细胞淋巴瘤、浆细胞及其他髓系肿瘤待扩 |
-| 儿童专章 | [神经母细胞瘤](../neuroblastoma/README.md)已有分层、骨髓组学与 11 个代表性节点的证据专题，未计入首版完整指南；肾母细胞瘤、肝母细胞瘤及儿童特定分子亚型待扩 |
-| 其他分层与交叉入口 | 原发不明癌、罕见实体、遗传易感和跨癌种靶点专题待扩；交叉引用不重复计数 |
+已写专题按各自独立文件夹维护。每个入口下有临床、标志物、多组学、横向论文时间线四条路线。来源链接用于继续核对该家族，不是本站已完成声明。
 
-## 编辑与扩展
 
-每篇保留疾病定义、病程、症状与预防、筛查和确诊、读影像与病理报告、分期和治疗分叉、照护复查、标志物与单细胞/空间等多组学、主要论文及阴性研究。时间线沿用横轴：机制、组学和标志物在上，治疗和筛查预防在下；同年共用刻度。每项关键结论附原始出处，具体方案须核对人群、前序治疗、结局和监管辖区。
 
-下一批优先扩食管肿瘤，区分鳞癌和腺癌；再扩胰腺、肾、宫颈与子宫内膜、胆道，并穿插血液肿瘤、肉瘤、儿童和罕见肿瘤。已写癌种随新证据迭代。每次只更新有可核验正文的条目，新分类入表不等于研究已完成。
+### 胸部
 
-**状态口径：**「已写」表示有可读的首版正文及出处，不表示覆盖该癌种全部亚型，亦不表示临床审核完成。「待扩」为编辑范围，无占位详情页。核对日期：2026-12-07。
+[权威分类或主题核对入口](https://www.cancer.gov/types/lung)
 
+
+
+- [首版｜非小细胞肺癌](../non-small-cell-lung-cancer/README.md) · [临床](../non-small-cell-lung-cancer/complete-guide.md) · [标志物](../non-small-cell-lung-cancer/biomarker-research.md) · [多组学](../non-small-cell-lung-cancer/omics-research.md) · [横向时间线](../non-small-cell-lung-cancer/paper-discovery-timeline.md)
+
+- [首版｜小细胞肺癌](../small-cell-lung-cancer/README.md) · [临床](../small-cell-lung-cancer/complete-guide.md) · [标志物](../small-cell-lung-cancer/biomarker-research.md) · [多组学](../small-cell-lung-cancer/omics-research.md) · [横向时间线](../small-cell-lung-cancer/paper-discovery-timeline.md)
+
+- 待写｜肺类癌（典型与不典型）
+
+- 待写｜肺大细胞神经内分泌癌
+
+- 待写｜胸腺瘤与胸腺癌
+
+- 待写｜胸膜间皮瘤
+
+
+
+### 乳腺
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/breast)
+
+
+
+- [首版｜乳腺癌](../breast-cancer/README.md) · [临床](../breast-cancer/complete-guide.md) · [标志物](../breast-cancer/biomarker-research.md) · [多组学](../breast-cancer/omics-research.md) · [横向时间线](../breast-cancer/paper-discovery-timeline.md)
+
+- 待写｜乳腺特殊组织学与少见临床人群
+
+
+
+### 肝胆胰与腹膜
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/liver)
+
+
+
+- [首版｜肝细胞癌](../hepatocellular-carcinoma/README.md) · [临床](../hepatocellular-carcinoma/complete-guide.md) · [标志物](../hepatocellular-carcinoma/biomarker-research.md) · [多组学](../hepatocellular-carcinoma/omics-research.md) · [横向时间线](../hepatocellular-carcinoma/paper-discovery-timeline.md)
+
+- [首版｜胰腺导管腺癌](../pancreatic-ductal-adenocarcinoma/README.md) · [临床](../pancreatic-ductal-adenocarcinoma/complete-guide.md) · [标志物](../pancreatic-ductal-adenocarcinoma/biomarker-research.md) · [多组学](../pancreatic-ductal-adenocarcinoma/omics-research.md) · [横向时间线](../pancreatic-ductal-adenocarcinoma/paper-discovery-timeline.md)
+
+- 待写｜肝内胆管癌
+
+- 待写｜肝外胆管癌（肝门与远端）
+
+- 待写｜胆囊癌
+
+- 待写｜混合型肝细胞–胆管癌
+
+- 待写｜壶腹癌
+
+- 待写｜胰腺腺泡细胞癌
+
+- 待写｜腹膜间皮瘤
+
+
+
+### 消化道
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/esophageal)
+
+
+
+- [首版｜食管癌（鳞癌与腺癌分轨）](../esophageal-cancer/README.md) · [临床](../esophageal-cancer/complete-guide.md) · [标志物](../esophageal-cancer/biomarker-research.md) · [多组学](../esophageal-cancer/omics-research.md) · [横向时间线](../esophageal-cancer/paper-discovery-timeline.md)
+
+- [首版｜胃腺癌](../gastric-cancer/README.md) · [临床](../gastric-cancer/complete-guide.md) · [标志物](../gastric-cancer/biomarker-research.md) · [多组学](../gastric-cancer/omics-research.md) · [横向时间线](../gastric-cancer/paper-discovery-timeline.md)
+
+- [首版｜结直肠腺癌](../colorectal-adenocarcinoma/README.md) · [临床](../colorectal-adenocarcinoma/complete-guide.md) · [标志物](../colorectal-adenocarcinoma/biomarker-research.md) · [多组学](../colorectal-adenocarcinoma/omics-research.md) · [横向时间线](../colorectal-adenocarcinoma/paper-discovery-timeline.md)
+
+- 待写｜小肠腺癌
+
+- 待写｜肛管鳞癌
+
+- 待写｜阑尾上皮性恶性肿瘤
+
+
+
+### 妇科
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/cervical)
+
+
+
+- [首版｜卵巢／输卵管／原发腹膜高级别浆液性癌](../high-grade-serous-carcinoma/README.md) · [临床](../high-grade-serous-carcinoma/complete-guide.md) · [标志物](../high-grade-serous-carcinoma/biomarker-research.md) · [多组学](../high-grade-serous-carcinoma/omics-research.md) · [横向时间线](../high-grade-serous-carcinoma/paper-discovery-timeline.md)
+
+- [首版｜浸润性宫颈癌](../cervical-cancer/README.md) · [临床](../cervical-cancer/complete-guide.md) · [标志物](../cervical-cancer/biomarker-research.md) · [多组学](../cervical-cancer/omics-research.md) · [横向时间线](../cervical-cancer/paper-discovery-timeline.md)
+
+- 待写｜子宫内膜癌
+
+- 待写｜低级别浆液性卵巢癌
+
+- 待写｜卵巢透明细胞癌
+
+- 待写｜卵巢子宫内膜样癌
+
+- 待写｜卵巢黏液性癌
+
+- 待写｜卵巢恶性生殖细胞肿瘤
+
+- 待写｜卵巢性索间质恶性肿瘤
+
+- 待写｜外阴癌
+
+- 待写｜阴道癌
+
+- 待写｜妊娠滋养细胞肿瘤
+
+
+
+### 泌尿与男性生殖
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/kidney)
+
+
+
+- [首版｜肾细胞癌（透明细胞为主，单列非透明细胞范围）](../renal-cell-carcinoma/README.md) · [临床](../renal-cell-carcinoma/complete-guide.md) · [标志物](../renal-cell-carcinoma/biomarker-research.md) · [多组学](../renal-cell-carcinoma/omics-research.md) · [横向时间线](../renal-cell-carcinoma/paper-discovery-timeline.md)
+
+- 待写｜非透明细胞肾癌（乳头状、嫌色等独立路线）
+
+- [首版｜膀胱尿路上皮癌](../bladder-urothelial-carcinoma/README.md) · [临床](../bladder-urothelial-carcinoma/complete-guide.md) · [标志物](../bladder-urothelial-carcinoma/biomarker-research.md) · [多组学](../bladder-urothelial-carcinoma/omics-research.md) · [横向时间线](../bladder-urothelial-carcinoma/paper-discovery-timeline.md)
+
+- 待写｜膀胱少见组织类型（需按组织学细分）
+
+- 待写｜上尿路尿路上皮癌
+
+- [首版｜前列腺癌](../prostate-cancer/README.md) · [临床](../prostate-cancer/complete-guide.md) · [标志物](../prostate-cancer/biomarker-research.md) · [多组学](../prostate-cancer/omics-research.md) · [横向时间线](../prostate-cancer/paper-discovery-timeline.md)
+
+- 待写｜睾丸生殖细胞肿瘤
+
+- 待写｜阴茎癌
+
+- 待写｜原发尿道癌
+
+
+
+### 头颈
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/head-and-neck)
+
+
+
+- 待写｜鼻咽癌
+
+- 待写｜口腔鳞癌
+
+- 待写｜口咽癌（HPV 相关与非相关分轨）
+
+- 待写｜下咽癌
+
+- 待写｜喉癌
+
+- 待写｜鼻腔与鼻窦恶性肿瘤
+
+- 待写｜唾液腺恶性肿瘤（需按组织学细分）
+
+
+
+### 皮肤
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/skin)
+
+
+
+- [首版｜皮肤黑色素瘤](../cutaneous-melanoma/README.md) · [临床](../cutaneous-melanoma/complete-guide.md) · [标志物](../cutaneous-melanoma/biomarker-research.md) · [多组学](../cutaneous-melanoma/omics-research.md) · [横向时间线](../cutaneous-melanoma/paper-discovery-timeline.md)
+
+- 待写｜皮肤鳞癌
+
+- 待写｜皮肤基底细胞癌
+
+- 待写｜Merkel 细胞癌
+
+- 待写｜恶性皮肤附属器肿瘤
+
+
+
+### 内分泌与神经内分泌
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/thyroid)
+
+
+
+- 待写｜分化型甲状腺癌（乳头状、滤泡等）
+
+- 待写｜甲状腺髓样癌
+
+- 待写｜甲状腺未分化癌
+
+- 待写｜甲状旁腺癌
+
+- 待写｜肾上腺皮质癌
+
+- 待写｜嗜铬细胞瘤与副神经节瘤（另标转移风险）
+
+- 待写｜胰腺神经内分泌肿瘤
+
+- 待写｜消化道神经内分泌肿瘤（按部位与分化程度拆分）
+
+
+
+### 眼与中枢神经
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/brain)
+
+
+
+- 待写｜成人 IDH 野生型胶质母细胞瘤
+
+- 待写｜成人 IDH 突变型星形细胞瘤
+
+- 待写｜少突胶质细胞瘤
+
+- 待写｜弥漫性中线胶质瘤
+
+- 待写｜室管膜肿瘤（部位与分子型分轨）
+
+- 待写｜脑膜瘤的恶性／高级别路线
+
+- 待写｜葡萄膜黑色素瘤
+
+
+
+### 骨、软组织与间叶
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/soft-tissue-sarcoma)
+
+
+
+- 待写｜骨肉瘤
+
+- 待写｜尤文肉瘤
+
+- 待写｜软骨肉瘤
+
+- 待写｜脊索瘤
+
+- 待写｜胃肠间质瘤（单列风险分层）
+
+- 待写｜脂肪肉瘤
+
+- 待写｜平滑肌肉瘤（子宫和非子宫分轨）
+
+- 待写｜子宫内膜间质肉瘤
+
+- 待写｜滑膜肉瘤
+
+- 待写｜横纹肌肉瘤
+
+- 待写｜血管肉瘤
+
+- 待写｜恶性周围神经鞘瘤
+
+- 待写｜未分化多形性肉瘤
+
+- 待写｜卡波西肉瘤
+
+
+
+### 造血与淋巴
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/leukemia)
+
+
+
+- [首版｜成人急性髓系白血病（非 APL）](../acute-myeloid-leukemia/README.md) · [临床](../acute-myeloid-leukemia/complete-guide.md) · [标志物](../acute-myeloid-leukemia/biomarker-research.md) · [多组学](../acute-myeloid-leukemia/omics-research.md) · [横向时间线](../acute-myeloid-leukemia/paper-discovery-timeline.md)
+
+- 待写｜急性早幼粒细胞白血病
+
+- 待写｜成人急性淋巴细胞白血病
+
+- 待写｜慢性髓性白血病
+
+- 待写｜慢性淋巴细胞白血病／小淋巴细胞淋巴瘤
+
+- 待写｜毛细胞白血病
+
+- 待写｜弥漫大 B 细胞淋巴瘤
+
+- 待写｜滤泡性淋巴瘤
+
+- 待写｜套细胞淋巴瘤
+
+- 待写｜边缘区淋巴瘤
+
+- 待写｜Burkitt 淋巴瘤
+
+- 待写｜霍奇金淋巴瘤
+
+- 待写｜T／NK 细胞淋巴瘤（含多个待拆分实体）
+
+- 待写｜原发中枢神经系统淋巴瘤
+
+- 待写｜皮肤 T 细胞淋巴瘤
+
+- 待写｜多发性骨髓瘤
+
+- 待写｜华氏巨球蛋白血症
+
+- 待写｜骨髓增生异常肿瘤
+
+- 待写｜BCR::ABL1 阴性骨髓增殖性肿瘤（按病种拆分）
+
+- 待写｜组织细胞与树突细胞肿瘤（按实体拆分）
+
+
+
+### 儿童特有路径
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/childhood-cancers)
+
+
+
+- [研究补充｜神经母细胞瘤](../neuroblastoma/README.md)：未计入首版。
+
+- 待写｜肾母细胞瘤
+
+- 待写｜肝母细胞瘤
+
+- 待写｜视网膜母细胞瘤
+
+- 待写｜髓母细胞瘤
+
+- 待写｜非典型畸胎样／横纹肌样肿瘤
+
+- 待写｜儿童急性淋巴细胞白血病
+
+- 待写｜儿童急性髓系白血病
+
+- 待写｜儿童颅外恶性生殖细胞肿瘤
+
+
+
+### 交叉与少见
+
+[权威分类或主题核对入口](https://www.cancer.gov/types/unknown-primary)
+
+
+
+- 待写｜原发不明癌
+
+- 待写｜成人性腺外恶性生殖细胞肿瘤
+
+- 待写｜黏膜黑色素瘤
+
+
+
+## 后续分批补齐
+
+优先补目前缺少详细路线且临床分流差异大的子宫内膜癌、胆管癌、鼻咽癌、分化型甲状腺癌、弥漫大 B 细胞淋巴瘤、胶质母细胞瘤；与肾的非透明细胞亚型、肉瘤、儿童和罕见病种交替。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。
