@@ -23,7 +23,7 @@
 
 - [1 型糖尿病](../type-1-diabetes/README.md)：覆盖自身免疫分期、成人与儿童起病的区别，以及不同地区干预标签。（15 个时间线节点）
 - [成人抑郁障碍](../major-depressive-disorder/README.md)：成人单相抑郁；儿童、双相与围产期路径另评。（12 个时间线节点）
-- [原发性骨质疏松症](../primary-osteoporosis/README.md)：主要覆盖绝经后女性和年龄 ≥50 岁男性，区分骨密度、骨折与骨周转。（13 个时间线节点）
+- [原发性骨质疏松症](../primary-osteoporosis/README.md)：主要覆盖绝经后女性和年龄 ≥50 岁男性，区分骨密度、骨折与骨周转。（14 个时间线节点）
 - [克罗恩病](../crohns-disease/README.md)：成人克罗恩病；不与溃疡性结肠炎合并，区分黏膜炎症和深层并发症。（15 个时间线节点）
 - [原发性开角型青光眼](../primary-open-angle-glaucoma/README.md)：成人开角型；分别读眼压、视神经、OCT 和视野，闭角另评。（14 个时间线节点）
 

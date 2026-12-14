@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-13",
+  "review_date": "2026-12-14",
   "status": "evidence-draft",
   "topics": [
     {
@@ -258,7 +258,7 @@
       "slug": "primary-osteoporosis",
       "title": "原发性骨质疏松症",
       "path": "docs/primary-osteoporosis/README.md",
-      "milestones": 13,
+      "milestones": 14,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/primary-osteoporosis/index.html",
       "aliases": [

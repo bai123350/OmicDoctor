@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-11。主要覆盖绝经后女性和年龄 ≥50 岁男性，区分骨密度、骨折与骨周转。 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 临床初核 2026-12-11；研究补更 2026-12-14。主要覆盖绝经后女性和年龄 ≥50 岁男性，区分骨密度、骨折与骨周转。 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 上方为机制、标志物或组学，下方为临床研究、预防、指南或监管。**同一年共用刻度，仅列有记录的年份，格距不代表实际时长。**
 
@@ -21,3 +21,4 @@
 - **11 · 2025｜PINP 与 β-CTX 共识**（发现／组学）：检测前条件和肾功能对骨周转指标解读重要。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/40152990/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%8E%9F%E5%8F%91%E6%80%A7%E9%AA%A8%E8%B4%A8%E7%96%8F%E6%9D%BE%E7%97%87%20PINP%20%E4%B8%8E%20%CE%B2-CTX%20%E5%85%B1%E8%AF%86)
 - **12 · 2026｜骨质疏松血浆蛋白预测**（发现／组学）：UK Biobank 队列关联；临床干预时间须另验证。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42252044/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%8E%9F%E5%8F%91%E6%80%A7%E9%AA%A8%E8%B4%A8%E7%96%8F%E6%9D%BE%E7%97%87%20%E9%AA%A8%E8%B4%A8%E7%96%8F%E6%9D%BE%E8%A1%80%E6%B5%86%E8%9B%8B%E7%99%BD%E9%A2%84%E6%B5%8B)
 - **13 · 2026｜成骨候选与空间再分析**（发现／组学）：公开数据重用，空间表达不等于独立诊断验证。 [原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13604504/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E5%8E%9F%E5%8F%91%E6%80%A7%E9%AA%A8%E8%B4%A8%E7%96%8F%E6%9D%BE%E7%97%87%20%E6%88%90%E9%AA%A8%E5%80%99%E9%80%89%E4%B8%8E%E7%A9%BA%E9%97%B4%E5%86%8D%E5%88%86%E6%9E%90)
+- **14 · 2026｜特立帕肽与 Ebf3 谱系祖细胞**（发现／组学）：小鼠谱系追踪、单细胞和干预将祖细胞分化与到达骨小梁表面区分：破骨细胞及 TGF-β 相关结果限于小鼠骨小梁。2 位接受特立帕肽约 3 个月的绝经后女性共 11,090 个细胞与外部参考有方向相近的表达变化，不是治疗配对或人体因果验证。 [原始来源](https://doi.org/10.1038/s41467-026-79870-2) · [学术扩展检索](https://scholar.google.com/scholar?q=osteoporosis%20teriparatide%20Ebf3%20Chan)
