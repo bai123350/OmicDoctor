@@ -33,6 +33,11 @@
 - [肾细胞癌（以透明细胞型为主）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/renal-cell-carcinoma/README.md)
 - [成人急性髓系白血病（非 APL）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/acute-myeloid-leukemia/README.md)
 
+- [子宫内膜癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/endometrial-cancer/README.md)
+- [鼻咽癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/nasopharyngeal-carcinoma/README.md)
+- [肝内胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/intrahepatic-cholangiocarcinoma/README.md)
+- [肝外胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/extrahepatic-cholangiocarcinoma/README.md)
+
 ### 研究补充（非完整指南）
 
 - [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫

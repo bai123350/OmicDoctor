@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-13",
+  "revision": "2026-12-14",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -19,7 +19,7 @@
     },
     {
       "name": "肝胆胰与腹膜",
-      "scope": "首版 2；研究补充 0；待写 7"
+      "scope": "首版 4；研究补充 0；待写 5"
     },
     {
       "name": "消化道",
@@ -27,7 +27,7 @@
     },
     {
       "name": "妇科",
-      "scope": "首版 2；研究补充 0；待写 10"
+      "scope": "首版 3；研究补充 0；待写 9"
     },
     {
       "name": "泌尿与男性生殖",
@@ -35,7 +35,7 @@
     },
     {
       "name": "头颈",
-      "scope": "首版 0；研究补充 0；待写 7"
+      "scope": "首版 1；研究补充 0；待写 6"
     },
     {
       "name": "皮肤",
@@ -308,6 +308,77 @@
         "FLT3",
         "髓系白血病"
       ]
+    },
+    {
+      "slug": "endometrial-cancer",
+      "title": "子宫内膜癌",
+      "language": "zh-CN",
+      "directory": "docs/endometrial-cancer/",
+      "guide": "docs/endometrial-cancer/complete-guide.md",
+      "biomarkers": "docs/endometrial-cancer/biomarker-research.md",
+      "omics": "docs/endometrial-cancer/omics-research.md",
+      "timeline": "docs/endometrial-cancer/paper-discovery-timeline.md",
+      "milestones": 27,
+      "status": "evidence-draft",
+      "aliases": [
+        "内膜癌",
+        "UCEC",
+        "endometrial cancer"
+      ]
+    },
+    {
+      "slug": "nasopharyngeal-carcinoma",
+      "title": "鼻咽癌",
+      "language": "zh-CN",
+      "directory": "docs/nasopharyngeal-carcinoma/",
+      "guide": "docs/nasopharyngeal-carcinoma/complete-guide.md",
+      "biomarkers": "docs/nasopharyngeal-carcinoma/biomarker-research.md",
+      "omics": "docs/nasopharyngeal-carcinoma/omics-research.md",
+      "timeline": "docs/nasopharyngeal-carcinoma/paper-discovery-timeline.md",
+      "milestones": 26,
+      "status": "evidence-draft",
+      "aliases": [
+        "NPC",
+        "鼻咽非角化癌",
+        "nasopharyngeal carcinoma"
+      ]
+    },
+    {
+      "slug": "intrahepatic-cholangiocarcinoma",
+      "title": "肝内胆管癌",
+      "language": "zh-CN",
+      "directory": "docs/intrahepatic-cholangiocarcinoma/",
+      "guide": "docs/intrahepatic-cholangiocarcinoma/complete-guide.md",
+      "biomarkers": "docs/intrahepatic-cholangiocarcinoma/biomarker-research.md",
+      "omics": "docs/intrahepatic-cholangiocarcinoma/omics-research.md",
+      "timeline": "docs/intrahepatic-cholangiocarcinoma/paper-discovery-timeline.md",
+      "milestones": 21,
+      "status": "evidence-draft",
+      "aliases": [
+        "iCCA",
+        "ICC",
+        "肝内胆管细胞癌"
+      ]
+    },
+    {
+      "slug": "extrahepatic-cholangiocarcinoma",
+      "title": "肝外胆管癌",
+      "language": "zh-CN",
+      "directory": "docs/extrahepatic-cholangiocarcinoma/",
+      "guide": "docs/extrahepatic-cholangiocarcinoma/complete-guide.md",
+      "biomarkers": "docs/extrahepatic-cholangiocarcinoma/biomarker-research.md",
+      "omics": "docs/extrahepatic-cholangiocarcinoma/omics-research.md",
+      "timeline": "docs/extrahepatic-cholangiocarcinoma/paper-discovery-timeline.md",
+      "milestones": 17,
+      "status": "evidence-draft",
+      "aliases": [
+        "eCCA",
+        "pCCA",
+        "dCCA",
+        "肝门部胆管癌",
+        "远端胆管癌",
+        "Klatskin tumor"
+      ]
     }
   ],
   "research_supplements": [
@@ -368,11 +439,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 15,
-    "evidence_milestones": 351,
+    "first_version_topics": 19,
+    "evidence_milestones": 442,
     "editorial_topics": 117,
     "research_supplements": 1,
-    "planned_topics": 101
+    "planned_topics": 97
   },
   "topic_inventory": [
     {
@@ -449,12 +520,14 @@
         {
           "slug": "intrahepatic-cholangiocarcinoma",
           "title": "肝内胆管癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/intrahepatic-cholangiocarcinoma/README.md"
         },
         {
           "slug": "extrahepatic-cholangiocarcinoma",
           "title": "肝外胆管癌（肝门与远端）",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/extrahepatic-cholangiocarcinoma/README.md"
         },
         {
           "slug": "gallbladder-cancer",
@@ -541,7 +614,8 @@
         {
           "slug": "endometrial-cancer",
           "title": "子宫内膜癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/endometrial-cancer/README.md"
         },
         {
           "slug": "ovarian-low-grade-serous-carcinoma",
@@ -651,7 +725,8 @@
         {
           "slug": "nasopharyngeal-carcinoma",
           "title": "鼻咽癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/nasopharyngeal-carcinoma/README.md"
         },
         {
           "slug": "oral-cavity-squamous-cell-carcinoma",

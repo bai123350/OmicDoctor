@@ -1,0 +1,149 @@
+[
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "美国登记研究的发病和死亡",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11391522/",
+    "summary": "SEER 和死亡统计提示长期上升。历史编码及诊断变更会影响跨期比较，不把美国估计外推中国。"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "iCCA 发病变化的替代解释",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15123362/",
+    "summary": "统计肿瘤大小与分期构成，不能排除所有诊断及登记偏差。"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "肝内癌切除后复发的部位",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18580211/",
+    "summary": "切除亚组 82 人，复发多见；单中心历史队列不能当成现代方案的随机比较。"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "ABC-02 化疗基础",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20375404/",
+    "summary": "410 名晚期胆道癌患者，吉西他滨加顺铂对吉西他滨单药；不能把总体试验当此解剖亚型专属。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "IDH1/2 变异与病灶部位",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22180306/",
+    "summary": "组合病例中肝内 9/40、肝外 0/22、胆囊 0/25；小样本不表明肝外绝无此类变异。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "历史 ICD 编码误分类",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22173164/",
+    "summary": "将肝门部错误计入肝内会扭曲趋势，不能用同一病名的原始登记直接作对照。"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "FGFR2 融合定义亚群",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24122810/",
+    "summary": "2013 电子发表；胆管队列筛查 9/102、均在肝内亚组 9/66；不是任何 FGFR2 表达都适用。"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "BILCAP 术后辅助",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30922733/",
+    "summary": "447 人混合胆道癌；主要 ITT 总生存未达到显著性，与敏感性分析分开。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "人体 iCCA 的单细胞生态",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32505533/",
+    "summary": "多个细胞亚群及间质交流线索；转录推断不等于跨队列临床预测验证。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ClarIDHy 的临床分子选择",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32416072/",
+    "summary": "IDH1 亚型经治随机，PFS 2.7 对 1.4 月、HR 0.37；结果不是 IDH2、不是晚期一线。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ClarIDHy 总生存最终报告",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34554208/",
+    "summary": "同队列，解释 OS 需同时看交叉治疗；不能与无交叉场景的试验横比。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ABC-06 二线随机",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33798493/",
+    "summary": "适合入组的已用 GP 进展患者，比较 FOLFOX 加积极症状控制与仅积极症状控制；当时无化免常规暴露。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "BILCAP 长期随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35316080/",
+    "summary": "同一 447 人；意向治疗总生存 HR 0.84、敏感性估计 0.74，不是独立随机验证。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "EASL–ILCA 肝内专属指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37084797/",
+    "summary": "确诊、风险、外科和分子分别按肝内病种；记录同年勘误 PMID 37748953。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "KEYNOTE-966 混合胆道癌",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37075781/",
+    "summary": "化疗加帕博利珠单抗对化疗加安慰剂，病种混合；不能与 TOPAZ 免疫药头对头。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "TOPAZ-1 长期结果",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38823398/",
+    "summary": "同一 TOPAZ-1 随机队列随访，并非新增队列；不要报告总体效应为肝门、远端或肝内专属。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "胆管亚部位单细胞比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40551145/",
+    "summary": "8 肝内、9 肝门、4 远端、7 炎性对照 109,071 细胞，不把细胞数当成病例数。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "空间蛋白与单细胞整合",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41709577/",
+    "summary": "IMC 和区域蛋白不是 Visium；整合其他 scRNA 与独立空间验证须分清。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FIGHT-302 的一线研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42223137/",
+    "summary": "167 人，PFS 8.3 对 6.8 月 HR 0.58；化疗不含免疫且提前关闭，OS 24.4 对 25.0 月，不能视为一线批准。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国既往经治 FGFR2 新标签",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic",
+    "summary": "REFOCUS 116 人，96% 肝内，ORR 46%、DoR 11.8 月；单臂且未用过 FGFR 抑制剂。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "KEYNOTE-966 再随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42898854/",
+    "summary": "原试验长期随访，不重复算独立研究；选择时仍看当地审批、合并症和治疗背景。"
+  }
+]

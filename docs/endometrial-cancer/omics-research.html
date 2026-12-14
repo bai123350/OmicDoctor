@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>子宫内膜癌｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:1rem 1rem 3rem}a{color:#164e83;overflow-wrap:anywhere}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8e9;padding:.5rem 1rem;border-left:4px solid #866327}figure,.table-wrap{max-width:100%;margin:1rem 0;overflow:auto}figure{background:#fff;border:1px solid #c3d1e0;border-radius:.5rem}figure img{display:block;max-width:none;height:auto}figure.route img{width:100%;min-width:760px}figcaption{padding:.4rem;font-size:.9rem}table{border-collapse:collapse;width:100%}th,td{border:1px solid #bac8d7;padding:.4rem;text-align:left}th{background:#dae9f7}li{margin:.35rem 0}li.pending{color:#3a4c62}</style><body><main><h1 id="子宫内膜癌多组学">子宫内膜癌｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床路径与报告读法</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向论文时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<blockquote>
+<p>核对 2026-12-14。成人子宫内膜上皮性肿瘤；子宫肉瘤、宫颈癌另列。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。</p>
+</blockquote>
+<h2 id="从-tcga-到单细胞与空间的证据链">从 TCGA 到单细胞与空间的证据链</h2>
+<p>2013 年的 <a href="https://pubmed.ncbi.nlm.nih.gov/23636398/">TCGA 队列</a> 以 373 例肿瘤的基因组、转录和蛋白等测量建立分子区分。总体样本量不等于每个组学都有同样数量；群体信号也不能定位表达来自哪种细胞。复查可从 <a href="https://portal.gdc.cancer.gov/projects/TCGA-UCEC">GDC TCGA-UCEC</a> 按患者、样本和检测平台重建对应，不能把多次测量当独立患者。</p>
+<h2 id="人体单细胞及空间原始数据">人体单细胞及空间原始数据</h2>
+<div class="table-wrap" tabindex="0" aria-label="表格"><table>
+<thead>
+<tr class="header">
+<th>年及来源</th>
+<th>可作专题时间横轴节点</th>
+<th>限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2021 <a href="https://doi.org/10.1016/j.molcel.2021.10.013">Regner 原文 Table 1</a> / <a href="https://unclineberger.org/peroulab/wp-content/uploads/sites/1008/2022/01/Gyneologic-single-cell-landscape-Regner-MOCELL-2021.pdf">表格全文</a> / <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173682">GSE173682</a></td>
+<td>11 名、RNA/ATAC 22 GSM、两模态来自同一肿瘤而非同一细胞。作者总体 QC 75,523 scRNA / 74,621 scATAC。内膜原发类型 6 人：5 个原发部位内膜样（Table 1 患者 1–5，IA）；1 个子宫浆液性癌卵巢转移（患者 6）。</td>
+<td>另有 4 个卵巢原发、1 个胃 GIST 卵巢转移，不能混成子宫内膜癌。peak-to-gene 推断不等于实验验证，也不是空间转录组；原始读段 dbGaP phs002340.v1.p1、处理结果 GEO。</td>
+</tr>
+<tr class="even">
+<td>2022 <a href="https://doi.org/10.1038/s41467-022-33982-7">Ren</a></td>
+<td>正常内膜、非典型增生及内膜样腺癌 15 份，构建分化与肿瘤生态的单细胞对照；LCN2⁺/SAA1/2⁺ 是候选细胞状态。</td>
+<td>横断面组织分级不是同一患者纵向追踪；轨迹支持来源假说，不等于人类谱系证明或诊断标志物。</td>
+</tr>
+<tr class="odd">
+<td>2022 <a href="https://doi.org/10.1038/s41588-022-01141-9">Barkley</a> / <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203612">GSE203612</a></td>
+<td>UCEC1/2/3 三份 inDrop（GSM6177620–22）、仅 UCEC3 配对一张 Visium（GSM6177623）。可作为与 Chen 2024 分开的技术及空间组织参考。</td>
+<td>“15 癌种”是整合泛癌范围，不是内膜癌样本数。单张 UCEC 空间切片不能复现两例 PD-1 响应差异。</td>
+</tr>
+<tr class="even">
+<td>2024 <a href="https://pubmed.ncbi.nlm.nih.gov/38649737/">Chen 原研究</a> / <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE251923">GSE251923</a></td>
+<td>2 人：A 响应/B 不响应，各自 scRNA 与 ST，一共 4 GSM。可读免疫细胞状态和空间邻近例子。</td>
+<td>治疗反应与个体完全重合，不能验证通用预测标志物。</td>
+</tr>
+<tr class="odd">
+<td>2026 <a href="https://doi.org/10.3389/fmed.2026.2021372">CD101 复分析</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/42871041/">腹腔细胞学复分析</a></td>
+<td>CD101 使用 GSE251923 两例的 scRNA，空间的是 GSE287278 的 3 张非恶性参考；腹腔细胞学研究再用 Regner ATAC/RNA 和 Barkley UCEC3 Visium。</td>
+<td>分开列为再分析节点，标明借用同一批样本；前者不证明肿瘤内 CD101 空间分布，后者的一张 UCEC3 不等于独立空间验证。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="从数据到可复现结论的边界">从数据到可复现结论的边界</h3>
+<p>先保留组织学、分型、分期、治疗暴露和取样部位。病例才是人群比较的独立单位；同人两组织、同切片多个 spot 和同一数据二次分析都不可增加独立验证样本量。多模态对齐能提出调控候选、空间邻近能提出细胞协作假说；仍需独立患者、正交测量，以及特定临床问题的外部验证。当前公开空间样本不足以估计免疫治疗个体获益。</p>
+</main></body></html>

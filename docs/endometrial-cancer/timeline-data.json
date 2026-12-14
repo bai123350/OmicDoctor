@@ -1,0 +1,191 @@
+[
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "PORTEC-1：术后放疗与观察",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10791524/",
+    "summary": "715 人，术后盆腔放疗降低局部区域复发，不能等同总体生存提高；入组和手术与当下不同。"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "PORTEC-1 治疗负担",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11728684/",
+    "summary": "同一随机试验评估治疗相关并发症；不是第二个试验，是解释局部控制与长期负担的补充。"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "PORTEC-2：阴道近距离与盆腔放疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20206777/",
+    "summary": "427 人、高中危。比较两种术后放疗路径，结果不能用于省略所有高危放疗。"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "TCGA 四类分子图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23636398/",
+    "summary": "373 例整合图谱：POLE 超突变、MSI 高突变、低拷贝数和高拷贝数；不是 4 个按单指标确立的临床分型。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "Lynch 肿瘤筛查线索",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25229768/",
+    "summary": "单机构连续 605 例系列，传统临床指标可能漏检。失配修复蛋白异常不等于确诊胚系综合征。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "FIRES 前哨结节验证",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28159465/",
+    "summary": "手术分期人群比较前哨结节与标准结节评价，需考虑定位失败和验证人群。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "PORTEC-2 十年随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30356126/",
+    "summary": "原 427 人队列的随访；10 年阴道复发率 3.4% 对 2.4%，盆腔复发 6.3% 对 0.9%。不同终点不能混读。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "PORTEC-3 分子分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32749941/",
+    "summary": "成功分型 410 例高危病例；p53abn 风险高，POLEmut 较好，预测治疗的亚组信号不能替代前瞻分层试验。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "Regner 配对 RNA 与 ATAC",
+    "source": "https://doi.org/10.1016/j.molcel.2021.10.013",
+    "summary": "11 人 22 GSM，含其他肿瘤；6 个子宫内膜来源病例中有 1 份取自卵巢转移。同肿瘤不同细胞的两模态。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Ren 内膜进展的横断面细胞图",
+    "source": "https://doi.org/10.1038/s41467-022-33982-7",
+    "summary": "15 份正常、非典型增生和内膜样癌标本，细胞轨迹不等于同一患者时间序列或人类谱系验证。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Barkley 泛癌中的 UCEC 切片",
+    "source": "https://doi.org/10.1038/s41588-022-01141-9",
+    "summary": "UCEC1–3 三个 inDrop 例，只有 UCEC3 对应一张 Visium；泛癌纳入种数不是内膜癌样本量。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "KEYNOTE-775 经治晚期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35045221/",
+    "summary": "仑伐替尼加帕博利珠单抗 vs 化疗；不同既往免疫暴露及标签限制不能忽略。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "FIGO 将分子纳入分期",
+    "source": "https://doi.org/10.1002/ijgo.14923",
+    "summary": "部分早期病例分期可由致病 POLE 或 p53 异常修改；MMRd/NSMP 单独记录不因此改期。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "NRG-GY018：帕博利珠单抗＋化疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36972022/",
+    "summary": "分别观察 dMMR 与 pMMR 队列 PFS；与 C93 的单药对化疗不是同一个问题。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RUBY：多塔利单抗＋化疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36972026/",
+    "summary": "24 月总体 PFS 36.1% 对 18.1%，HR 0.64；不能与另一试验直接排高低。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "Chen 配对空间与单细胞免疫研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38649737/",
+    "summary": "GSE251923 四个 GSM，只有两人，每人两模态；响应状态与患者重合，不作独立验证。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "B21：总体阴性与 dMMR 亚组",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39284383/",
+    "summary": "1,095 人，术后加帕博利珠单抗总体 DFS 未改善；别把预设亚组等同于总体获益。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PORTEC-3 十年分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40921169/",
+    "summary": "同一试验随访；p53abn 的十年信号来自事后分析，不与 2020 结论重复计独立验证。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "欧洲 ESGO 风险与照护更新",
+    "source": "https://doi.org/10.1016/S1470-2045(25)00167-6",
+    "summary": "并列组织学、分子、期别和随访；不替代中国批准支付范围。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PORTEC-4a：风险算法非劣",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41449145/",
+    "summary": "论文 2025 电子发布，2026 卷期；合计 564 人，主要事件差值上界 5.3 pp 低于 7 pp 界值，不表示复发更少。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "CD101 复分析与非恶性空间参考",
+    "source": "https://doi.org/10.3389/fmed.2026.2021372",
+    "summary": "重用两例肿瘤单细胞，三张空间参考不是肿瘤；不能证明肿瘤内定位。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国分子分型共识",
+    "source": "https://www.obgyncn.com/EN/10.13390/j.issn.1672-1861.2026.04.023",
+    "summary": "应用于临床分型解释；单个 p53 结果不能直接覆盖有其它异常的病例。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ACOG 更改绝经后出血初评",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41990335/",
+    "summary": "更新旧有的单做超声适用范围。绝经后出血的评估不是普通人群筛查。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "C93：单药对化疗，不是对化免",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42933458/",
+    "summary": "299 人；PFS HR 0.57，OS 未达期中显著性。论文有勘误 PMID 43020096；不复刻未查明的原图表。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "TroFuse-005：免疫与铂类经治",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42933460/",
+    "summary": "776 人，PFS 7.2 对 3.9 月，OS 19.0 对 12.1 月；TROP2 分层非阳性纳入要求。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国 C93 申报受理公告",
+    "source": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+    "summary": "12 月 3 日是药企公告日期，2027 年 7 月 18 日为目标行动日期，不是获批。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国 2026 医保目录下年起执行",
+    "source": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
+    "summary": "试验、监管和支付不互相替代；2027-01-01 起执行，组合方案两条支付期限分别核对。"
+  }
+]

@@ -1,6 +1,6 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-13：14 个目录分组，117 个编辑单元。**15 个证据首版、1 个研究补充、101 个待写**。首版共有 351 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-14：14 个目录分组，117 个编辑单元。**19 个证据首版、1 个研究补充、97 个待写**。首版共有 442 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
@@ -8,17 +8,13 @@
 
 ## 本轮新增／升级
 
-- [小细胞肺癌](../small-cell-lung-cancer/README.md)：41 个证据节点。
+- [子宫内膜癌](../endometrial-cancer/README.md)：27 个证据节点。
 
-- [胰腺导管腺癌](../pancreatic-ductal-adenocarcinoma/README.md)：30 个证据节点。
+- [鼻咽癌](../nasopharyngeal-carcinoma/README.md)：26 个证据节点。
 
-- [食管癌（鳞癌与腺癌）](../esophageal-cancer/README.md)：33 个证据节点。
+- [肝内胆管癌](../intrahepatic-cholangiocarcinoma/README.md)：21 个证据节点。
 
-- [浸润性宫颈癌](../cervical-cancer/README.md)：31 个证据节点。
-
-- [肾细胞癌（以透明细胞型为主）](../renal-cell-carcinoma/README.md)：36 个证据节点。
-
-- [成人急性髓系白血病（非 APL）](../acute-myeloid-leukemia/README.md)：23 个证据节点。
+- [肝外胆管癌](../extrahepatic-cholangiocarcinoma/README.md)：17 个证据节点。
 
 
 
@@ -70,9 +66,9 @@
 
 - [首版｜胰腺导管腺癌](../pancreatic-ductal-adenocarcinoma/README.md) · [临床](../pancreatic-ductal-adenocarcinoma/complete-guide.md) · [标志物](../pancreatic-ductal-adenocarcinoma/biomarker-research.md) · [多组学](../pancreatic-ductal-adenocarcinoma/omics-research.md) · [横向时间线](../pancreatic-ductal-adenocarcinoma/paper-discovery-timeline.md)
 
-- 待写｜肝内胆管癌
+- [首版｜肝内胆管癌](../intrahepatic-cholangiocarcinoma/README.md) · [临床](../intrahepatic-cholangiocarcinoma/complete-guide.md) · [标志物](../intrahepatic-cholangiocarcinoma/biomarker-research.md) · [多组学](../intrahepatic-cholangiocarcinoma/omics-research.md) · [横向时间线](../intrahepatic-cholangiocarcinoma/paper-discovery-timeline.md)
 
-- 待写｜肝外胆管癌（肝门与远端）
+- [首版｜肝外胆管癌（肝门与远端）](../extrahepatic-cholangiocarcinoma/README.md) · [临床](../extrahepatic-cholangiocarcinoma/complete-guide.md) · [标志物](../extrahepatic-cholangiocarcinoma/biomarker-research.md) · [多组学](../extrahepatic-cholangiocarcinoma/omics-research.md) · [横向时间线](../extrahepatic-cholangiocarcinoma/paper-discovery-timeline.md)
 
 - 待写｜胆囊癌
 
@@ -116,7 +112,7 @@
 
 - [首版｜浸润性宫颈癌](../cervical-cancer/README.md) · [临床](../cervical-cancer/complete-guide.md) · [标志物](../cervical-cancer/biomarker-research.md) · [多组学](../cervical-cancer/omics-research.md) · [横向时间线](../cervical-cancer/paper-discovery-timeline.md)
 
-- 待写｜子宫内膜癌
+- [首版｜子宫内膜癌](../endometrial-cancer/README.md) · [临床](../endometrial-cancer/complete-guide.md) · [标志物](../endometrial-cancer/biomarker-research.md) · [多组学](../endometrial-cancer/omics-research.md) · [横向时间线](../endometrial-cancer/paper-discovery-timeline.md)
 
 - 待写｜低级别浆液性卵巢癌
 
@@ -170,7 +166,7 @@
 
 
 
-- 待写｜鼻咽癌
+- [首版｜鼻咽癌](../nasopharyngeal-carcinoma/README.md) · [临床](../nasopharyngeal-carcinoma/complete-guide.md) · [标志物](../nasopharyngeal-carcinoma/biomarker-research.md) · [多组学](../nasopharyngeal-carcinoma/omics-research.md) · [横向时间线](../nasopharyngeal-carcinoma/paper-discovery-timeline.md)
 
 - 待写｜口腔鳞癌
 
@@ -376,4 +372,4 @@
 
 ## 后续分批补齐
 
-优先补目前缺少详细路线且临床分流差异大的子宫内膜癌、胆管癌、鼻咽癌、分化型甲状腺癌、弥漫大 B 细胞淋巴瘤、胶质母细胞瘤；与肾的非透明细胞亚型、肉瘤、儿童和罕见病种交替。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。
+下一批优先补目前缺少详细路线且临床分流差异大的分化型甲状腺癌、弥漫大 B 细胞淋巴瘤、胶质母细胞瘤；与肾的非透明细胞亚型、肉瘤、儿童和罕见病种交替。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。

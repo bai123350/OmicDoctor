@@ -1,0 +1,184 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "组织 EBER 与血液检测分开",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9554519/",
+    "summary": "组织定位有辅助病理价值；简单检出 EBV DNA 不代表原位异常细胞。"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "Intergroup 0099 放化疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9552031/",
+    "summary": "欧美局晚期随机试验改变了联合治疗方向；当年放射技术和组织构成与高发地区当代 IMRT 不同。"
+  },
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "Lo 定量血浆游离 EBV DNA",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10096545/",
+    "summary": "建立循环标志物研究路径，早期检测研究不能证明降低筛查死亡率。"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "放疗后 EBV DNA 与预后",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12419787/",
+    "summary": "放疗后 6–8 周检测与复发风险相关；不是给药试验。"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "治疗前后定量标志物",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15190138/",
+    "summary": "较高血浆 EBV DNA 与进展相关；预后关联不等于确诊或预测某方案有效。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "香港血浆 EBV DNA 筛查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28792880/",
+    "summary": "20,174 人，1,112 首阳性、309 持续阳性、34 确诊；历史对照不能证明死亡获益。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "疗后 EBV DNA 富集的随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29989858/",
+    "summary": "789 测定、216 检出、104 随机；加 GP 未证明无复发生存获益，也不说明单次血检确诊。"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "局晚期诱导 GP 随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31150573/",
+    "summary": "480 人，比较诱导后同期与直接同期；不与转移一线试验证据互换。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "Jin 单细胞及病毒关联生态",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32901110/",
+    "summary": "约 104,000 细胞、19 肿瘤和 7 非恶性活检；双重细胞特征需要独立验证。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "Chen 免疫细胞亚型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32686767/",
+    "summary": "描述免疫图谱及预后相关亚型；研究分群不构成临床分期。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "初诊转移的局部放疗试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32701129/",
+    "summary": "126 名化疗达 CR/PR 者，24 月 OS 76.4% 对 54.5%；不是所有转移病例或现代化免的比较。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "Liu 单细胞肿瘤与互作图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33531485/",
+    "summary": "互作推断用于生成候选；不能只据转录相关性称为直接结合。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "EBV 清除再分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33692028/",
+    "summary": "复用 2018 试验队列；动态变化有风险信息，不是独立随机试验。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "诱导 GP 最终总生存",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35709465/",
+    "summary": "同一 480 人试验；5 年 OS 87.9% 对 78.8%，关联亚组不能当跳过诱导阈值。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "JUPITER-02 复发或转移一线",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38015220/",
+    "summary": "289 人，PFS 21.4 对 8.2 月、HR 0.52；不能外推到根治期。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "Liu 空间与 B 细胞生态",
+    "source": "https://doi.org/10.1038/s41467-024-52153-4",
+    "summary": "343,829 细胞、77 份样本，不是 77 人；15 份 NPC 空间，BCR 和胃癌对照不能加成患者。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "CONTINUUM 根治强化",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38824941/",
+    "summary": "425 人，联合信迪利涉及诱导、同期及后续，不是只加维持。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "华南血清抗体筛查死亡结局",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39353160/",
+    "summary": "整群随机长期随访，按邀请分析调整死亡 RR 0.70；不是香港血浆 DNA 的随机验证。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "TNM 第九版模型分期",
+    "source": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2824837",
+    "summary": "T4N1M0 在第九版为 III；M1 按远处病灶数量分 IVA/IVB，不照抄旧分期。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "DIPPER 根治后辅助免疫",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/2831625",
+    "summary": "450 人，标准根治治疗完成后追加；入组和用药时点与 CONTINUUM 有别。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "DIAMOND：仅省略同期顺铂",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/2837950",
+    "summary": "532 人，两臂均用特瑞普利单抗和诱导 GP；3 年无失败生存达到非劣，不是省掉所有顺铂。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "诱导反应多组学及空间再利用",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41986499/",
+    "summary": "空间重用 GSE206245，不能写作第二个独立空间队列；新数据与再分析分别列。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CSCO–ASCO 非转移指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43008242/",
+    "summary": "IB–III 阶段的免疫强化不作所有人的常规建议，与复发或转移指南分区阅读。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CSCO–ASCO 复发转移指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43008245/",
+    "summary": "适宜一线人群化疗与 PD-1 联合后维持；局部复发挽救与寡转移需另判。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "初诊寡转移国际共识",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42933448/",
+    "summary": "经选择、体能适宜、不多于 3 病灶且不多于 2 器官才讨论多学科根治意图；不同于纯分期。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "大陆医保目录分期生效",
+    "source": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
+    "summary": "2026 版从 2027 年起；卡瑞利珠单抗原鼻咽癌范围续期至 2028 年底，不是新增根治适应证。"
+  }
+]
