@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-14",
+  "review_date": "2026-12-15",
   "status": "evidence-draft",
   "topics": [
     {
@@ -500,6 +500,34 @@
         "tTG-IgA",
         "EMA-IgA",
         "无麸质饮食"
+      ]
+    },
+    {
+      "slug": "iron-deficiency-anemia",
+      "title": "缺铁性贫血",
+      "path": "docs/iron-deficiency-anemia/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/iron-deficiency-anemia/index.html",
+      "aliases": [
+        "IDA",
+        "铁缺乏性贫血",
+        "缺铁性貧血",
+        "iron deficiency anemia"
+      ]
+    },
+    {
+      "slug": "atopic-dermatitis",
+      "title": "特应性皮炎",
+      "path": "docs/atopic-dermatitis/README.md",
+      "milestones": 19,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/atopic-dermatitis/index.html",
+      "aliases": [
+        "特应性湿疹",
+        "异位性皮炎",
+        "atopic dermatitis",
+        "atopic eczema"
       ]
     }
   ]

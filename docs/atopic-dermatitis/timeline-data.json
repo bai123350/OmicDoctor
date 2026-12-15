@@ -1,0 +1,135 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "英国工作组诊断标准",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7918015/",
+    "summary": "历史临床标准，皮肤表现、瘙痒和病史为主，不能用单项 IgE 代替。"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "EASI 测量验证",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11168575/",
+    "summary": "严重度和面积量表，用于随访与试验，不能覆盖全部睡眠/瘙痒。"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "FLG 功能缺失与屏障",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16550169/",
+    "summary": "常见变异增加易感风险；并非每位 AD 患者均有变异。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "多祖源 GWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26482879/",
+    "summary": "发现 21,399/95,464，另复制 32,059/228,628；免疫与屏障线索。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "SOLO 1/2 Dupilumab",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27690741/",
+    "summary": "成人中重度单药试验，16 周体征与生活影响分开。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "CHRONOS 外用背景叠加",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+    "summary": "740 人随机，EASI-75 16 周 64%/69% 对 23%，周 52 疗效集 623。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "人皮肤单细胞与体液蛋白",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153760",
+    "summary": "Rojahn 人皮肤单细胞与组织间液蛋白，不等同 bulk 或空间坐标。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ECZTRA 1/2 Tralokinumab",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33000465/",
+    "summary": "抗 IL-13，两个对照试验，线上 2020 与卷期可不同。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "BEEP 润肤一级预防",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32087126/",
+    "summary": "高风险婴儿规律使用润肤并未证实可普遍预防湿疹；与已确诊的屏障维护不同。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "治疗后皮肤免疫状态持续",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33483337/",
+    "summary": "Bangert 单细胞＋蛋白，部分成熟 DC/Th2A/Tc2 残留，不代表个体确定复发。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Mitamura 空间皮肤生态位",
+    "source": "https://doi.org/10.1111/all.15781",
+    "summary": "Visium 7 人同体两样及 6 健康；空间共现不确认分子因果。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "ADvocate 1/2 Lebrikizumab",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36920778/",
+    "summary": "中重度人群 16 周证据，独立试验不能直接按数字给药物排名。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "美国 AAD 系统治疗指南",
+    "source": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+    "summary": "查各年龄分册及更新；指南推荐非联邦标签。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "12 队列多祖源关联",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38946956/",
+    "summary": "56,146 病例/602,280 对照，报告 101 位点及角质形成细胞线索。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ARCADIA 1/2 Nemolizumab",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39067461/",
+    "summary": "青少年及成人，合并背景外用；与单药人群分开。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国外用共识",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.35541/cjd.20250247",
+    "summary": "按期相、部位和年龄讨论外用及维持。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国儿童防治和管理实践",
+    "source": "https://cs.medjournals.cn/article/en/doi/full/10.35541/cjd.20250462",
+    "summary": "儿童全程管理，不照搬成人剂量和系统药。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ARCADIA 48 周维持期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42272192/",
+    "summary": "是原试验应答者再随机结果，不是独立初治试验。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "公用单细胞和空间再整合",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42876554/",
+    "summary": "25 样本 66,846 细胞；下游限制 19 吸疱标本，GSE197023 是复用。"
+  }
+]

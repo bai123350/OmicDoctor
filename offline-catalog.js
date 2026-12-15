@@ -409,6 +409,28 @@ const offlineDiseaseTopics = [
       "无麸质饮食"
     ],
     "topicPath": "docs/celiac-disease/index.html"
+  },
+  {
+    "id": "iron-deficiency-anemia",
+    "name": "缺铁性贫血",
+    "aliases": [
+      "IDA",
+      "铁缺乏性贫血",
+      "缺铁性貧血",
+      "iron deficiency anemia"
+    ],
+    "topicPath": "docs/iron-deficiency-anemia/index.html"
+  },
+  {
+    "id": "atopic-dermatitis",
+    "name": "特应性皮炎",
+    "aliases": [
+      "特应性湿疹",
+      "异位性皮炎",
+      "atopic dermatitis",
+      "atopic eczema"
+    ],
+    "topicPath": "docs/atopic-dermatitis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

@@ -37,6 +37,8 @@
 - [帕金森病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/parkinsons-disease/README.md)
 - [成人银屑病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/psoriasis/README.md)
 - [子宫内膜异位症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/endometriosis/README.md)
+- [缺铁性贫血](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/iron-deficiency-anemia/README.md)
+- [特应性皮炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/atopic-dermatitis/README.md)
 - [癫痫](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/epilepsy/README.md)
 - [系统性红斑狼疮（SLE）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/systemic-lupus-erythematosus/README.md)
 - [多发性硬化（MS）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/multiple-sclerosis/README.md)

@@ -1,0 +1,121 @@
+[
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "Hepcidin 与 ferroportin",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+    "summary": "结合后促铁输出蛋白内吞，为炎症性铁限制提供机制背景；非临床确诊试验。"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "TMPRSS6 与遗传铁难治表型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18408718/",
+    "summary": "少见家系研究，不把普通获得性缺铁归入遗传病。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "识别红系铁调素 ERFE",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24880340/",
+    "summary": "鼠和细胞证据支持造血刺激后反馈控制，不是人筛查阈值。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "铁稳态多队列 GWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25352340/",
+    "summary": "最多 48,972 人，研究铁代谢连续性状，并非普通 IDA 治疗比较。"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "口服给法与稳定同位素吸收",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29032957/",
+    "summary": "比较缺铁女性不同给法的铁吸收和 hepcidin；未等同所有贫血长期临床终点。"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "两静脉铁制剂与低磷机制",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30518682/",
+    "summary": "1,997 人随机，铁剂特异性风险；FGF23 亚组 98/87，不可扩成全队列机制测定。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "PIVOTAL 透析铁治疗策略",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30365356/",
+    "summary": "新血透人群主动高剂量与反应性策略；不是普通 IDA 口服失败者方案。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "WHO 铁蛋白指南",
+    "source": "https://www.who.int/publications/i/item/9789240000124",
+    "summary": "按健康和炎症场景解释；组间和个人判断不同。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "美国 AGA 消化道评估",
+    "source": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+    "summary": "贫血人群铁蛋白 45 ng/mL 检测场景、年龄与失血检查一并考虑。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "英国 BSG 成人 IDA",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34497146/",
+    "summary": "查因、铁治疗、随访与复发；人群选择时区分绝经前后。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "铁缺乏与贫血中国多学科共识",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2023130209",
+    "summary": "更新功能性铁缺乏及特定合并症讨论，不移用各指南门槛。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "WHO 更新 Hb 贫血界值",
+    "source": "https://www.who.int/publications/i/item/9789240088542/",
+    "summary": "Hb 界值用于识别贫血，不独立回答病因。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EHA ID/IDA 推荐",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39011129/",
+    "summary": "缺铁、贫血、危险人群及预防分别描述。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "AGA 成人管理实践更新",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38864796/",
+    "summary": "口服耐受、静脉铁及不同病因路线；专家综述不等同新随机试验。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "hepcidin/sTfR 关联与 MR",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39643614/",
+    "summary": "长期遗传指标、分子读数和疾病结局；不作为处方临床疗效。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国老年专病指南",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2026126770",
+    "summary": "以老年人群为主，年龄、慢病、持续失血等场景不同于健康成年人。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "KDIGO CKD 贫血指南",
+    "source": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf",
+    "summary": "CKD 的铁治疗与失血分流专属；不移用到普通成年人。"
+  }
+]
