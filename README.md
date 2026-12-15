@@ -37,6 +37,8 @@
 - [帕金森病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/parkinsons-disease/README.md)
 - [成人银屑病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/psoriasis/README.md)
 - [子宫内膜异位症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/endometriosis/README.md)
+- [缺铁性贫血](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/iron-deficiency-anemia/README.md)
+- [特应性皮炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/atopic-dermatitis/README.md)
 - [癫痫](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/epilepsy/README.md)
 - [系统性红斑狼疮（SLE）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/systemic-lupus-erythematosus/README.md)
 - [多发性硬化（MS）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/multiple-sclerosis/README.md)
@@ -75,6 +77,10 @@
 - [鼻咽癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/nasopharyngeal-carcinoma/README.md)
 - [肝内胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/intrahepatic-cholangiocarcinoma/README.md)
 - [肝外胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/extrahepatic-cholangiocarcinoma/README.md)
+
+- [分化型甲状腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/differentiated-thyroid-carcinoma/README.md)
+- [弥漫大 B 细胞淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/diffuse-large-b-cell-lymphoma/README.md)
+- [成人 IDH 野生型胶质母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/glioblastoma-idh-wildtype/README.md)
 
 ### 研究补充（非完整指南）
 
