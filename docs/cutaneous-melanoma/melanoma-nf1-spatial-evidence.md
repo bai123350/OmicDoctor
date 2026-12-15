@@ -1,6 +1,6 @@
 # 皮肤黑色素瘤论文深读：NF1、Xenium 空间邻域与复现边界
 
-这是皮肤黑色素瘤专题的研究补充，尚未替代完整疾病正文。NF1、组织芯评分或空间邻域都不能凭下述研究视为临床选药检测。核对日期：2026-12-03。
+这是皮肤黑色素瘤专题的研究补充，尚未替代完整疾病正文。NF1、组织芯评分或空间邻域都不能凭下述研究视为临床选药检测。原 Fig. 1–5 核对：2026-12-03；公共矩阵补核：2026-12-15。
 
 [返回肿瘤专题总入口](../oncology/README.md)
 
@@ -27,3 +27,20 @@ GEO 区分两个对象：39 个单芯对象列表共 1,086,037 个细胞；过�
 SWOG S1801 比较术前加术后帕博利珠单抗与单纯术后策略；NADINA 则在可切除宏观 III 期比较术前双免疫、术后按病理应答分流与单纯术后纳武利尤单抗。两项试验各自在规定情境检验事件无生存（EFS），不是两个术前方案的头对头。[SWOG S1801](https://pubmed.ncbi.nlm.nih.gov/36856617/) · [NADINA](https://pubmed.ncbi.nlm.nih.gov/38828984/)
 
 2026 年 INMC 汇集 26 个中心的 1,038 人，959 人有病理应答资料；全队列中位随访 2.6 年，五年数据是生存曲线估计，不是所有人均有五年随访。无复发生存（RFS）只分析已手术者；随机策略的 EFS 可计入术前进展等影响手术的事件，分母与时间起点均不同。应答较深与后续结局较好说明预后关联，不能认为达到应答就可以省略手术或治疗。[INMC 正文和表 2](https://www.nature.com/articles/s41591-026-04677-z) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42823486/)
+
+
+## 06｜同一个候选基因：未测、未见计数、检出要分开
+
+本次进行的是公开计数矩阵的覆盖核对，不是复现论文的细胞注释或临床研究。两套靶向 Xenium 数据中，B4GALT1、RNH1、PARVA、NAXE、ITGB1BP1 不在核验的 feature 列表，应记为**未测**。GSM9451441 属于 [GSE316387](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316387) 的 Xenium 组织芯区域，并非早期原发癌 Visium 的 mel3。以下四张切片逐一匹配 H5 的原始 barcode 与 in_tissue 坐标；同名 barcode 不跨片连接。
+
+| 基因 | 原发 mel2（4,084 spots） | 原发 mel3（4,949 spots） | 转移灶 WU1457（52,861 16 μm bins） | 转移灶 WU2109（175,561 16 μm bins） |
+| --- | --- | --- | --- | --- |
+| B4GALT1 | 1,516 / 2,076 | 2,076 / 2,983 | 8,319 / 9,863 | 5,645 / 6,009 |
+| RNH1 | 2,272 / 3,959 | 3,742 / 9,307 | 16,864 / 24,694 | 49,170 / 59,520 |
+| PARVA | 2,251 / 4,102 | 3,636 / 9,048 | 5,850 / 6,598 | 17,798 / 18,987 |
+| NAXE | 2,005 / 3,283 | 2,453 / 4,061 | 14,824 / 20,838 | 19,103 / 20,489 |
+| ITGB1BP1 | 3,340 / 10,523 | 3,834 / 10,320 | 6,117 / 6,863 | 18,249 / 19,583 |
+
+表格为「阳性空间单位数 / 原始 UMI 总数」。mel2、mel3 是 Visium V1 spots，源自 [Dziagwa 2026](https://pubmed.ncbi.nlm.nih.gov/41735308/) 的 [GSE316760](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316760)，访问编号 [GSM9459774](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9459774) / [GSM9459775](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9459775)。[Liu §4.17](https://pmc.ncbi.nlm.nih.gov/articles/PMC13719537/)明确复用这两片，不当独立验证。原文的免疫热／冷编号没有与 GEO 项一一核实。WU 两张是独立编号的转移灶切片 [GSM9532659](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532659) / [GSM9532661](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532661)，16 μm 是边长；未核全临床供体映射，不能用四个切片比较原发与转移表达差异，更不能把空间单位当细胞。一种平台未测且另一平台有检出，只支持**检测覆盖差别**。
+
+另一队列 [Ciervo 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13450225/) 的 9 份治疗过程中 Visium HD 活检来自 4 人；独立测量模态单核 13 份／5 人，不相加。已按 [版本存档](https://zenodo.org/records/18671124)核对最小基线文件（4,187 个核相关聚合行），X 为处理后非整数，无 raw 或 counts layer；五个特征均存在，但不能作为原始 UMI 或用依赖相同基因的标签反证细胞来源。压缩包三个 Pat13 目录与 Pat14 文件名不一致，纵向分析前必须核对。研究需要候选基因不参与判断细胞标签的独立检查、标本层次的检验和真正的功能证据，不构成临床标志物。

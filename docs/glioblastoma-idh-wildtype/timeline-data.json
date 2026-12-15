@@ -1,0 +1,198 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "FDA 历史复发胶质瘤局部制剂",
+    "source": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=37089",
+    "summary": "复发且适合手术的旧定义病例；2003 的扩展不能倒写为 1996 适应证。"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "放疗联合 TMZ",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15758009/",
+    "summary": "573 人随机，OS 14.6/12.1 月；历史入组不倒用现行 WHO 重新编码。"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "MGMT 辅助样本分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15758010/",
+    "summary": "与 Stupp 同一试验子集，甲基化者比较 OS 有较明显差异；非独立试验。"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "TCGA 基因网络",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18772890/",
+    "summary": "整合基因组揭示多通路；刊后更正需和历史文章对照。"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "IDH1/IDH2 胶质瘤分子框架",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19228619/",
+    "summary": "IDH 突变与不同年龄及临床病理背景相关，后来成为分型关键。"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "Verhaak 批量表达分组",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20129251/",
+    "summary": "bulk 亚型含成分与状态，不对应四个独立 WHO 实体。"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "贝伐珠单抗初诊随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24552317/",
+    "summary": "在新诊断人群无 OS 改善，不等同复发症状管理。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "单细胞显示肿瘤内异质性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24925914/",
+    "summary": "早期单细胞观测，不能以同一肿瘤多个细胞替代多个患者。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "ACT IV EGFRvIII 疫苗阴性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28844499/",
+    "summary": "随机 745，主要最小残留子组 405，OS 20.1/20.0 月 HR 1.01；靶标并非疗效保证。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "EF-14 维持 TTFields",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29260225/",
+    "summary": "完成放化疗后 695 人随机，加或不加设备；维持设计不同于 TRIDENT。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "REGOMA 随机Ⅱ期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30522967/",
+    "summary": "2018 在线、2019 卷期；119 人复发 OS 7.4/5.6 月，后续 AGILE 未证实。"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Neftel 可塑细胞状态",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31327527/",
+    "summary": "28 个单细胞肿瘤与 401 个 TCGA 批量参照；NPC/OPC/AC/MES-like 是状态。"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "GLASS 双时点基因组",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31748746/",
+    "summary": "222 成人弥漫胶质瘤配对，134 IDHwt；非 222 个 GBM。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "CheckMate 143 复发阴性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32437507/",
+    "summary": "nivolumab 对贝伐珠单抗 OS 9.8/10.0 月，HR 1.04；不回答初治。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "WHO CNS5 总结",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34185076/",
+    "summary": "现行整合病理把成人 IDHwt 与 IDH 突变型星形细胞瘤分开。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Ravi 空间多组学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35700707/",
+    "summary": "缺氧和细胞状态的空间背景，不自动建立因果关系。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Wang 纵向单核及 GeoMx",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36539501/",
+    "summary": "86 标本/49 人、36 人首次复发阶段配对；空间模态样本分母另计。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Ren 短长读空间整合",
+    "source": "https://doi.org/10.1038/s41467-023-36707-6",
+    "summary": "同 spot 读数；GBM2 GEO 与补充表时点相冲突，暂不分组。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RANO 2.0",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37774317/",
+    "summary": "放疗后基线与确认假性进展边界；早期复查不同于术后残留评估。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "Greenwald 细胞空间组织",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38653236/",
+    "summary": "肿瘤细胞状态与空间生态相联；多切片不是多患者。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "Isozaki 复发 GeoMx",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39423857/",
+    "summary": "首次在线 2024，期刊卷期 2025；7 对 FFPE 与 6 对蛋白组各自计数。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ASCO–SNO 更新",
+    "source": "https://doi.org/10.1200/JCO-25-00250",
+    "summary": "成人弥漫性胶质瘤指南，按分类读，非每一新试验都改一线。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "解剖生态位人组织图谱",
+    "source": "https://doi.org/10.1038/s41467-026-69716-2",
+    "summary": "新 Visium 含 13 GBM、3 星形细胞瘤、1 非肿瘤；另复用旧公开图谱。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "GBM-Space 克隆与状态",
+    "source": "https://www.nature.com/articles/s41586-026-11234-8",
+    "summary": "12 肿瘤 97 Visium 切片，结合多组学与空间；人组织不等同谱系追踪。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "同空间队列的调控扰动伴随研究",
+    "source": "https://www.nature.com/articles/s41586-026-11177-0",
+    "summary": "共享 12 例、97 切片、338,481 spot；模型扰动另计，不作第二个患者队列。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "NRG3–ERBB4 神经邻域",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43067522/",
+    "summary": "2026-11-21 在线、2027 卷期；5 对为组织验证，部分培养和异种移植为临床前。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "AGILE 未确认瑞戈非尼",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41980234/",
+    "summary": "复发 HR 1.07；MGMT 未甲基化初诊维持 HR 1.05，均未显示优势；非撤市。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "TRIDENT 未证实提前设备获益",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0360301626033067",
+    "summary": "981 人 ITT 早启 17.7 vs 维护启 17.5 月；非等效，也非否定维持设备。"
+  }
+]

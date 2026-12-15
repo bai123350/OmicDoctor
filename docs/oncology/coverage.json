@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-14",
+  "revision": "2026-12-15",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -43,11 +43,11 @@
     },
     {
       "name": "内分泌与神经内分泌",
-      "scope": "首版 0；研究补充 0；待写 8"
+      "scope": "首版 1；研究补充 0；待写 7"
     },
     {
       "name": "眼与中枢神经",
-      "scope": "首版 0；研究补充 0；待写 7"
+      "scope": "首版 1；研究补充 0；待写 6"
     },
     {
       "name": "骨、软组织与间叶",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 1；研究补充 0；待写 19"
+      "scope": "首版 2；研究补充 0；待写 18"
     },
     {
       "name": "儿童特有路径",
@@ -379,6 +379,59 @@
         "远端胆管癌",
         "Klatskin tumor"
       ]
+    },
+    {
+      "slug": "differentiated-thyroid-carcinoma",
+      "title": "分化型甲状腺癌",
+      "language": "zh-CN",
+      "directory": "docs/differentiated-thyroid-carcinoma/",
+      "guide": "docs/differentiated-thyroid-carcinoma/complete-guide.md",
+      "biomarkers": "docs/differentiated-thyroid-carcinoma/biomarker-research.md",
+      "omics": "docs/differentiated-thyroid-carcinoma/omics-research.md",
+      "timeline": "docs/differentiated-thyroid-carcinoma/paper-discovery-timeline.md",
+      "milestones": 27,
+      "status": "evidence-draft",
+      "aliases": [
+        "DTC",
+        "PTC",
+        "FTC",
+        "甲状腺乳头状癌",
+        "甲状腺滤泡癌"
+      ]
+    },
+    {
+      "slug": "diffuse-large-b-cell-lymphoma",
+      "title": "弥漫大 B 细胞淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/diffuse-large-b-cell-lymphoma/",
+      "guide": "docs/diffuse-large-b-cell-lymphoma/complete-guide.md",
+      "biomarkers": "docs/diffuse-large-b-cell-lymphoma/biomarker-research.md",
+      "omics": "docs/diffuse-large-b-cell-lymphoma/omics-research.md",
+      "timeline": "docs/diffuse-large-b-cell-lymphoma/paper-discovery-timeline.md",
+      "milestones": 25,
+      "status": "evidence-draft",
+      "aliases": [
+        "DLBCL",
+        "弥漫性大B细胞淋巴瘤",
+        "弥漫性大 B 细胞淋巴瘤"
+      ]
+    },
+    {
+      "slug": "glioblastoma-idh-wildtype",
+      "title": "成人 IDH 野生型胶质母细胞瘤",
+      "language": "zh-CN",
+      "directory": "docs/glioblastoma-idh-wildtype/",
+      "guide": "docs/glioblastoma-idh-wildtype/complete-guide.md",
+      "biomarkers": "docs/glioblastoma-idh-wildtype/biomarker-research.md",
+      "omics": "docs/glioblastoma-idh-wildtype/omics-research.md",
+      "timeline": "docs/glioblastoma-idh-wildtype/paper-discovery-timeline.md",
+      "milestones": 28,
+      "status": "evidence-draft",
+      "aliases": [
+        "GBM",
+        "胶质母细胞瘤",
+        "IDH 野生型胶质母细胞瘤"
+      ]
     }
   ],
   "research_supplements": [
@@ -439,11 +492,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 19,
-    "evidence_milestones": 442,
+    "first_version_topics": 22,
+    "evidence_milestones": 522,
     "editorial_topics": 117,
     "research_supplements": 1,
-    "planned_topics": 97
+    "planned_topics": 94
   },
   "topic_inventory": [
     {
@@ -799,7 +852,8 @@
         {
           "slug": "differentiated-thyroid-carcinoma",
           "title": "分化型甲状腺癌（乳头状、滤泡等）",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/differentiated-thyroid-carcinoma/README.md"
         },
         {
           "slug": "medullary-thyroid-carcinoma",
@@ -845,7 +899,8 @@
         {
           "slug": "glioblastoma-idh-wildtype",
           "title": "成人 IDH 野生型胶质母细胞瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/glioblastoma-idh-wildtype/README.md"
         },
         {
           "slug": "astrocytoma-idh-mutant",
@@ -993,7 +1048,8 @@
         {
           "slug": "diffuse-large-b-cell-lymphoma",
           "title": "弥漫大 B 细胞淋巴瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/diffuse-large-b-cell-lymphoma/README.md"
         },
         {
           "slug": "follicular-lymphoma",

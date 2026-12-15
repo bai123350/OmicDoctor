@@ -1,6 +1,6 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-14：14 个目录分组，117 个编辑单元。**19 个证据首版、1 个研究补充、97 个待写**。首版共有 442 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-15：14 个目录分组，117 个编辑单元。**22 个证据首版、1 个研究补充、94 个待写**。首版共有 522 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
@@ -8,13 +8,11 @@
 
 ## 本轮新增／升级
 
-- [子宫内膜癌](../endometrial-cancer/README.md)：27 个证据节点。
+- [分化型甲状腺癌](../differentiated-thyroid-carcinoma/README.md)：27 个证据节点。
 
-- [鼻咽癌](../nasopharyngeal-carcinoma/README.md)：26 个证据节点。
+- [弥漫大 B 细胞淋巴瘤](../diffuse-large-b-cell-lymphoma/README.md)：25 个证据节点。
 
-- [肝内胆管癌](../intrahepatic-cholangiocarcinoma/README.md)：21 个证据节点。
-
-- [肝外胆管癌](../extrahepatic-cholangiocarcinoma/README.md)：17 个证据节点。
+- [成人 IDH 野生型胶质母细胞瘤](../glioblastoma-idh-wildtype/README.md)：28 个证据节点。
 
 
 
@@ -206,7 +204,7 @@
 
 
 
-- 待写｜分化型甲状腺癌（乳头状、滤泡等）
+- [首版｜分化型甲状腺癌（乳头状、滤泡等）](../differentiated-thyroid-carcinoma/README.md) · [临床](../differentiated-thyroid-carcinoma/complete-guide.md) · [标志物](../differentiated-thyroid-carcinoma/biomarker-research.md) · [多组学](../differentiated-thyroid-carcinoma/omics-research.md) · [横向时间线](../differentiated-thyroid-carcinoma/paper-discovery-timeline.md)
 
 - 待写｜甲状腺髓样癌
 
@@ -230,7 +228,7 @@
 
 
 
-- 待写｜成人 IDH 野生型胶质母细胞瘤
+- [首版｜成人 IDH 野生型胶质母细胞瘤](../glioblastoma-idh-wildtype/README.md) · [临床](../glioblastoma-idh-wildtype/complete-guide.md) · [标志物](../glioblastoma-idh-wildtype/biomarker-research.md) · [多组学](../glioblastoma-idh-wildtype/omics-research.md) · [横向时间线](../glioblastoma-idh-wildtype/paper-discovery-timeline.md)
 
 - 待写｜成人 IDH 突变型星形细胞瘤
 
@@ -300,7 +298,7 @@
 
 - 待写｜毛细胞白血病
 
-- 待写｜弥漫大 B 细胞淋巴瘤
+- [首版｜弥漫大 B 细胞淋巴瘤](../diffuse-large-b-cell-lymphoma/README.md) · [临床](../diffuse-large-b-cell-lymphoma/complete-guide.md) · [标志物](../diffuse-large-b-cell-lymphoma/biomarker-research.md) · [多组学](../diffuse-large-b-cell-lymphoma/omics-research.md) · [横向时间线](../diffuse-large-b-cell-lymphoma/paper-discovery-timeline.md)
 
 - 待写｜滤泡性淋巴瘤
 
@@ -372,4 +370,4 @@
 
 ## 后续分批补齐
 
-下一批优先补目前缺少详细路线且临床分流差异大的分化型甲状腺癌、弥漫大 B 细胞淋巴瘤、胶质母细胞瘤；与肾的非透明细胞亚型、肉瘤、儿童和罕见病种交替。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。
+下一批候选：壶腹腺癌、平滑肌肉瘤等独立肿瘤，轮转儿童和罕见病种。壶腹癌不并入肝外胆管癌；凑数不建占位页。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。

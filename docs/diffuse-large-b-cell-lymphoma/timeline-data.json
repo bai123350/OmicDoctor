@@ -1,0 +1,177 @@
+[
+  {
+    "year": 1993,
+    "lane": "down",
+    "title": "国际预后指数 IPI",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8141877/",
+    "summary": "原始进展性侵袭性 NHL 预后模型；不是新的病理分型。"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "表达水平 COO 分类",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10676951/",
+    "summary": "表达图谱区分细胞起源，后来 IHC 替代法不能完全相同。"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "CHOP 联用利妥昔单抗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11807147/",
+    "summary": "老年 DLBCL 随机比较建立 R-CHOP 的基础，不等同所有高危亚群。"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "Hans IHC 近似 COO",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14504078/",
+    "summary": "依赖免疫染色分型，不能重写成 RNA-ABC。"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "Lugano 分期与疗效框架",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25113753/",
+    "summary": "PET 代谢疗效与组织证实分开；有炎性假阳性。"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "DLBCL 遗传亚型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29641966/",
+    "summary": "结合突变、结构及表达分群；群体结果不是单靶点处方。"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "Pola 联合方案难治疾病早期随机数据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31693429/",
+    "summary": "复发耐药人群，治疗背景区别于一线 Pola-R-CHP。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "LymphGen 概率分型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32289277/",
+    "summary": "用基因变异组合与概率划分；未分类样本应保留，不硬贴标签。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "POLARIX 一线随机结果",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34904799/",
+    "summary": "全球 ITT 879，IPI 2–5，Pola 替换长春新碱；PFS 与 OS 分开。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ZUMA-7 治疗失败或早期复发",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34891224/",
+    "summary": "二线 CAR-T 与传统路径比较；适用复发时间、人群不同。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "WHO-HAEM5 与 ICC",
+    "source": "https://www.nature.com/articles/s41375-022-01764-1",
+    "summary": "MYC/BCL6 无 BCL2 重排的分类表述不同；双表达不是双重排。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "ZUMA-7 生存随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37272527/",
+    "summary": "同一随机试验的成熟随访，不计第二个独立验证试验。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "FDA 一线 Pola-R-CHP",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-polatuzumab-vedotin-piiq-previously-untreated-diffuse-large-b-cell-lymphoma-not",
+    "summary": "成人 DLBCL NOS/HGBL，IPI ≥2 等限制；美国标签。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "STARGLO Glofit 联合",
+    "source": "https://clinicaltrials.gov/study/NCT04408638",
+    "summary": "ASCT 不适合队列，联合方案应区别于各地单药标签。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "EHA LBCL 指南",
+    "source": "https://doi.org/10.1002/hem3.70207",
+    "summary": "覆盖初治、复发、分层及随访；不是疗法批准目录。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "CosMx 肿瘤生态位",
+    "source": "https://doi.org/10.1038/s41588-025-02353-5",
+    "summary": "1000-plex 队列 GSE289194 78 LBCL 与 5 对照；不推及全部 6K 模态。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "CAR-T 相关血液和产物",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41071708/",
+    "summary": "57 个 DLBCL 病例所提供血液/产物信息，非组织空间或临床选人证实。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "POLARIX 五年结果",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40991874/",
+    "summary": "全球 879，PFS 64.9%/59.1% HR 0.77；OS 未达到显著。121 中国扩展并入不等于独立。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "DLBCL Visium 生态位",
+    "source": "https://doi.org/10.1080/2162402X.2026.2660418",
+    "summary": "10 活检/8 人并含重复捕获区域；C1q 关联有待验证。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "GSE276542 跨面板复用",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668564/",
+    "summary": "空间队列非独立；部分 V2 区域 9 个 HLA 基因不可测，不报低表达。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "LymphGen-Sig 表达分型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42715516/",
+    "summary": "764 开发资料，POLARIX 存档 RNA 子组 678，不是前瞻性新试验。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "CD19/CD20 空间抗原线索",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42144261/",
+    "summary": "32 例混合 B-NHL 中 24 DLBCL；空间为选定五份治疗前活检。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国淋巴瘤指南更新：DLBCL 条目",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41876194/",
+    "summary": "诊断和疗程要按病理、分期、人群分别读。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "STARGLO 四年会议随访",
+    "source": "https://ashpublications.org/blood/article/148/Supplement%201/923/580165/Glofitamab-plus-gemcitabine-and-oxaliplatin-GemOx",
+    "summary": "既有对照试验随访；OS 25.0/12.5 月，HR 0.63；不是新试验或美国批准。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "EPCORE DLBCL-4 会议 PFS",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684776",
+    "summary": "A/B 339，HR 0.40；OS 尚不成熟、3–4 级感染 28.9%/9.4%，不写成批准。"
+  }
+]

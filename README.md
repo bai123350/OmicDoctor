@@ -38,6 +38,10 @@
 - [肝内胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/intrahepatic-cholangiocarcinoma/README.md)
 - [肝外胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/extrahepatic-cholangiocarcinoma/README.md)
 
+- [分化型甲状腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/differentiated-thyroid-carcinoma/README.md)
+- [弥漫大 B 细胞淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/diffuse-large-b-cell-lymphoma/README.md)
+- [成人 IDH 野生型胶质母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/glioblastoma-idh-wildtype/README.md)
+
 ### 研究补充（非完整指南）
 
 - [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫

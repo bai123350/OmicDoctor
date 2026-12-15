@@ -1,0 +1,191 @@
+[
+  {
+    "year": 1993,
+    "lane": "down",
+    "title": "MACIS 历史死亡风险模型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8256208/",
+    "summary": "单中心既往手术 1,779 例 PTC；前后年代分组，不作外部中心或现代复发风险验证。"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "Ito 低风险微小癌主动监测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12804106/",
+    "summary": "日本非随机前瞻经验，732 人获提议、162 人选择监测；不是用于高风险或无随访者。"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "Kimura 乳头状癌 BRAF",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12670889/",
+    "summary": "PTC 中原文旧编号 V599E，28/78；不能作通用结节确诊指标或手术指令。"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "ATA 早期现代 DTC 指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19860577/",
+    "summary": "奠定结节、术后监测及治疗框架；这版仅用于历史对照。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "HiLo 低活度碘消融",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22551128/",
+    "summary": "适当人群中比较剂量和刺激方式；不是观察或不做 RAI 的对照。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "ESTIMABL1 消融策略",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22551127/",
+    "summary": "两种活度与 TSH 刺激比较，区别于 ESTIMABL2 的消融省略。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "TCGA 乳头状癌多组学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25417114/",
+    "summary": "496 个 PTC，分子驱动与表达分化轴；不外推滤泡癌或所有 DTC。"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "DECISION 索拉非尼",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24768112/",
+    "summary": "进展性 RAI 难治晚期 DTC；主要终点 PFS，不凭反应推长期生存。"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "SELECT 仑伐替尼",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25671254/",
+    "summary": "进展性 RAI 难治型比较安慰剂，评价 PFS 和毒性，不用于低风险术后常规用药。"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "ATA 2015 指南首次在线",
+    "source": "https://journals.sagepub.com/doi/10.1089/thy.2015.0020",
+    "summary": "历史版，在线 2015 与 2016 卷期分别看；当期决策查 2025 版。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "ACR TI-RADS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28372962/",
+    "summary": "超声风险和管理门槛，不可作为病理或肿瘤分期。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "USPSTF 普通人群筛查",
+    "source": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-cancer-screening",
+    "summary": "无症状普通风险成人不做普遍筛查；不否定有症状检查。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "COSMIC-311 卡博替尼",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34237250/",
+    "summary": "比较既往 VEGFR 靶向后进展的 RAIR DTC；不是无治疗史的一线问题。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ESTIMABL2 术后省略 RAI 三年结果",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35263518/",
+    "summary": "全切后选定低风险人群；不能推广到高风险分型。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "Bethesda 第三版",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37427847/",
+    "summary": "用于细胞学；不能把 Bethesda IV 和 AJCC Ⅳ期混写。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RAIR 安罗替尼随机证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37594724/",
+    "summary": "对应局部晚期或转移性 RAI 难治试验；不同于选择摄碘患者的联合研究。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RAIR 多纳非尼随机证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37184934/",
+    "summary": "中国Ⅲ期与安慰剂比较；入组条件不可转写为所有 DTC。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国 RAI 难治指南",
+    "source": "https://chinanm.cma.org.cn/art/2024/6/12/art_1367_57003.html",
+    "summary": "治疗包括评估症状、进展、病灶可局控性与局部可及。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FDA 塞普替尼 RET 融合甲状腺癌",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-selpercatinib-ret-fusion-positive-thyroid-cancer",
+    "summary": "RET 融合、需系统治疗等要求；不混入髓样癌 RET 突变。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ESTIMABL2 五年随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39586309/",
+    "summary": "776 入组、698 可评估；复合无事件率 93.2%/94.8%，差 −1.6 个百分点（90% CI −4.5 至 1.4）；线上 2024，卷期 2025。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "IoN 省略 RAI 五年",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40543520/",
+    "summary": "504 随机，结构无复发 97.9%/96.3% ITT；PP 97.9%/96.9%；17 次复发，不能混用复合端点或外推 pT3/N1a。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "Liao 空间和单细胞图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40157360/",
+    "summary": "17 个分析空间样本、57,997 spots；PTC-5 属 ATC-4 内乳头状部分；不是第 17 位独立患者。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "新版 ATA 分化型癌",
+    "source": "https://journals.sagepub.com/doi/full/10.1177/10507256251363120",
+    "summary": "明确主动监测和手术选择；术后 Tg 按术式解释。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "SERPINA1/SOX4/FN1 空间复用",
+    "source": "https://doi.org/10.3389/fcell.2026.1929991",
+    "summary": "用同 GSE250521 推断组织邻域；不当成独立队列或因果确认。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ASCO 系统治疗指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41921121/",
+    "summary": "RET/NTRK 融合优先强建议与 BRAF V600E 有条件建议分开。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "安罗替尼联合 RAI 早期研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42911655/",
+    "summary": "24 入组，14 无摄碘被排除，余 10 中 6 应答；单臂且筛选摄碘，非恢复摄碘或 RAIR 疗效的证据。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国公布下一年度目录的 DTC 支付条目",
+    "source": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=9d2d8daed97e442a8c42f1eb67193c4e.pdf#page=139",
+    "summary": "224.8/225.2/236.3 各有文字与协议期限；2027-01-01 目录执行，不代表当日新批药品。"
+  }
+]
