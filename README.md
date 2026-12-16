@@ -37,6 +37,8 @@
 - [帕金森病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/parkinsons-disease/README.md)
 - [成人银屑病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/psoriasis/README.md)
 - [子宫内膜异位症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/endometriosis/README.md)
+- [Graves 病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/graves-disease/README.md)
+- [重症肌无力](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/myasthenia-gravis/README.md)
 - [缺铁性贫血](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/iron-deficiency-anemia/README.md)
 - [特应性皮炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/atopic-dermatitis/README.md)
 - [癫痫](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/epilepsy/README.md)
@@ -81,6 +83,10 @@
 - [分化型甲状腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/differentiated-thyroid-carcinoma/README.md)
 - [弥漫大 B 细胞淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/diffuse-large-b-cell-lymphoma/README.md)
 - [成人 IDH 野生型胶质母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/glioblastoma-idh-wildtype/README.md)
+
+- [壶腹腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ampullary-cancer/README.md)
+- [甲状腺髓样癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/medullary-thyroid-carcinoma/README.md)
+- [子宫平滑肌肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/uterine-leiomyosarcoma/README.md)
 
 ### 研究补充（非完整指南）
 
