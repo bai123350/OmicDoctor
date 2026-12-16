@@ -431,6 +431,27 @@ const offlineDiseaseTopics = [
       "atopic eczema"
     ],
     "topicPath": "docs/atopic-dermatitis/index.html"
+  },
+  {
+    "id": "graves-disease",
+    "name": "Graves 病",
+    "aliases": [
+      "Graves",
+      "弥漫性毒性甲状腺肿",
+      "格雷夫斯病",
+      "Graves甲亢"
+    ],
+    "topicPath": "docs/graves-disease/index.html"
+  },
+  {
+    "id": "myasthenia-gravis",
+    "name": "重症肌无力",
+    "aliases": [
+      "MG",
+      "myasthenia gravis",
+      "重症肌無力"
+    ],
+    "topicPath": "docs/myasthenia-gravis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

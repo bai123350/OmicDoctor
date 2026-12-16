@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "MuSK 与聚簇信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9238066/",
+    "summary": "细胞实验分离受体磷酸化与聚簇。"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "MuSK 抗体",
+    "source": "https://www.nature.com/articles/nm0301_365",
+    "summary": "识别部分 AChR 阴性患者的自身免疫亚型。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "LRP4 抗体鉴定",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21387385/",
+    "summary": "不能据单一检测诊断。"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "LRP4 功能模型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24200689/",
+    "summary": "细胞与动物模型，非人的治疗证据。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "聚簇 AChR 细胞法",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25894002/",
+    "summary": "部分常规血清阴性患者补检阳性。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "MGTX 胸腺切除随机研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27509100/",
+    "summary": "无胸腺瘤 AChR 阳性全身型。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "REGAIN 主要终点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29066163/",
+    "summary": "125 位难治患者，预设主要终点未显著。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ADAPT FcRn",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34146511/",
+    "summary": "主要应答分析是 AChR 阳性亚组。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "外周血单细胞",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34521820/",
+    "summary": "39243 个细胞，CD180− B 属关联。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "AChR 阳性 GWAS/TWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35074870/",
+    "summary": "1873 病例与 36370 对照，不是直接表达测量。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "MycarinG",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37059507/",
+    "summary": "AChR 或 MuSK 阳性成人。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "RAISE",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37059508/",
+    "summary": "174 位 AChR 阳性，12 周 MG-ADL。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "血清阴性 PBMC 和血浆",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227835",
+    "summary": "CD22 候选；不是同一细胞双测。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "GWAS 荟萃",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39537604/",
+    "summary": "发现及复现合计 12 个显著独立信号。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "MINT 抗 CD19",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40202593/",
+    "summary": "AChR 或 MuSK 阳性全身型随机证据。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国诊疗指南",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2025463880",
+    "summary": "管理疗效、安全和长期照护。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "胸腺与血液单细胞",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41758503/",
+    "summary": "两病例、两对照；对照缺胸腺。"
+  }
+]

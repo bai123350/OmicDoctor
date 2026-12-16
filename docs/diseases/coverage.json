@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-15",
+  "review_date": "2026-12-16",
   "status": "evidence-draft",
   "topics": [
     {
@@ -528,6 +528,33 @@
         "异位性皮炎",
         "atopic dermatitis",
         "atopic eczema"
+      ]
+    },
+    {
+      "slug": "graves-disease",
+      "title": "Graves 病",
+      "path": "docs/graves-disease/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/graves-disease/index.html",
+      "aliases": [
+        "Graves",
+        "弥漫性毒性甲状腺肿",
+        "格雷夫斯病",
+        "Graves甲亢"
+      ]
+    },
+    {
+      "slug": "myasthenia-gravis",
+      "title": "重症肌无力",
+      "path": "docs/myasthenia-gravis/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/myasthenia-gravis/index.html",
+      "aliases": [
+        "MG",
+        "myasthenia gravis",
+        "重症肌無力"
       ]
     }
   ]
