@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>皮肤黑色素瘤｜可用数据集与研究空白</title><style>body{background:#f3f7fc;color:#192f45;font:16px/1.7 system-ui,sans-serif;margin:0}main{max-width:66rem;margin:auto;padding:1rem}a{color:#114d86;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:660px}th,td{border:1px solid #b9cddd;padding:.6rem;text-align:left;vertical-align:top}th{background:#dcebf5}.table{max-width:100%;overflow:auto}li{margin:.5rem 0}</style><body><main><h1 id="皮肤黑色素瘤可用数据集与研究空白">皮肤黑色素瘤｜可用数据集与研究空白</h1>
+<p><a href="index.html">专题离线入口</a> · <a href="omics-research.html">多组学专章</a></p>
+<blockquote>
+<p>核对日期：2026-12-16。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table" tabindex="0" aria-label="数据集表"><table>
+<thead>
+<tr class="header">
+<th>队列</th>
+<th>可获取与分母</th>
+<th>适合问题</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316760">GSE316760</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41735308/">原文</a></td>
+<td>原发皮肤黑色素瘤，mel2/mel3 两张 FFPE Visium 计数 H5 与坐标已逐片核对；免疫热/冷与 GEO 标签未做一一复核</td>
+<td>做候选点位或区域级检出；两切片不作为独立人群验证，后续研究若重用切片需去重</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE320041">GSE320041</a></td>
+<td>转移病例 WU1457 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532659">GSM9532659</a> 与 WU2109 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532661">GSM9532661</a> 已核 Visium HD H5 与坐标；同名 WU2109 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532651">GSM9532651</a> scRNA 4,898 细胞</td>
+<td>分别核对空间检出与作者细胞标签；WU2109 两模态不算两个独立病例，不能靠 scRNA 把每个 bin 分配到细胞</td>
+</tr>
+<tr class="odd">
+<td><a href="https://zenodo.org/records/18671124">Ciervo 纵向数据</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13450225/">原文</a></td>
+<td>9 份治疗纵向 Visium HD 活检来自 4 人；另有 13 单核活检/5 人。已核的一个处理对象不是整数原始计数</td>
+<td>先核样本时间、患者与文件名冲突；保留同人配对，不用治疗时点作为独立人</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>候选细胞来源及血管关联尚未独立验证。</strong> WU2109 PARVA 在肿瘤和成纤维均可见，内皮也检出。先以供体为单位对比独立病例、对抗深度及壁细胞归类偏差，核 panel 是否测 B4GALT1 等；靶向面板未测不是阴性。<a href="melanoma-nf1-spatial-evidence.html">本专题实测</a></li>
+<li><strong>邻近与血管功能需分开。</strong> 同片实测内皮标志与候选，按坏死、肿瘤边缘、分割溢出和检测平台分层，以供体汇总，再做独立功能与临床验证。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE320041">GSE320041</a></li>
+</ol>
+</main></body></html>

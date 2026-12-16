@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肝细胞癌｜可用数据集与研究空白</title><style>body{background:#f3f7fc;color:#192f45;font:16px/1.7 system-ui,sans-serif;margin:0}main{max-width:66rem;margin:auto;padding:1rem}a{color:#114d86;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:660px}th,td{border:1px solid #b9cddd;padding:.6rem;text-align:left;vertical-align:top}th{background:#dcebf5}.table{max-width:100%;overflow:auto}li{margin:.5rem 0}</style><body><main><h1 id="肝细胞癌可用数据集与研究空白">肝细胞癌｜可用数据集与研究空白</h1>
+<p><a href="index.html">专题离线入口</a> · <a href="omics-research.html">多组学专章</a></p>
+<blockquote>
+<p>核对日期：2026-12-16。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table" tabindex="0" aria-label="数据集表"><table>
+<thead>
+<tr class="header">
+<th>队列</th>
+<th>可获取数据</th>
+<th>怎么用及边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326201">GSE326201</a></td>
+<td>人 HCC 10 位患者、18 个肿瘤或癌旁 10x 文库；232.7 MB 过滤 H5 计数矩阵包，不是 FASTQ；逐 H5 核对 18 个均有 PLA2G2D 计数</td>
+<td>先核患者和组织配对，再按患者和细胞类型做 pseudobulk；癌旁不等于健康肝，整体检出不代表巨噬特异</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149614">GSE149614</a></td>
+<td>人 10 位、21 标本、逾 7 万细胞，含原发、癌栓、转移淋巴结或癌旁；公开计数、归一化与更新注释；<a href="https://ega-archive.org/studies/EGAS00001004468">原始测序 EGA</a> 按权限申请</td>
+<td>核独立病例和组织覆盖，非每人四种标本；无原位坐标</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.6084/m9.figshare.26539345">HCC CODEX</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12258040/">原文图 2</a></td>
+<td>公开细胞层分割与坐标/抗体信号，约 493.95 MB；41 标记。53 位原发切除与 55 位栓塞后残存瘤患者，不是同一人配对</td>
+<td>可检 HLA-DR⁺ 巨噬与常规 CD4、Treg 邻域；未核实可测 PLA2G2D，不能称其空间验证</td>
+</tr>
+<tr class="even">
+<td><a href="https://portal.gdc.cancer.gov/projects/TCGA-LIHC">TCGA-LIHC</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28622513/">原文</a></td>
+<td>363 例外显子及拷贝数，196 例还纳入 RNA、miRNA、甲基化和蛋白研究；按 GDC 文件级开放/受控权限</td>
+<td>可查总体变异、临床相关或生存；bulk 共变不证明同一细胞共表达或免疫治疗预测</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>细胞来源未充分建立。</strong> 先在 GSE326201 和 GSE149614 核对供体、组织、深度、环境 RNA、双细胞和注释，再检验 PLA2G2D 与 MHC-II 程序是否在供体层稳定，避免每细胞伪重复。</li>
+<li><strong>空间邻近与抗原呈递是两件事。</strong> CODEX 目前只支持代理变量邻域；需同片实测 PLA2G2D、巨噬与 MHC-II 及常规 CD4/Treg，按肿瘤核心/边缘和 TLS 分层并保留零邻接，独立病例与功能验证分别做。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12258040/">CODEX</a></li>
+<li><strong>预后不等于免疫治疗增益。</strong> TCGA 生存关联和栓塞后截面比较都不回答治疗交互；需预设结局、治疗对照、病因/肝功能/分期及独立纵向验证。<a href="https://pubmed.ncbi.nlm.nih.gov/28622513/">TCGA</a></li>
+</ol>
+</main></body></html>

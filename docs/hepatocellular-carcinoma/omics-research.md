@@ -1,5 +1,7 @@
 # 肝细胞癌｜多组学：从组织到细胞和空间
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [返回疾病指南](complete-guide.md) · [重大论文时间线](paper-discovery-timeline.md)
 
 ## 01｜体外一管组织，不能自动告诉我们信号来自哪一类细胞

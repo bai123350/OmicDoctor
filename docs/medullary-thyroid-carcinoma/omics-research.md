@@ -1,5 +1,7 @@
 # 甲状腺髓样癌｜多组学
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
 > 核对 2026-12-16。C 细胞恶性肿瘤，RET 胚系与体细胞路线分开。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。

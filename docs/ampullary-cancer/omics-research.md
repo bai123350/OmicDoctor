@@ -1,5 +1,7 @@
 # 壶腹腺癌｜多组学
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
 > 核对 2026-12-16。指以 Vater 壶腹为原发的成人浸润性腺癌；不与胆管、胰腺或十二指肠癌合计。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。

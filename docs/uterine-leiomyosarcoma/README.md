@@ -1,5 +1,7 @@
 # 子宫平滑肌肉瘤｜专题首页
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
 > 核对 2026-12-16。限子宫原发；非子宫平滑肌肉瘤另列待写。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
