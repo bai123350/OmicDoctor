@@ -42,4 +42,47 @@
 <h2 id="part-5">五、把两条重点连起来：怎样把组织线索推进到新标志物</h2>
 <p>以「斑块周围的胶质反应」为例。首先在供体×脑区×细胞类型层面复现表达变化，区分<strong>细胞比例</strong>和<strong>同类细胞内部表达</strong>。空间层面，把邻近与远离斑块的同一区域细胞或 spot 作比较，控制脑层、病理负荷和供体；55 μm Visium spot 是混合测量，用细胞比例估计与 Xenium 定位检验不同假说。蛋白层面看候选分子是否真实富集并有合适的定位。之后才进入配对 CSF 或血浆，在有清楚病理参照的独立样本验证测定性能。以上属于可追溯的<strong>研究路线</strong>，不是已证实存在某条从微胶质 HLA 表达到血浆 p-tau217 的直接因果链。<a href="https://doi.org/10.1038/s41591-026-04393-8">空间 RNA 原文</a> · <a href="https://doi.org/10.1038/s41593-026-02267-3">空间蛋白原文</a> · <a href="biomarker-research.html">血检临床验证专章</a></p>
 <p>对复现，公开入口包括 <a href="https://portal.brain-map.org/explore/seattle-alzheimers-disease">SEA-AD/Allen</a>、<a href="https://www.radc.rush.edu/">ROSMAP 研究项目</a> 和 <a href="https://adknowledgeportal.synapse.org/">AD Knowledge Portal</a>。项目目录可浏览不等于供体级数据可直接下载；空间微胶质论文在 Data availability 区分了受限原始序列和其他可用产物。最低限度应记录供体 ID、脑区、组织块、实验批次、技术、病理和认知结局定义，先按供体去重再谈验证。本文核对文献、图表说明和资源入口，没有下载受控数据或重跑作者结果。核对日期：2026-12-03。</p>
-<p><a href="#top">回到顶部</a></p></main></body></html>
+<p><a href="#top">回到顶部</a></p><h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="可用数据集表"><table>
+<thead>
+<tr class="header">
+<th>队列</th>
+<th>可获取与适合问题</th>
+<th>先排除的误读</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://adni.loni.usc.edu/data-samples/adni-data/">ADNI / LONI IDA</a></td>
+<td>申请及同意数据使用协议获批后取 MRI、PET、认知量表、体液及部分遗传数据；适合 Tau PET 与纵向认知/海马变化</td>
+<td>扫描不是患者，按 RID 和访视时间配对。参与者不是普通社区样本，扫描仪及示踪剂要分层</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.synapse.org/Synapse:syn3219045">ROSMAP / AMP-AD</a></td>
+<td>纵向认知与死后病理，脑表达、染色质、遗传或蛋白；按文件核公开层或<a href="https://www.synapse.org/Synapse:syn2580853/discussion/threadId=5570">申请受控层</a></td>
+<td>先核供体、脑区和实际模态交集；同一供体在不同论文不能算外部复现</td>
+</tr>
+<tr class="odd">
+<td><a href="https://portal.brain-map.org/atlases-and-data/rnaseq/human-mtg-10x_sea-ad">SEA-AD</a> · <a href="https://www.nature.com/articles/s41593-024-01774-5">原文</a></td>
+<td>颞中回 84 名死后供体（33 男、51 女），公开处理 snRNA，其他测量按<a href="https://sea-ad-single-cell-profiling.s3.amazonaws.com/MTG/RNAseq/Changelog.html">释放版本</a>查</td>
+<td>MTG/DFC/MEC 有同一组 84 供体，其他区域有 43 人子集，不是独立样本；伪病程不等于纵向</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138852">GSE138852</a> · <a href="https://www.nature.com/articles/s41593-019-0539-4">原文</a></td>
+<td>内嗅皮层 6 例 AD、6 对照，13,214 个质控核；用作不同脑区的候选复核，注册文件未逐件下载</td>
+<td>小供体数与脑区差异不能用核数弥补</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220442">GSE220442</a></td>
+<td>人颞中回 Visium 6 份组织；公开列计数与图像包（451.4 MB）和元数据（487.4 kB）；未实测整包</td>
+<td>用于定位皮层层次；点不是细胞或独立供体</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>细胞变化与 Tau 的先后未解。</strong> SEA-AD 的 SST 神经元变化来自不同死后个体排序；先用独立原位标记和同层病理核实，再与预先设定的纵向影像/体液轨迹对照，不把空间邻近当因果。<a href="https://www.nature.com/articles/s41593-024-01774-5">SEA-AD</a></li>
+<li><strong>血检/影像的外部校准。</strong> 用 ADNI 固定访视窗口、参照和纳排后，应到独立社区与专科队列按平台、共病、肾功能和前验风险评估阈值、预测值与校准。队列内分类不证明大众筛查或单项确诊。<a href="https://pubmed.ncbi.nlm.nih.gov/40729527/">专科指南</a></li>
+<li><strong>病理特异性。</strong> 在 ROSMAP 核血管共病、混合退行病理与脑区；同时设置非 AD 病理对照，按供体汇总。同一人多脑区能做配对，不是独立验证。<a href="https://www.synapse.org/Synapse:syn3219045">ROSMAP</a></li>
+</ol>
+</main></body></html>
