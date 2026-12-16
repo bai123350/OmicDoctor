@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支已补 **5/26** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支已补 **8/26** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,9 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+- [成人 IDH 野生型胶质母细胞瘤](glioblastoma-idh-wildtype/omics-research.md#可用数据集与访问状态)
+- [弥漫大 B 细胞淋巴瘤](diffuse-large-b-cell-lymphoma/omics-research.md#可用数据集与访问状态)
+- [分化型甲状腺癌](differentiated-thyroid-carcinoma/omics-research.md#可用数据集与访问状态)
 - [肝细胞癌](hepatocellular-carcinoma/datasets-and-gaps.md)
 - [皮肤黑色素瘤](cutaneous-melanoma/datasets-and-gaps.md)
 - [壶腹腺癌](ampullary-cancer/datasets-and-gaps.md)
@@ -33,7 +36,4 @@
 - 鼻咽癌
 - 肝内胆管癌
 - 肝外胆管癌
-- 分化型甲状腺癌
-- 弥漫大 B 细胞淋巴瘤
-- 成人 IDH 野生型胶质母细胞瘤
 - 神经母细胞瘤

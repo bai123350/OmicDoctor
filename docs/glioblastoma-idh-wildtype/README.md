@@ -1,5 +1,7 @@
 # 成人 IDH 野生型胶质母细胞瘤｜专题首页
 
+[可用数据集与研究空白](omics-research.md#可用数据集与访问状态)
+
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
 > 核对 2026-12-15。采用成人型整合病理；不把 IDH 突变型 4 级星形细胞瘤或弥漫中线胶质瘤写入同一路径。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。

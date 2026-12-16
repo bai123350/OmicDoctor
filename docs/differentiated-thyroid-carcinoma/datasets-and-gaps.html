@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.7 system-ui;color:#152e46}main{max-width:66rem;margin:auto;padding:1rem}td,th{padding:.5rem;border:1px solid #a6b7c8}a{overflow-wrap:anywhere}</style><main><h1 id="分化型甲状腺癌可用数据集与研究空白">分化型甲状腺癌｜可用数据集与研究空白</h1>
+<p><a href="omics-research.html">多组学正文</a> · <a href="index.html">专题离线入口</a></p>
+<blockquote>
+<p>核对：2026-12-16。未标明实测的文件没有整包下载；原始文件和受控申请按登记核对。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="可用数据集表"><table>
+<thead>
+<tr class="header">
+<th>数据集</th>
+<th>实际文件与分母</th>
+<th>能回答什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250521">GSE250521</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40157360/">原文</a></td>
+<td>GEO 列 16 Visium 文库、9 scRNA 文库；论文的 17 个空间分析样本不等同文库，PTC-5 是混合 ATC-4 的 PTC 区。原文 13 人而 GEO 设计 12 人，暂未厘清。先试 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7980866">PTC-3 Visium</a> 和<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7980880">同标签 scRNA</a>，按文件清单核计数及坐标</td>
+<td>适合单样本探索上皮和间质；同标签不自动证明跨模态材料匹配，不能增加供体</td>
+</tr>
+<tr class="even">
+<td><a href="https://portal.gdc.cancer.gov/projects/TCGA-THCA">TCGA-THCA</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25417114/">原文</a></td>
+<td>论文 496 例 PTC 的基因组特征；按 GDC 查各文件开放/受控、组织及病理，不当滤泡癌或全部 DTC 样本</td>
+<td>检验分子亚型及总体 RNA 关联；bulk 无法定位单细胞或组织邻域</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ul>
+<li><strong>FN1 等空间候选是否独立复现？</strong> 2026 分析仍用 GSE250521，不是第二批人。先独立病例、分病理区/组织型核定位，再以供体为重复；不能把 ATC 中的 PTC 区当新病例。<a href="https://doi.org/10.3389/fcell.2026.1929991">复用研究</a></li>
+<li><strong>图谱能不能实际改善复发判断？</strong> 对手术方式、碘治疗、Tg/TgAb 随访和预设复发终点分层，再比较病理基线与候选的外部校准；手术图谱与 TCGA 的相关性不证明临床增益。<a href="https://journals.sagepub.com/doi/full/10.1177/10507256251363120">2025 ATA</a></li>
+</ul>
+</main></html>

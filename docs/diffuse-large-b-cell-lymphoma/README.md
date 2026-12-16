@@ -1,5 +1,7 @@
 # 弥漫大 B 细胞淋巴瘤｜专题首页
 
+[可用数据集与研究空白](omics-research.md#可用数据集与访问状态)
+
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
 > 核对 2026-12-15。成人 DLBCL NOS 主线；特定大 B 细胞实体按病理分流。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。

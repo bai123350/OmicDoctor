@@ -10,4 +10,31 @@
 <li><strong>单细胞、整块 RNA、空间 RNA：</strong> Jeong 等单细胞为 8 位肿瘤患者，4 位有匹配正常，34,672 个细胞，13 个文库（同一 S3 正常两库）。登记另列 62 个同中心 bulk；75 是记录数，不是空间供体或单细胞供体数。Xenium 仅两张代表性切片（不同组织型、不同上皮锚点）；文中 114.3 对 321.4 μm 不能当成跨患者重复。PB-KRAS 是 RNA 状态名称，不自动代表测到 KRAS 突变。Vancouver TMA 99 人、44 个疾病特异终点事件，pT 调整后的关联对统计检验选择敏感，更不是接受免疫治疗后的预测验证。<a href="https://doi.org/10.1186/s40364-026-00961-9">原文</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE335070">GSE335070</a></li>
 </ul>
 <p><strong>复用前核对：</strong> 先区分肿瘤/正常、供体 ID、组织型、病理切块和平台；仅在同一供体标签确认后做配对。用患者汇总表达或空间指标，热图展示每位供体并保留阴性结果。不要把原论文的图像代替计数矩阵：本版未验证 Jeong 的原始空间计数与坐标是否可公开下载，故不宣称可按其数据复现。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="可用数据集表"><table>
+<thead>
+<tr class="header">
+<th>队列</th>
+<th>可获取与分母</th>
+<th>适合问题</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308520">GSE308520</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42231969/">原文</a></td>
+<td>人壶腹肠型癌 3 份切除样本与 2 份非配对非肿瘤内镜样本；7,749 细胞。GEO 列补充压缩包，未逐件试下；PhenoCycler 蛋白为同肿瘤系列</td>
+<td>比较细胞来源的候选信号；对照来自其他非胃肠癌患者，不是健康或配对</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE335070">GSE335070</a> · <a href="https://doi.org/10.1186/s40364-026-00961-9">Jeong</a></td>
+<td>8 位 scRNA 肿瘤患者、4 位有匹配正常、13 个文库，另有 62 份同中心 bulk；两张 Xenium 为论文切片示例，未实测原始矩阵和坐标可获取</td>
+<td>做组织型内的描述和样本分层；75 是登记记录，不是空间样本或患者数，RNA 状态不等同基因型</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>肠型和胰胆型空间差异尚未独立验证。</strong> Jeong 仅两张不同组织型切片，锚定上皮细胞类也不同；先在每种组织型纳入多位患者，用统一锚点、病理定位、同平台对照重估距离，不把两张图的差当总体效应。<a href="https://doi.org/10.1186/s40364-026-00961-9">Jeong</a></li>
+<li><strong>标志物预后能否预测治疗？</strong> 结局关联并不来自随机免疫治疗；先核原发部位、组织型、治疗线次，再设独立有对照的临床队列。混合壶腹周围癌的辅助证据不得直接赋给壶腹癌单一亚型。<a href="https://pubmed.ncbi.nlm.nih.gov/43099110/">ENS-CCA</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22782416/">ESPAC-3</a></li>
+</ol>
 </main></body></html>
