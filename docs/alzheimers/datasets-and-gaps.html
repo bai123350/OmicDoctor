@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>阿尔茨海默病｜可用数据集与研究空白</title><style>body{background:#f3f7fc;color:#192f45;font:16px/1.7 system-ui,sans-serif;margin:0}main{max-width:66rem;margin:auto;padding:1rem}a{color:#114d86;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:660px}th,td{border:1px solid #b9cddd;padding:.6rem;text-align:left;vertical-align:top}th{background:#dcebf5}.table{max-width:100%;overflow:auto}li{margin:.5rem 0}</style><body><main><h1 id="阿尔茨海默病可用数据集与研究空白">阿尔茨海默病｜可用数据集与研究空白</h1>
+<p><a href="../../index.html">专题离线入口</a> · <a href="omics-research.html">多组学专章</a></p>
+<blockquote>
+<p>核对日期：2026-12-16。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table" tabindex="0" aria-label="数据集表"><table>
+<thead>
+<tr class="header">
+<th>队列</th>
+<th>可获取与适合问题</th>
+<th>先排除的误读</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://adni.loni.usc.edu/data-samples/adni-data/">ADNI / LONI IDA</a></td>
+<td>申请及同意数据使用协议获批后取 MRI、PET、认知量表、体液及部分遗传数据；适合 Tau PET 与纵向认知/海马变化</td>
+<td>扫描不是患者，按 RID 和访视时间配对。参与者不是普通社区样本，扫描仪及示踪剂要分层</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.synapse.org/Synapse:syn3219045">ROSMAP / AMP-AD</a></td>
+<td>纵向认知与死后病理，脑表达、染色质、遗传或蛋白；按文件核公开层或<a href="https://www.synapse.org/Synapse:syn2580853/discussion/threadId=5570">申请受控层</a></td>
+<td>先核供体、脑区和实际模态交集；同一供体在不同论文不能算外部复现</td>
+</tr>
+<tr class="odd">
+<td><a href="https://portal.brain-map.org/atlases-and-data/rnaseq/human-mtg-10x_sea-ad">SEA-AD</a> · <a href="https://www.nature.com/articles/s41593-024-01774-5">原文</a></td>
+<td>颞中回 84 名死后供体（33 男、51 女），公开处理 snRNA，其他测量按<a href="https://sea-ad-single-cell-profiling.s3.amazonaws.com/MTG/RNAseq/Changelog.html">释放版本</a>查</td>
+<td>MTG/DFC/MEC 有同一组 84 供体，其他区域有 43 人子集，不是独立样本；伪病程不等于纵向</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138852">GSE138852</a> · <a href="https://www.nature.com/articles/s41593-019-0539-4">原文</a></td>
+<td>内嗅皮层 6 例 AD、6 对照，13,214 个质控核；用作不同脑区的候选复核，注册文件未逐件下载</td>
+<td>小供体数与脑区差异不能用核数弥补</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220442">GSE220442</a></td>
+<td>人颞中回 Visium 6 份组织；公开列计数与图像包（451.4 MB）和元数据（487.4 kB）；未实测整包</td>
+<td>用于定位皮层层次；点不是细胞或独立供体</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>细胞变化与 Tau 的先后未解。</strong> SEA-AD 的 SST 神经元变化来自不同死后个体排序；先用独立原位标记和同层病理核实，再与预先设定的纵向影像/体液轨迹对照，不把空间邻近当因果。<a href="https://www.nature.com/articles/s41593-024-01774-5">SEA-AD</a></li>
+<li><strong>血检/影像的外部校准。</strong> 用 ADNI 固定访视窗口、参照和纳排后，应到独立社区与专科队列按平台、共病、肾功能和前验风险评估阈值、预测值与校准。队列内分类不证明大众筛查或单项确诊。<a href="https://pubmed.ncbi.nlm.nih.gov/40729527/">专科指南</a></li>
+<li><strong>病理特异性。</strong> 在 ROSMAP 核血管共病、混合退行病理与脑区；同时设置非 AD 病理对照，按供体汇总。同一人多脑区能做配对，不是独立验证。<a href="https://www.synapse.org/Synapse:syn3219045">ROSMAP</a></li>
+</ol>
+</main></body></html>
