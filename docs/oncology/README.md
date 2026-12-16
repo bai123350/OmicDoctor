@@ -1,6 +1,6 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-15：14 个目录分组，117 个编辑单元。**22 个证据首版、1 个研究补充、94 个待写**。首版共有 522 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-16：14 个目录分组，118 个编辑单元。**25 个证据首版、1 个研究补充、92 个待写**。首版共有 568 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
@@ -8,11 +8,11 @@
 
 ## 本轮新增／升级
 
-- [分化型甲状腺癌](../differentiated-thyroid-carcinoma/README.md)：27 个证据节点。
+- [壶腹腺癌](../ampullary-cancer/README.md)：15 个证据节点。
 
-- [弥漫大 B 细胞淋巴瘤](../diffuse-large-b-cell-lymphoma/README.md)：25 个证据节点。
+- [甲状腺髓样癌](../medullary-thyroid-carcinoma/README.md)：16 个证据节点。
 
-- [成人 IDH 野生型胶质母细胞瘤](../glioblastoma-idh-wildtype/README.md)：28 个证据节点。
+- [子宫平滑肌肉瘤](../uterine-leiomyosarcoma/README.md)：15 个证据节点。
 
 
 
@@ -72,7 +72,7 @@
 
 - 待写｜混合型肝细胞–胆管癌
 
-- 待写｜壶腹癌
+- [首版｜壶腹癌](../ampullary-cancer/README.md) · [临床](../ampullary-cancer/complete-guide.md) · [标志物](../ampullary-cancer/biomarker-research.md) · [多组学](../ampullary-cancer/omics-research.md) · [横向时间线](../ampullary-cancer/paper-discovery-timeline.md)
 
 - 待写｜胰腺腺泡细胞癌
 
@@ -206,7 +206,7 @@
 
 - [首版｜分化型甲状腺癌（乳头状、滤泡等）](../differentiated-thyroid-carcinoma/README.md) · [临床](../differentiated-thyroid-carcinoma/complete-guide.md) · [标志物](../differentiated-thyroid-carcinoma/biomarker-research.md) · [多组学](../differentiated-thyroid-carcinoma/omics-research.md) · [横向时间线](../differentiated-thyroid-carcinoma/paper-discovery-timeline.md)
 
-- 待写｜甲状腺髓样癌
+- [首版｜甲状腺髓样癌](../medullary-thyroid-carcinoma/README.md) · [临床](../medullary-thyroid-carcinoma/complete-guide.md) · [标志物](../medullary-thyroid-carcinoma/biomarker-research.md) · [多组学](../medullary-thyroid-carcinoma/omics-research.md) · [横向时间线](../medullary-thyroid-carcinoma/paper-discovery-timeline.md)
 
 - 待写｜甲状腺未分化癌
 
@@ -262,7 +262,9 @@
 
 - 待写｜脂肪肉瘤
 
-- 待写｜平滑肌肉瘤（子宫和非子宫分轨）
+- [首版｜子宫平滑肌肉瘤](../uterine-leiomyosarcoma/README.md) · [临床](../uterine-leiomyosarcoma/complete-guide.md) · [标志物](../uterine-leiomyosarcoma/biomarker-research.md) · [多组学](../uterine-leiomyosarcoma/omics-research.md) · [横向时间线](../uterine-leiomyosarcoma/paper-discovery-timeline.md)
+
+- 待写｜非子宫平滑肌肉瘤
 
 - 待写｜子宫内膜间质肉瘤
 
@@ -370,4 +372,4 @@
 
 ## 后续分批补齐
 
-下一批候选：壶腹腺癌、平滑肌肉瘤等独立肿瘤，轮转儿童和罕见病种。壶腹癌不并入肝外胆管癌；凑数不建占位页。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。
+下一批继续轮转非子宫肉瘤、儿童肿瘤和罕见病种。子宫与非子宫平滑肌肉瘤分别计入临床路径；待写不建占位页。已有首版回查指南、药物标签、研究更新及更正；有来源才更新计数。

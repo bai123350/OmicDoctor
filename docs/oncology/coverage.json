@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-15",
+  "revision": "2026-12-16",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -19,7 +19,7 @@
     },
     {
       "name": "肝胆胰与腹膜",
-      "scope": "首版 4；研究补充 0；待写 5"
+      "scope": "首版 5；研究补充 0；待写 4"
     },
     {
       "name": "消化道",
@@ -43,7 +43,7 @@
     },
     {
       "name": "内分泌与神经内分泌",
-      "scope": "首版 1；研究补充 0；待写 7"
+      "scope": "首版 2；研究补充 0；待写 6"
     },
     {
       "name": "眼与中枢神经",
@@ -51,7 +51,7 @@
     },
     {
       "name": "骨、软组织与间叶",
-      "scope": "首版 0；研究补充 0；待写 14"
+      "scope": "首版 1；研究补充 0；待写 14"
     },
     {
       "name": "造血与淋巴",
@@ -432,6 +432,57 @@
         "胶质母细胞瘤",
         "IDH 野生型胶质母细胞瘤"
       ]
+    },
+    {
+      "slug": "ampullary-cancer",
+      "title": "壶腹腺癌",
+      "language": "zh-CN",
+      "directory": "docs/ampullary-cancer/",
+      "guide": "docs/ampullary-cancer/complete-guide.md",
+      "biomarkers": "docs/ampullary-cancer/biomarker-research.md",
+      "omics": "docs/ampullary-cancer/omics-research.md",
+      "timeline": "docs/ampullary-cancer/paper-discovery-timeline.md",
+      "milestones": 15,
+      "status": "evidence-draft",
+      "aliases": [
+        "ampullary adenocarcinoma",
+        "壶腹癌",
+        "Vater壶腹癌"
+      ]
+    },
+    {
+      "slug": "medullary-thyroid-carcinoma",
+      "title": "甲状腺髓样癌",
+      "language": "zh-CN",
+      "directory": "docs/medullary-thyroid-carcinoma/",
+      "guide": "docs/medullary-thyroid-carcinoma/complete-guide.md",
+      "biomarkers": "docs/medullary-thyroid-carcinoma/biomarker-research.md",
+      "omics": "docs/medullary-thyroid-carcinoma/omics-research.md",
+      "timeline": "docs/medullary-thyroid-carcinoma/paper-discovery-timeline.md",
+      "milestones": 16,
+      "status": "evidence-draft",
+      "aliases": [
+        "MTC",
+        "甲状腺髓样癌",
+        "medullary thyroid cancer"
+      ]
+    },
+    {
+      "slug": "uterine-leiomyosarcoma",
+      "title": "子宫平滑肌肉瘤",
+      "language": "zh-CN",
+      "directory": "docs/uterine-leiomyosarcoma/",
+      "guide": "docs/uterine-leiomyosarcoma/complete-guide.md",
+      "biomarkers": "docs/uterine-leiomyosarcoma/biomarker-research.md",
+      "omics": "docs/uterine-leiomyosarcoma/omics-research.md",
+      "timeline": "docs/uterine-leiomyosarcoma/paper-discovery-timeline.md",
+      "milestones": 15,
+      "status": "evidence-draft",
+      "aliases": [
+        "uLMS",
+        "uterine leiomyosarcoma",
+        "子宫LMS"
+      ]
     }
   ],
   "research_supplements": [
@@ -492,11 +543,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 22,
-    "evidence_milestones": 522,
-    "editorial_topics": 117,
+    "first_version_topics": 25,
+    "evidence_milestones": 568,
+    "editorial_topics": 118,
     "research_supplements": 1,
-    "planned_topics": 94
+    "planned_topics": 92
   },
   "topic_inventory": [
     {
@@ -595,7 +646,8 @@
         {
           "slug": "ampullary-cancer",
           "title": "壶腹癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/ampullary-cancer/README.md"
         },
         {
           "slug": "pancreatic-acinar-cell-carcinoma",
@@ -858,7 +910,8 @@
         {
           "slug": "medullary-thyroid-carcinoma",
           "title": "甲状腺髓样癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/medullary-thyroid-carcinoma/README.md"
         },
         {
           "slug": "anaplastic-thyroid-carcinoma",
@@ -969,8 +1022,14 @@
           "status": "planned"
         },
         {
+          "slug": "uterine-leiomyosarcoma",
+          "title": "子宫平滑肌肉瘤",
+          "status": "evidence-draft",
+          "path": "docs/uterine-leiomyosarcoma/README.md"
+        },
+        {
           "slug": "leiomyosarcoma",
-          "title": "平滑肌肉瘤（子宫和非子宫分轨）",
+          "title": "非子宫平滑肌肉瘤",
           "status": "planned"
         },
         {

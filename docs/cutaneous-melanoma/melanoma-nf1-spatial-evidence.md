@@ -44,3 +44,7 @@ SWOG S1801 比较术前加术后帕博利珠单抗与单纯术后策略；NADINA
 表格为「阳性空间单位数 / 原始 UMI 总数」。mel2、mel3 是 Visium V1 spots，源自 [Dziagwa 2026](https://pubmed.ncbi.nlm.nih.gov/41735308/) 的 [GSE316760](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316760)，访问编号 [GSM9459774](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9459774) / [GSM9459775](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9459775)。[Liu §4.17](https://pmc.ncbi.nlm.nih.gov/articles/PMC13719537/)明确复用这两片，不当独立验证。原文的免疫热／冷编号没有与 GEO 项一一核实。WU 两张是独立编号的转移灶切片 [GSM9532659](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532659) / [GSM9532661](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532661)，16 μm 是边长；未核全临床供体映射，不能用四个切片比较原发与转移表达差异，更不能把空间单位当细胞。一种平台未测且另一平台有检出，只支持**检测覆盖差别**。
 
 另一队列 [Ciervo 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13450225/) 的 9 份治疗过程中 Visium HD 活检来自 4 人；独立测量模态单核 13 份／5 人，不相加。已按 [版本存档](https://zenodo.org/records/18671124)核对最小基线文件（4,187 个核相关聚合行），X 为处理后非整数，无 raw 或 counts layer；五个特征均存在，但不能作为原始 UMI 或用依赖相同基因的标签反证细胞来源。压缩包三个 Pat13 目录与 Pat14 文件名不一致，纵向分析前必须核对。研究需要候选基因不参与判断细胞标签的独立检查、标本层次的检验和真正的功能证据，不构成临床标志物。
+
+## 07｜WU2109 同病例单细胞补查（2026-12-16）
+
+读取 [GSM9532651](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9532651) 原始整数计数，36,601 特征 × 4,898 细胞，细胞 ID 与作者八类标签一对一匹配。B4GALT1、RNH1、NAXE、ITGB1BP1 在八类标签均有检出，不能称血管内皮或 CAF 专属。以阳性细胞除以作者同标签细胞总数，PARVA 在成纤维为 115/245（46.9%）、癌细胞 270/642（42.1%）、内皮 98/397（24.7%），免疫各类低于 2%。作者成纤维标签里可见 RGS5/ACTA2，未另设壁细胞类型；癌细胞与内皮的文库深度亦不同。此为同病例描述，不按细胞做病人层推断，与 GSM9532661 的 Visium 属同名 WU2109，不能独立验证或把细胞定位到每个空间 bin。

@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1994,
+    "lane": "up",
+    "title": "壶腹癌组织学双谱系",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7511574/",
+    "summary": "Kimura 等从组织形态描述肠型与胰胆型的差别，为后续分层建立病理问题。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "ESPAC-3 随机辅助治疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22782416/",
+    "summary": "428 例壶腹周围癌包含 297 例壶腹癌，混合人群未调整主要比较不显著。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "ESPAC-3 出版更正",
+    "source": "https://doi.org/10.1001/jama.2012.14674",
+    "summary": "核对组别标签及表格，不把更正算成独立研究。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "形态与 MUC1/CDX2",
+    "source": "https://www.nature.com/articles/bjc2015172",
+    "summary": "手术系列验证组合分组的预后关联，不是用药随机试验。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "ERBB2 扩增及蛋白过表达",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25975284/",
+    "summary": "后续组织系列 100 例中约 13%，不等于治疗应答率。"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "172 例测序与 ELF3",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26806338/",
+    "summary": "组织学分型具有不同突变谱但不完全分离；不能单基因确诊。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ESGE 内镜和分期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33728632/",
+    "summary": "EUS、MRCP 对分期有用；已证实腺瘤的内镜处理并不等于浸润癌治疗。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "TOPAZ-1 的人群边界",
+    "source": "https://clinicaltrials.gov/study/NCT03875235",
+    "summary": "晚期胆道癌随机研究；不能转写为壶腹癌专病证据。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "KEYNOTE-966 的人群边界",
+    "source": "https://clinicaltrials.gov/study/NCT04003636",
+    "summary": "登记可核原发癌纳入；不把胆道其他部位试验疗效直接赋给壶腹腺癌。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FDA HER2 泛实体瘤",
+    "source": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-fam-trastuzumab-deruxtecan-nxki-unresectable-or-metastatic-her2",
+    "summary": "美国加速批准依人群和 IHC3+ 等条件，不等于壶腹癌专属随机证据或中国准入。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PERIPAN 解剖和病理共识",
+    "source": "https://doi.org/10.1002/ueg2.70074",
+    "summary": "把原发定位与组织表型拆开，强调记录明确的肿瘤中心与取样。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "CAP 壶腹报告修订",
+    "source": "https://www.cap.org/wp-content/uploads/documents/New-Cancer-Protocols-June-2025/Ampulla_4.3.0.0.REL_CAPCP.pdf?download=true",
+    "summary": "按模板记录直接浸润距离、切缘及区域节点，和其他壶腹周围原发的分期分开。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "肠型样本单细胞与原位蛋白",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42231969/",
+    "summary": "三肿瘤对两非配对非肿瘤，7,749 细胞；组织蛋白在同肿瘤系列。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "单细胞与两切片 Xenium",
+    "source": "https://doi.org/10.1186/s40364-026-00961-9",
+    "summary": "8 位单细胞肿瘤患者，两种状态的空间定位是两张切片示例。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ENS-CCA 壶腹癌专题共识",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43099110/",
+    "summary": "12 国专家明确从原发与病理到治疗和研究缺口；专家共识不提升外推证据等级。"
+  }
+]

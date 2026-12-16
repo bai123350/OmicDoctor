@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1994,
+    "lane": "up",
+    "title": "平滑肌病理判读",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8179071/",
+    "summary": "213 个难分类肿瘤临床病理研究，不能代替现代亚型标准。"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "TCGA 肉瘤多组学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29100075/",
+    "summary": "206 例跨亚型，拷贝数与基因改变不独立指导用药。"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "后线曲贝替定子宫亚组",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28651804/",
+    "summary": "母试验亚组，非独立随机试验。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "中国抗癌协会历史指南",
+    "source": "https://www.cogonline.com/info/132713309584462084",
+    "summary": "分开组织学类型，不能代替现行标签。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "术前碎瘤沟通",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33595252/",
+    "summary": "已知恶性不碎瘤，术前不能可靠排除肉瘤。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "联合早期长期随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34325109/",
+    "summary": "单臂 II 期非随机因果证据。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "MRI 风险分层",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36194109/",
+    "summary": "在线 2022；结构和增强与 DWI/ADC 共同判读。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "LMS-04 PFS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35835135/",
+    "summary": "150 例，67 子宫和 83 软组织；效应为全队列。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "GEIS 诊疗指南",
+    "source": "https://doi.org/10.1177/17588359231157645",
+    "summary": "分型病理与临床路径按亚型分开。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "RAD51 与 DNA 修复",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37467452/",
+    "summary": "22 人单臂研究，不能当伴随诊断。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "LMS-04 OS 更新",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39231341/",
+    "summary": "同一队列，OS 33 对 24 月，HR 0.65。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "欧洲跨学科指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39322612/",
+    "summary": "局限、复发和转移分轨。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "MRI 阈值小样本核查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39379060/",
+    "summary": "40 个不典型肿块，6 个为 LMS。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "相邻 LM-BN 空间图谱",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11717496/",
+    "summary": "按卷期；11 特选病例中仅 4 例进入空间分析。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "奥拉帕利联合随机核查",
+    "source": "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.11507",
+    "summary": "会议报告 74 例，不按既往单臂反应率确立优效。"
+  }
+]

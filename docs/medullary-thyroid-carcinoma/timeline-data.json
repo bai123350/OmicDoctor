@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1993,
+    "lane": "up",
+    "title": "MEN2A 的胚系 RET 变异",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8099202/",
+    "summary": "家系研究联系受体激酶与遗传病，不是普通结节筛查。"
+  },
+  {
+    "year": 1994,
+    "lane": "up",
+    "title": "RET 位点与家系表型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7907913/",
+    "summary": "分清 MEN2A 和家族性髓样癌的风险解释。"
+  },
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "MEN2A RET 转基因模型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9096393/",
+    "summary": "小鼠产生 C 细胞增生及肿瘤，不代表人体外显率。"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "血清指标倍增时间",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16091497/",
+    "summary": "65 人回顾队列，不能独立决定用药。"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "ZETA 随机试验在线发表",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22025146/",
+    "summary": "331 例；2012 年卷期，未要求近期进展。"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "RET 与 RAS 外显子研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23264394/",
+    "summary": "2013 年卷期；不同驱动频率不是患者选择规则。"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "EXAM 进展性转移试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24002501/",
+    "summary": "卡博替尼对安慰剂比较 PFS。"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "ATA 髓样癌指南",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/",
+    "summary": "整合家系、手术与术后随诊；指南不是现代系统治疗唯一依据。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "LIBRETTO-001",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32846061/",
+    "summary": "选择性 RET 抑制单臂研究，不是多靶点药头对头。"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "病理分级在线发表",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34731032/",
+    "summary": "2022 年卷期；分级与 TNM 不同。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国国家卫健委指南",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273579/",
+    "summary": "含髓样癌路径，勿照搬分化癌。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "LIBRETTO-531 随机比较",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37870969/",
+    "summary": "291 例 RET 突变晚期患者，非野生型证据。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "RET 野生型分子谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38651727/",
+    "summary": "160 人回顾性队列，去卷积不是单细胞。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "塞普替尼美国传统批准",
+    "source": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-selpercatinib-ret-fusion-positive-medullary-thyroid-cancer",
+    "summary": "晚期或转移、RET 突变且需系统治疗，地区标签分开。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "髓样与乳头状癌单细胞",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13559564/",
+    "summary": "各仅一位供体，不能把供体差异当癌种分类器。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ASCO 系统治疗指南",
+    "source": "https://ascopubs.org/doi/10.1200/JCO-26-00235",
+    "summary": "仅对需要系统治疗的患者分 RET 状态讨论。"
+  }
+]
