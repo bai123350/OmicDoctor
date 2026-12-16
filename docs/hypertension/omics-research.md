@@ -1,5 +1,7 @@
 # 高血压｜多组学与数据复用
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
 > 证据草稿 · 更新日期 2026-12-08。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。

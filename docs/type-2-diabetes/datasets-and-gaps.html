@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2 型糖尿病｜可用数据集与研究空白</title><style>body{background:#f3f7fc;color:#192f45;font:16px/1.7 system-ui,sans-serif;margin:0}main{max-width:66rem;margin:auto;padding:1rem}a{color:#114d86;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:660px}th,td{border:1px solid #b9cddd;padding:.6rem;text-align:left;vertical-align:top}th{background:#dcebf5}.table{max-width:100%;overflow:auto}li{margin:.5rem 0}</style><body><main><h1 id="2-型糖尿病可用数据集与研究空白">2 型糖尿病｜可用数据集与研究空白</h1>
+<p><a href="index.html">专题离线入口</a> · <a href="omics-research.html">多组学专章</a></p>
+<blockquote>
+<p>核对日期：2026-12-16。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table" tabindex="0" aria-label="数据集表"><table>
+<thead>
+<tr class="header">
+<th>数据集</th>
+<th>文件与人群</th>
+<th>适用范围</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221156">GSE221156</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41986506/">原文</a></td>
+<td>人胰岛 48 名死后供体（17 T2D、14 糖尿病前期、17 非糖尿病），245,878 细胞；54 个 GSM 不是人。公开约 2.9 GB MTX/TSV 和 SRA 索引</td>
+<td>按供体及细胞类型 pseudobulk；相对细胞比例不等于整胰绝对细胞数或病程</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81608">GSE81608</a></td>
+<td>人胰岛单细胞；公开 RPKM 表约 35.5 MB，并非原始 UMI</td>
+<td>可描述表达，不将 RPKM 输入依赖整数计数的模型</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-5061">E-MTAB-5061</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27667667/">原文</a></td>
+<td>胰岛 scRNA 处理数据与 SDRF 样本/供体表，验证文件入口，不保证整包实测</td>
+<td>用于跨平台候选复核；先去重并核供体、建库和病程来源，不假设每条记录独立</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>横断面供体不能分离病程、药物和死亡/取材效应。</strong> 在 GSE221156 分层核对 HbA1c、BMI/年龄与治疗缺失；按供体及技术批次分析 β 细胞候选，使用来源独立的队列与组织形态量化，不把某细胞比例解释为绝对增减。<a href="https://pubmed.ncbi.nlm.nih.gov/41986506/">原文</a></li>
+<li><strong>分子关联尚未证明增益。</strong> 需要用早期、独立前瞻人群预先固定模型，比较 HbA1c 等临床基线的校准及决策增益，把胰岛取材与临床血液检测分开。<a href="https://pubmed.ncbi.nlm.nih.gov/27667667/">胰岛对照研究</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43040099/">血浆代谢风险原始研究</a></li>
+</ol>
+</main></body></html>

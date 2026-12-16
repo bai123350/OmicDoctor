@@ -1,5 +1,7 @@
 # 重症肌无力｜专题首页
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
 > 证据草稿 · 核对 2026-12-16。以自身免疫型为主，不包括先天性肌无力综合征。 本专题用于健康教育，不替代面诊、处方或急诊评估。

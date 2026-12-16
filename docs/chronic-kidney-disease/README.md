@@ -1,5 +1,7 @@
 # 慢性肾脏病｜专题入口
 
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
 > 证据草稿 · 更新日期 2026-12-09。成人 CKD 总览。病因特异的肾小球病、遗传病、儿童和移植另列。本文不替代医生诊断、个体化治疗或急诊评估。
