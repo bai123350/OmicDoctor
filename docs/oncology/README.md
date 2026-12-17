@@ -1,6 +1,6 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-16：14 个目录分组，118 个编辑单元。**25 个证据首版、1 个研究补充、92 个待写**。首版共有 568 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-17：14 个目录分组，118 个编辑单元。**26 个证据首版、1 个研究补充、91 个待写**。首版共有 583 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
@@ -8,11 +8,7 @@
 
 ## 本轮新增／升级
 
-- [壶腹腺癌](../ampullary-cancer/README.md)：15 个证据节点。
-
-- [甲状腺髓样癌](../medullary-thyroid-carcinoma/README.md)：16 个证据节点。
-
-- [子宫平滑肌肉瘤](../uterine-leiomyosarcoma/README.md)：15 个证据节点。
+- [骨髓增生异常肿瘤](../myelodysplastic-neoplasms/README.md)：15 个证据节点。
 
 
 
@@ -322,7 +318,7 @@
 
 - 待写｜华氏巨球蛋白血症
 
-- 待写｜骨髓增生异常肿瘤
+- [首版｜骨髓增生异常肿瘤](../myelodysplastic-neoplasms/README.md) · [临床](../myelodysplastic-neoplasms/complete-guide.md) · [标志物](../myelodysplastic-neoplasms/biomarker-research.md) · [多组学](../myelodysplastic-neoplasms/omics-research.md) · [横向时间线](../myelodysplastic-neoplasms/paper-discovery-timeline.md)
 
 - 待写｜BCR::ABL1 阴性骨髓增殖性肿瘤（按病种拆分）
 

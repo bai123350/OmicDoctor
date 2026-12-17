@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "原版 IPSS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9058730/",
+    "summary": "按原始细胞、核型及血细胞减少建立风险分层；使用历史定义。"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "AZA-001",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19230772/",
+    "summary": "358 位较高风险患者随机；阿扎胞苷与传统照护中位总生存 24.5 对 15.0 月；不能平移所有现行亚类。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "SF3B1 与环铁粒幼细胞",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21995386/",
+    "summary": "剪接因子突变与特定形态富集，不能只凭一个阳性分子判读。"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "MDS-004",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21753188/",
+    "summary": "del(5q) 输血依赖人群，以连续至少 26 周红细胞输血独立为终点。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "IPSS-R",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22740453/",
+    "summary": "汇总 7,012 位初治患者，细化细胞遗传学与血细胞减少水平。"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "TP53 等位状态",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32747829/",
+    "summary": "双等位失活和单击改变分开，结合拷贝数和杂合性缺失。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "MEDALIST",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31914241/",
+    "summary": "环铁粒幼细胞、输血依赖较低风险，至少 8 周红细胞输血独立 38% 对 13%。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "BMT CTN 1102",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34106753/",
+    "summary": "50–75 岁较高风险，按供者可及分配而非随机，校正三年 OS 47.9% 对 26.6%。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "IPSS-M 分子建模",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38319256/",
+    "summary": "开发 2,957、外验 754，组合 31 基因和传统变量；不是用药预测试验。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "WHO 第五版",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35732831/",
+    "summary": "遗传与形态并用；保留 MDS-IB2。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ICC 分类",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35767897/",
+    "summary": "另设成人 MDS/AML，注意 AML 定义性改变及适用范围。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "COMMANDS 主分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39038479/",
+    "summary": "363 人随机，红细胞输血独立与 Hb 改善的复合终点 60% 对 35%。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "美国 imetelstat 标签",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-imetelstat-low-intermediate-1-risk-myelodysplastic-syndromes-transfusion-dependent",
+    "summary": "限定成人、风险、既往 ESA 和输血需求，区分其他辖区。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国诊疗指南",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13008562/",
+    "summary": "中国专业学会更新诊断、分型、风险与照护流程。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "骨髓空间生态",
+    "source": "https://www.nature.com/articles/s41586-026-11430-6",
+    "summary": "芯活检空间与抽吸 CITE/TCR 是互补层，药物或临床新标志物未验证。"
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-16",
+  "revision": "2026-12-17",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 2；研究补充 0；待写 18"
+      "scope": "首版 3；研究补充 0；待写 17"
     },
     {
       "name": "儿童特有路径",
@@ -483,6 +483,24 @@
         "uterine leiomyosarcoma",
         "子宫LMS"
       ]
+    },
+    {
+      "slug": "myelodysplastic-neoplasms",
+      "title": "骨髓增生异常肿瘤",
+      "language": "zh-CN",
+      "directory": "docs/myelodysplastic-neoplasms/",
+      "guide": "docs/myelodysplastic-neoplasms/complete-guide.md",
+      "biomarkers": "docs/myelodysplastic-neoplasms/biomarker-research.md",
+      "omics": "docs/myelodysplastic-neoplasms/omics-research.md",
+      "timeline": "docs/myelodysplastic-neoplasms/paper-discovery-timeline.md",
+      "milestones": 15,
+      "status": "evidence-draft",
+      "aliases": [
+        "MDS",
+        "骨髓增生异常综合征",
+        "myelodysplastic neoplasms",
+        "myelodysplastic syndromes"
+      ]
     }
   ],
   "research_supplements": [
@@ -543,11 +561,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 25,
-    "evidence_milestones": 568,
+    "first_version_topics": 26,
+    "evidence_milestones": 583,
     "editorial_topics": 118,
     "research_supplements": 1,
-    "planned_topics": 92
+    "planned_topics": 91
   },
   "topic_inventory": [
     {
@@ -1163,7 +1181,8 @@
         {
           "slug": "myelodysplastic-neoplasms",
           "title": "骨髓增生异常肿瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/myelodysplastic-neoplasms/README.md"
         },
         {
           "slug": "myeloproliferative-neoplasms",
