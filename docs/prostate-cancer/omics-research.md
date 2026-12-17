@@ -25,3 +25,17 @@ Blanke 等先用公开单细胞 RNA 与空间转录组识别候选 CAF 状态，
 **如何避免重复验证：** 泛癌 scTME 图谱含 PRG4 发现阶段使用的 GSE141445，也含已用于标志比较的两个系列。使用时先排除重用的样本与供体，不能把图谱全体当成一个新的验证集。[跨癌种 scTME 参考与样本核对](../oncology/shared-sctme-reference.md)
 
 **证据边界：** 研究关联、独立验证、临床适用性分开标注；未重跑原始数据。
+
+## 可用数据集与访问状态
+
+| 数据与来源 | 范围及访问状态 | 使用边界 |
+| --- | --- | --- |
+| [GSE278936](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278936) | 52 条 Visium 归档；Zhang 复用了其中 17 张未治疗切片，独立患者数未确认。[GSM8557980](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8557980) 可先查约 41 MB 矩阵及对应坐标。归档 TAR 是处理后空间材料，不是 FASTQ。 | 用于切片内定位；不把同队列复用当重复验证。 |
+| [EGAD50000000603](https://ega-archive.org/datasets/EGAD50000000603) | Kiviaho 验证队列，32 个标本/8 人，需申请；并非已验证 PRG4 或 MIF。 | 独立供体空间复核候选。 |
+| [GSE141445](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141445) · [HRA000312](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000312) | 同一发现队列的处理矩阵与受控数据路径，不计成两个研究。 | 核同一供体与治疗来源。 |
+
+## 当前研究空白与可检验问题
+
+1. **PRG4 邻域能跨患者、跨病理区室复现吗？** 在外部队列按患者留出，预设同一组织区室内的局部背景和比较窗口；现有相对髓系权重中位数约 1.0191 倍只描述空间关联，不证明细胞接触或 MIF 因果。[原始 Visium 研究](https://www.nature.com/articles/s41467-024-54364-1)
+
+证据与数据访问本轮核对：2026-12-17。

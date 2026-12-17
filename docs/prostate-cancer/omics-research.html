@@ -13,4 +13,15 @@
 <p>Blanke 等先用公开单细胞 RNA 与空间转录组识别候选 CAF 状态，再在两个局限性前列腺癌根治术队列（235 和 240 人）的切除组织中用多重免疫荧光与数字病理测量。这里的结局是术后生化复发（BCR，即以 PSA 等生化指标定义的复发事件），不是影像转移或死亡。两队列单变量 Cox 模型的高组风险比依次为：抗原呈递型 CAF（apCAF）1.78、1.85；炎症型 CAF（iCAF）1.76、2.06。发表摘要报告，两种 CAF 在按术后风险评分 CAPRA-S 调整后仍与 BCR 相关；上列数值不是调整后的 HR。阈值、调整后效应量和临床增量价值未在此核实。这个研究把 RNA 定义推进到组织蛋白和术后结局，但并未验证 Zhang 的 PRG4⁺ 邻域、MIF–CD74 功能或总生存，也不能据此改变随访或用药。<a href="https://pubmed.ncbi.nlm.nih.gov/41588654/">已发表摘要</a> · <a href="https://doi.org/10.1002/path.70023">期刊与补充资料入口</a></p>
 <p><strong>如何避免重复验证：</strong> 泛癌 scTME 图谱含 PRG4 发现阶段使用的 GSE141445，也含已用于标志比较的两个系列。使用时先排除重用的样本与供体，不能把图谱全体当成一个新的验证集。<a href="../oncology/shared-sctme-reference.html">跨癌种 scTME 参考与样本核对</a></p>
 <p><strong>证据边界：</strong> 研究关联、独立验证、临床适用性分开标注；未重跑原始数据。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="可用数据集表"><table><thead><tr><th>数据与来源</th><th>范围及访问状态</th><th>使用边界</th></tr></thead><tbody>
+<tr><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278936">GSE278936</a></td><td>52 条 Visium 归档；Zhang 复用了其中 17 张未治疗切片，独立患者数未确认。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8557980">GSM8557980</a> 可先查约 41 MB 矩阵及对应坐标。归档 TAR 是处理后空间材料，不是 FASTQ。</td><td>用于切片内定位；不把同队列复用当重复验证。</td></tr>
+<tr><td><a href="https://ega-archive.org/datasets/EGAD50000000603">EGAD50000000603</a></td><td>Kiviaho 验证队列，32 个标本/8 人，需申请；并非已验证 PRG4 或 MIF。</td><td>独立供体空间复核候选。</td></tr>
+<tr><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141445">GSE141445</a> · <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000312">HRA000312</a></td><td>同一发现队列的处理矩阵与受控数据路径，不计成两个研究。</td><td>核同一供体与治疗来源。</td></tr>
+</tbody></table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol>
+<li><strong>PRG4 邻域能跨患者、跨病理区室复现吗？</strong> 在外部队列按患者留出，预设同一组织区室内的局部背景和比较窗口；现有相对髓系权重中位数约 1.0191 倍只描述空间关联，不证明细胞接触或 MIF 因果。<a href="https://www.nature.com/articles/s41467-024-54364-1">原始 Visium 研究</a></li>
+</ol>
+<p>证据与数据访问本轮核对：2026-12-17。</p>
 </main></body></html>
