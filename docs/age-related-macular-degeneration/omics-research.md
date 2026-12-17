@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-13。成人 AMD：非新生血管性、地图样萎缩与新生血管性分型 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 核对 2026-12-17。成人 AMD：非新生血管性、地图样萎缩与新生血管性分型 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 ## 单细胞、空间和人群遗传如何组成证据链
 
@@ -22,3 +22,17 @@
 数据复用时，[GSM6173992](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6173992)标题含 0122、文件名含 1022mRet，GEO 年龄 89 岁而 [Liu 表 1](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2022.1079498/full)为 86 岁，保留各自来源，不能据文件名或年龄自行重配。汇总 [GSE291614](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291614)复用了 GSE203499 和 GSE230348，不能作为这两个原始队列的独立验证。
 
 相关专题：[原发性开角型青光眼](../primary-open-angle-glaucoma/README.md) · [2 型糖尿病](../type-2-diabetes/README.md)。
+
+## 可用数据集与访问状态
+
+| 数据与来源 | 范围及访问状态 | 使用边界 |
+| --- | --- | --- |
+| [GSE230348](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230348) | 人黄斑/周边视网膜及脉络膜。示例同前缀 GSM7441350/1351 的两区室不能当两供体；GSM7622362 存在人源与 mm10 表头冲突，先核特征和物种。 | 按供体、区室和部位匹配；不以重复对象夸大 n。 |
+| [GSE262151](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262151) · [GSE312791](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312791) · [GSE318037](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318037) | 扩展数据入口；优先查看 GSE312791 的供体配对；GSE318037 不用于 TIMP3 测量。未逐文件下载。 | 比较同一供体部位差异，先核面板覆盖。 |
+| [PXD080419](https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD080419) | iProX 登记；4 名非病变供体、8 个配对 RPE–脉络膜外植体。培养液合并上下侧；未复核单蛋白检出和单文件可下载。 | 基线区域蛋白参考，不是 AMD 队列或细胞来源证据。 |
+
+## 当前研究空白与可检验问题
+
+1. **能否把 TIMP3 的基质滞留与 RPE 来源分开？** 以患者和区域为单位配对，用独立 AMD 组织验证转录与蛋白位置，再检验 MMP14 活性；不能以健康外植体合并培养液或转录推断证实成纤维细胞响应。[蛋白组登记](https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD080419)
+
+证据与数据访问本轮核对：2026-12-17。

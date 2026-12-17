@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-10。成人溃疡性结肠炎，重点区分症状、内镜、活检与空间标志物。 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 核对 2026-12-17。成人溃疡性结肠炎，重点区分症状、内镜、活检与空间标志物。 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 ## 人体单细胞、空间组学和蛋白证据
 - [Smillie 2019](https://pubmed.ncbi.nlm.nih.gov/31348891/) [SCP259](https://singlecell.broadinstitute.org/single_cell/study/SCP259/intra-and-inter-cellular-rewiring-of-the-human-colon-during-ulcerative-colitis)：366,650 个细胞来自 68 份活检、18 名 UC 与 12 名健康者。供体为生物重复；发炎/不发炎组织不能当不同人。把抗 TNF 治疗关联或纤维细胞状态与独立前瞻验证区分。
@@ -14,3 +14,16 @@
 ## 复用排查顺序
 
 先查每位供者的取样部位、是否活跃、药物及同一患者多块组织；主分析设患者为重复单位。空间数据应按患者和组织区域比较、控制取材与面板，而不是把成千上万细胞当成独立患者。一个数据集重跑或换平台不等于外部验证。现有材料不包含本专题自己的原始矩阵重跑或临床试验。
+
+## 可用数据集与访问状态
+
+| 数据与来源 | 范围及访问状态 | 使用边界 |
+| --- | --- | --- |
+| [GSE336853](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE336853) | 人结肠治疗前 CosMx；16 人（8 应答/8 不应答），8 条 GEO GSM 不是 8 人。[GSM9843768](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9843768) 可先检查约 1.9 KB FOV 表和 14.5 MB 元数据，再取约 147 MB 表达；未做完整 FOV→标本接合或试下全包。 | 按受试者、部位及炎症程度分层，避免将 FOV 当患者。 |
+| [GSE261334](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261334) | 既有外周血队列复用，不是相同治疗问题的独立肠黏膜空间验证。 | 适合检查外周反应线索，不代替肠道外部队列。 |
+
+## 当前研究空白与可检验问题
+
+1. **治疗前空间信号能否增加预测价值？** 固定指标及阈值后，按患者在独立队列验证是否改善临床和内镜基线的预测；横断面推断通信与观察性合并用药关联不能作为治疗因果或更改用药的依据。[CosMx 队列设计](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE336853)
+
+证据与数据访问本轮核对：2026-12-17。

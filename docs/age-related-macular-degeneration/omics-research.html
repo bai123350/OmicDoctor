@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>年龄相关性黄斑变性｜多组学｜OmicDoctor</title><style>body{margin:0;background:#f1f5f9;color:#142844;font:16px/1.75 system-ui,sans-serif}main{margin:auto;max-width:1040px;background:white;padding:clamp(1rem,4vw,2.4rem)}h1{line-height:1.3}h2,h3{margin-top:1.55rem;line-height:1.45}a{color:#195599;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7c50a8;outline-offset:2px}blockquote{padding:.5rem 1rem;margin-inline:0;border-left:4px solid #7457a6;background:#f4f0fa}blockquote p{margin:.2rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aebbd1;padding:.55rem}li{margin:.4rem 0}.scroll{overflow-x:auto;margin:1rem 0;border:1px solid #bdcce0;border-radius:.5rem}.scroll img{display:block;max-width:none}.route img{width:100%;min-width:820px}.axis img{width:auto}</style></head><body><main><h1 id="年龄相关性黄斑变性多组学">年龄相关性黄斑变性｜多组学</h1>
 <p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
 <blockquote>
-<p>证据草稿 · 核对 2026-12-13。成人 AMD：非新生血管性、地图样萎缩与新生血管性分型 本专题用于健康教育，不替代面诊、处方或急诊评估。</p>
+<p>证据草稿 · 核对 2026-12-17。成人 AMD：非新生血管性、地图样萎缩与新生血管性分型 本专题用于健康教育，不替代面诊、处方或急诊评估。</p>
 </blockquote>
 <h2 id="单细胞空间和人群遗传如何组成证据链">单细胞、空间和人群遗传如何组成证据链</h2>
 <p><strong>1. 建立组织与供体层级。</strong><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230348">GSE230348</a> 和 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203499">GSE203499</a> 有人供体神经视网膜和 RPE/脉络膜材料，可按黄斑/周边拆分；独立性先用 donor/eye、GSM、BioSample、发表补表核对，不能从两个 GSE 或多个 punch 推断独立复现。比较病例与对照需分清眼、区域、病例分期、同一供体的配对、死亡到保存时间、细胞/细胞核协议与组织混入。</p>
@@ -13,4 +13,15 @@
 <p><a href="https://doi.org/10.1111/acel.70501">Molins 等表 5</a>比较 4 位年轻和 4 位老龄非视网膜病供体的去细胞 Bruch 膜；TIMP3 老龄／年轻为 16.81 倍（P=0.015），SOSTDC1 为 8.66 倍（P=0.027）。这不是 AMD 病例对照；信号可能来自蛋白在基质中滞留，不能判断是哪个细胞上调。整体基质影响体外 RPE 的结果也不是单个 TIMP3 的扰动。</p>
 <p>数据复用时，<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6173992">GSM6173992</a>标题含 0122、文件名含 1022mRet，GEO 年龄 89 岁而 <a href="https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2022.1079498/full">Liu 表 1</a>为 86 岁，保留各自来源，不能据文件名或年龄自行重配。汇总 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291614">GSE291614</a>复用了 GSE203499 和 GSE230348，不能作为这两个原始队列的独立验证。</p>
 <p>相关专题：<a href="../primary-open-angle-glaucoma/index.html">原发性开角型青光眼</a> · <a href="../type-2-diabetes/index.html">2 型糖尿病</a>。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="可用数据集表"><table><thead><tr><th>数据与来源</th><th>范围及访问状态</th><th>使用边界</th></tr></thead><tbody>
+<tr><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230348">GSE230348</a></td><td>人黄斑/周边视网膜及脉络膜。示例同前缀 GSM7441350/1351 的两区室不能当两供体；GSM7622362 存在人源与 mm10 表头冲突，先核特征和物种。</td><td>按供体、区室和部位匹配；不以重复对象夸大 n。</td></tr>
+<tr><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262151">GSE262151</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312791">GSE312791</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318037">GSE318037</a></td><td>扩展数据入口；优先查看 GSE312791 的供体配对；GSE318037 不用于 TIMP3 测量。未逐文件下载。</td><td>比较同一供体部位差异，先核面板覆盖。</td></tr>
+<tr><td><a href="https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD080419">PXD080419</a></td><td>iProX 登记；4 名非病变供体、8 个配对 RPE–脉络膜外植体。培养液合并上下侧；未复核单蛋白检出和单文件可下载。</td><td>基线区域蛋白参考，不是 AMD 队列或细胞来源证据。</td></tr>
+</tbody></table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol>
+<li><strong>能否把 TIMP3 的基质滞留与 RPE 来源分开？</strong> 以患者和区域为单位配对，用独立 AMD 组织验证转录与蛋白位置，再检验 MMP14 活性；不能以健康外植体合并培养液或转录推断证实成纤维细胞响应。<a href="https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD080419">蛋白组登记</a></li>
+</ol>
+<p>证据与数据访问本轮核对：2026-12-17。</p>
 </main></body></html>
