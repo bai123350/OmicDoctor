@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-16",
+  "review_date": "2026-12-18",
   "status": "evidence-draft",
   "topics": [
     {
@@ -555,6 +555,34 @@
         "MG",
         "myasthenia gravis",
         "重症肌無力"
+      ]
+    },
+    {
+      "slug": "sickle-cell-disease",
+      "title": "镰状细胞病",
+      "path": "docs/sickle-cell-disease/README.md",
+      "milestones": 16,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/sickle-cell-disease/index.html",
+      "aliases": [
+        "sickle cell disease",
+        "SCD",
+        "HbSS",
+        "镰刀型贫血"
+      ]
+    },
+    {
+      "slug": "hypertrophic-cardiomyopathy",
+      "title": "肥厚型心肌病",
+      "path": "docs/hypertrophic-cardiomyopathy/README.md",
+      "milestones": 18,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/hypertrophic-cardiomyopathy/index.html",
+      "aliases": [
+        "hypertrophic cardiomyopathy",
+        "HCM",
+        "HOCM",
+        "梗阻性肥厚型心肌病"
       ]
     }
   ]

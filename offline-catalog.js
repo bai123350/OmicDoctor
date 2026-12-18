@@ -452,6 +452,28 @@ const offlineDiseaseTopics = [
       "重症肌無力"
     ],
     "topicPath": "docs/myasthenia-gravis/index.html"
+  },
+  {
+    "id": "sickle-cell-disease",
+    "name": "镰状细胞病",
+    "aliases": [
+      "sickle cell disease",
+      "SCD",
+      "HbSS",
+      "镰刀型贫血"
+    ],
+    "topicPath": "docs/sickle-cell-disease/index.html"
+  },
+  {
+    "id": "hypertrophic-cardiomyopathy",
+    "name": "肥厚型心肌病",
+    "aliases": [
+      "hypertrophic cardiomyopathy",
+      "HCM",
+      "HOCM",
+      "梗阻性肥厚型心肌病"
+    ],
+    "topicPath": "docs/hypertrophic-cardiomyopathy/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

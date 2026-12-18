@@ -54,6 +54,10 @@
 - [克罗恩病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/crohns-disease/README.md)
 - [原发性开角型青光眼](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/primary-open-angle-glaucoma/README.md)
 
+- [镰状细胞病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/sickle-cell-disease/README.md)
+
+- [肥厚型心肌病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hypertrophic-cardiomyopathy/README.md)
+
 ### 肿瘤
 
 [肿瘤专题总目录与覆盖进度](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oncology/README.md)
