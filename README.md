@@ -52,6 +52,10 @@
 - [克罗恩病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/crohns-disease/README.md)
 - [原发性开角型青光眼](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/primary-open-angle-glaucoma/README.md)
 
+- [镰状细胞病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/sickle-cell-disease/README.md)
+
+- [肥厚型心肌病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hypertrophic-cardiomyopathy/README.md)
+
 ### 肿瘤
 
 [肿瘤专题总目录与覆盖进度](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oncology/README.md)
@@ -90,6 +94,11 @@
 
 - [骨髓增生异常肿瘤（MDS）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/myelodysplastic-neoplasms/README.md)
 
+- [骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/osteosarcoma/README.md)
+- [Wilms 瘤（肾母细胞瘤）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/wilms-tumor/README.md)
+
+- [尤文肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ewing-sarcoma/README.md)
+
 ### 研究补充（非完整指南）
 
 - [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫
@@ -104,3 +113,4 @@
 - [编辑规则与路线图](docs/editorial.md)
 
 当前不是全疾病数据库、临床决策支持工具或用药建议。不要用本站替代当地指南、监管标签或医生判断。未收录不表示没有研究或没有临床证据。
+
