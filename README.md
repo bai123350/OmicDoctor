@@ -50,6 +50,11 @@
 
 - [骨髓增生异常肿瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/myelodysplastic-neoplasms/README.md)
 
+- [骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/osteosarcoma/README.md)
+- [Wilms 瘤（肾母细胞瘤）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/wilms-tumor/README.md)
+
+- [尤文肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ewing-sarcoma/README.md)
+
 ### 研究补充（非完整指南）
 
 - [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫

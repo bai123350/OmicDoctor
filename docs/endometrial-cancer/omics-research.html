@@ -44,4 +44,44 @@
 </table></div>
 <h3 id="从数据到可复现结论的边界">从数据到可复现结论的边界</h3>
 <p>先保留组织学、分型、分期、治疗暴露和取样部位。病例才是人群比较的独立单位；同人两组织、同切片多个 spot 和同一数据二次分析都不可增加独立验证样本量。多模态对齐能提出调控候选、空间邻近能提出细胞协作假说；仍需独立患者、正交测量，以及特定临床问题的外部验证。当前公开空间样本不足以估计免疫治疗个体获益。</p>
+<blockquote>
+<p>数据入口与研究空白核对：2026-12-18。</p>
+</blockquote>
+<h2 id="可用的数据集">可用的数据集</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="可用数据集表"><table>
+<thead>
+<tr class="header">
+<th>数据入口</th>
+<th>建议下载与用途</th>
+<th>不能据此回答</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173682">Regner：GSE173682</a> 和 <a href="https://doi.org/10.1016/j.molcel.2021.10.013">原文 Table 1</a></td>
+<td>原发内膜样起步只取 GSM5276933–GSM5276937 的 RNA，5 名 IA 期原发内膜样病例。先试 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5276933">GSM5276933</a> 的 44.3 MB MTX＋barcode＋feature，避免下载混合约 15.8 GB 包。保留这批样本内质控合格的主要细胞谱系，并查作者标签与 barcode 对照；原始读取按论文受控入口核对。</td>
+<td>不把 22 个 RNA/ATAC 记录作 22 人；不混入卵巢原发、GIST 或取自卵巢转移部位的子宫浆液性癌样本。五例浅表早期病例不能代表全组织学、分期和分子亚型。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278879">Feng：GSE278879</a></td>
+<td>内膜样 snRNA-seq，3 个高级别、2 个中级别、2 个低级别、4 个正常内膜样本记录；最小已核官方入口 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8556537">GSM8556537</a> 列 44.6 MB 处理后矩阵包，另一高分级样本 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8556536">GSM8556536</a> 为 139.2 MB；原始测序另见 PRJNA1169347。</td>
+<td>每组 patient 编号重用，暂不宣称 11 名互不重复供体；先核配对键。适于跨级别／核与细胞差异的敏感性检查，不是浆液性或透明细胞外部验证。仅核对目录，未下载矩阵、验证标签或确认其正式论文。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11306564/">Fang Ren 等 2024</a> / <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006322">HRA006322</a></td>
+<td>论文含 10 例内膜样、4 例浆液性、3 例透明细胞和 1 份非恶性背景样本；数据入口受控，与 2022 年 Ren 内膜样进展队列不同。</td>
+<td>开放论文不等于开放计数。获得许可且核对组织学、取样与批次后，才能测试非内膜样参考。</td>
+</tr>
+<tr class="even">
+<td><a href="https://portal.gdc.cancer.gov/projects/TCGA-UCEC">GDC TCGA-UCEC</a> / <a href="https://docs.gdc.cancer.gov/Data/Bioinformatics_Pipelines/Expression_mRNA_Pipeline/">STAR Counts 说明</a></td>
+<td>Bulk 对照。锁定清单、病例－样本－分装映射、一个原发肿瘤分装／病例与基因 ID；表达单位按实际采用方法选择。</td>
+<td>Bulk 不提供逐病例真实细胞比例，不能作训练参考真值。García-Alonso 健康上皮程序评估不是细胞比例；其浆液性历史分母图注与方法不一致，复用前按 Supplementary Table 3 核对。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ul>
+<li><strong>完整谱系不等于完整组织学。</strong> 对预先限定的原发内膜样分析，保留合格的上皮、免疫、基质、内皮等主要谱系；在挑基因和估计模型前拆开整名供体。按已知比例构建留出供体伪 bulk，改变肿瘤纯度和谱系组成，并对省略一个恶性状态作反事实测试。按谱系报告绝对误差和系统性偏差，不能仅看残差或相关性。跨组织学应用需匹配参考后另验。</li>
+<li><strong>细胞比例、RNA 贡献和状态评分不同。</strong> 例如每恶性细胞 RNA 产量两倍时，60% 恶性细胞可贡献 75% RNA。另一个线性三特征例子：参考三列为单位向量，遗漏的恶性状态为 (0.5,0,0.5)，真值 60% 恶性、25% T、15% 成纤维，拟合恰好得到 30%/25%/45% 且残差为零。该例只证明可识别性问题，不是 TCGA 数据。按方法写清估计量；若有匹配标本，优先用独立病理/空间蛋白供体级检验。两例 GSE251923 或一张 UCEC3 不能验证人群级预测或细胞比例准确率。</li>
+</ul>
 </main></body></html>

@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-17",
+  "revision": "2026-12-18",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -51,7 +51,7 @@
     },
     {
       "name": "骨、软组织与间叶",
-      "scope": "首版 1；研究补充 0；待写 14"
+      "scope": "首版 3；研究补充 0；待写 12"
     },
     {
       "name": "造血与淋巴",
@@ -59,7 +59,7 @@
     },
     {
       "name": "儿童特有路径",
-      "scope": "首版 0；研究补充 1；待写 8"
+      "scope": "首版 1；研究补充 1；待写 7"
     },
     {
       "name": "交叉与少见",
@@ -501,6 +501,57 @@
         "myelodysplastic neoplasms",
         "myelodysplastic syndromes"
       ]
+    },
+    {
+      "slug": "osteosarcoma",
+      "title": "骨肉瘤",
+      "language": "zh-CN",
+      "directory": "docs/osteosarcoma/",
+      "guide": "docs/osteosarcoma/complete-guide.md",
+      "biomarkers": "docs/osteosarcoma/biomarker-research.md",
+      "omics": "docs/osteosarcoma/omics-research.md",
+      "timeline": "docs/osteosarcoma/paper-discovery-timeline.md",
+      "milestones": 17,
+      "status": "evidence-draft",
+      "aliases": [
+        "osteosarcoma",
+        "骨源性肉瘤",
+        "成骨肉瘤"
+      ]
+    },
+    {
+      "slug": "wilms-tumor",
+      "title": "Wilms 瘤（肾母细胞瘤）",
+      "language": "zh-CN",
+      "directory": "docs/wilms-tumor/",
+      "guide": "docs/wilms-tumor/complete-guide.md",
+      "biomarkers": "docs/wilms-tumor/biomarker-research.md",
+      "omics": "docs/wilms-tumor/omics-research.md",
+      "timeline": "docs/wilms-tumor/paper-discovery-timeline.md",
+      "milestones": 18,
+      "status": "evidence-draft",
+      "aliases": [
+        "Wilms tumor",
+        "nephroblastoma",
+        "肾母细胞瘤"
+      ]
+    },
+    {
+      "slug": "ewing-sarcoma",
+      "title": "尤文肉瘤",
+      "language": "zh-CN",
+      "directory": "docs/ewing-sarcoma/",
+      "guide": "docs/ewing-sarcoma/complete-guide.md",
+      "biomarkers": "docs/ewing-sarcoma/biomarker-research.md",
+      "omics": "docs/ewing-sarcoma/omics-research.md",
+      "timeline": "docs/ewing-sarcoma/paper-discovery-timeline.md",
+      "milestones": 13,
+      "status": "evidence-draft",
+      "aliases": [
+        "Ewing sarcoma",
+        "EWSR1-FLI1",
+        "尤文氏肉瘤"
+      ]
     }
   ],
   "research_supplements": [
@@ -561,11 +612,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 26,
-    "evidence_milestones": 583,
+    "first_version_topics": 29,
+    "evidence_milestones": 631,
     "editorial_topics": 118,
     "research_supplements": 1,
-    "planned_topics": 91
+    "planned_topics": 88
   },
   "topic_inventory": [
     {
@@ -1012,12 +1063,14 @@
         {
           "slug": "osteosarcoma",
           "title": "骨肉瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/osteosarcoma/README.md"
         },
         {
           "slug": "ewing-sarcoma",
           "title": "尤文肉瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/ewing-sarcoma/README.md"
         },
         {
           "slug": "chondrosarcoma",
@@ -1208,8 +1261,9 @@
         },
         {
           "slug": "wilms-tumor",
-          "title": "肾母细胞瘤",
-          "status": "planned"
+          "title": "Wilms 瘤（肾母细胞瘤）",
+          "status": "evidence-draft",
+          "path": "docs/wilms-tumor/README.md"
         },
         {
           "slug": "hepatoblastoma",

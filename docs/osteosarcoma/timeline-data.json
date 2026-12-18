@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1986,
+    "lane": "down",
+    "title": "术后多药辅助化疗奠基",
+    "summary": "36 人随机，2 年无复发生存 66% 对 17%；历史小试验，不是现代风险估计。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3520317/"
+  },
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "EOI 多药强化不占优",
+    "summary": "407 人随机、391 合格，长多药方案未相对短双药显示生存优势；仅限试验方案。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9314869/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "COSS 界定预后变量",
+    "summary": "1702 例，高级别四肢/躯干，初诊转移、部位、手术与病理反应等用于分层。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11821461/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "INT-0133 MTP 延长 OS 信号",
+    "summary": "非转移可切除随机检查，6 年 OS 78% 对 70%，不外推转移。",
+    "source": "https://doi.org/10.1200/JCO.2008.14.0095"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "欧洲 Mepact 许可",
+    "summary": "完整切除后，特定非转移高等级人群联用术后多药；不是中美标签。",
+    "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/mepact"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "治疗前转移相关芯片",
+    "summary": "53 份活检，巨噬细胞信号为队列关联，不是激活疗法证实。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21372215/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "WGS 阐明结构变异",
+    "summary": "发现队列 19 人 20 肿瘤样本，独立验证 13 人 14 样本，提示 TP53 结构变化。",
+    "source": "https://doi.org/10.1016/j.celrep.2014.03.003"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "良好反应组 PEG-IFN 维持",
+    "summary": "EURAMOS 随机未确立 EFS 增益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26033801/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "反应不佳不常规加 MAPIE",
+    "summary": "618 人，EFS HR 0.98，毒性升高。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27569442/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "SARC028 单药免疫低响应",
+    "summary": "骨肉瘤 1/22 响应，小型单臂；无普遍免疫适用结论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28988646/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "SARC024 随机二期",
+    "summary": "晚期既治，瑞戈非尼中位 PFS 3.6 对 1.7 月；非总生存证实。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31013172/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "CABONE 单臂二期",
+    "summary": "42 例骨肉瘤有效性评估中 5 例客观应答；无随机对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32078813/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "Zhou 单细胞图谱",
+    "summary": "11 份组织、100,987 细胞，定位异质性与免疫状态。",
+    "source": "https://www.nature.com/articles/s41467-020-20059-6"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "OLIE 随机阴性主要终点",
+    "summary": "81 名；仑伐替尼＋异环磷酰胺/依托泊苷对单用该化疗的 PFS 未达预定标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39418029/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "两原发活检 FFPE Visium",
+    "summary": "Taylor 原位支持，非跨队列/人群推广。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40647416/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国罕见病指南更新",
+    "summary": "骨肉瘤章，分级／专科活检与诊疗。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134454/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "复发试验设计研讨",
+    "summary": "FDA 研讨及设计论文讨论分层和终点，非批准。",
+    "source": "https://doi.org/10.1158/1078-0432.CCR-25-3282"
+  }
+]

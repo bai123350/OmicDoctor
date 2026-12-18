@@ -1,0 +1,93 @@
+[
+  {
+    "year": 1992,
+    "lane": "up",
+    "title": "EWS–ETS 融合发现",
+    "summary": "从染色体易位识别融合，奠定分子诊断的机制基础；不是人群筛查结果。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1522903/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "局限病增加 IE",
+    "summary": "非转移 398 人中 5 年 EFS 69% 对 54%，不能外推至同试验转移组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12594313/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "NKX2.2 转录线索",
+    "summary": "发现融合驱动的下游调控，不能单独凭蛋白染色诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16697960/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "GGAA 微卫星",
+    "summary": "提示融合蛋白如何重塑靶基因表达，不是药物临床验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18626011/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "COG 间隔压缩",
+    "summary": "568 名合格局限病例，5 年 EFS 73% 对 65%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23091096/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "STAG2 与 TP53",
+    "summary": "112 份样本全基因组分析并扩展验证；不构成单独用药依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25223734/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "中国儿童和青少年诊疗规范",
+    "summary": "中国历史规范入口；旧 ESFT 命名不替代新版分子分类。",
+    "source": "https://wjw.xinjiang.gov.cn/hfpc/ylzl/201909/4b7dd181b9124e14ae2448d0e2720b58.shtml"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "单细胞内异质性",
+    "summary": "PDX 等提示融合活性相关程序；模型不等于独立临床患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32049009/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "一线增加 VTC 阴性",
+    "summary": "非转移 COG III 期，给间隔压缩骨架增加 VTC 未改善生存。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34652968/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "欧洲 EE2012",
+    "summary": "640 人随机，3 年 EFS 67% 对 61%，随机对象为该试验符合条件的初诊患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36522207/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "抗原呈递与免疫微环境",
+    "summary": "11 人 18 份原发组织，不可把组织或细胞当作独立患者。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10595530/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "初治人肿瘤转录异质性",
+    "summary": "7 位初治患者单细胞研究；转录与推断 CNV 不等于纵向克隆实验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40029262/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "SARC037 I/II 期",
+    "summary": "37 位复发/难治患者，II 期 ORR 33%；开放单臂，未证明随机生存获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41991689/"
+  }
+]

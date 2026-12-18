@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wilms 瘤（肾母细胞瘤）｜多组学与数据 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:1rem 1rem 3rem}a{color:#164e83;overflow-wrap:anywhere}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{background:#fff8e9;padding:.5rem 1rem;border-left:4px solid #866327}figure,.table-wrap{max-width:100%;margin:1rem 0;overflow:auto}figure{background:#fff;border:1px solid #c3d1e0;border-radius:.5rem;padding:.3rem}figure img{display:block;max-width:none;height:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #bac8d7;padding:.45rem;text-align:left}th{background:#dae9f7}li{margin:.35rem 0}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #72528a}</style><body><main><h1 id="wilms-瘤肾母细胞瘤多组学与数据">Wilms 瘤（肾母细胞瘤）｜多组学与数据</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学与数据</a> · <a href="paper-discovery-timeline.html">横向论文时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-18。限教育与科研阅读，不替代专科评估。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table-wrap" tabindex="0" aria-label="证据表"><table>
+<thead>
+<tr class="header">
+<th>入口</th>
+<th>可用证据与起步文件</th>
+<th>限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://gdc.cancer.gov/about-data/publications/TARGET-WT-2017">TARGET-WT 原文数据页</a></td>
+<td>2017 分析为 117 高危发现病例与 651 靶向验证病例；发现组其中 112 mRNA-seq、114 miRNA-seq、115 甲基化、80 WGS/37 WXS，模态分母不同。先下载开放文件清单，按病例×样本类型×标本匹配；受控文件经 dbGaP Authorized Access。</td>
+<td>发现为以后出现复发的有利组织学或弥漫间变高危，不能把 117 直接称为 117 份复发组织，也不能将 GDC 计划页总体数、验证数和各模态相加当人数。</td>
+</tr>
+<tr class="even">
+<td><a href="https://gdc.cancer.gov/about-data/publications/MP2PRT-WT-2022">MP2PRT-WT</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9244995/">Gadd 2022</a></td>
+<td>AREN03B2 复发研究；51 人复发样本 WGS，其中 45 人有配对诊断样本，另 31 人的复发标本做靶向验证。可先查文章补表的片段级拷贝数、样本 QC 与项目文件访问标签；原始序列不能一概宣称免授权。</td>
+<td>38/51 复发标本、21/45 可获得原发标本有 1q 增益，不是 45 对逐例转换比例。不是 TARGET-WT 全部病例，也不自动保证不同研究无重叠。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273662">GSE273662</a> · <a href="https://insight.jci.org/articles/view/188078">Adam 2026</a></td>
+<td>9 份初治且有利组织学肿瘤（71,098 核），5 份组织学正常外观的癌旁肾（4 配对、1 另外）；另用公开 17 周胎肾 4 个重复建参照。作者给 GEO 和补充标志物/病理表；未实测矩阵下载。</td>
+<td>胎肾重复不报成四个独立供体；癌旁非健康儿童取样；9 份不是复发、间变或化疗后队列。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200256">GSE200256</a> 及 <a href="https://scpca.alexslemonade.org/projects/SCPCP000006">ScPCA SCPCP000006</a></td>
+<td>GEO 有 40 条冻存肿瘤单核样本记录；ScPCA 本轮列 43 条可下载样本，含单核和 Visium，可选处理对象，样本标题须核对同病例的不同区/技术重复。</td>
+<td>两个入口有重用，不能相加或当互为外部验证；门户记录数非患儿数，未全量下载和逐文件对齐。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178349">GSE178349</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10369255/">原文</a></td>
+<td>3 个传统 Visium 条目 GSM5388190–92，其中两份 Wilms 肿瘤标本及一份正常人胎肾参照；从 GEO 先选单标本，核表达、组织图和坐标同源再分析。</td>
+<td>spot 不是细胞、胎肾不是年龄匹配对照；两份肿瘤不能验证人群预后或给药反应。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>原发到复发：</strong> 用 MP2PRT-WT 相同患儿配对、仅 WGS 一致测定和净度敏感性，检验 1q 增益与治疗/复发位置关系。无匹配样本不得补零；原发单块阴性不能排除既存小克隆。随后在连续入组独立队列测试术前/术中/随访 ctDNA 能否提前、可重复检测且减少临床负担，不能用 DNA 关联替代前瞻结局。</li>
+<li><strong>耐药究竟是病人差异还是克隆改变：</strong> 以独立患儿为统计单元，比较治疗前/后带病理定位的母细胞区；snRNA 注释用参考、病理和免疫染色交叉核验。胎肾前体相似和伪时间不证明真正起源；不能从蛋白或 RNA 标志物表达推出有可治疗的 NTRK 融合或任何药物获益。</li>
+<li><strong>标志物能否改变方案：</strong> 在 COG 先期诊断材料与 SIOP 化疗后材料中分别锁定阈值、测定纯度、模型和外部验证，比较 EFS/OS、心肾迟发毒性及加疗带来的真实净益。仅与复发相关不足以判定会从某种药获益。</li>
+</ol>
+</main></body></html>

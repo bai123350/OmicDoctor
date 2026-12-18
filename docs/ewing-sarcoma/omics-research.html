@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>尤文肉瘤｜多组学与数据 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:1rem 1rem 3rem}a{color:#164e83;overflow-wrap:anywhere}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{background:#fff8e9;padding:.5rem 1rem;border-left:4px solid #866327}figure,.table-wrap{max-width:100%;margin:1rem 0;overflow:auto}figure{background:#fff;border:1px solid #c3d1e0;border-radius:.5rem;padding:.3rem}figure img{display:block;max-width:none;height:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #bac8d7;padding:.45rem;text-align:left}th{background:#dae9f7}li{margin:.35rem 0}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #72528a}</style><body><main><h1 id="尤文肉瘤多组学与数据">尤文肉瘤｜多组学与数据</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学与数据</a> · <a href="paper-discovery-timeline.html">横向论文时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-18。限教育与科研阅读，不替代专科评估。</p>
+</blockquote>
+<p>融合蛋白调控 GGAA 微卫星附近增强子及表达网络；融合存在、融合程序强度、细胞状态和独立遗传克隆是不同概念。<a href="https://pubmed.ncbi.nlm.nih.gov/18626011/">Gangwal</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32049009/">Aynaud</a>。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table-wrap" tabindex="0" aria-label="证据表"><table>
+<thead>
+<tr class="header">
+<th>数据入口</th>
+<th>样本和推荐用途</th>
+<th>访问边界与核对</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243347">GSE243347</a> / <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10595530/">Visser 2023</a></td>
+<td>11 位患者、18 份原发组织；含治疗前和治疗暴露后；CEL-seq2 分析抗原呈递细胞。</td>
+<td>GEO 列板级计数与注释；如 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7783792">GSM7783792</a> 的板级记录。作者注明原始测序因隐私未公开。板不是人；未经下载验证。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277083">GSE277083</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/40029262/">Clin Cancer Res 2025</a></td>
+<td>论文主分析 7 位未经治疗患者的原发肿瘤；原发组织和血液分开。</td>
+<td>GEO 公开按细胞的计数及元数据，如 primary metadata 881.1 KB；汇总原始计数文件不是 FASTQ，且可能包含最终质控排除样本。先对样本键和最终过滤名单，不能按 GSM 算独立人。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130025">GSE130025</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/32049009/">Cell Reports 2020</a></td>
+<td>混合患者材料、PDX 与其他实验；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130023">GSE130023</a> 的 3 个 C1 PDX 与 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130024">GSE130024</a> 的 5 个 Chromium PDX 有共同 PDX-84。</td>
+<td>先用 GEO 样本清单核同克隆、平台和实验类型；不是 8 个独立 PDX 更不是 8 名患者。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE322640">GSE322640</a> / <a href="https://www.nature.com/articles/s41591-026-04340-7">SARC037</a></td>
+<td>复发/难治、治疗相关的分子关联子研究，可探索融合程序的药效学变化。</td>
+<td>登记可追溯；文件、区域/患者映射和可分析配对未实测。不要把全部 37 位试验患者当有效配对组学分母。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>转录状态还是遗传克隆？</strong> 将患者整体留出；按供体做伪 bulk，区分参考正常细胞、细胞周期与融合程序；以匹配 DNA/拷贝数和正交原位数据测试，勿凭 RNA 推断 CNV 或伪时间直接断定克隆演化。</li>
+<li><strong>细胞免疫关联是否适用于不同方案？</strong> 用独立患者的匹配初诊、诱导后与复发标本，保持部位及治疗史；对预测的抗原呈递改变做蛋白/功能复核。近邻和通讯分数不是功能，重用 GSE243347 不算外部验证。</li>
+<li><strong>早期药效标志物能否预测患者获益？</strong> 在有明确给药时间、匹配活检及盲法终点的独立试验预注册融合程序。分开报告可分析分母、配对缺失原因、缓解及生存；不能从单臂相关读数推断优于对照或已批准。</li>
+</ol>
+</main></body></html>
