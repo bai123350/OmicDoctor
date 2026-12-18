@@ -1,0 +1,142 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "TNF 受体融合蛋白试验",
+    "summary": "原始随机试验：Moreland TNFR:Fc 连续3个月，180名难治RA四臂（安慰剂与三个剂量），最高剂量 ACR20 75% vs 安慰剂14%；是概念验证非全民疗效与长期安全",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9219699/"
+  },
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "瓜氨酸化与自身抗体",
+    "summary": "Schellekens 基础血清学：瓜氨酸化决定簇为相关自身抗体识别关键，奠定检测思路；不能等同后续试剂性能",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9421490/"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "ATTRACT 抗 TNF 研究",
+    "summary": "ATTRACT：428名MTX治疗仍活动的RA，背景继续MTX；第30周四种英夫利西单抗方案ACR20约50–58% vs 安慰剂+MTX20%；同一研究后续结构结局不重复计",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10622295/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "环瓜氨酸肽抗体检测",
+    "summary": "Schellekens 环瓜氨酸肽抗体实验比较线性与环状检测，临床队列对照估计的敏感/特异度不是每款试剂，也不能不看先验风险",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10643712/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "发病前保存血清研究",
+    "summary": "Nielen 使用确诊前保存的献血者血清，RF和/或抗CCP可在有症状前出现；病例回溯与高风险预测价值不同于无症状普筛",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14872479/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "TICORA 达标治疗",
+    "summary": "TICORA 单盲随机111人，按活动频繁复评和调药比常规照护结局更好；原文疾病活动缓解 36/55 vs 9/55，报告原阈值不能冒作当代Boolean",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15262104/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "ACR/EULAR 分类标准",
+    "summary": "ACR/EULAR 分类，10分架构及滑膜炎前提，帮助在结构破坏前统一早期研究入组",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20872595/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "ORAL Standard",
+    "summary": "ORAL Standard：甲氨蝶呤背景、717人、托法替布/阿达木/安慰剂；6月 ACR20 对安慰剂有改善，但试验未正式设计证明直接头对头非劣",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22873531/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "滑膜多模态细胞图谱",
+    "summary": "Zhang 51份 RA/OA 人滑膜样本，scRNA+质谱流式+bulk，富集 THY1+HLA-DRA-high 亚衬里成纤维、IL1B+单核、ITGAX+TBX21+ B、PDCD1+Tph/Tfh。Fig4 所见细胞关联不等于个体诊断；51是组织样本，不说人人都有完整多模态",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31061532/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "模型滑膜成纤维分层",
+    "summary": "Croft 区分成纤维层：小鼠模型干预/移植支持 FAPα+THY1+（亚衬里）偏炎症，FAPα+THY1−（衬里）偏损伤；人组织观察不等于在人开展干预。GSE129087 是小鼠，不误标人",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31142839/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "R4RA 组织分层随机试验",
+    "summary": "R4RA：164随机，TNF治疗反应不足，比较利妥昔与托珠；组织学B细胞少主分析16周 CDAI50 17/38 vs 23/41，p=.31；RNA重分类亚组可见信号，不取代主结果、不做常规伴诊。2022机制论文是同试验  ；原始  、RNA E-MTAB-11611",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33485455/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ORAL Surveillance 安全性",
+    "summary": "ORAL Surveillance：4362 人、≥50岁且另有≥1心血管危险因素，托法替布合并剂量 vs TNFi：MACE 3.4% vs 2.5%（HR1.33 [0.91–1.94]）；排除非黑色素瘤皮肤癌的癌症 4.2% vs 2.9%（HR1.48 [1.04–2.09]）；未达到预设非劣，不能照搬到年轻低风险或所有分子等量风险",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35081280/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "多祖源 GWAS",
+    "summary": "Ishigaki 多祖源GWAS，5祖源共276,020份病例/对照样本，不是276,020名RA；124风险位点34新，候选机制及PRS非确诊或现行筛查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36333501/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "AMP 组织单细胞表型",
+    "summary": "AMP Nature 滑膜 CITE-seq+组织学，79供体，>314,000细胞，6类细胞构成表型 CTAP；同人bulk与CITE比较仅6/7一致，外部R4RA/PEAC bulk投射并非前瞻选药验证",
+    "source": "https://doi.org/10.1038/s41586-023-06708-y"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "STRAP／STRAP-EU",
+    "summary": "STRAP/STRAP-EU：226随机、223 ITT，既往没有bDMARD，用超声引导活检；B细胞少者16周ACR20 46/77(60%)（依那西普+托珠分组分析）vs 26/44(59%)（利妥昔），OR1.02 [0.47–2.17]；不支持简单B细胞组织分层作为通用选药。期刊2023卷期，PubMed后录，勿写成2024原始节点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38251532/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "APIPPRA 高风险人群",
+    "summary": "APIPPRA：专科高危成人有血清抗体及炎性关节痛，既往无临床滑膜炎，213随机；12月主复合终点7/110 vs30/103；24月进展RA 27/110 vs 38/103，不推广普筛/预防处方。2026 ALTO 是同试验长期随访（不是新独立队列），提示最多4年有延迟信号而非治愈",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38364839/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国 2024 管理指南",
+    "summary": "中国2024指南（循证更新、非原始试验），10个临床问题",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39482070/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "STRAP 同试验转录组",
+    "summary": "STRAP 深度分析（同试验标本，非新头对头试验），滑膜转录组按治疗响应寻找候选签名；模型结果不改2023主要结论",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40603860/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "滑膜空间多组学",
+    "summary": "组织空间多组学：12个商业滑膜FFPE组织块（6 RA、3 OA、3健康，仅人口学元数据）；用Visium、Xenium、CosMx、蛋白空间/组织学，Fig5不同成纤维分布，代表样本 RA3层状明显；不是所有组织都进各平台，Visium QC排除RA1/RA2/NH1/NH2，CosMx RA5失败。每个平台配对同批组织并非独立患者重复；按组织计，非按细胞，候选靶基因先核对实际panel。原文明确报告两存档，但本轮GEO直接页访问受限，不能承诺文件已测：Visium GSE347797、Xenium GSE347958，CosMx不误认同一GEO",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42964403/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "EULAR 2025 版正式发表",
+    "summary": "EULAR更新正式发表：五总原则九条建议，按反应与风险调整",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41826212/"
+  }
+]

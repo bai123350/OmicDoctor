@@ -1,0 +1,100 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "MYOC 家系研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9005853/",
+    "summary": "家系定位与致病变异，不能推为一般人群单基因诊断"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "正常眼压降压研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9780094/",
+    "summary": "正常眼压型也可受益；读结果须注意白内障对视野的影响"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "OHTS 高眼压转归",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12049574/",
+    "summary": "1,636 人：五年 POAG 概率治疗 4.4% 对观察 9.5%"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "EMGT 早期治疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12365904/",
+    "summary": "早期显性病例降压和进展比较，与高眼压预防不同"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "UKGTS 视野结局",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25533656/",
+    "summary": "516 名开角病例，拉坦前列素对安慰剂"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "LiGHT 初始激光",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30862377/",
+    "summary": "初始 SLT 对滴眼液，英国医疗系统与适用人群"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "房水流出五物种细胞图谱",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7229661/",
+    "summary": "人类 6 供体、7 眼；细胞类型与眼压机制线索"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "ANGPTL7 稀有保护变异",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32369491/",
+    "summary": "队列遗传关联不能代替人体药物试验"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国青光眼指南",
+    "source": "https://gpedu.yiigle.com/uploads/guide_html/中国青光眼指南（2020年）.html",
+    "summary": "涵盖房角、眼压、视神经、治疗和随访"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "跨祖源 POAG 127 位点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33627673/",
+    "summary": "人群关联与细胞功能候选，不能独立确诊"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "LiGHT 六年同队列随访",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36122660/",
+    "summary": "2022 年线上首发、2023 年卷期；眼压控制和疾病进展，非独立重复"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "TAGS 五年初始手术",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38199528/",
+    "summary": "期刊卷期年；453 位晚期开角患者，不能推广到早期"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "欧洲青光眼学会第六版",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41026937/",
+    "summary": "地域指南，长期结构与功能监测"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "遗传与成像风险模型",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42495699/",
+    "summary": "严格和宽病例定义分开；不替代面诊和视野"
+  }
+]

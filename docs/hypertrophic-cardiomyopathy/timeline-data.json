@@ -1,0 +1,128 @@
+[
+  {
+    "year": 1990,
+    "lane": "up",
+    "title": "家系 MYH7 证据",
+    "summary": "大家系肌球蛋白重链错义变异将 HCM 与肌节相连，不代表所有病例",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1975517/"
+  },
+  {
+    "year": 1995,
+    "lane": "up",
+    "title": "家族性 MYBPC3",
+    "summary": "家系定位/测序支持肌球蛋白结合蛋白 C 参与 HCM，不将所有变异判作致病",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7493025/"
+  },
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "MYBPC3 截短型变异",
+    "summary": "梳理基因结构及预测截短变异，后续仍需基因和变异层证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9048664/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "ESC HCM 专病指南",
+    "summary": "将成人 5 年猝死风险工具纳入管理，当代使用对照 2023 版与适用人群",
+    "source": "https://academic.oup.com/eurheartj/article/35/39/2733/853385"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "CMR 晚期钆增强",
+    "summary": "多中心观察队列支持纤维化负荷与猝死风险相关，不能单独定 ICD",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25092278/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "SHaRe 长期负担",
+    "summary": "4591 例登记患者、2763 例已基因分型，比较长期结局，不代表普通社区",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30297972/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "EXPLORER-HCM",
+    "summary": "251 名成人有症状梗阻型，30 周临床复合应答优于安慰剂，非猝死终点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32871100/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "常见变异与易感性",
+    "summary": "2780 HCM 与 47486 对照，定位 12 个显著位点，不能用 PGS 确诊",
+    "source": "https://www.nature.com/articles/s41588-020-00764-0"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "心肌能量与线粒体组学",
+    "summary": "探索组织代谢、转录和超微结构变化；终末组织和分层样本有选择性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34672721/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "人左室单核图谱",
+    "summary": "15 HCM、11 DCM、16 非衰竭供体，晚期共性不等于同病",
+    "source": "https://www.nature.com/articles/s41586-022-04817-8"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "VALOR-HCM",
+    "summary": "已转诊减容的 112 人短期减少继续符合或接受减容，不外推无症状病例",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35798455/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国成人诊疗指南",
+    "summary": "按中国成人筛查、病因、风险、管理与家系照护，非儿科用药标签",
+    "source": "https://doi.org/10.3969/j.issn.1000-3614.2023.01.001"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SEQUOIA-HCM",
+    "summary": "282 人、24 周峰值摄氧量改善，非所有 HCM 与长期生存",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2401424"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ODYSSEY-HCM",
+    "summary": "非梗阻型随机研究两共同主要终点均未达显著，不沿用梗阻型获益",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "MAPLE-HCM",
+    "summary": "175 名有症状梗阻成人主动对照单药试验，不能推断其降低猝死",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2504654"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ACACIA-HCM",
+    "summary": "517 名成人有症状非梗阻型，36 周 aficamten 改善摄氧量与健康问卷两端点，非标签批准或长期生存证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "FDA 玛伐凯泰儿科标签",
+    "summary": "扩至有症状梗阻型儿科 ≥30 kg，试验实际为 44 名符合其入组规格的青少年，不适用于中国标签",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214998s013lbl.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "DCM 与 HCM 遗传方向",
+    "summary": "病例间汇总比较揭示相反的常见遗传效应及心肌细胞富集，并非细胞功能扰动试验或临床 PGS 验证",
+    "source": "https://www.nature.com/articles/s41588-026-02862-x"
+  }
+]

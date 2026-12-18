@@ -1,0 +1,142 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "美沙拉嗪维持缓解对照试验",
+    "summary": "264 名缓解至少 1 月的患者随机观察 6 个月，对照为安慰剂；该试验是维持证据，不用于急性重症诱导",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8533995/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "ACT 1／2 抗 TNF 试验",
+    "summary": "两组独立试验证实选定活动期成人的短期临床应答；应答不等于缓解",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16339095/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "IL23R 与 IBD 遗传关联",
+    "summary": "发现设计非 UC 单独起步；随后在独立克罗恩病或 UC 队列核验关联",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17068223/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "UC 的 1p36、12q15 遗传关联",
+    "summary": "复查独立人群后识别关联区，不能从位点直接推出个人病因",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19122664/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "GEMINI 1 抗整合素",
+    "summary": "诱导阶段第 6 周应答与维持第 52 周缓解不共用分母",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1215734"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "OCTAVE 口服 JAK 抑制",
+    "summary": "两项诱导加独立维持随机化，评价选定中重度活动性成人，不是长期风险通用判断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28467869/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "UNIFI 抗 IL-12/23",
+    "summary": "8 周诱导、44 周维持是不同阶段，维持是有应答人群",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31553833/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "VARSITY 头对头",
+    "summary": "维得利珠单抗与阿达木单抗的 52 周临床缓解优效不等于无激素缓解优效",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31553834/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Smillie 人结肠单细胞图谱",
+    "summary": "30 人、68 标本、366,650 细胞三种分母不可互换",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31348891/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "Parikh 人上皮单细胞",
+    "summary": "发炎及未发炎样本先核配对，用作组织上皮状态参考",
+    "source": "https://doi.org/10.1038/s41586-019-0992-y"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "STRIDE-II 达标治疗共识",
+    "summary": "结合症状、炎症指标和内镜结局；组织学用于判断缓解深度，并未确立为正式治疗目标",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33359090/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "中国城镇职工人群负担",
+    "summary": "2013–2016 年年龄标化患病率由 8.72 升至 17.24 每十万人；不代表当前全民患病率",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35957856/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "AGA 已确诊 UC 标志物",
+    "summary": "150 μg/g 放在症状缓解的随访场景，不是初诊界线",
+    "source": "https://gastro.org/clinical-guidance/the-role-of-biomarkers-for-the-management-of-ulcerative-colitis-uc/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "LUCENT IL-23p19 试验",
+    "summary": "诱导 24.2% 对 13.3%；应答者再随机维持 49.9% 对 25.1%",
+    "source": "https://doi.org/10.1056/NEJMoa2207940"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国西安指南刊出",
+    "summary": "标题年份 2023，正式刊出 2024；疾病范围、临床活动度与内镜评分不同",
+    "source": "https://doi.org/10.3760/cma.j.cn101480-20240123-00017"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ECCO 诊断随访指南",
+    "summary": "诊断与已确诊监测分开，按个体风险处理并发症和肿瘤监测",
+    "source": "https://doi.org/10.1093/ecco-jcc/jjaf106"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Xenium 空间治疗反应线索",
+    "summary": "同 TMA 跨平台不是独立队列；外部 bulk 的 GALT 签名未显著",
+    "source": "https://www.jci.org/articles/view/202488"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "FAM3 与高尔基体糖基化",
+    "summary": "人类 Fig.5 单细胞用了 16 人的旧数据子集，机制实验与人体证据分开",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43126866/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "国家医保目录公布米吉珠单抗条款",
+    "summary": "中国 NHSA 条目 337–338，2027 年 1 月生效，有既往治疗应答与耐受限制",
+    "source": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=95cee7b0c6544c0390fd4263456b5afd.pdf#page=153"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ECCO 成人药物治疗指南",
+    "summary": "按病情、既往用药、合并症、安全性和可及性选药；疗法并非可直接排序",
+    "source": "https://academic.oup.com/ecco-jcc/article/20/7/jjag066/8726617"
+  }
+]

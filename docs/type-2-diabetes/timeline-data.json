@@ -1,0 +1,98 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "大庆研究",
+    "summary": "糖耐量受损人群的饮食运动干预。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9096977/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "UKPDS 33",
+    "summary": "强化降低微血管复合结局；非死亡结论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9742976/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "DPP",
+    "summary": "3,234 人；生活方式降低高危组发病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11832527/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "EMPA-REG",
+    "summary": "高风险群心血管结局证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26378978/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "胰岛单细胞",
+    "summary": "供者与细胞分别计数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27667667/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "大庆长期随访",
+    "summary": "同一研究；发病中位延后 3.96 年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31036503/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "胰岛开放染色质",
+    "summary": "34 名供者，多种代谢状态。",
+    "source": "https://doi.org/10.1038/s41588-023-01397-9"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "多祖源 GWAS",
+    "summary": "逾 250 万人，611 个位点。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937372/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FLOW",
+    "summary": "2 型糖尿病合并 CKD 的结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38785209/",
+    "sourceId": "PMID:38785209",
+    "studyId": "NCT03819153",
+    "evidenceType": "randomized-trial"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国基层指南",
+    "summary": "确诊、随访与转诊。",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112138-20250924-00572"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "Bandesh 胰岛单细胞图谱",
+    "summary": "48 位供体，245,878 细胞；β 细胞 511 个基因同时达到 FDR 及效应量门槛，非临床诊断试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41986506/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ADA/EASD 共识",
+    "summary": "管理路径更新，不是新随机试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42825923/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "饮食模式相关代谢指纹",
+    "summary": "5 个前瞻队列、21,474 名参与者；发病分析 14,060 人，记录 1,832 例。风险关联更强不等于临床预测增量或因果",
+    "source": "https://doi.org/10.1038/s42255-026-01671-0",
+    "sourceId": "DOI:10.1038/s42255-026-01671-0",
+    "evidenceType": "observational-cohort"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "year": 1981,
+    "lane": "down",
+    "title": "鼻 CPAP 观察",
+    "summary": "早期生理干预显示可解除阻塞，不是长期事件试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/6112294/"
+  },
+  {
+    "year": 1993,
+    "lane": "up",
+    "title": "Wisconsin 人群睡眠监测",
+    "summary": "提供中年美国样本估计，不当作中国患病率",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8464434/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "Sleep AHEAD",
+    "summary": "合并肥胖和 2 型糖尿病中的随机生活方式干预，区分 AHI 与临床事件",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19786682/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "STAR 舌下神经刺激",
+    "summary": "选择性纳入且整体以单臂队列为主，不代表通常使用者全部获益",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24401051/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "口腔矫治指南",
+    "summary": "倾向定制可调整装置、牙医监测与复查",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26094920/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "SAVE 心血管终点",
+    "summary": "2,717 人，未见复合心血管终点显著下降；不否定症状获益",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1606599"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "AASM 成人诊断",
+    "summary": "指南明确 HSAT 受限和阴性检查后转 PSG 条件",
+    "source": "https://aasm.org/wp-content/uploads/2017/07/diagnostic-testing-OSA.pdf"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "低氧负担在线发表",
+    "summary": "两个观察队列的面积型低氧指标与心血管死亡，非诊断替代；纸刊 2019",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30376054/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "AASM 成人 PAP",
+    "summary": "用客观诊断、治疗监测和依从性支持指导选择",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30736887/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "皮下脂肪转录组",
+    "summary": "横断面和 PAP 前后配对必须分别分析",
+    "source": "https://academic.oup.com/sleep/article/43/6/zsz314/5686164"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "FinnGen GWAS 先在线",
+    "summary": "登记表型及 BMI 分层分析，不是基因诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33243845/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "SAMS 多平面外科随机试验",
+    "summary": "适用于特定中重度且常规器械治疗失败的人群",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32886102/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "MVP 遗传异质性",
+    "summary": "关注祖源、性别和就诊记录决定的样本构成",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36989840/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "PAP 心血管个体数据荟萃",
+    "summary": "ITT 阴性结果与依从性亚群关联分开",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/2810031"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SURMOUNT-OSA 双试验",
+    "summary": "52 周肥胖中重度成人 AHI 改善，不能当 PAP 替代或预防心脑结局试验",
+    "source": "https://doi.org/10.1056/NEJMoa2404881"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "FDA 肥胖成人 OSA 适应证",
+    "summary": "美方监管事件区别于中国适应证与报销",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "多组学 MR 候选",
+    "summary": "替代资源支持部分候选，不能替代患者生理检测",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42821293/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国成人 OSA 诊治指南（2025）",
+    "summary": "2026-03-12 出版，年份与名称区分",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41820035/"
+  }
+]

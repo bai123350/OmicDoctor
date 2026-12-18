@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1986,
+    "lane": "down",
+    "title": "PROPS 随机证实儿童感染风险下降",
+    "summary": "PROPS 随机证实儿童感染风险下降；按当时试验场景，不直接外推个体停药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3086721/"
+  },
+  {
+    "year": 1995,
+    "lane": "down",
+    "title": "MSH（299 名成人）证明羟基脲降低年疼痛危象中位数（2.5 vs 4.5）",
+    "summary": "MSH（299 名成人）证明羟基脲降低年疼痛危象中位数（2.5 vs 4.5）。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7715639/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "STOP 130 名高危儿童随机",
+    "summary": "STOP 130 名高危儿童随机，异常 TCD 后规律输血降低首次卒中。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9647873/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "小鼠干预 HbF 沉默",
+    "summary": "小鼠干预 HbF 沉默，提供体内机制，非患者疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21998251/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "BABY HUG",
+    "summary": "肾/脾共主要终点未达，疼痛等次要结局改善。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21571150/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "定位调节 HbF 的红系 BCL11A 增强子",
+    "summary": "定位调节 HbF 的红系 BCL11A 增强子。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24115442/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "TWiTCH",
+    "summary": "筛选儿童在 TCD 流速维持非劣效，不能自行以羟基脲替换输血。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26670617/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "L-谷氨酰胺 3 期比较危象",
+    "summary": "L-谷氨酰胺 3 期比较危象；不是所有 Hb 表型或首选顺序的证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30021096/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "人骨髓 CD34+ 单细胞",
+    "summary": "人骨髓 CD34+ 单细胞，5 名 SCD 等小样本。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133181"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ASH 发布脑血管与输血等专题指南",
+    "summary": "ASH 发布脑血管与输血等专题指南。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189278/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "美国批准 Casgevy、Lyfgenia",
+    "summary": "美国批准 Casgevy、Lyfgenia，初批均 ≥12 岁；适用条件并不相同。",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "CLIMB 初报 44 名输注、30 名可评价主要终点中 29 名达到连续 ≥12 个月无严重 VOC",
+    "summary": "CLIMB 初报 44 名输注、30 名可评价主要终点中 29 名达到连续 ≥12 个月无严重 VOC；单臂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38661449/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "红细胞变形与内皮炎症微流控研究",
+    "summary": "红细胞变形与内皮炎症微流控研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39178344/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "WHO 儿童与青少年指南",
+    "summary": "WHO 儿童与青少年指南；FDA 新批 Casgevy SCD ≥2 岁且复发 VOC；美国正式撤销 voxelotor NDA。三个独立事件。",
+    "source": "https://www.who.int/publications/i/item/9789240122666"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "12-15 CLIMB SCD-121/131 终报延长观察：58 启动动员、46 输注、45/45 可评价者达到 ≥12 月免严重 VOC（95% CI 92.1–100%）",
+    "summary": "12-15 CLIMB SCD-121/131 终报延长观察：58 启动动员、46 输注、45/45 可评价者达到 ≥12 月免严重 VOC（95% CI 92.1–100%），非普遍治愈。与 2024 是同一试验的随访，亦不能当 2–11 岁儿童试验。",
+    "source": "https://www.nature.com/articles/s41591-026-04802-y"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "12-11 HIBISCUS 2 期同行评议",
+    "summary": "12-11 HIBISCUS 2 期同行评议，12-15 同登记 3 期会议；未批准，避免把 3 期新闻当全文。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43172227/"
+  }
+]

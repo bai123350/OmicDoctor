@@ -1,0 +1,163 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "人类先天瘦素缺陷与严重早发肥胖",
+    "summary": "Montague等，2名亲缘个体的极低瘦素与纯合LEP变异；病例生物学，不能外推普通成人肥胖",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9202122/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "FTO常见位点与BMI变异",
+    "summary": "Frayling等人群遗传关联及复制；单个位点不是个体诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17434869/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "SOS手术长期结局",
+    "summary": "2010例手术/2037例匹配常规照护，前瞻非随机；长期死亡下降关联并非RCT因果，且术式反映当时实践",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17715408/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "Look AHEAD：代谢获益不等于心血管复合终点改善",
+    "summary": "肥胖/超重合并T2D，随机强化生活方式vs糖尿病支持教育；主心血管终点未显著减少。不能解读为生活方式毫无价值",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23796131/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "FTO位点的IRX3/IRX5机制",
+    "summary": "人脂肪前体细胞与模型支持调控产热，不是靶向治疗已证实",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26287746/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "STEP 1：司美格鲁肽与体重终点",
+    "summary": "1,961名无糖尿病成人，68周体重约−14.9% vs −2.4%；两组均生活方式干预；无外推到所有人或心血管事件结论",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33567185/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "STEP 1延伸：停药后维持难题",
+    "summary": "非原试验全体，随访子集；停药且结束研究指定生活方式支持后一年平均回升原下降约2/3。不意味着人人必反弹",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35441470/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "SURMOUNT-1：替尔泊肽与体重终点",
+    "summary": "2,539无糖尿病成人，72周三个随机组−15.0%、−19.5%、−20.9%，安慰剂−3.1%；与STEP 1不作跨试验头对头",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35658024/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "Emont人/鼠白脂肪单细胞/核图谱",
+    "summary": "Fig.1c人166,129个细胞/核，鼠另分，只有人snRNA队列含VAT；组织和技术不可互换",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35296864/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "SELECT：既有心血管病人群的二级预防证据",
+    "summary": "17,604名≥45岁、既有CVD、BMI≥27、无糖尿病；复合心血管终点6.5% vs 8.0%，HR 0.80 [0.72–0.90]，平均随访39.8月；不可推及无既往CVD的初级预防，停药性不良事件也更多",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "Hinte 减重后的脂肪组织记忆",
+    "summary": "人术前术后残留转录信号，表观机制和复胖挑战较直接证据来自小鼠",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39558077/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国国家卫健委肥胖症诊疗路径",
+    "summary": "中国成人BMI≥28，结合腰围、共病与功能而非BMI单独决定治疗；药物与手术均需专业评估",
+    "source": "https://app.www.gov.cn/govdata/gov/202410/21/520851/article.html"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "Miranda：人白脂肪细胞状态与空间生态位",
+    "summary": "70人/171,247细胞/核跨模态，区分各模态分母、复用Emont的公开参照与新样本",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40634602/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "六祖源两生物库研究标注稀有候选",
+    "summary": "839,110人，13个基因关联；风险异质性与携带者分母需核查，不做常规诊断",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41168175/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "国际专家委员会提出“临床肥胖”",
+    "summary": "共识框架区分组织功能受损和保留，非随机干预证据，注意论文附有勘误，不以旧版文本代替当前",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39824205/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "GLORY-1：中国成人玛仕度肽随机试验",
+    "summary": "610人、48周，双主终点均在32周，主要统计估计纳入提前停药和新减重治疗；区别试验入组/BMI与本地标签",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40421736/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "SURMOUNT-5：同试验内的药物头对头",
+    "summary": "无糖尿病成人，72周−20.2% vs −13.7%；开放标签设计，不能由体重终点推出心血管结局优劣",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40353578/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "体脂分布的候选循环蛋白",
+    "summary": "UK Biobank的蛋白组、临床、遗传及内脏脂肪量；候选/模型，未给临床通用阈值",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42979714/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国肥胖共病指南",
+    "summary": "合并至少一种疾病的成年人，管理同时关注糖尿病、心血管、MASLD、OSA、骨关节炎、PCOS等；无共病人群不机械套用",
+    "source": "https://doi.org/10.3760/cma.j.cn112137-20260819-02029"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "临床/临床前肥胖四国队列验证",
+    "summary": "844,108成年人；BMI与综合体测不一致，实际临床病程和治疗获益仍需进一步研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43015459/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "GLORY-2：中国成人9mg玛仕度肽研究",
+    "summary": "461人、基线BMI≥30、16%合并T2D；60周治疗策略估计−16.65%/−1.50%（组间−15.15百分点 [−17.22,−13.09]），试验≠批准标签，无硬心血管终点",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/2850143"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "TRIUMPH-1：三受体激动剂三期",
+    "summary": "无糖尿病成人随机，80周几个试验组按论文估计−17.6%/−23.7%/−25.0% vs −3.9%；务必标明研究性证据，不能跨试验比较或推荐用药。TRIUMPH-2人群是T2D另见 ；TRIUMPH-5 2026-12-07仅企业披露头条，不在临床推荐/时间线计入",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2604169"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国FDA批准口服orforglipron",
+    "summary": "4月1日美国批准特定成人长期体重管理，非中国批准结论。FDA的3月Wegovy HD列药物章节，避免时间线同类堆砌",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+  }
+]

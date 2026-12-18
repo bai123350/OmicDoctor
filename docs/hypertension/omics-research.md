@@ -1,0 +1,49 @@
+# 高血压｜多组学与数据复用
+
+**[可用数据集与研究空白](datasets-and-gaps.md)**
+
+[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
+
+> 证据草稿 · 更新日期 2026-12-08。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
+
+## 01｜GWAS 找到什么，又没有找到什么？
+
+Evangelou 等 2018 对逾百万主要欧洲血统参与者整合收缩压、舒张压和脉压，报告 535 个新位点；2024 年另一逾百万人研究报告 113 个新位点并改进血压多基因评分。两篇可以用于追溯发现沿革，不能假定参与者完全独立；位点不等于致病基因，发现祖源和临床验证人群也不可混为一谈。将 PRS 用于另一人群前需独立校准，不能拿研究评分替代袖带读数或诊室确认。[2018 原始研究](https://pubmed.ncbi.nlm.nih.gov/30224653/) · [2024 原始研究](https://pubmed.ncbi.nlm.nih.gov/38689001/)
+
+## 02｜从遗传位点接到人肾，是同一信号还是共享邻域？
+
+人肾遗传推断研究使用多达 700 份人肾样本，将肾组织 RNA/蛋白等分子表型与血压遗传信号连接，并尝试利用三维染色质和肾脏表观信息优先排序。TWAS/PWAS 的模型预测表达不是逐个人测量所得；共定位提示共享统计信号，不证明增加/减少某蛋白能治疗疾病。另一个研究使用 659 份显微分离的人肾样本，以细胞比例与基因型的交互做细胞型 eQTL；这种定位与分选细胞直接验证不同，也不把样本数默认为供体人数。[2024 肾脏跨组学](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950894/) · [人肾细胞型调控原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9338440/)
+
+## 03｜Qiu 等 Science 2026：三种模型，不能当作三组人
+
+模型是血管紧张素 II 处理小鼠、盐敏感大鼠和自发性高血压大鼠。数据仓报告 658,013 个 snRNA-seq 核与 170,819 个 snATAC-seq 核；这是组学观测量，不是动物或独立个体人数，也不把两者总加后称为配对细胞数。读图先看模型、器官、供体和对照，再看细胞比例变化与同一细胞类型内转录变化。多模型方向一致是线索更稳定，仍要区分物种、造模原因以及压力暴露与靶器官损伤；没有人的前瞻性验证，不能称为人的诊断标志物。原文、公开数据和中文原图导读分开记录。[Science](https://doi.org/10.1126/science.aea6187) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42594205/) · [NCBI PRJNA1279170](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1279170) · [作者处理后对象](https://zenodo.org/records/20059464) · [PaperExp 相关解读](https://www.omic.asia/#/paper/cross-organ-hypertension-single-cell-2026)
+
+## 04｜复用及证据缺口
+
+分析建议先核对对象的动物 ID、样本重复、物种/组织和测量层；以动物而非核作统计单位，比较同组织、同模型、同细胞型，对小样本比例和稀有群保留不确定性。若再连人群 GWAS，先核对同源基因映射和祖源，分清共定位、纠正多重比较、功能干预与临床外部验证。首版未下载重跑矩阵，未把动物单核和人肾 bulk 样本合并，尚未系统核查人类纵向空间组学或药物前后配对队列；无证据的格子暂不补写。
+
+## 可用数据集与访问状态
+
+| 队列 | 可获取数据 | 怎么用及边界 |
+| --- | --- | --- |
+| [PRJNA1279170](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1279170) · [Science](https://pubmed.ncbi.nlm.nih.gov/42594205/) | Ang II 小鼠、Dahl 盐敏感大鼠、SHR，六组织；登记 658,013 RNA 与 170,819 ATAC 谱，123 个 SRA 实验、96 个 BioSample、约 1.20 TB 序列索引 | 建动物–组织–时间–文库表，不把实验或核当动物，不混小鼠与大鼠；部分 PBMC 为[整细胞 RNA](https://www.ncbi.nlm.nih.gov/sra/SRX32467101%5Baccn%5D)。处理矩阵/空间坐标未核实 |
+| [GSE210898](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210898) | 3 位高血压肾病患者人肾 scRNA；118.3 MB 的公开计数压缩包，不是 FASTQ，未实测整包；对照来自外部数据 | 核候选的肾细胞来源；不同批数据不可将差异全归因高血压 |
+| [Keaton GWAS](https://www.nature.com/articles/s41588-024-01714-w) | 1,028,980 名欧洲祖源参与者；[收缩压](https://www.ebi.ac.uk/gwas/studies/GCST90310294)、[舒张压](https://www.ebi.ac.uk/gwas/studies/GCST90310295)、[脉压](https://www.ebi.ac.uk/gwas/studies/GCST90310296)汇总统计，不含个体原始值 | 可做祖源匹配 LD 的共定位/富集，不直接证明中国人群预测或组织表达 |
+| [SPRINT BioLINCC](https://biolincc.nhlbi.nih.gov/studies/sprint/) | 9,361 名高心血管风险无糖尿病或卒中史成人随机；需申请临床与 MRI、MIND 等子研究数据 | 诊疗结局不等同组织机制，各子研究分母另列 |
+
+## 当前研究空白与可检验问题
+
+1. **人高血压本身与继发肾损伤难分。** 对三模型共有信号先核动物层重复，再在人肾按同期肾功能、药物和病因分层，用非高血压肾病及非晚期高血压作对照；三份病肾不够建立特异性。[人肾登记](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210898)
+2. **状态是原因、损伤还是药物反应？** 模型时间点与人体动态血压、药物及肾功能纵向记录分别检验先后。有条件用同组织空间 RNA/蛋白验证，不把位置重叠当通讯；SPRINT 无跨器官人体单细胞，不能搭配解释成直接中介证据。[Science](https://pubmed.ncbi.nlm.nih.gov/42594205/) · [SPRINT](https://biolincc.nhlbi.nih.gov/studies/sprint/)
+
+## 给药证据补充｜大鼠肾皮质 RAS 回路
+
+[Harrap 等，Cardiovascular Research 2024，PMID 38501595](https://pubmed.ncbi.nlm.nih.gov/38501595/) 在自发性高血压大鼠 10–14 周龄给予氯沙坦，并在 14 周龄与 20 周龄分别与同龄 SHR 载体组比较。肾皮质 bulk RNA-seq 报告 Ren 在给药中约为对照 6 倍（P < 0.0001）；停药 6 周后则低约 23%（P = 0.03）。肼屈嗪组用于帮助区分单纯降压作用；培哚普利另属 ACE 抑制比较。20 周龄另有甲基化和免疫染色结果，所见共现不证实因果中介。
+
+**研究空白：**这是按年龄取材的组间比较，不是同一只动物反复取肾，不是给药后的单细胞数据。要定位 Ren 来源、区分近球小体颗粒细胞的状态与细胞组成，并判断候选上游甲基化变化，需在合规模型中做分组、同龄对照与细胞层测量，并与匹配人群证据独立核对。不把动物停药观察当作人的停药建议。与上方 Qiu 图谱是两项独立研究，不拼成同一序列。
+
+## 两种降压药的转录响应不同｜心脏内皮
+
+[Nelson 等，Fig. 6C](https://journals.physiology.org/doi/full/10.1152/physiolgenomics.00111.2017)：成年雄性 BPH/2J 小鼠治疗 14 日，分离心脏内皮细胞做靶向 qPCR（载体 4、氯沙坦 3、氨氯地平 4）。相比载体，两药均使 Gdf15 增加；氯沙坦下调 Tbxa2r，氨氯地平下调 Lepr 及 Klf15，其中 Klf15 方向更远离 BPN/3J 正常血压参考。两药在该时间点血压差异未检出，未经等效性设计，不等于疗效相同。仅为小样本、10 个选定转录本，不能把 RNA 当作药物结合、蛋白或纤维化逆转。
+
+同文 [GSE104530](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104530) 的 9 个 bulk RNA-seq 文库为成年 BPH、幼年 BPH、成年 BPN × 3，仅适合背景比较；尽管数据集摘要提及氨氯地平，样本表没有给药组，不能在该矩阵上直接计算药效。与前一节的 SHR 肾皮质研究不是相同模型、组织或随访。

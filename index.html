@@ -7,10 +7,10 @@
 <header class="mast"><div class="wrap"><strong>OmicDoctor</strong><span>疾病证据图谱</span><small>v0.1 · 研究版</small></div></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">疾病知识库 / EVIDENCE ATLAS</div><h1>从疾病机制<br>读到临床证据。</h1><p>按疾病把病因、标志物、诊断、治疗和研究进展串起来。每条结论可回到原始来源。</p>
-<label for="query">搜索疾病、英文名或别名</label><input id="query" type="search" placeholder="试试：高血压、HbA1c、pTau217" autocomplete="off"><p class="notice">科研与教育用途，不提供个人诊断或处方。临床资料以各地最新版指南和监管标签为准。</p></section>
+<label for="query">搜索疾病、英文名或别名</label><input id="query" type="search" placeholder="试试：慢性肾脏病、eGFR、HbA1c" autocomplete="off"><p><a href="docs/diseases/index.html">常见病专题目录（本草稿离线可读）</a> · <a href="https://github.com/bai123350/OmicDoctor#疾病专题">全部专题（GitHub 草稿，需联网）</a></p><p class="notice">科研与教育用途，不提供个人诊断或处方。临床资料以各地最新版指南和监管标签为准。</p></section>
 <section aria-label="疾病目录"><h2>疾病目录 <small id="count" aria-live="polite"></small></h2><div id="results" class="cards"></div></section>
 <article id="detail" hidden tabindex="-1"></article>
 <noscript>请启用 JavaScript 浏览疾病条目。</noscript>
 </main><footer class="wrap">OmicDoctor · 首版条目不代表全量覆盖</footer>
-<script src="catalog.js" defer></script><script src="app.js" defer></script>
+<script src="offline-catalog.js" defer></script><script src="catalog.js" defer></script><script src="app.js" defer></script>
 </html>

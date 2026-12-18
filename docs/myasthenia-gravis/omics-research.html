@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重症肌无力｜多组学｜OmicDoctor</title><style>body{margin:0;background:#f1f5f9;color:#142844;font:16px/1.75 system-ui,sans-serif}main{margin:auto;max-width:1040px;background:white;padding:clamp(1rem,4vw,2.4rem)}h1{line-height:1.3}h2,h3{margin-top:1.55rem;line-height:1.45}a{color:#195599;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7c50a8;outline-offset:2px}blockquote{padding:.5rem 1rem;margin-inline:0;border-left:4px solid #7457a6;background:#f4f0fa}blockquote p{margin:.2rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aebbd1;padding:.55rem}li{margin:.4rem 0}.scroll{overflow-x:auto;margin:1rem 0;border:1px solid #bdcce0;border-radius:.5rem}.scroll img{display:block;max-width:none}.route img{width:100%;min-width:820px}.axis img{width:auto}</style></head><body><main><h1 id="重症肌无力多组学">重症肌无力｜多组学</h1><p><a href="datasets-and-gaps.html">可用数据集与研究空白</a></p>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-16。以自身免疫型为主，不包括先天性肌无力综合征。 本专题用于健康教育，不替代面诊、处方或急诊评估。</p>
+</blockquote>
+<h2 id="遗传血液与胸腺各能说明什么">遗传、血液与胸腺各能说明什么</h2>
+<p>2022 GWAS 为 1,873 位 AChR 阳性病例与 36,370 对照，CHRNA1 是遗传位点，CHRNB1 为 TWAS 预测，不是患者活检测表达。2024 合并发现与复现报告 12 个全基因组显著独立信号；祖源、年龄、抗体亚型会影响外推。PRS 不能确诊。<a href="https://pubmed.ncbi.nlm.nih.gov/35074870/">2022</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39537604/">2024</a></p>
+<p>PBMC 单细胞 39,243 为细胞不是患者，CD180− B 与病情相关不能作诊断。<a href="https://pubmed.ncbi.nlm.nih.gov/34521820/">原文</a>；GSE227835 为血清阴性人群血液单细胞登记，配套血浆蛋白 CD22 不等于同细胞双测，未核实逐人配对或蛋白文件，不宣称可复现。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227835">GEO</a></p>
+<p>2026 胸腺和血液配对研究两位病例：血 9,701、胸腺 23,846 个细胞；两位对照只有血 6,930 个细胞。缺同组织健康对照，不能把组织差异归结于疾病；未确认可重算的空间坐标，不能称空间共定位。复核先按供体和组织分组，记录免疫治疗和抗体亚型，供体过少只作描述。<a href="https://pubmed.ncbi.nlm.nih.gov/41758503/">原始研究</a></p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="可用数据集表"><table>
+<thead>
+<tr class="header">
+<th>队列</th>
+<th>可获取与分母</th>
+<th>适合问题</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227835">GSE227835</a></td>
+<td>人血清阴性 MG 的 PBMC scRNA，GEO 公开登记；配套血浆蛋白下载及逐人对应未实测</td>
+<td>比较患者层 B 细胞状态而非细胞独立；蛋白与 RNA 不是同细胞双测</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41758503/">胸腺/血液 scRNA 研究</a></td>
+<td>2 位病例配对血 9,701 细胞、胸腺 23,846 细胞；另两对照仅血 6,930 细胞。仅列原文，未核能否直接下载原始计数</td>
+<td>只能描述跨组织状态；无健康胸腺，不可认定疾病特异或空间共定位</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35074870/">AChR 阳性 GWAS</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39537604/">合并研究</a></td>
+<td>2022 年 1,873 病例、36,370 对照；可核论文与报告的汇总变异，个体级和全汇总包未实测</td>
+<td>先分起病年龄、祖源与抗体类型，不把遗传表达预测当组织活检</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>胸腺状态与血液关联的病因特异性不足。</strong> 先在独立同组织人群、AChR/MuSK 分层和治疗前后明确配对，控制激素、胸腺瘤及取材指征。每位患者，而非细胞数，构成推断单位。<a href="https://pubmed.ncbi.nlm.nih.gov/41758503/">原文</a></li>
+<li><strong>血清阴性候选何时能为诊断增益？</strong> CD22 或特定 B 细胞需要在包含非 MG 接头病与肌病的前瞻诊断队列，先测定预注册阈值再比较既有抗体/电生理。暂无可核的空间矩阵，不用血液推导空间定位。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227835">GSE227835</a></li>
+</ol>
+</main></body></html>

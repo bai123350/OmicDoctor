@@ -1,0 +1,28 @@
+# 哮喘｜横轴研究时间线
+
+[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
+
+> 证据草稿 · 核对 2026-12-09。成人哮喘诊疗为主，明确与慢阻肺以及儿童阈值的边界。 本页不替代诊断、处方或急诊评估。
+
+上方为疾病机制、流行病学、标志物或多组学；下方为试验、预防、临床与指南。**同一年共用刻度，仅有节点的年份占一格，间距不代表实际时长。** 图后可逐条阅读、核对原始出处。指南、会议报告、原始研究分开看，不等同于完整系统综述。
+
+![横轴研究时间线：上方是发现，下方是临床节点](images/research-timeline.svg)
+
+- **1997｜FACET 规则治疗强化**（临床／预防）：852 人在 ICS 导入后随机，评估规律加用福莫特罗与 ICS 剂量；不是现代按需 ICS-福莫特罗试验。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/9358137/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20FACET%20%E8%A7%84%E5%88%99%E6%B2%BB%E7%96%97%E5%BC%BA%E5%8C%96)
+- **2003｜START 早期 ICS**（临床／预防）：7,241 人、近期起病的轻度持续哮喘；早期低剂量布地奈德降低严重哮喘相关事件，不能当成所有哮喘的单一处方。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/12672309/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20START%20%E6%97%A9%E6%9C%9F%20ICS)
+- **2014｜MENSA 抗 IL-5**（临床／预防）：美泊利珠单抗作为既有治疗上的加用方案，随机证据来自有反复发作的重度嗜酸性哮喘，不外推到普通轻症。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/25199059/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20MENSA%20%E6%8A%97%20IL-5)
+- **2018｜SYGMA 1 按需抗炎缓解**（临床／预防）：轻症中按需布地奈德-福莫特罗比按需特布他林改善哮喘控制周数，但规律布地奈德的症状控制更好。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/29768149/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20SYGMA%201%20%E6%8C%89%E9%9C%80%E6%8A%97%E7%82%8E%E7%BC%93%E8%A7%A3)
+- **2018｜SYGMA 2 与每日 ICS 比较**（临床／预防）：按需组合对严重发作的指标达到非劣效，但不是症状控制等效；不同终点分别解读。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/29768147/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20SYGMA%202%20%E4%B8%8E%E6%AF%8F%E6%97%A5%20ICS%20%E6%AF%94%E8%BE%83)
+- **2019｜Pividori 发病年龄 GWAS/TWAS**（发现／组学）：小儿起病与成人起病有共同及不同遗传信号，共用 UK Biobank 对照，不可当作独立验证。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/31036433/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20Pividori%20%E5%8F%91%E7%97%85%E5%B9%B4%E9%BE%84%20GWAS/TWAS)
+- **2019｜Vieira Braga 人肺单细胞图谱**（发现／组学）：下气道哮喘样本提示杯状/富黏液上皮及免疫状态改变；稳态横断面图谱不是挑战试验。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/31209336/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20Vieira%20Braga%20%E4%BA%BA%E8%82%BA%E5%8D%95%E7%BB%86%E8%83%9E%E5%9B%BE%E8%B0%B1)
+- **2019｜Novel START 成人轻症**（临床／预防）：开放标签随机试验，按需组合对比按需沙丁胺醇总发作率 0.195 比 0.400 次/人年；严重事件 9 比 23 是另一个终点。 [原始来源](https://www.nejm.org/doi/full/10.1056/NEJMoa1901963) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20Novel%20START%20%E6%88%90%E4%BA%BA%E8%BD%BB%E7%97%87)
+- **2019｜中国成人 CPH 横断面**（临床／预防）：全国性横断面估计反映调查时期，不是当前患病率，也不能据此推断危险因素的因果。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/31230828/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E4%B8%AD%E5%9B%BD%E6%88%90%E4%BA%BA%20CPH%20%E6%A8%AA%E6%96%AD%E9%9D%A2)
+- **2021｜NAVIGATOR 靶向 TSLP**（临床／预防）：特泽利尤单抗在成人及青少年重度未控制哮喘随机试验降低年化发作；不替代轻症基础方案。 [原始来源](https://www.nejm.org/doi/full/10.1056/NEJMoa2034975) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20NAVIGATOR%20%E9%9D%B6%E5%90%91%20TSLP)
+- **2023｜Alladina 人气道过敏挑战单细胞**（发现／组学）：8 供体、21 刷取文库；提示 IL9 表达的 Th2 等状态，不能把 52,152 个细胞当成受试者数量。 [原始来源](https://doi.org/10.1126/sciimmunol.abq6352) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20Alladina%20%E4%BA%BA%E6%B0%94%E9%81%93%E8%BF%87%E6%95%8F%E6%8C%91%E6%88%98%E5%8D%95%E7%BB%86%E8%83%9E)
+- **2024｜SWIFT-1/2 德莫奇单抗**（临床／预防）：两项 3A 期试验在选定重度嗜酸性人群的年化发作率比为 0.42 和 0.52；入组血嗜酸粒细胞阈值不是国内医保处方条款。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/39248309/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20SWIFT-1/2%20%E5%BE%B7%E8%8E%AB%E5%A5%87%E5%8D%95%E6%8A%97)
+- **2025｜中国专科指南（题名 2024 年版）**（临床／预防）：见刊年与题名版次分开；用于中国专科诊断与分级治疗。 [原始来源](https://doi.org/10.3760/cma.j.cn112147-20240724-00428) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E4%B8%AD%E5%9B%BD%E4%B8%93%E7%A7%91%E6%8C%87%E5%8D%97%EF%BC%88%E9%A2%98%E5%90%8D%202024%20%E5%B9%B4%E7%89%88%EF%BC%89)
+- **2025｜DIRECTION 亚洲 3 期**（临床／预防）：401 随机、400 治疗/分析，约 77% 在中国入组；52 周发作率比 0.26（95% CI 0.17–0.39）；<150/μL 四分组估计的 CI 跨 1，不宜宣称低值亚组效应已确证。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/40782846/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20DIRECTION%20%E4%BA%9A%E6%B4%B2%203%20%E6%9C%9F)
+- **2026｜CD97/ADGRE5 与 2 型炎症**（发现／组学）：机制论文复用 Alladina GSE193816 人单细胞数据，不算独立人体复现。 [原始来源](https://www.nature.com/articles/s41467-026-76948-9) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20CD97/ADGRE5%20%E4%B8%8E%202%20%E5%9E%8B%E7%82%8E%E7%97%87)
+- **2026｜中国基层诊疗与管理指南**（临床／预防）：规范基层识别、监测和转诊，参考了 GINA 2025；与同年发布的新版 GINA 分开引述。 [原始来源](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn114798-20250621-00792) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E4%B8%AD%E5%9B%BD%E5%9F%BA%E5%B1%82%E8%AF%8A%E7%96%97%E4%B8%8E%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%97)
+- **2026｜GINA 策略更新**（临床／预防）：成人阳性舒张反应使用基线增加 ≥12% 且 ≥200 mL；炎症指标和肺功能回答不同问题。 [原始来源](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=29) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20GINA%20%E7%AD%96%E7%95%A5%E6%9B%B4%E6%96%B0)
+- **2026｜国家医保目录公布**（临床／预防）：11 月 14 日公布，2027 年 1 月 1 日执行；重度哮喘与重度嗜酸性哮喘支付范围不同，付款规则不是批准或疗效结论。 [原始来源](https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E7%9B%AE%E5%BD%95%E5%85%AC%E5%B8%83)

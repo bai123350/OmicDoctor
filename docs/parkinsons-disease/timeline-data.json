@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "SNCA 家系变异",
+    "source": "https://doi.org/10.1126/science.276.5321.2045",
+    "summary": "特定家系中发现 α-突触核蛋白基因变异，将遗传线索连到病理靶点；并非多数病例的诊断依据。"
+  },
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "路易小体 α-突触核蛋白",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9278044/",
+    "summary": "人体病理显示路易小体含 α-突触核蛋白，不能把沉积直接等同个体运动症状。"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "Braak 尸检病理分期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12498954/",
+    "summary": "根据脑组织病理分布提出阶段模型，尸检横断面不等于每位患者都遵循相同传播顺序。"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "ELLDOPA 左旋多巴试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15590952/",
+    "summary": "361 人早期随机试验；症状评分和影像亚组未给出同一病程解释。"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "脑深部电刺激随机试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16943402/",
+    "summary": "156 位进展期和重运动症状人群，临床获益与手术风险须同时看，不代表治愈。"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "GBA1 多中心遗传关联",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19846850/",
+    "summary": "多中心病例对照支持葡糖脑苷脂酶相关变异与 PD 风险相关；风险不是高外显率诊断。"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "MDS 临床诊断标准",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26474316/",
+    "summary": "先确认运动迟缓加肌强直或静止性震颤，再以支持、排除及警示条目判断。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "中国帕金森病诊断标准",
+    "source": "https://cmab.yiigle.com/uploads/guide_html/%E4%B8%AD%E5%9B%BD%E5%B8%95%E9%87%91%E6%A3%AE%E7%97%85%E7%9A%84%E8%AF%8A%E6%96%AD%E6%A0%87%E5%87%86%282016%E7%89%88%29.html",
+    "summary": "结合国内实践和 MDS 框架，强调病史查体、排除及动态临床判断。"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "血 NfL 鉴别研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28179466/",
+    "summary": "三前瞻队列比较 PD 和非典型综合征；不是 PD 专属分子。"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "大样本 GWAS 扩展至 90 个风险信号",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31701892/",
+    "summary": "78 个区域；纳入代理病例，风险信号不等于独立人群可诊断。"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "LEAP 延迟开始左旋多巴",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30673543/",
+    "summary": "第 80 周组间临床评分变化无显著差异，不能证明该药改变病程。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "AAN 早期运动症状治疗指南",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8672433/",
+    "summary": "需要对症治疗时优先考虑左旋多巴，并比较不同药物的风险。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "单核与空间发现易损多巴胺神经元亚群",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35513515/",
+    "summary": "SOX6/AGTR1 亚型定位于黑质腹侧，病例组含 PD/路易体病供体，不是血检标记。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "PPMI 脑脊液 αSyn-SAA",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37059509/",
+    "summary": "1,123 人横断面；PD 敏感度 87.7%，健康对照特异度 96.3%，亚型异质。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "NSD-ISS 生物学研究分期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38267190/",
+    "summary": "将病理、功能信号与功能状态连接；用于研究和试验，不取代临床诊断。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "皮肤磷酸化 α-突触核蛋白",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/2816441",
+    "summary": "PD 阳性 89/96；其他突触核蛋白病也可阳性，不能单独判病种。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "五脑区 snRNA/WGS 图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39580497/",
+    "summary": "100 位死后供体，多区联合观察病理阶段和组学，重复组织不是独立个体。"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "利司那肽 II 期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38598572/",
+    "summary": "早期已治疗 PD 主要运动终点有信号，同时有胃肠道不良反应，需后续验证。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "艾塞那肽 III 期未改善主要运动终点",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39919773/",
+    "summary": "96 周停药运动评估无获益，不把糖尿病治疗药物直接用作 PD 治疗。"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "多巴胺能前体细胞 I 期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40240592/",
+    "summary": "12 人开放标签主要看安全耐受；PET 信号不等于临床治愈或持久疗效。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "日本附条件、限期批准 raguneprocel",
+    "source": "https://www.mhlw.go.jp/content/10808000/001687611.pdf#page=21",
+    "summary": "特定现有药物治疗不足者的运动症状适应证；非 bemdaneprocel，不能外推为大陆准入或已证明长期疗效。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "PADOVA 抗 α-突触核蛋白 IIb 期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42208564/",
+    "summary": "586 人；主要终点 HR 0.84（95% CI 0.69–1.01），未达到，探索证据支持继续研究。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国帕金森病治疗指南第五版",
+    "source": "https://doi.org/10.3760/cma.j.cn113694-20260101-00001",
+    "summary": "对各病程、运动与非运动并发症、药物与非药物管理作循证更新。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "东亚中脑单核与空间组学",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42928249/",
+    "summary": "整合 snRNA、Visium 和遗传风险；空间每组只有一位供体，是区域机制线索。"
+  }
+]

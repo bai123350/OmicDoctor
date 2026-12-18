@@ -1,0 +1,219 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "建立累积器官损伤指数",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8607884/",
+    "summary": "SLICC/ACR 建立并初步验证不可逆损伤记录，和一次就诊的疾病活动分开"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "Euro-Lupus 低剂量诱导",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12209517/",
+    "summary": "90 名增殖性 LN 患者随机对比低／高剂量静脉环磷酰胺方案，初期未显著区分肾结局；不可将该人群外推至所有病例"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "血清抗体可先于确诊",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14561795/",
+    "summary": "130 名后来确诊者中 115 名在诊断前已有至少一类所测自身抗体；这是回顾性储存血清，不是无症状 ANA 阳性者风险"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "ALMS 评估肾炎诱导",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19369404/",
+    "summary": "随机比较霉酚酸酯与静脉环磷酰胺，未证实总体主要肾应答上前者更优；和维持期试验是不同问题"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "BLISS-52 检验 B 细胞靶向",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21296403/",
+    "summary": "活动性且自身抗体阳性的 SLE，标准治疗加用贝利尤单抗；第 52 周的 SRI 是非肾炎特异复合终点，不能外推至严重器官受累"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "SLICC 重订研究分类",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22553077/",
+    "summary": "综合临床与免疫证据，并单列特定组织证实的肾炎路径；分类标准不是筛查规则"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "LN 病理活动与慢性指数修订",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29459092/",
+    "summary": "ISN/RPS 细化组织病理术语和修订 NIH 活动／慢性指数，作为专科分层而非单纯尿检分类"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "EULAR/ACR 加权研究分类",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31383717/",
+    "summary": "ANA 为进入条件，至少一个临床项目，按域加权；验证集敏感度 96.1%，特异度 93.4%，不当作自诊规则"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "肾脏单细胞免疫图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31209404/",
+    "summary": "LN 肾活检解析 21 个白细胞亚群，并比较配对尿液或血液的子集；组织结果不能由尿测直接替换"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "肾小管与皮肤 IFN 签名",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31110316/",
+    "summary": "独立研究问题聚焦实质细胞与角质形成细胞，病理和应答相关；同属 AMP，不无条件声明独立供体复现"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "TULIP-1 主终点未达标",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38229377/",
+    "summary": "457 名活动性 SLE 随机分入三组；52 周高剂量组 SRI-4 为 36%，安慰剂 40%（p=0.41）"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "TULIP-2 BICLA 获益",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31851795/",
+    "summary": "2019 年 12 月 18 日在线；362 名受试者中 52 周 BICLA 47.8% vs 31.5%，一组带状疱疹更多；不同于 TULIP-1 主要终点"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "C4 结构变异与易感性",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32499649/",
+    "summary": "MHC 区 C4A/C4B 的遗传结构与 SLE 相关；群体风险不是单次血清补体的临床含义"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "BLISS-LN 两年肾脏应答",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32937045/",
+    "summary": "448 名活动性 LN 成人，追加贝利尤单抗 104 周主要肾应答 43% vs 32%；不是非肾型 SRI 或单一透析终点"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "AURORA 1 改善肾脏复合应答",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33971155/",
+    "summary": "357 人接受由背景治疗支持的随机比较；52 周完全肾应答 41% vs 23%，不与 BLISS-LN 的不同人群和随访期直接比药效"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "DORIS 统一缓解定义",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34819388/",
+    "summary": "临床 SLEDAI、医师评估和用药共同构成缓解定义；稳定维持用药可符合，缓解并非治愈"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "罕见 TLR7 功能增强",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35477763/",
+    "summary": "早发人类病例、变异和功能实验支持部分稀有变异的致病潜力，不代表一般人群风险或个人检测指征"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "血液细胞状态及遗传关联",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35389781/",
+    "summary": "162 病例和 99 对照、逾 120 万细胞；IFN 单核细胞与 GZMH⁺ CD8 变化是研究性关联，不是确诊阈值"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国生殖和妊娠指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36323560/",
+    "summary": "将孕前评估、围孕用药、母胎监测纳入风湿免疫科与产科联合路径；非妊娠方案不能直接移植"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "EULAR 总体管理更新",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37827694/",
+    "summary": "提倡缓解／低活动目标、按器官选降激素治疗并减少维持激素暴露；文件为 2023 更新，期刊卷期 2024"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "KDIGO 更新狼疮肾炎",
+    "source": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf#page=23",
+    "summary": "按尿沉渣、尿蛋白和肾功能识别需进一步评估者；初治与长期维护依肾病理和患者风险调整"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "重症 CAR-T 病例系列",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38381673/",
+    "summary": "15 人跨三种自身免疫病，其中 8 人为 SLE；含此前已报告病例，小型非随机系列不足以估计一般患者获益或认定治愈"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 SLE 循证指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40495587/",
+    "summary": "系统修订 2020 版，明确本地诊疗与管理问题；指南不替代个人决策"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 LN 诊治和管理指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40340258/",
+    "summary": "强调定期尿液筛查、分型、初治／维持和并发症管理；狼疮肾炎并入本 SLE 专题"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "REGENCY 检验抗 CD20 肾结局",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39927615/",
+    "summary": "271 名活动性 LN 成人；76 周完全肾应答 46.4% vs 33.1%，治疗组严重不良事件更多，以感染等为主；不等于减低透析率"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国泰它西普 III 期",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41092329/",
+    "summary": "335 人，52 周修订 SRI-4 67.1% vs 32.7%；背景治疗活动性成人，不延伸成所有亚群或地区获批"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "EULAR 专门更新肾受累",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41107121/",
+    "summary": "2025 年先行发表、2026 卷期，单列肾受累治疗和随访建议；和中国指南及药品标签分开"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ALLEGORY：活动性 SLE",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41789864/",
+    "summary": "303 名成人随机，在 52 周 SRI-4 76.7% vs 53.5%；排除增殖型或膜型肾炎，不能替代肾炎试验或地区审批"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "扩展肾脏与外周血图谱",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42616839/",
+    "summary": "155 名 LN 患者和 30 个移植前对照活检，肾单细胞／单核和血配对部分重叠；与慢性损伤调整后的巨噬状态关联，不推出因果"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "构建巨噬与肌成纤维空间邻域",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42595656/",
+    "summary": "156 份 LN 活检与 30 对照、6 名 LN 空间活检；与前一研究同属 AMP 取材，人类邻域和小鼠功能实验分别报告"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国扩大奥妥珠单抗适应证",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125486Orig1s042ltr.pdf",
+    "summary": "12 月 4 日补充批准适用于接受标准治疗的中至重度成年 SLE；与既有美国活动性 LN 适应证区分，不跨地区或年龄外推"
+  }
+]

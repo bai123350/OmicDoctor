@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "碘治疗与眼眶病",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9420337/",
+    "summary": "随机 443 人；单碘 23/150 新发或恶化，非所有严重度。"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "刺激抗体与 TSHR A 亚基",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19066298/",
+    "summary": "体外结合和 cAMP，在线 2008，卷期 2009。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "中国 Graves GWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21841780/",
+    "summary": "发现 1536 病例与 1516 对照；区域关联。"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "轻度眼病硒试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21591944/",
+    "summary": "159 人三组；不倡导普遍补硒。"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "中重度眼病激素试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23038682/",
+    "summary": "159 人比较累积剂量，眼部终点不同。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "ATA 甲状腺毒症指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27521067/",
+    "summary": "美国分病因和特殊人群，核对关联勘误。"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "汉族 MHC 精细定位",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29987165/",
+    "summary": "已有 GWAS 再分析，不计独立复现。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "ETA 甲亢指南",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/",
+    "summary": "分 TRAb、影像、治疗和特殊情景。"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "延长甲巯咪唑试验",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31310160/",
+    "summary": "停药后 48 月复发 18/119 对 65/123。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "OPTIC 眼病三期",
+    "source": "https://doi.org/10.1056/NEJMoa1910434",
+    "summary": "突眼改善 34/41 对 4/42，非甲亢疗效。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "EUGOGO 眼病指南",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34297684/",
+    "summary": "按活动度与严重度分层，视力威胁紧急。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国甲状腺毒症指南",
+    "source": "https://doi.org/10.3760/cma.j.cn311282-20220624-00404",
+    "summary": "病因和治疗及特殊人群。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "滤泡与基质单细胞",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37336012/",
+    "summary": "5 例对 4 对照，IFN 与抗原呈递转录。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "抗原刺激 BCR",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285196",
+    "summary": "8 病例、离体刺激，无甲功正常对照。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "甲状腺单细胞及 TCR",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41126733/",
+    "summary": "12 病例、10 非 AITD 对照，136596 细胞。"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "血液 QTL 整合",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41162548/",
+    "summary": "共定位支持候选而不定位致病细胞。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "SPP1 与滤泡辅助 T 空间",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42128213/",
+    "summary": "候选共定位，不证明人体干预有效。"
+  }
+]

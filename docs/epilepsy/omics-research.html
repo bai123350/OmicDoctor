@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>癫痫｜多组学｜OmicDoctor</title><style>body{margin:0;background:#f1f5f9;color:#142844;font:16px/1.75 system-ui,sans-serif}main{margin:auto;max-width:1040px;background:white;padding:clamp(1rem,4vw,2.4rem)}h1{line-height:1.3}h2,h3{margin-top:1.55rem;line-height:1.45}a{color:#195599;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7c50a8;outline-offset:2px}blockquote{padding:.5rem 1rem;margin-inline:0;border-left:4px solid #7457a6;background:#f4f0fa}blockquote p{margin:.2rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aebbd1;padding:.55rem}li{margin:.4rem 0}.scroll{overflow-x:auto;margin:1rem 0;border:1px solid #bdcce0;border-radius:.5rem}.scroll img{display:block;max-width:none}.route img{width:100%;min-width:820px}.axis img{width:auto}</style></head><body><main><h1 id="癫痫多组学">癫痫｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-13。以成人癫痫为主，区分孤立发作、急性症状性发作、耐药、儿童起病综合征与妊娠相关路径。 本专题用于健康教育，不替代面诊、处方或急诊评估。</p>
+</blockquote>
+<h2 id="一先确定研究的表型和对照再读分子地图">一、先确定研究的表型和对照，再读分子地图</h2>
+<p>「证明是什么」取决于研究设计：脑组织体细胞变异可以回答某些皮质病灶的病因；GWAS 回答常见变异与病例表型的统计关联；单核 RNA 描述特定组织与细胞的表达状态；空间组学再问这些状态出现在哪里。药物和反复发作本身都可能改变表达，既不把组织差异当筛查指标，也不把动物模型当患者队列。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7541486/pdf/#page=1">人颞叶单核研究</a> · <a href="https://www.nature.com/articles/s41588-023-01485-w">ILAE GWAS</a> · <a href="https://repository.cshl.edu/id/eprint/42104/">人手术区内对照预印本</a>。</p>
+<h2 id="二从基因关联到细胞和病灶">二、从基因关联到细胞和病灶</h2>
+<table>
+<thead>
+<tr class="header">
+<th>研究、方法与人群</th>
+<th>原图/数据入口</th>
+<th>可支持什么、不能支持什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2023 ILAE GWAS：29,944 病例、52,538 对照，多祖源荟萃；含局灶 16,384、遗传性全面 7,407</td>
+<td><a href="https://www.nature.com/articles/s41588-023-01485-w">原文图 1、补表与数据可用性</a></td>
+<td>共 26 个达基因组显著的位点，19 个为遗传性全面性癫痫特异。不同表型病例数和祖源影响发现能力；最近基因/精细定位候选不等于致病已证实，不支持对个人用多基因分数确诊。</td>
+</tr>
+<tr class="even">
+<td>Pfisterer 2020：人颞叶皮质 snRNA-seq。10x 队列先获 117,221 个核，101,982 个通过 QC 并识别为神经元，保留 9 份癫痫与 10 份非癫痫皮质；亚型分析再排除 1+2 份整合偏倚样本，另有 Smart-seq2</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7541486/pdf/#page=1">图 1、方法、补表</a> · <a href="https://ega-archive.org/studies/EGAS00001002882">受控 EGA，EGAS00001002882</a> · <a href="https://github.com/khodosevichlab/Epilepsy19">作者代码</a></td>
+<td>FEZF2/CUX2 兴奋性细胞和 SST/PVALB 抑制性细胞中的部分亚型改变，不是各类癫痫共有的人群效应。档案摘要标 17 人，论文在不同分析报告的样本数不同，不能假定每个 10x 文库与 EGA 人数一一对应。病人为选定 MRI 有颞皮质异常者；非癫痫对照与手术样本来源可不同。</td>
+</tr>
+<tr class="odd">
+<td>Pai 2022：人颞叶新皮质富集星形胶质、少突胶质前体与神经元核做测序，并用另外 4 份 TLE 样本做单细胞分析</td>
+<td><a href="https://link.springer.com/article/10.1186/s40478-022-01453-1">图 2–4 与方法</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9707108/">勘误</a> · <a href="https://ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140393">开放 GEO GSE140393</a></td>
+<td>癫痫星形胶质成熟功能相关表达下调、部分发育程序增强，是组织表达现象。非癫痫参照含尸检新皮质；手术活体与尸检来源混杂，额外单细胞样本不是有独立非癫痫对照的重复验证。不同分选管和 GEO GSM 不能当独立患者。</td>
+</tr>
+<tr class="even">
+<td>Baldassari 2025：10 名儿童的难治局灶癫痫手术皮质、3 份年龄匹配非癫痫尸检皮质；联合单核基因分型/转录表达并加空间证据</td>
+<td><a href="https://www.nature.com/articles/s41593-025-01936-z">原文图与补表</a> · <a href="https://ega-archive.org/datasets/EGAD50000001403">EGA 受控 EGAS50000000964/EGAD50000001403</a></td>
+<td>FCDII 的嵌合变异在不只一种细胞中可检出；变异携带、细胞表型与异常区域互补。论文总样本数不就是每个分平台的 N；手术标本不能说明普通成人癫痫中 mTOR 病因比例，也不能替代治疗试验。</td>
+</tr>
+<tr class="odd">
+<td>Lin 2026 <strong>预印本</strong>：6 名耐药者，19 份组织（致痫 8、非致痫 7、急性刺激非致痫 4），质控后 82,604 个核；Xenium 另对同批组织中的 6+5 份标本提供 149,521 个分割细胞</td>
+<td><a href="https://repository.cshl.edu/id/eprint/42104/1/10.64898.2026.02.18.706645.pdf">预印本图 1–2、方法及数据声明</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41757101/">PMID 41757101（预印本）</a></td>
+<td>同一人的非致痫组织比尸检对照更能减少供体差异，但不是独立健康对照。致痫区富集转录本约三分之一也由急性刺激诱导；这提示有活动应答，不能把即时早期基因当病因特异性标志。Xenium 是同批标本的空间支持，不是新增患者验证，且不含刺激组。原稿说数据及代码正在申请归档，本版未查到已核验的可下载入口。</td>
+</tr>
+<tr class="even">
+<td>Li 2026：汇总人源 bulk 等资料，另做小鼠海马硬化模型的单细胞与 S1000 空间测量，并构建补体候选分类模型</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/42458112/">期刊全文入口与 PMID 42458112</a></td>
+<td>人组织与症状/治疗反应的关联、鼠模型小胶质 Ctsb/C1qa/Fcer1g 与空间定位是分层证据。网络模型和推断出的 Spp1 通讯仅研究线索，不能证明人因果机制或临床诊断价值。此处只依据可核验的文章摘要；未确认平台级原始患者数、代码和数据入口，不冒报。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="三对照与统计设计决定能否复核">三、对照与统计设计决定能否复核</h2>
+<p>优先将「患者／供体 → 手术侧或同侧区域 → 脑区或切片 → 文库 → 核/细胞」分层编号。把细胞数、GSM/切片数和患者数分开列；同一人多个区域用于配对，不算独立验证。以脑区、病理亚型、距末次发作、药物和手术链条定义可比样本；尸检参照同时关注取材与死后间隔。用患者级转录本汇总（pseudobulk）或合适的分层模型、报告留一患者/外部医院验证；空间结果至少分别看细胞比例和同类细胞状态，并校验切片、区域配准和组织学边界。邻近或表达富集不能单独证明细胞通讯；药理学推断还需要受控验证。这是复核建议，不是复现跑分报告。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7541486/pdf/#page=1">Pfisterer 原文</a> · <a href="https://www.nature.com/articles/s41593-025-01936-z">Baldassari 原文</a> · <a href="https://repository.cshl.edu/id/eprint/42104/">Lin 预印本</a>。</p>
+<p>相关专题：<a href="../ischemic-stroke/index.html">缺血性卒中（脑梗死）</a> · <a href="../migraine/index.html">偏头痛</a>。</p>
+</main></body></html>

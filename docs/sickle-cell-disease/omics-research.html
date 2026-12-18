@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>镰状细胞病｜多组学与数据 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:1rem 1rem 3rem}a{color:#164e83;overflow-wrap:anywhere}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{background:#fff8e9;padding:.5rem 1rem;border-left:4px solid #866327}figure,.table-wrap{max-width:100%;margin:1rem 0;overflow:auto}figure{background:#fff;border:1px solid #c3d1e0;border-radius:.5rem;padding:.3rem}figure img{display:block;max-width:none;height:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #bac8d7;padding:.45rem;text-align:left}th{background:#dae9f7}li{margin:.35rem 0}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #72528a}</style><body><main><h1 id="镰状细胞病多组学与数据">镰状细胞病｜多组学与数据</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学与数据</a> · <a href="paper-discovery-timeline.html">横向论文时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-18。限教育与科研阅读，不替代专科评估。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="table-wrap" tabindex="0" aria-label="证据表"><table>
+<thead>
+<tr class="header">
+<th>数据入口</th>
+<th>已核对的单位、可取内容</th>
+<th>限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133181">GSE133181</a> / <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA550205">PRJNA550205</a></td>
+<td>Hua 等，Blood 2019；人骨髓 CD34+，5 名 SCD、4 名正常、3 名重型地贫；另有一份正常样本 lineage-depletion 富集记录，勿另计为确认独立供体。公开处理后矩阵总包约 289.2 MB，可先取 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3901498">GSM3901498</a> 的 4.2 MB SCD5 单样本包，确认 feature/barcode 和参考版本再合并。</td>
+<td>衡量祖细胞状态，不是全骨髓或成熟外周红细胞；地贫是疾病比较，不是健康对照。文件目录已核，未下载运行矩阵。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274340">GSE274340</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/39178344/">原文 PMID 39178344</a></td>
+<td>HUVEC 在微流控模型暴露于不同变形性红细胞悬液；两个 GEO 条目为条件样本记录，不能计为两名患者。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8447653">GSM8447653</a> 列出 18.6 MB 的 MTX 和配套文件。</td>
+<td>研究可提示剪切/炎症机制，不能作为患者体内、原位空间或治疗队列；先看生物重复和流道条件。实际矩阵未下载。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://biolincc.nhlbi.nih.gov/studies/baby_hug/">BABY HUG / NHLBI BioLINCC</a></td>
+<td>随机儿科羟基脲研究及后续观察；临床访问需依仓库申请。原 RCT <a href="https://pubmed.ncbi.nlm.nih.gov/21571150/">PMID 21571150</a> 193 名很小的儿童随机分组。</td>
+<td>随机阶段与随访阶段会重用参与者；临床终点不是 RNA。没有个人数据下载或联动。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>骨髓祖细胞特征与外周急性危象是不同问题。</strong> 先对 GSE133181 按供体及各红系阶段进行 pseudobulk/比例分析，报有效供体与批次；独立有用药和输血日期的患者队列做稳态与危象复采。人成熟红细胞无核，不能用 CD34+ 或 PBMC RNA 推断成熟红细胞变形；需要并行蛋白、HbF 和力学读数。</li>
+<li><strong>红细胞变形—内皮反应能否在不同血管床复现？</strong> 微流控两条件用独立红细胞来源、独立内皮来源及流道重复、预设剪切分层与器官来源内皮验证；测 ICAM/VCAM 等蛋白，配套炎症与屏障终点，不把细胞数当独立样本或体外结果当空间临床验证。</li>
+<li><strong>基因疗法后效果持续多久、对谁有效？</strong> 区分开始动员、实际输注与可评价人；年龄、基因型、既有器官损伤、清髓毒性和队列选择都可能影响外推。长期按患者跟踪危象、肾/神经结局与晚发不良事件；治疗后 HbF 上升不能代替长期生存和安全性。现有单臂试验不能回答与异基因移植、两种产品或未治疗对照之间的净效益。</li>
+<li>2026-12-18 本轮核对政府指南、FDA/EMA、PubMed、GEO 与 ClinicalTrials.gov；未定位可追溯到足量独立供体的纵向人体器官空间多组学给药数据，勿说不存在或以培养皿坐标替代。</li>
+</ol>
+</main></body></html>

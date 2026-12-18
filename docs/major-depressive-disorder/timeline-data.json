@@ -1,0 +1,86 @@
+[
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "PHQ-9 的效度研究",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11556941/",
+    "summary": "初级保健等场景验证症状负担与阈值；不是一张量表完成确诊"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "STAR*D 逐步治疗",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17074942/",
+    "summary": "连续治疗阶段描绘缓解与复发，分母随步骤变化"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "21 种药物急性治疗证据",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+    "summary": "成人短期随机试验证据整合，不能用作单个患者用药排名"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "国家精神障碍诊疗规范",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/763f4289c2304524a429b79370cb56f3.pdf",
+    "summary": "中国卫生主管部门发布，含抑郁障碍鉴别与治疗"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "死后前额叶单核图谱",
+    "source": "https://www.nature.com/articles/s41593-020-0621-y",
+    "summary": "17 对 17 男性供体；不能推至女性或一般门诊所有患者"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ANTLER 维持与停药",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34842135/",
+    "summary": "英国基层 478 人随机研究；需分别看复发与撤药症状，不能外推至每一位稳定患者"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "NICE 成人管理指南",
+    "source": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "summary": "让完整访谈、治疗偏好、复诊和复发预防共同进入决策"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "PRIME Care 药物基因",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35819423/",
+    "summary": "药物选择改变与 24 周缓解是不同终点"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "跨祖源抑郁 GWAS",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39814019/",
+    "summary": "697 独立关联；表型和祖源异质性限制个人预测"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "前额叶开放染色质",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40764843/",
+    "summary": "84 位供体，风险变异调控和细胞类型定位"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国防治指南 2025 版发布",
+    "source": "https://jkb.com.cn/news/industryNews/2025/0923/505890.html",
+    "summary": "发布公告确认版本，不以公告替代全部原书推荐"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PRIME Care 时间分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41244816/",
+    "summary": "原试验事后分析，不能当新的外部重复"
+  }
+]
