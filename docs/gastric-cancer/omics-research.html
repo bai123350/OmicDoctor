@@ -23,4 +23,37 @@
 <p>蛋白组亦可回答癌前状态。2025 年研究比较临朐 166 与北京 99 件不同阶段的组织蛋白数据并引入 18 的单细胞转录组学分母，另用临朐随访与 UKB 蛋白数据做相关验证。组织与血浆并非同一个检验，作者报告的 15 项组织蛋白面板对进展的 OR 7.22（95% CI 1.31–39.72），估计区间很宽；不能拿它替代风险人群胃镜。复用以前先查各队列的受试者、组织和取样时间分母，不拿关联预测值当评估筛查净获益。<a href="https://pubmed.ncbi.nlm.nih.gov/40923140/">原始蛋白—单细胞研究</a></p>
 <h2>07｜把证据分开保存，下一篇才不会重复验证</h2>
 <p>同一个真实样本在论文、GEO、后续跨队列整合和同队列回访里常有多个名字。每次记录 DOI、项目号、患者/标本/切片/细胞键、处理矩阵与原始资料开放范围；留出独立中心，并将技术验证、患者预后关联、治疗反应预测和按标志物分配后临床获益四件事分别核对。若队列来自其他癌种，只标作外部探索；看补充的患者交叉表再说是否独立。<a href="biomarker-research.html">临床标志物专章</a> · <a href="caf-omics-cohort-audit.html">CAF 队列核对</a></p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<p>核对：2026-12-19。以下文件大小取自登记，未下载矩阵或重跑。</p>
+<div style="max-width:100%;overflow:auto" tabindex="0" aria-label="数据集表"><table>
+<thead>
+<tr class="header">
+<th>数据入口</th>
+<th>人群与标本</th>
+<th>访问和上手检查</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183904">GSE183904</a></td>
+<td>Kumar 等胃癌单细胞图谱，31 位患者、48 份标本</td>
+<td><code>RAW.tar</code> 是压缩的处理后计数，不是 FASTQ；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5573477">GSM5573477</a> 的 1.8 MB 压缩 CSV 可查行列和条码。记录称因隐私未提交原始测序；GSE275648 有数据复用。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270678">GSE270678</a></td>
+<td>Gao 空间图谱；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8349874">GSM8349874</a> 仅为供体 12 的一张 II 期弥漫型肿瘤切片</td>
+<td>H5、坐标、缩放参数和组织图约 8.3 MB，可先核条码连接与 H&amp;E 坐标；一个切片不能验证人群差异。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.sciencedirect.com/science/article/pii/S1535610826004010">Wang 等，Cancer Cell</a></td>
+<td>多阶段患者来源 ATAC/RNA 图谱</td>
+<td>论文标注 HRA007722；档案权限与原始文件未实测，图谱规模不是伏诺拉生比较的分母。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>固定 MMP11+mCAF 的分数后，能否在独立胃癌供体中区分 CAF 状态？</strong> 以独立供体按病理亚型、组织区及处理方案分层，做供体层 pseudobulk。分别比较 CAF 相对比例、状态内表达及测序深度；Visium 近邻只提供定位线索，不能证明单细胞共表达或配体机制。</li>
+<li><strong>PG 分型是否能预测新辅助治疗获益？</strong> <a href="https://jflab.ac.cn/zh/site/web_show_876.shtml">作者说明</a>中伏诺拉生用药史的 55.6% 比 14.3% 属事后比较，终点是主要病理缓解，而非病理完全缓解。<a href="https://pubmed.ncbi.nlm.nih.gov/39495175/">NCT05515796 的前瞻单臂报告</a>和<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11518689/">复用该试验治疗组的回顾性分析</a>不能作为伏诺拉生效果的独立复制；与 Wang 子组的逐人重叠未核实。应在独立中心冻结分型与终点，药物增量效果另需恰当的前瞻对照，不能由体外和动物证据替代。</li>
+</ol>
 </main></body></html>

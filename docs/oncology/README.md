@@ -1,6 +1,6 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-18：14 个目录分组，118 个编辑单元。**29 个证据首版、1 个研究补充、88 个待写**。首版共有 631 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-19：14 个目录分组，118 个编辑单元。**32 个证据首版、1 个研究补充、85 个待写**。首版共有 680 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
@@ -8,9 +8,9 @@
 
 ## 本轮新增／升级
 
-- [骨肉瘤](../osteosarcoma/README.md)：17 个证据节点。
-- [Wilms 瘤（肾母细胞瘤）](../wilms-tumor/README.md)：18 个证据节点。
-- [尤文肉瘤](../ewing-sarcoma/README.md)：13 个证据节点。
+- [常规型骨软骨肉瘤](../chondrosarcoma/README.md)：16 个证据节点。
+- [经典型霍奇金淋巴瘤](../hodgkin-lymphoma/README.md)：18 个证据节点。
+- [皮肤鳞状细胞癌](../cutaneous-squamous-cell-carcinoma/README.md)：15 个证据节点。
 
 ## 按组织系统与肿瘤家族查找
 
@@ -150,7 +150,7 @@
 
 - [首版｜皮肤黑色素瘤](../cutaneous-melanoma/README.md) · [临床指南与报告](../cutaneous-melanoma/complete-guide.md) · [标志物](../cutaneous-melanoma/biomarker-research.md) · [多组学与数据](../cutaneous-melanoma/omics-research.md) · [横向论文时间线](../cutaneous-melanoma/paper-discovery-timeline.md)
 
-- 待写｜皮肤鳞癌
+- [首版｜皮肤鳞状细胞癌](../cutaneous-squamous-cell-carcinoma/README.md) · [临床指南与报告](../cutaneous-squamous-cell-carcinoma/complete-guide.md) · [标志物](../cutaneous-squamous-cell-carcinoma/biomarker-research.md) · [多组学与数据](../cutaneous-squamous-cell-carcinoma/omics-research.md) · [横向论文时间线](../cutaneous-squamous-cell-carcinoma/paper-discovery-timeline.md)
 
 - 待写｜皮肤基底细胞癌
 
@@ -204,7 +204,7 @@
 
 - [首版｜尤文肉瘤](../ewing-sarcoma/README.md) · [临床指南与报告](../ewing-sarcoma/complete-guide.md) · [标志物](../ewing-sarcoma/biomarker-research.md) · [多组学与数据](../ewing-sarcoma/omics-research.md) · [横向论文时间线](../ewing-sarcoma/paper-discovery-timeline.md)
 
-- 待写｜软骨肉瘤
+- [首版｜常规型骨软骨肉瘤](../chondrosarcoma/README.md) · [临床指南与报告](../chondrosarcoma/complete-guide.md) · [标志物](../chondrosarcoma/biomarker-research.md) · [多组学与数据](../chondrosarcoma/omics-research.md) · [横向论文时间线](../chondrosarcoma/paper-discovery-timeline.md)
 
 - 待写｜脊索瘤
 
@@ -256,7 +256,7 @@
 
 - 待写｜Burkitt 淋巴瘤
 
-- 待写｜霍奇金淋巴瘤
+- [首版｜经典型霍奇金淋巴瘤](../hodgkin-lymphoma/README.md) · [临床指南与报告](../hodgkin-lymphoma/complete-guide.md) · [标志物](../hodgkin-lymphoma/biomarker-research.md) · [多组学与数据](../hodgkin-lymphoma/omics-research.md) · [横向论文时间线](../hodgkin-lymphoma/paper-discovery-timeline.md)
 
 - 待写｜T／NK 细胞淋巴瘤（含多个待拆分实体）
 

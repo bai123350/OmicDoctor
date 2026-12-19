@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文多组学正文多组学正文多组学正文多组学正文已补 **14/30** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **18/33** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -24,6 +24,11 @@
 - [Wilms 瘤（肾母细胞瘤）](wilms-tumor/omics-research.md)
 - [尤文肉瘤](ewing-sarcoma/omics-research.md)
 
+- [常规型骨软骨肉瘤](chondrosarcoma/omics-research.md#可用数据集与访问状态)
+- [经典型霍奇金淋巴瘤](hodgkin-lymphoma/omics-research.md#可用数据集与访问状态)
+- [皮肤鳞状细胞癌](cutaneous-squamous-cell-carcinoma/omics-research.md#可用数据集与访问状态)
+- [胃腺癌](gastric-cancer/omics-research.md#可用数据集与访问状态)
+
 ## 待逐专题核查
 
 - 非小细胞肺癌
@@ -31,7 +36,6 @@
 - 结直肠腺癌
 - 膀胱尿路上皮癌
 - 乳腺癌
-- 胃腺癌
 - 小细胞肺癌
 - 胰腺导管腺癌
 - 食管癌（鳞癌与腺癌）

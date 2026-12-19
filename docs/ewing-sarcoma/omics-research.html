@@ -30,9 +30,9 @@
 <td>先用 GEO 样本清单核同克隆、平台和实验类型；不是 8 个独立 PDX 更不是 8 名患者。</td>
 </tr>
 <tr class="even">
-<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE322640">GSE322640</a> / <a href="https://www.nature.com/articles/s41591-026-04340-7">SARC037</a></td>
-<td>复发/难治、治疗相关的分子关联子研究，可探索融合程序的药效学变化。</td>
-<td>登记可追溯；文件、区域/患者映射和可分析配对未实测。不要把全部 37 位试验患者当有效配对组学分母。</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE322640">GSE322640</a> / <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13321597/#F3">SARC037 图 3</a></td>
+<td>5 位患者、10 份 FFPE 活检，Visium HD 8 µm bins。给药前/后为 013（GSM9555995/6）、015（GSM9555997/8）、029（GSM9555999/GSM9556000）、032（GSM9556001/2）、033（GSM9556003/4）；后者在首次曲贝替定之后、伊立替康之前。</td>
+<td>可从 013 的<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9555995">前样本</a>和<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9555996">后样本</a>开始，处理后矩阵、坐标、缩放参数和低清图约 52 MB，未下载；整包 511.4 MB 不是 FASTQ。37 人入组、8 对 bulk、5 对空间是不同分母；013 跨模态出现，不是独立复现。</td>
 </tr>
 </tbody>
 </table></div>
@@ -42,4 +42,5 @@
 <li><strong>细胞免疫关联是否适用于不同方案？</strong> 用独立患者的匹配初诊、诱导后与复发标本，保持部位及治疗史；对预测的抗原呈递改变做蛋白/功能复核。近邻和通讯分数不是功能，重用 GSE243347 不算外部验证。</li>
 <li><strong>早期药效标志物能否预测患者获益？</strong> 在有明确给药时间、匹配活检及盲法终点的独立试验预注册融合程序。分开报告可分析分母、配对缺失原因、缓解及生存；不能从单臂相关读数推断优于对照或已批准。</li>
 </ol>
+<p><strong>配对空间试读（2026-12-19）。</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13321597/#F3">图 3b/c</a> 中 013 的十基因复合值从 1.94 降至 1.37，是作者的 log 归一化 UMI 复合值，不是融合断点计数，也不是图 3h 的 175 基因模块。5 对切片的 175 基因模块中位数均下降，但图 3g 合并空间点的 P 值不是患者层推断。8 µm bin 不是单细胞，配对患者不代表活检同一组织区域。试读应先联接条码与坐标，按独立病理标注做肿瘤区限定，报告逐患者配对和肿瘤占比，不能逐像素相减或据此宣称预测疗效。</p>
 </main></body></html>

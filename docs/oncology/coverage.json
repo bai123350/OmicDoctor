@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-18",
+  "revision": "2026-12-19",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -39,7 +39,7 @@
     },
     {
       "name": "皮肤",
-      "scope": "首版 1；研究补充 0；待写 4"
+      "scope": "首版 2；研究补充 0；待写 3"
     },
     {
       "name": "内分泌与神经内分泌",
@@ -51,11 +51,11 @@
     },
     {
       "name": "骨、软组织与间叶",
-      "scope": "首版 3；研究补充 0；待写 12"
+      "scope": "首版 4；研究补充 0；待写 11"
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 3；研究补充 0；待写 17"
+      "scope": "首版 4；研究补充 0；待写 16"
     },
     {
       "name": "儿童特有路径",
@@ -552,6 +552,64 @@
         "EWSR1-FLI1",
         "尤文氏肉瘤"
       ]
+    },
+    {
+      "slug": "chondrosarcoma",
+      "title": "常规型骨软骨肉瘤",
+      "language": "zh-CN",
+      "directory": "docs/chondrosarcoma/",
+      "guide": "docs/chondrosarcoma/complete-guide.md",
+      "biomarkers": "docs/chondrosarcoma/biomarker-research.md",
+      "omics": "docs/chondrosarcoma/omics-research.md",
+      "timeline": "docs/chondrosarcoma/paper-discovery-timeline.md",
+      "milestones": 16,
+      "status": "evidence-draft",
+      "aliases": [
+        "传统型软骨肉瘤",
+        "经典型软骨肉瘤",
+        "conventional chondrosarcoma",
+        "ACT",
+        "IDH1",
+        "CHOP",
+        "软骨肉瘤"
+      ]
+    },
+    {
+      "slug": "hodgkin-lymphoma",
+      "title": "经典型霍奇金淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/hodgkin-lymphoma/",
+      "guide": "docs/hodgkin-lymphoma/complete-guide.md",
+      "biomarkers": "docs/hodgkin-lymphoma/biomarker-research.md",
+      "omics": "docs/hodgkin-lymphoma/omics-research.md",
+      "timeline": "docs/hodgkin-lymphoma/paper-discovery-timeline.md",
+      "milestones": 18,
+      "status": "evidence-draft",
+      "aliases": [
+        "经典型霍奇金淋巴瘤",
+        "经典霍奇金淋巴瘤",
+        "cHL",
+        "Classic Hodgkin lymphoma",
+        "Classical Hodgkin lymphoma",
+        "霍奇金淋巴瘤"
+      ]
+    },
+    {
+      "slug": "cutaneous-squamous-cell-carcinoma",
+      "title": "皮肤鳞状细胞癌",
+      "language": "zh-CN",
+      "directory": "docs/cutaneous-squamous-cell-carcinoma/",
+      "guide": "docs/cutaneous-squamous-cell-carcinoma/complete-guide.md",
+      "biomarkers": "docs/cutaneous-squamous-cell-carcinoma/biomarker-research.md",
+      "omics": "docs/cutaneous-squamous-cell-carcinoma/omics-research.md",
+      "timeline": "docs/cutaneous-squamous-cell-carcinoma/paper-discovery-timeline.md",
+      "milestones": 15,
+      "status": "evidence-draft",
+      "aliases": [
+        "cSCC",
+        "皮肤鳞癌",
+        "cutaneous squamous cell carcinoma"
+      ]
     }
   ],
   "research_supplements": [
@@ -612,11 +670,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 29,
-    "evidence_milestones": 631,
+    "first_version_topics": 32,
+    "evidence_milestones": 680,
     "editorial_topics": 118,
     "research_supplements": 1,
-    "planned_topics": 88
+    "planned_topics": 85
   },
   "topic_inventory": [
     {
@@ -946,8 +1004,9 @@
         },
         {
           "slug": "cutaneous-squamous-cell-carcinoma",
-          "title": "皮肤鳞癌",
-          "status": "planned"
+          "title": "皮肤鳞状细胞癌",
+          "status": "evidence-draft",
+          "path": "docs/cutaneous-squamous-cell-carcinoma/README.md"
         },
         {
           "slug": "basal-cell-carcinoma",
@@ -1074,8 +1133,9 @@
         },
         {
           "slug": "chondrosarcoma",
-          "title": "软骨肉瘤",
-          "status": "planned"
+          "title": "常规型骨软骨肉瘤",
+          "status": "evidence-draft",
+          "path": "docs/chondrosarcoma/README.md"
         },
         {
           "slug": "chordoma",
@@ -1203,8 +1263,9 @@
         },
         {
           "slug": "hodgkin-lymphoma",
-          "title": "霍奇金淋巴瘤",
-          "status": "planned"
+          "title": "经典型霍奇金淋巴瘤",
+          "status": "evidence-draft",
+          "path": "docs/hodgkin-lymphoma/README.md"
         },
         {
           "slug": "t-nk-cell-lymphomas",

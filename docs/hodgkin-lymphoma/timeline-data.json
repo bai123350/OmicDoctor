@@ -1,0 +1,128 @@
+[
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "七项国际预后评分",
+    "summary": "进展期历史队列 5,141 人，1,618 人有完整资料用于建模；分组说明基线风险，不是今天的个人预测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9819449/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "复发后的自体移植证据",
+    "summary": "161 人随机；进一步比较针对挽救治疗有反应者，大剂量治疗后自体移植改善对治疗失败的控制，不等于所有复发者都适用。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12086759/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "把 PD-1 配体与 9p24.1 联系起来",
+    "summary": "对结节硬化型 cHL 等的分析提示，位点扩增与 PD-1 配体表达及 JAK2 信号相关；不是临床疗效试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20628145/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "HD10：早期有利组能否减量",
+    "summary": "1,370 人按四种化放疗组合随机；较少化疗和较低受累野照射剂量在这个人群保持疾病控制，不能套到进展期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20818855/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "Lugano：把影像放进统一语境",
+    "summary": "规范 FDG 亲和淋巴瘤的 PET 分期与反应五分法；多数 cHL 不再例行骨髓活检。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25113753/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "治愈后的关注点：第二肿瘤",
+    "summary": "荷兰 3,905 名至少存活五年的既往患者中风险长期升高；历史照射及用药不同，不用于直接推算今天个体风险。",
+    "source": "https://doi.org/10.1056/NEJMoa1505949"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "组织 FISH：拷贝增多不等于扩增",
+    "summary": "108 例初诊组织的 PD-L1/PD-L2 位点中 97% 有一致改变，真正扩增占 36%；反映机制而非药物伴随筛选阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27069084/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "RATHL：中期 PET 阴性后能否减肺毒性",
+    "summary": "初报继续 ABVD 与去博来霉素 AVD 的 3 年 PFS 为 85.7%/84.4%；肺部毒性较少，但初报置信界限略越过预设非劣界，应交代这一点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27332902/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "用血浆补足肿瘤细胞过稀的局限",
+    "summary": "80 名初诊、32 名难治者的样本提示 ctDNA 可表征肿瘤遗传改变与纵向变化，不是用一次阴性排除病灶。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29449275/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "单细胞和空间定位辨认抑制性 T 细胞",
+    "summary": "Aoki 等于 2019 年在线、2020 年见刊：22 份肿瘤、5 份反应性淋巴结；在 MHC-II 缺失 HRS 附近观察 LAG3 阳性 T 细胞富集。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31857391/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ECHELON-1 的六年总生存",
+    "summary": "Ⅲ/Ⅳ期初治患者 664 人分入 BV-AVD、670 人分入 ABVD；估计 6 年 OS 93.9% 对 89.4%。这是原随机试验随访。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35830649/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "液体活检提出两种基因组亚型",
+    "summary": "366 人研究在 2023 年在线、2024 年见刊；血浆基因谱和治疗中 ctDNA 与结局有关，不替代组织分类。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38081297/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "在同一肿瘤的不同区域看 HRS 状态",
+    "summary": "30 人的多重成像显示抗原呈递蛋白状态既有患者间差异也有患者内差异；邻近和丰度仍不等于因果。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11369618/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "HD21：检验强化路径的耐受性",
+    "summary": "随机比较 PET 指导的 BrECADD 和强化 BEACOPP；不能和另一项试验的数字直接作随机头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38971175/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "S1826：N-AVD 直接对照 BV-AVD",
+    "summary": "初治 ≥12 岁Ⅲ/Ⅳ期，994 人随机，970 人进入疗效分析；2 年 PFS 为 92% 与 83%，不是已证明的个体治愈率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39413375/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国标签界定一线适用人群",
+    "summary": "FDA 3 月 20 日核准纳武利尤单抗联合 AVD，用于 ≥12 岁初治Ⅲ/Ⅳ期 cHL；不以此覆盖中国标签或早期分期。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-nivolumab-chemotherapy-previously-untreated-hodgkin-lymphoma"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国 CACA 与多学科临床路径",
+    "summary": "中国 2026 专家共识整合病理鉴别、分期、疗效评估、挽救治疗和远期照护；共识不是新药批准。",
+    "source": "https://castjournals.cast.org.cn/joweb/zgzllc/CN/1330280122109768300"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "12 月 ASH：跨试验比较不等于随机对照",
+    "summary": "HD21/S1826 限定人群加权分析比较 620 人与 310 人；放疗比例及残余混杂限制解释。此条是会议摘要。",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=688980"
+  }
+]

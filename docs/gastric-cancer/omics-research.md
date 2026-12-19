@@ -50,3 +50,18 @@ Sun（2023）把空间代谢、脂质质谱与 Visium 空间 RNA 结合，比较
 ## 07｜把证据分开保存，下一篇才不会重复验证
 
 同一个真实样本在论文、GEO、后续跨队列整合和同队列回访里常有多个名字。每次记录 DOI、项目号、患者/标本/切片/细胞键、处理矩阵与原始资料开放范围；留出独立中心，并将技术验证、患者预后关联、治疗反应预测和按标志物分配后临床获益四件事分别核对。若队列来自其他癌种，只标作外部探索；看补充的患者交叉表再说是否独立。[临床标志物专章](biomarker-research.md) · [CAF 队列核对](caf-omics-cohort-audit.md)
+
+## 可用数据集与访问状态
+
+核对：2026-12-19。以下文件大小取自登记，未下载矩阵或重跑。
+
+| 数据入口 | 人群与标本 | 访问和上手检查 |
+| --- | --- | --- |
+| [GSE183904](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183904) | Kumar 等胃癌单细胞图谱，31 位患者、48 份标本 | `RAW.tar` 是压缩的处理后计数，不是 FASTQ；[GSM5573477](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5573477) 的 1.8 MB 压缩 CSV 可查行列和条码。记录称因隐私未提交原始测序；GSE275648 有数据复用。 |
+| [GSE270678](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270678) | Gao 空间图谱；[GSM8349874](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8349874) 仅为供体 12 的一张 II 期弥漫型肿瘤切片 | H5、坐标、缩放参数和组织图约 8.3 MB，可先核条码连接与 H&E 坐标；一个切片不能验证人群差异。 |
+| [Wang 等，Cancer Cell](https://www.sciencedirect.com/science/article/pii/S1535610826004010) | 多阶段患者来源 ATAC/RNA 图谱 | 论文标注 HRA007722；档案权限与原始文件未实测，图谱规模不是伏诺拉生比较的分母。 |
+
+## 当前研究空白与可检验问题
+
+1. **固定 MMP11+mCAF 的分数后，能否在独立胃癌供体中区分 CAF 状态？** 以独立供体按病理亚型、组织区及处理方案分层，做供体层 pseudobulk。分别比较 CAF 相对比例、状态内表达及测序深度；Visium 近邻只提供定位线索，不能证明单细胞共表达或配体机制。
+2. **PG 分型是否能预测新辅助治疗获益？** [作者说明](https://jflab.ac.cn/zh/site/web_show_876.shtml)中伏诺拉生用药史的 55.6% 比 14.3% 属事后比较，终点是主要病理缓解，而非病理完全缓解。[NCT05515796 的前瞻单臂报告](https://pubmed.ncbi.nlm.nih.gov/39495175/)和[复用该试验治疗组的回顾性分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC11518689/)不能作为伏诺拉生效果的独立复制；与 Wang 子组的逐人重叠未核实。应在独立中心冻结分型与终点，药物增量效果另需恰当的前瞻对照，不能由体外和动物证据替代。

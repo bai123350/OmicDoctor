@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "分级一致性并不理想",
+    "summary": "115 例恶性及交界性软骨病变复阅；各病理读者分级一致性有限（κ=0.32）。队列并非纯常规型，说明报告须结合影像而非机械套数。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2373582/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "骨盆手术的长期经验",
+    "summary": "124 例常规型骨盆软骨肉瘤回顾性手术系列，分开比较中央与周围型、病理等级和切除方式；不能把术式选择偏倚解释成随机疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16260673/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "专家也会给出不同分级",
+    "summary": "9 名病理与 8 名影像专家复阅 46 例长骨软骨性病灶，量化判断一致性。研究对象不包括全身各部位，不给患者自评阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17908885/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "IDH 不是恶性开关",
+    "summary": "研究同时检出中央良性软骨瘤和常规中央型软骨肉瘤的 IDH1/2 突变；可提示谱系，不能单项判定恶变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21598255/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "COL2A1 与基质异常",
+    "summary": "49 例未治疗肿瘤及匹配正常组织进入外显子发现组，其中 14 例为去分化型；反复出现的 COL2A1 改变提示软骨基质参与，但不证明用药有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23770606/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "原发与复发配对组织",
+    "summary": "37 人 102 个标本的研究追踪 IDH1 与 CDKN2A/p16 拷贝数；复发取材带来状态信息，但同一人不能反复当成独立病例。2014 在线，2015 卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25432631/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "切缘、大小与分级共同相关",
+    "summary": "162 例骨盆中央型，术后中位随访 12.6 年。较高分级、不足的切除边界及较大尺寸与较差疾病特异生存相关；不可直接移植到四肢 ACT。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29462035/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "多组学刻画三条变化线",
+    "summary": "102 份软骨肿瘤的表达、甲基化等数据指向增殖、14q32 表达变化与 IDH 相关甲基化；分类是研究工具，非独立临床检测。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789144/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "IDH1 抑制剂 I 期初报",
+    "summary": "21 位 IDH1 突变晚期软骨肉瘤中 11 位疾病稳定；稳定不等于缩小，本项目后来继续随访，并非另一试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32208957/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "欧洲骨肿瘤指南按部位和分级分流",
+    "summary": "把部分四肢长骨 ACT 的保守/局部策略与高级别或骨盆肿瘤的广泛切除区别；少见病部分建议的证据等级有限。",
+    "source": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-bone-sarcomas"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "单细胞关联应激与恶性状态",
+    "summary": "11 个标本或对照的 GSE184118 及公共 bulk 复用，提出 DDIT3/CHOP 候选。组织学、动物模型等支持研究线索，未验证其替代临床诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38267611/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "中央型整合分型细化",
+    "summary": "116 个肿瘤的研究整合表型、IDH、表达与杂合性缺失；GEO 的 RNA 子集为 54 人且含去分化，不能把总数作为每个模态的分母。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40976495/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "同一 I 期的常规型长期结果",
+    "summary": "IDH1 突变的 13 位常规型患者中 3 人获客观缓解，中位 PFS 7.4 个月；样本小且无安慰剂对照，不能外推 IDH2 或所有病例。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40100120/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "肿瘤与内皮的候选信号",
+    "summary": "10 人未行术前治疗的单细胞研究区分不同等级病灶及病灶旁组织；HMGA2、SPP1 和 HBEGF 是线索，细胞系验证不等于临床药效。",
+    "source": "https://link.springer.com/article/10.1007/s10565-026-10188-x"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国原发性软骨肉瘤专科共识",
+    "summary": "中国专科共识强调取材可能低估等级，影像与病理不符须综合审阅；随访按部位和复发风险区分。此处据刊方快览，非监管用药说明。",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.issn.1000-8039.2026.12.121"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "随机 II 期：PFS 获益而 OS 未成熟",
+    "summary": "ASCO 会议摘要：局部不可切除或转移常规型，137 人 ozekibart、69 人安慰剂；中位 PFS 5.52 比 2.66 月，HR 0.479（95% CI 0.335–0.684），可交叉，未证实总生存获益。",
+    "source": "https://www.asco.org/abstracts-presentations/259373"
+  }
+]

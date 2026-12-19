@@ -55,6 +55,10 @@
 
 - [尤文肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ewing-sarcoma/README.md)
 
+- [常规型骨软骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chondrosarcoma/README.md)
+- [经典型霍奇金淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hodgkin-lymphoma/README.md)
+- [皮肤鳞状细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/cutaneous-squamous-cell-carcinoma/README.md)
+
 ### 研究补充（非完整指南）
 
 - [神经母细胞瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/neuroblastoma/README.md)：风险分层、发育图谱与骨髓免疫

@@ -1,0 +1,107 @@
+[
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "防晒与新发病灶数",
+    "summary": "澳大利亚随机试验中日常防晒组的 cSCC 病灶发生率比为 0.61（95% CI 0.46–0.81），首次新发患病人数比较未显著；两种终点不同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10475183/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "深度与转移风险",
+    "summary": "德国前瞻队列 615 人可评估；>6 mm 组 14/90 个病灶发生转移。不能直接换算为其他人群的个人风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18617440/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "皮肤肿瘤的 NOTCH 失功能",
+    "summary": "Wang 等发现皮肤鳞癌中 NOTCH1/2 失功能改变，提示通路作用取决于组织环境；不是选药指征。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22006338/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "细化局部肿瘤风险分层",
+    "summary": "原发 cSCC 队列提出分拆风险不一的 T2；用于区分复发/转移风险，不是药物疗效研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23325457/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "正常日晒表皮也有克隆",
+    "summary": "四位供体正常眼睑皮肤的 234 个微活检见紫外线突变特征和正选择；癌相关变异不是浸润性癌的充分条件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25999502/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "晚期免疫治疗的早期应答",
+    "summary": "西米普利单抗研究中转移性 cSCC 的 II 期队列 28/59 人缓解；单臂 ORR 不等于比较生存获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29863979/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "术后放化疗并非自动优于放疗",
+    "summary": "TROG 05.01 将 321 位高危头颈部皮肤鳞癌患者随机分组；术后放疗加每周卡铂未显示局部区域控制获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29537906/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "单细胞状态有组织位置",
+    "summary": "Ji 等用 10 对肿瘤/正常皮肤绘图，定位靠近纤维血管邻域的 TSK；使用图 6G 与 S4C 时注意作者勘误。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32579974/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "术前治疗测的是病理缓解",
+    "summary": "单臂 II 期 79 位可切除 II–IV（M0）期患者中 40 人病理完全缓解；不证明可以免手术。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36094839/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "正常、癌前、原位与浸润的单细胞比较",
+    "summary": "6 位患者的 13 个标本构成 138,982 个细胞图谱；截面比较不是对每位患者追踪整个演化过程。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38099574/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "美国 FDA 批准一种 PD-L1 抗体用于特定晚期人群",
+    "summary": "cosibelimab 的非随机研究中，转移性 78 人 ORR 47%，局部晚期 31 人 ORR 48%。适用于不能根治手术/放疗的成人，不等同于辅助治疗。",
+    "source": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-unloxcyt"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "C-POST 的辅助治疗获益",
+    "summary": "415 人随机，24 月无病生存 87.1% 对 64.1%；部位、既往手术/放疗和高危入组条件重要。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40454639/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "KEYNOTE-630 未越过疗效界值",
+    "summary": "另一辅助试验的 ASCO 报告：帕博利珠单抗对安慰剂 RFS HR 0.76（95% CI 0.53–1.10），提前停止。不是与西米普利单抗的头对头试验。",
+    "source": "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.6000"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国更新诊疗指南",
+    "summary": "2026 版升级 2021 专家共识，规范病理报告并讨论淋巴结处理及新辅助策略；学会建议不是药监批准。",
+    "source": "https://www.xjefy.cn/defsyy/info/1061/501621.htm"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "术前试验同一队列的最终分析",
+    "summary": "NCT04154943 中位随访 54 月，估计 54 月 EFS 76.2%，40 位 pCR 者未观察到复发；不构成新队列或免术验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42921711/"
+  }
+]
