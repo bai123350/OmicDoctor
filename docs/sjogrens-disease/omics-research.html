@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>原发性干燥病（干燥综合征）｜多组学｜OmicDoctor</title><style>body{margin:0;background:#f1f5f9;color:#142844;font:16px/1.75 system-ui,sans-serif}main{margin:auto;max-width:1040px;background:white;padding:clamp(1rem,4vw,2.4rem)}h1{line-height:1.3}h2,h3{margin-top:1.55rem;line-height:1.45}a{color:#195599;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7c50a8;outline-offset:2px}blockquote{padding:.5rem 1rem;margin-inline:0;border-left:4px solid #7457a6;background:#f4f0fa}blockquote p{margin:.2rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aebbd1;padding:.55rem}li{margin:.4rem 0}.scroll{overflow-x:auto;margin:1rem 0;border:1px solid #bdcce0;border-radius:.5rem}.scroll img{display:block;max-width:none}.route img{width:100%;min-width:820px}.axis img{width:auto}</style></head><body><main><h1 id="原发性干燥病干燥综合征多组学">原发性干燥病（干燥综合征）｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床指南与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
+<blockquote>
+<p>证据草稿 · 核对 2026-12-19。成人原发性 Sjögren 病；分开解释口眼症状、器官活动、免疫细胞研究与中美靶向药标签。 本专题用于健康教育，不替代面诊、处方或急诊评估。</p>
+</blockquote>
+<h2 id="从血到腺体不同模态分别看见了什么">从血到腺体：不同模态分别看见了什么</h2>
+<p>人群遗传学发现免疫相关位点；小唾液腺表达研究把干扰素应答定位到病灶；单细胞/受体测序进一步分辨外周 B 细胞差异；空间方法保留了腺泡、导管、免疫灶与间质的邻近关系。它们并非同一批人的连续病程。唾液分泌减少、细胞 RNA 特征与药后器官评分属于不同终点。<a href="https://pubmed.ncbi.nlm.nih.gov/28076899/">GWAS</a>；<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1413808/">早期 IFN 研究</a>；<a href="https://doi.org/10.1002/art.42683">单细胞</a>；<a href="https://doi.org/10.1038/s41467-024-54686-0">组织空间图谱</a>。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<table>
+<thead>
+<tr class="header">
+<th>来源与设计</th>
+<th>可拿来回答什么</th>
+<th>文件、单位和限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214974">GSE214974</a>；<a href="https://doi.org/10.1002/art.42683">原文</a>。人外周血分选 B 细胞的单细胞 RNA 与 BCR 研究：24 名原发 SjD（SSA/SSB 双阴 6、仅 SSA 阳 8、双阳 10）+ 4 名健康人。</td>
+<td>在同一 B 细胞亚群内比较 IFN 转录特征，再按供体检验抗体分组是否仍有关联。</td>
+<td>GEO 有 30 个 GSM，P007 与 P008 各有 a/b 条目，不是 30 名参与者。公开约 1 GB 的 RAW.tar 实为处理后的 MTX/TSV；提交者因隐私未提供原始测序。不能仅凭文件名断定有 FASTQ 或完整 V(D)J 序列。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208260">GSE208260</a>；<a href="https://doi.org/10.3389/fimmu.2021.681941">原文</a>。39 名 pSS 与 20 名非 SjD 干燥对照，设计比较腮腺、唇腺及外周血。</td>
+<td>探索不同腺体的 IFN 与免疫通路是否一致，按同一患者配对，并按活检阳性与否分层。</td>
+<td>一人撤回唇腺活检同意；不能把 59 人乘以组织数当作完整配对。GEO 列有 GRCh37/Ensembl75 的处理后计数文件，其中一份约 3.2 MB；合并前需核对组织、标识和质控。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272409">GSE272409</a>；<a href="https://doi.org/10.1038/s41467-024-54686-0">Nayar 等</a>。小唾液腺单细胞；原文图 1b 的 17,011 个细胞来自 7 份 SjD 腺体样本。作者另作空间与蛋白检测。</td>
+<td>找出在三级淋巴结构（慢性炎症内形成的组织化免疫细胞聚集）旁出现的间质/壁细胞状态，然后看位置和组织切片，不把 RNA 表达当成细胞接触。</td>
+<td>GSE272409 是单细胞，GSE272410 是同篇的 bulk，不是第二个空间复现队列。不同图有独立的样本/区域分母；本轮核对归档入口及正文，不声称获得全部原始空间文件。</td>
+</tr>
+<tr class="even">
+<td><a href="https://ngdc.cncb.ac.cn/omix/release/OMIX011039">OMIX011039</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/41411773/">Li 等原文</a>。人唇腺标准分辨率 Visium v2（55 μm spot，不是单细胞或 HD），3 位 SjD 对 3 位有口干但未诊断 SjD 的对照；6 份 ZIP。</td>
+<td>区分免疫灶内的表达与腺上皮代谢特征，例如 MGLL。按供体和病理区域做层次分析，不把空间点作为患者。</td>
+<td>官方标注开放；Control_1 为 42.5 MB，SjD_1 为 47.3 MB。可先查一对文件的坐标/表达是否匹配；本轮未下载这些压缩包。论文复用 GSE272409 等外部单细胞数据；空间标签转移选用的是 Xiang 等的参考，而非新采单细胞，不能算作另一次独立单细胞复现。</td>
+</tr>
+</tbody>
+</table>
+<p>以上均系公开目录或论文核验，不是已完成原始数据再分析；未核验原始文件的类型、许可证与供体标识应在实际复用前逐项确认。</p>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>血液 B 细胞的 IFN 特征是否能预测腺体功能的后续下降？</strong> GSE214974 是抗体分层的横断面血 B 细胞队列，GSE208260 是另一研究的配对腺体设计。不能把两库直接拼成患者随访。应在独立、同一人有血与腺体表型且有后续唾液流率的队列验固定评分，控制基线流率、抗体、用药、病程；以患者为统计单位而非细胞。<a href="https://doi.org/10.1002/art.42683">Arvidsson</a>；<a href="https://doi.org/10.3389/fimmu.2021.681941">配对研究</a>。</li>
+<li><strong>腺上皮 MGLL 低表达是在同类细胞中发生，还是腺泡减少或炎症细胞混入的结果？</strong> OMIX011039 仅 3 对 3 位不同人，原文还有细胞系实验及其他验证；体外结果不能替代患者药物证据。应在独立供体的同类上皮/同类组织区比较，预先标注细胞组成和病理灶、配对 RNA 与蛋白并结合唾液流率。对照要同时包含有干燥症状的非 SjD 者，不只用健康人；区域、切片不是独立受试者。<a href="https://pubmed.ncbi.nlm.nih.gov/41411773/">原文</a>；<a href="https://ngdc.cncb.ac.cn/omix/release/OMIX011039">存储记录</a>。</li>
+<li><strong>哪些人的器官改善与自身感受会同步？</strong> NEPTUNUS 的总体 ESSDAI 均值与关键患者症状结果不同。需要预先指定亚组，在独立队列同步跟踪器官活动、ESSPRI、功能与不良事件，并用明确随访期和对照区分药效与病程变化。单细胞通路升高不等于治疗效应修饰；长期器官保护或淋巴瘤预防不能由 48 周评分推断。<a href="https://pubmed.ncbi.nlm.nih.gov/42906087/">试验</a>；<a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761479Orig1s000lbl.pdf">说明书</a>。</li>
+</ol>
+<p>核查日期：2026-12-19。检索范围包括中国学会规范/共识、EULAR/BSR、PubMed、药品注册披露与 FDA 原始文书、ClinicalTrials.gov、GEO 和国家生物信息中心 OMIX。本文为可修订研究草稿；不作为个体诊断或处方。</p>
+<p>相关专题：<a href="../systemic-lupus-erythematosus/index.html">系统性红斑狼疮（SLE）</a> · <a href="../rheumatoid-arthritis/index.html">类风湿关节炎（RA）</a>。</p>
+</main></body></html>

@@ -1,5 +1,7 @@
 # 慢性阻塞性肺疾病（慢阻肺）｜专题入口
 
+[可用数据集与研究空白](omics-research.md#可用数据集与访问状态)
+
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
 > 证据草稿 · 核对 2026-12-09。成人 COPD；区分肺功能确诊、加重风险与研究表型。 本页不替代诊断、处方或急诊评估。

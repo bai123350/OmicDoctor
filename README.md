@@ -39,6 +39,8 @@
 - [帕金森病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/parkinsons-disease/README.md)
 - [成人银屑病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/psoriasis/README.md)
 - [子宫内膜异位症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/endometriosis/README.md)
+- [原发性干燥病（干燥综合征）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/sjogrens-disease/README.md)
+- [成人原发性 IgA 肾病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/iga-nephropathy/README.md)
 - [Graves 病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/graves-disease/README.md)
 - [重症肌无力](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/myasthenia-gravis/README.md)
 - [缺铁性贫血](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/iron-deficiency-anemia/README.md)
@@ -71,6 +73,10 @@
 - [膀胱尿路上皮癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/bladder-urothelial-carcinoma/README.md)
 - [乳腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/breast-cancer/README.md)
 - [胃腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/gastric-cancer/README.md)
+
+- [常规型骨软骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chondrosarcoma/README.md)
+- [经典型霍奇金淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hodgkin-lymphoma/README.md)
+- [皮肤鳞状细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/cutaneous-squamous-cell-carcinoma/README.md)
 
 ### 研究补充（非完整指南）
 

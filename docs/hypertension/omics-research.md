@@ -47,3 +47,7 @@ Evangelou 等 2018 对逾百万主要欧洲血统参与者整合收缩压、舒�
 [Nelson 等，Fig. 6C](https://journals.physiology.org/doi/full/10.1152/physiolgenomics.00111.2017)：成年雄性 BPH/2J 小鼠治疗 14 日，分离心脏内皮细胞做靶向 qPCR（载体 4、氯沙坦 3、氨氯地平 4）。相比载体，两药均使 Gdf15 增加；氯沙坦下调 Tbxa2r，氨氯地平下调 Lepr 及 Klf15，其中 Klf15 方向更远离 BPN/3J 正常血压参考。两药在该时间点血压差异未检出，未经等效性设计，不等于疗效相同。仅为小样本、10 个选定转录本，不能把 RNA 当作药物结合、蛋白或纤维化逆转。
 
 同文 [GSE104530](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104530) 的 9 个 bulk RNA-seq 文库为成年 BPH、幼年 BPH、成年 BPN × 3，仅适合背景比较；尽管数据集摘要提及氨氯地平，样本表没有给药组，不能在该矩阵上直接计算药效。与前一节的 SHR 肾皮质研究不是相同模型、组织或随访。
+
+**补核｜非奈利酮与集合管主细胞（2026-12-19）。** [Abedini 等 JCI](https://www.jci.org/articles/view/157165) 在单肾切除 DOCA–盐大鼠实验中观察到，6 周非奈利酮组的集合管主细胞 Atp1a1 RNA 低于 DOCA + 载体组。这里写的是作者报告的方向，不是 RNA 定量重分析、同一动物连续测量或临床降压效果。药物直接拮抗的是 MR 蛋白（大鼠基因 Nr3c2、人基因 NR3C2），不是 ATPase；[正式标签药理](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c&type=display)与动物 RNA 读数分开。
+
+数据从 [RNA GSE183839](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183839) 入手：22 条肾样本 GSM，1.7 MB 元数据与约 2.1 GB 计数 RDS。GEO 早期设计文字描述 11 条文库子集，应先核实际的给药组、时间及动物键，不推断每组动物数。[ATAC GSE183840](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183840) 与 [bulk RNA GSE183841](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183841) 是独立登记模态，不把 profile 或相加的文库当动物。未下载矩阵或试算效应；[补表 7](https://www.jci.org/articles/view/157165/sd/8) 的二进制内容未核。

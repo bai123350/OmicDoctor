@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "促分泌试验",
+    "summary": "373 名原发或伴发 Sjögren 人群随机分组；12 周口干/唾液终点不是器官保护。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9927101/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "区分原发与伴发",
+    "summary": "欧美共识修订分类与排除项；旧队列入组口径不等于 2016 标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12006334/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "病灶里的干扰素特征",
+    "summary": "10 名女性 pSS 与 10 名有症状对照参与研究；小唾液腺炎症伴 IFN 通路表达差异。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1413808/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "ESSDAI 描述系统性活动",
+    "summary": "根据 96 位患者资料构造 702 个病例情景，建立医生评估的 12 域指数，不是 702 人独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19561361/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "ESSPRI 记录患者感受",
+    "summary": "12 国 230 人参与量表开发，干燥、疼痛与疲劳取均值；不替代器官活动测量。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21345815/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "JOQUER 核验症状疗效",
+    "summary": "24 周羟氯喹对安慰剂症状复合应答 10/56 对 11/64；该终点未显示优势。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25027140/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "五项加权分类",
+    "summary": "在适用人群中，以抗 SSA 或组织学和腺体客观指标计算；总分 ≥4，不是普筛。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27789466/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "祖源影响遗传关联解释",
+    "summary": "SICCA 分析共 1,405 病例、1,622 队列对照和 3,125 外部对照；MHC、IRF5、STAT4 等区域相关，不能预测个人诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28076899/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "EULAR 分开症状与系统治疗",
+    "summary": "建议先定位干燥、疼痛和疲劳，再按活动性器官受累决定系统治疗；早于 2026 年新药标签。",
+    "source": "https://doi.org/10.1136/annrheumdis-2019-216114"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "同人腮腺与唇腺转录谱",
+    "summary": "39 名 pSS、20 名非 SjD 干燥者；不同腺体可共享免疫信号，个人间仍有差异。",
+    "source": "https://doi.org/10.3389/fimmu.2021.681941"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "外周血 B 细胞谱",
+    "summary": "按抗体将 24 名病例分三组，并与 4 名健康对照比较；研究层面的亚群与受体谱不同于临床检测。",
+    "source": "https://doi.org/10.1002/art.42683"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国诊疗规范",
+    "summary": "中华医学会风湿病学分会发布规范，区分局部与系统受累、客观检查与活动评价。",
+    "source": "https://doi.org/10.3760/cma.j.cn112138-20221027-00797"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "定位三级淋巴结构",
+    "summary": "单细胞、空间与蛋白方法关联慢性炎症病灶中的基质细胞状态；不是人体用药效果。",
+    "source": "https://doi.org/10.1038/s41467-024-54686-0"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "空间解析上皮代谢",
+    "summary": "12 月 17 日在线（次年 1 月卷期）；新空间样本 3 名 SjD 与 3 名口干对照，配合其他证据提出 MGLL 相关假说。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41411773/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国：注射用泰它西普",
+    "summary": "6 月披露批准；接受常规治疗基础上的成人活动性 SjD，ESSDAI ≥5。披露证书不等同个人医保结论。",
+    "source": "https://www.remegen.com/uploadfile/2026/06/08/6009d00aedef158608bc2c89000abe006a269b3b0a97b.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "两项 NEPTUNUS 三期试验",
+    "summary": "10 月在线；275/504 人随机，48 周总体系统活动均值改善，但预设关键次要终点不显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42906087/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国：ianalumab-bdux",
+    "summary": "12 月 14 日签批、15 日新闻发布；美国适应证是成人重度，不覆盖中度或所有口干者。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf"
+  }
+]

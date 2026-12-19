@@ -474,6 +474,30 @@ const offlineDiseaseTopics = [
       "梗阻性肥厚型心肌病"
     ],
     "topicPath": "docs/hypertrophic-cardiomyopathy/index.html"
+  },
+  {
+    "id": "sjogrens-disease",
+    "name": "原发性干燥病（干燥综合征）",
+    "aliases": [
+      "干燥综合征",
+      "原发性干燥综合征",
+      "干燥病",
+      "Sjögren disease",
+      "pSS",
+      "SjD"
+    ],
+    "topicPath": "docs/sjogrens-disease/index.html"
+  },
+  {
+    "id": "iga-nephropathy",
+    "name": "成人原发性 IgA 肾病",
+    "aliases": [
+      "IgA nephropathy",
+      "IgAN",
+      "Berger 病",
+      "免疫球蛋白 A 肾病"
+    ],
+    "topicPath": "docs/iga-nephropathy/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

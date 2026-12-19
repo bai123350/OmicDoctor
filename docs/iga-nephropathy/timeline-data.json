@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "糖链异常 IgA1 与 IgG 同在",
+    "summary": "人血清复合物分析：半乳糖缺陷 IgA1 可和 IgG 共存；不是血液确诊试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9264010/"
+  },
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "抗糖链抗体与免疫复合物",
+    "summary": "对 IgA1 铰链区糖链和相应抗体的研究支持免疫复合物模型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10393701/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "小型依那普利随机试验",
+    "summary": "44 位活检确诊、达到蛋白尿门槛者，23 人用依那普利、21 人以其他非 ACE 抑制剂控制血压；非全部 IgAN。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12761258/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "Oxford 病理分型",
+    "summary": "265 名成人和儿童、中位随访 5 年，筛出与肾脏预后有关的组织特征；不是疗效随机试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19571791/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "STOP-IgAN：阴性肾功能结果",
+    "summary": "强化支持治疗基础上加免疫抑制，3 年内 eGFR 下降速率无改善且不良反应更多。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26630142/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "Oxford 修订加入 C",
+    "summary": "工作组公布题名含“2016”的修订版，增加新月体维度；不是癌症式分期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28341274/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "国际风险预测工具",
+    "summary": "3,927 人开发和外部验证，估计肾功能下降 50% 或肾衰风险；不是选药算法。原文有作者及补充表勘误。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583088/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "DAPA-CKD 的 IgAN 亚组",
+    "summary": "270 人（254 人既往活检确诊），预设亚组：复合肾脏/心血管结局 6/137 对 20/133；不等于新招独立试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33878338/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "TESTING 同时呈现获益与伤害",
+    "summary": "503 人；甲泼尼龙 vs 安慰剂，主要复合肾结局 HR 0.53；严重不良事件 10.9% 对 2.8%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35579642/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "靶向释放布地奈德两年数据",
+    "summary": "NefIgArd 364 人；两年时间加权平均 eGFR 变化差 5.05，不能译作治愈。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37591292/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国成人指南更新",
+    "summary": "分别论述 IgAN 和 IgA 血管炎肾炎，强调分层与分阶段；区域实践不能照搬国外标签。",
+    "source": "https://rs.yiigle.com/cmaid/1581150"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "KDIGO 更新双线管理",
+    "summary": "同时评估免疫复合物介导损伤与肾单位丢失；区分活检、风险与随访的不同阈值。",
+    "source": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "GeoMx 定位 E0/E1 肾小球",
+    "summary": "E0 三人、E1 四人、肾肿瘤切除正常对照四人；34 区域非独立患者，信号并非直接细胞接触。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42410511/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "TELIGAN 预设 39 周分析",
+    "summary": "318 人：泰它西普与安慰剂组 24 小时 UPCR 分别变化 −58.9% 和 −8.8%；不是长期透析终点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42127391/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "APPLAUSE 两年肾功能终点",
+    "summary": "最终分析 477 人；伊普可泮相对安慰剂减慢年 eGFR 下降，组间斜率差 3.02（95% CI 2.02–4.01）。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41910396/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ORIGIN 3 的 104 周结果",
+    "summary": "431 人随机、428 人接受试验药或安慰剂；年斜率差 5.00（95% CI 3.55–6.45）。与此前蛋白尿报告属同一试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42911181/"
+  }
+]

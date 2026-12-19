@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-18",
+  "review_date": "2026-12-19",
   "status": "evidence-draft",
   "topics": [
     {
@@ -583,6 +583,36 @@
         "HCM",
         "HOCM",
         "梗阻性肥厚型心肌病"
+      ]
+    },
+    {
+      "slug": "sjogrens-disease",
+      "title": "原发性干燥病（干燥综合征）",
+      "path": "docs/sjogrens-disease/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/sjogrens-disease/index.html",
+      "aliases": [
+        "干燥综合征",
+        "原发性干燥综合征",
+        "干燥病",
+        "Sjögren disease",
+        "pSS",
+        "SjD"
+      ]
+    },
+    {
+      "slug": "iga-nephropathy",
+      "title": "成人原发性 IgA 肾病",
+      "path": "docs/iga-nephropathy/README.md",
+      "milestones": 16,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/iga-nephropathy/index.html",
+      "aliases": [
+        "IgA nephropathy",
+        "IgAN",
+        "Berger 病",
+        "免疫球蛋白 A 肾病"
       ]
     }
   ]
