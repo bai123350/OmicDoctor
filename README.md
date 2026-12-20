@@ -55,9 +55,13 @@
 
 - [尤文肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ewing-sarcoma/README.md)
 
-- [常规型骨软骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chondrosarcoma/README.md)
+- [常规型软骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chondrosarcoma/README.md)
 - [经典型霍奇金淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hodgkin-lymphoma/README.md)
 - [皮肤鳞状细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/cutaneous-squamous-cell-carcinoma/README.md)
+
+- [弥漫性胸膜间皮瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/pleural-mesothelioma/README.md)
+- [胆囊癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/gallbladder-cancer/README.md)
+- [小肠腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/small-bowel-adenocarcinoma/README.md)
 
 ### 研究补充（非完整指南）
 

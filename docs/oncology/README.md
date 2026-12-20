@@ -1,6 +1,6 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-19：14 个目录分组，118 个编辑单元。**32 个证据首版、1 个研究补充、85 个待写**。首版共有 680 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-20：14 个目录分组，118 个编辑单元。**35 个证据首版、1 个研究补充、82 个待写**。首版共有 729 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
@@ -8,7 +8,13 @@
 
 ## 本轮新增／升级
 
-- [常规型骨软骨肉瘤](../chondrosarcoma/README.md)：16 个证据节点。
+- [弥漫性胸膜间皮瘤](../pleural-mesothelioma/README.md)：16 个证据节点。
+- [胆囊癌](../gallbladder-cancer/README.md)：17 个证据节点。
+- [小肠腺癌](../small-bowel-adenocarcinoma/README.md)：16 个证据节点。
+
+### 上一轮记录（12 月 19 日）
+
+- [常规型软骨肉瘤](../chondrosarcoma/README.md)：16 个证据节点。
 - [经典型霍奇金淋巴瘤](../hodgkin-lymphoma/README.md)：18 个证据节点。
 - [皮肤鳞状细胞癌](../cutaneous-squamous-cell-carcinoma/README.md)：15 个证据节点。
 
@@ -28,7 +34,7 @@
 
 - 待写｜胸腺瘤与胸腺癌
 
-- 待写｜胸膜间皮瘤
+- [首版｜弥漫性胸膜间皮瘤](../pleural-mesothelioma/README.md) · [临床指南与报告](../pleural-mesothelioma/complete-guide.md) · [标志物](../pleural-mesothelioma/biomarker-research.md) · [多组学与数据](../pleural-mesothelioma/omics-research.md) · [横向论文时间线](../pleural-mesothelioma/paper-discovery-timeline.md)
 
 ### 乳腺
 
@@ -50,7 +56,7 @@
 
 - [首版｜肝外胆管癌（肝门与远端）](../extrahepatic-cholangiocarcinoma/README.md) · [临床指南与报告](../extrahepatic-cholangiocarcinoma/complete-guide.md) · [标志物](../extrahepatic-cholangiocarcinoma/biomarker-research.md) · [多组学与数据](../extrahepatic-cholangiocarcinoma/omics-research.md) · [横向论文时间线](../extrahepatic-cholangiocarcinoma/paper-discovery-timeline.md)
 
-- 待写｜胆囊癌
+- [首版｜胆囊癌](../gallbladder-cancer/README.md) · [临床指南与报告](../gallbladder-cancer/complete-guide.md) · [标志物](../gallbladder-cancer/biomarker-research.md) · [多组学与数据](../gallbladder-cancer/omics-research.md) · [横向论文时间线](../gallbladder-cancer/paper-discovery-timeline.md)
 
 - 待写｜混合型肝细胞–胆管癌
 
@@ -70,7 +76,7 @@
 
 - [首版｜结直肠腺癌](../colorectal-adenocarcinoma/README.md) · [临床指南与报告](../colorectal-adenocarcinoma/complete-guide.md) · [标志物](../colorectal-adenocarcinoma/biomarker-research.md) · [多组学与数据](../colorectal-adenocarcinoma/omics-research.md) · [横向论文时间线](../colorectal-adenocarcinoma/paper-discovery-timeline.md)
 
-- 待写｜小肠腺癌
+- [首版｜小肠腺癌](../small-bowel-adenocarcinoma/README.md) · [临床指南与报告](../small-bowel-adenocarcinoma/complete-guide.md) · [标志物](../small-bowel-adenocarcinoma/biomarker-research.md) · [多组学与数据](../small-bowel-adenocarcinoma/omics-research.md) · [横向论文时间线](../small-bowel-adenocarcinoma/paper-discovery-timeline.md)
 
 - 待写｜肛管鳞癌
 
@@ -204,7 +210,7 @@
 
 - [首版｜尤文肉瘤](../ewing-sarcoma/README.md) · [临床指南与报告](../ewing-sarcoma/complete-guide.md) · [标志物](../ewing-sarcoma/biomarker-research.md) · [多组学与数据](../ewing-sarcoma/omics-research.md) · [横向论文时间线](../ewing-sarcoma/paper-discovery-timeline.md)
 
-- [首版｜常规型骨软骨肉瘤](../chondrosarcoma/README.md) · [临床指南与报告](../chondrosarcoma/complete-guide.md) · [标志物](../chondrosarcoma/biomarker-research.md) · [多组学与数据](../chondrosarcoma/omics-research.md) · [横向论文时间线](../chondrosarcoma/paper-discovery-timeline.md)
+- [首版｜常规型软骨肉瘤](../chondrosarcoma/README.md) · [临床指南与报告](../chondrosarcoma/complete-guide.md) · [标志物](../chondrosarcoma/biomarker-research.md) · [多组学与数据](../chondrosarcoma/omics-research.md) · [横向论文时间线](../chondrosarcoma/paper-discovery-timeline.md)
 
 - 待写｜脊索瘤
 

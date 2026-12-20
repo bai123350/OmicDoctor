@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小肠腺癌｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main>
+<h1 id="小肠腺癌多组学">小肠腺癌｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-20。成人原发于非壶腹十二指肠、空肠或回肠的浸润性腺癌；不包括壶腹腺癌、胰胆原发、结直肠癌转移、小肠神经内分泌肿瘤、GIST 或淋巴瘤。 不替代面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="scroll" tabindex="0" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr class="header">
+<th>数据与用途</th>
+<th>样本、可取层级及局限</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61465">GSE61465，人 SBA 表达芯片</a></td>
+<td>Alvi 团队设计纳入 28 人，GEO 实列 45 张质控通过的芯片：25 肿瘤、20 正常。按公开 GSM 的数字及 N/T 后缀匹配得 19 个双侧编号；不要直接按行构造 28 对。公开有 Series Matrix、GSM 处理值及 4.4 MB 未归一化强度 TXT；不是 RNA-seq、UMI 或 FASTQ。<a href="https://pubmed.ncbi.nlm.nih.gov/26315110/">作者原文</a></td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61467">GSE61467，同队列 DNA 甲基化</a></td>
+<td>Illumina 450K，28 个编号的肿瘤与正常各 1 份，共 56 个 GSM。系列给出 β 值/处理表、183.1 MB RAW.tar 和 238.6 MB 甲基化/非甲基化信号 TXT。可按病例编号与 GSE61465 做交集，不可标成独立验证队列。<a href="https://pubmed.ncbi.nlm.nih.gov/26315110/">原论文</a></td>
+</tr>
+<tr class="odd">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000483">HRA000483，PRJCA003992，人 SBA 单细胞及部分外显子组</a></td>
+<td>12 人（十二指肠 6、空肠 4、回肠 2），48,238 个细胞，6 人另有 bulk WES。原文使用 STRT 与 10x；P5、P6 有细胞富集，作者的细胞组成比较排除了这两人。登记元数据公开，序列文件为 DAC 审批访问；未在本次访问中验证一个开放的即用表达矩阵。原文做 bulk 去卷积时已复用 GSE61465，不应再算成新的外部重复。<a href="https://www.nature.com/articles/s41421-022-00434-x">单细胞原文</a></td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41763535/">2026 人体 Visium 与小鼠模型，论文证据</a></td>
+<td>人体部分为 5 人、4 个癌病灶和 3 个腺瘤的 14 个组织芯；与小鼠组织及免疫组化对照。开放可核对论文描述，本次未确认可直接下载的患者级表达矩阵、坐标及切片影像，不把论文链接当数据下载。14 个芯不等于 14 位患者，胃型病灶的 MEK 药敏来自算法而非治疗随访。<a href="https://doi.org/10.1016/j.ajpath.2026.01.013">期刊原文</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>本次核到仓库条目、GSM 标题与文件清单，没有下载或重分析全量矩阵。公开列出强度文件、受控原始序列和只有论文可读，是三种不同访问状态。</p>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>同一位患者的启动子甲基化和转录是否一致？</strong> 在 GSE61467 先做病人内配对，连接 GSE61465 前列出两平台均有肿瘤与正常的编号；剔除交叉反应/低质探针，预先定义基因集，盲法检验甲基化升高是否伴转录降低。再换独立患者队列验证，不能把两平台当两个独立样本集。反向相关也不等于表观改变驱动癌变。</li>
+<li><strong>EMT 样恶性细胞邻近耗竭样 CD8，是组织空间现象还是部位/平台效应？</strong> HRA000483 先按患者聚合，再分肠段、处理富集样本与平台；在独立非壶腹切片对预设标志做多重染色，以同一病人同层组织内置换为对照。现有配体–受体及拟时序是计算推断，不证明结合、实际细胞迁移或可逆的免疫抑制。<a href="https://www.nature.com/articles/s41421-022-00434-x">原研究</a></li>
+<li><strong>组织呈胃型就意味着 MEK 抑制剂敏感吗？</strong> 2026 Visium 将胃型分化、通路活性与算法药敏相联。应在独立、病理复核、未按结果挑选的病人队列先重复分型，而后用预设反应终点的功能或临床研究检验；控制取样部位和 KRAS/CDKN2A 状态。跨物种一致不等于人体药效。<a href="https://pubmed.ncbi.nlm.nih.gov/41763535/">空间原文</a></li>
+<li><strong>II 期里谁真正受益于术后化疗？</strong> 将 R0、肠段、T4、检结数、MMR 与体能在术后起点定义清楚，以复发而非仅以治疗使用为结局，避免选择偏倚和保证时间偏倚；以独立前瞻队列或成熟随机试验校验。法国回顾队列含 NADEGE 患者，不能将二者简单拼成双队列验证；目前不能给出个人绝对获益。<a href="https://pubmed.ncbi.nlm.nih.gov/37774004/">354 人研究</a> · <a href="https://euclinicaltrials.eu/ctis-public/view/2024-515299-11-00?lang=en">BALLAD</a></li>
+</ol>
+
+</main></body></html>

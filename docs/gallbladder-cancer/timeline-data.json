@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "偶发胆囊癌的二次探查",
+    "summary": "42例三级中心转诊观察显示部分病例能补切、部分已无法根治；不能估计所有偶发病例手术获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9690533/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "重新评估补切时的切缘",
+    "summary": "73例偶发癌研究中，pT2总体补切差异不显著，初次切缘阳性小组有信号；不能替代现代分期和适应证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12607049/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "ABC-02确立GemCis骨架",
+    "summary": "混合胆道肿瘤410例，其中149例胆囊癌。总体中位OS为11.7 vs 8.1个月，HR 0.64；不是胆囊亚组的中位数。",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa0908721"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "专病随机研究对比支持治疗",
+    "summary": "81例全为不可切除胆囊癌：支持治疗、氟尿嘧啶/亚叶酸、改良GemOx依次为27/28/26例，OS中位数4.5/4.6/9.5个月。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20855823/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "ErbB通路进入测序图谱",
+    "summary": "57对肿瘤正常样本中21例有ErbB通路改变，不等于21例HER2扩增或IHC 3+。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24997986/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "T2肝侧与腹膜侧并非等价",
+    "summary": "四机构437名切除患者中的T2病例显示肝侧预后较差；观察性研究，不是手术方式的随机比较（卷期2015）。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24854451/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "BILCAP检验术后卡培他滨",
+    "summary": "447例切除BTC含79例肌层浸润胆囊癌；ITT主要OS未显著，预设敏感性及符合方案结果支持临床采用。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S147020451830915X"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "两种含铂方案未被证明等效",
+    "summary": "胆囊癌专病Ⅲ期260例入组，243例至少用药一次进入mITT；GemOx与GemCis未达到预设等效，亦未设计证明优效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31707181/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "中国胆囊癌专病指南发表",
+    "summary": "标题标2019版、实际刊载2020；梳理风险因素、TNM、临床分型、手术与随访。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32241052/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ABC-06比较二线FOLFOX与症状控制",
+    "summary": "162例含34例胆囊癌；一线GemCis进展、ECOG 0–1，总体OS 6.2 vs 5.3个月，报告严重毒性。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8082275/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "TOPAZ-1加入度伐利尤单抗",
+    "summary": "总体685例，胆囊171例；首次分析总体OS 12.8 vs 11.5个月，HR 0.80。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38319896/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "KEYNOTE-966检验帕博利珠单抗",
+    "summary": "1,069例含233例胆囊癌；总体OS 12.7 vs 10.9个月，HR 0.83。不是两种免疫药的头对头试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37075781/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "经治HER2高表达BTC的限定适应证",
+    "summary": "美国FDA加速批准泽尼达妥单抗。IHC 3+单臂62例中约53%胆囊原发，整体ORR 52%，不等于随机OS受益。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zanidatamab-hrii-previously-treated-unresectable-or-metastatic-her2"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "空间组学定位潜在促转移邻域",
+    "summary": "102名受试者的多组学图谱，原发腺癌中GM16程序与AREG阳性免疫细胞邻近；模型实验不等于抗AREG已临床有效。",
+    "source": "https://www.nature.com/articles/s41588-025-02236-9"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "手术组织的蛋白基因组分型",
+    "summary": "WES、RNA、总蛋白与磷酸化层的肿瘤分母不同；四类分型和类器官候选脆弱点待治疗队列前瞻验证。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S1535610825005483"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ASCO晚期胆道癌动态指南",
+    "summary": "10月版整合分子检测、分一线与二线治疗，保留无可用靶点时积极症状控制的选项。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42874012/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "CAP更新胆囊切除病理报告",
+    "summary": "12月16日发布4.4.0.0版，含切缘项目调整；认证强制使用日期为2027年9月。",
+    "source": "https://www.cap.org/protocols-and-guidelines/cancer-protocols/current-cancer-protocols/"
+  }
+]

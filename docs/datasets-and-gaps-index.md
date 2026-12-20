@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **18/33** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **22/36** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,11 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [弥漫性胸膜间皮瘤](pleural-mesothelioma/omics-research.md#可用数据集与访问状态)
+- [胆囊癌](gallbladder-cancer/omics-research.md#可用数据集与访问状态)
+- [小肠腺癌](small-bowel-adenocarcinoma/omics-research.md#可用数据集与访问状态)
+- [乳腺癌](breast-cancer/omics-research.md#可用数据集与访问状态)
 
 - [肝细胞癌](hepatocellular-carcinoma/omics-research.md)
 - [皮肤黑色素瘤](cutaneous-melanoma/omics-research.md)
@@ -24,7 +29,7 @@
 - [Wilms 瘤（肾母细胞瘤）](wilms-tumor/omics-research.md)
 - [尤文肉瘤](ewing-sarcoma/omics-research.md)
 
-- [常规型骨软骨肉瘤](chondrosarcoma/omics-research.md#可用数据集与访问状态)
+- [常规型软骨肉瘤](chondrosarcoma/omics-research.md#可用数据集与访问状态)
 - [经典型霍奇金淋巴瘤](hodgkin-lymphoma/omics-research.md#可用数据集与访问状态)
 - [皮肤鳞状细胞癌](cutaneous-squamous-cell-carcinoma/omics-research.md#可用数据集与访问状态)
 - [胃腺癌](gastric-cancer/omics-research.md#可用数据集与访问状态)
@@ -35,7 +40,6 @@
 - 高级别浆液性癌
 - 结直肠腺癌
 - 膀胱尿路上皮癌
-- 乳腺癌
 - 小细胞肺癌
 - 胰腺导管腺癌
 - 食管癌（鳞癌与腺癌）

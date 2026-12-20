@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "SEER 分组织型观察小肠癌",
+    "summary": "流行病学：1973–1990 登记将腺癌同类癌、淋巴瘤和肉瘤分别分析；不同组织型的总数不能作本病分母。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8921448/"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "NCDB 描述其好发部位",
+    "summary": "历史登记 4,995 例，55% 原发十二指肠；手术与生存相关，但未随机分配，不能据此量化手术因果效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10594865/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "WNT 线索不等同于检出 APC",
+    "summary": "21 例非家族、非壶腹癌中，测定的 APC 突变簇未检出突变，10 例 β-catenin 核表达增高；没有证明全基因无改变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11788563/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "CAPOX 混合人群 II 期",
+    "summary": "31 人入组、30 人治疗，包含壶腹癌。合并 ORR 50%，并非小肠腺癌专属反应率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19164203/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "纯 SBA 一线 mFOLFOX II 期",
+    "summary": "33 例晚期初治，1 例完全缓解、15 例部分缓解；中位至进展 7.8 个月、总生存 15.2 个月。单臂研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22481063/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "配对组织的表达和甲基化",
+    "summary": "同一 28 人框架进行了表达芯片和 450K 分析。质控后表达样本数量不等于甲基化设计，不是两批独立患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26315110/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "317 例 SBA 的基因组参照",
+    "summary": "APC 改变在 SBA 为 26.8%，同期 CRC 为 75.9%；临床送检样本展示分子差异，而非靶向疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28617917/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "抗 EGFR 的阴性专病信号",
+    "summary": "2017 在线、2018 刊印。RAS 野生型单药帕尼单抗试验纳入 8 例 SBA 与 1 例壶腹癌；无客观缓解，因无效提前停止。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29259073/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "法国前瞻 NADEGE 登记",
+    "summary": "347 例覆盖不同部位、分期和易患病背景。治疗由临床选择，本队列不是随机的术后化疗比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31912484/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "肿瘤 dMMR 与胚系 Lynch 拆分",
+    "summary": "2020 在线、2021 刊印；荷兰 332 例切除与 68 例活检的完整 dMMR 比例不同。切除组 Lynch 为 6.2%，不能与 dMMR 画等号。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33046565/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ZEBRA：总体未达预设应答目标",
+    "summary": "经治晚期 40 人中确认 3 例部分缓解，ORR 8%，未到预设 30%；MSI-H 小亚组有信号，不代表未筛选人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33883178/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "分部位的单细胞 SBA 图谱",
+    "summary": "12 人发现细胞周期、线粒体、代谢及 EMT 表达程序。推断的恶性上皮与耗竭样 CD8 关系不是临床用药应答。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36104333/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "术后化疗按风险分层回顾",
+    "summary": "三法国队列 354 例 R0 切除；经统计加权，高危 II/III 期有较好结局关联，不能排除残余混杂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37774004/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国多学科专家共识",
+    "summary": "中国医师协会结直肠肿瘤专业委员会覆盖多类小肠肿瘤；只取小肠腺癌诊疗路径，不移植小肠 NET 或 GIST 治疗。",
+    "source": "https://zhjzcjbdzzz.cma-cmc.com.cn/CN/10.3877/cma.j.issn.2095-3224.2025.02.003"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "非壶腹肿瘤的空间分化图谱",
+    "summary": "5 位患者、7 个病灶、14 个组织芯，结合小鼠与免疫组化比较肠型及胃型分化；算法预测的 MEK 敏感性未验证人体疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41763535/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "12 月更新小肠切除标本报告",
+    "summary": "CAP v4.4.0.0 纳入 WHO 第 6 版相关部位、组织型及治疗反应更新，模板仍标 AJCC 第 8 版；实验室认证要求起于 2027-09。",
+    "source": "https://www.cap.org/wp-content/uploads/2026/12/Small_Int_4.4.0.0.REL_CAPCP.pdf"
+  }
+]

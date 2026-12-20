@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>胆囊癌｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main>
+<h1 id="胆囊癌多组学">胆囊癌｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-20。以胆囊原发浸润性腺癌为主；胆管、壶腹、胆囊转移瘤与特殊组织型另议。胆囊颈/胆囊管交界须交代原发中心及分类。 不替代面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<ol type="1">
+<li><strong>单细胞、突变及空间图谱</strong>：<a href="https://www.nature.com/articles/s41588-025-02236-9">Zhou等，Nat Genet 2025</a>，<a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA009841">HRA009841</a>标为Open access；CNP0004660及<a href="https://zenodo.org/records/15400138">Zenodo 15400138处理数据</a>均属同一项目。正式发表图谱为102名受试者、1,117,245细胞；登记摘要的1,144,951与发表数不同，勿混用。队列含炎症、癌前和多种恶性组织型，不是102例全为腺癌、更不是102例均有空间测序。筛原发腺癌、标清癌旁与肝侵犯/淋巴结/远处转移及供者，才可检验GM16与AREG阳性免疫细胞的邻域关联。不能把横断面人群排序当逐患者病程。</li>
+<li><strong>蛋白基因组与磷酸化组</strong>：<a href="https://www.sciencedirect.com/science/article/pii/S1535610825005483">中国四院手术队列，Cancer Cell 2026</a>；WES/RNA原始数据为<a href="https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA037941">PRJCA037941</a>下的<a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA011141">HRA011141</a>，登记Controlled access；蛋白层为<a href="https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA038692">PRJCA038692</a>；<a href="https://pdc.cancer.gov/pdc/study/PDC000606">PDC000606总蛋白</a>与<a href="https://pdc.cancer.gov/pdc/study/PDC000607">PDC000607磷酸化</a>是同一研究两层。肿瘤各层WES 167、RNA 135、蛋白193、磷酸化193。论文摘要概括195个肿瘤/135个癌旁组织；正文整合质控名单另报195/166，分析配对须按补表S1的病例、标本和模态核算，不能按195组完整配对计。<a href="https://dctd.cancer.gov/about/news-events/news/2026-news/gallbladder">NCI核实PDC入口</a>；<a href="https://ngdc.cncb.ac.cn/omix/release/OMIX009823">OMIX009823</a>的.raw文件逐项标为Controlled，需要申请。分库或多切片都不是独立患者。</li>
+<li><strong>配对bulk RNA作方向复核</strong>：<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139682">GSE139682</a>为10例手术病人肿瘤及配对非肿瘤组织，20个GSM，不是20位患者。作者公开文件GSE139682_all.rpkm.txt.gz约3.0 MB；SRA SRP227857，BioProject PRJNA586879。RPKM非整数counts，可按病人配对可视化，不能据此证明细胞来源、早筛价值或药效。以上核验为论文/入库与访问状态，未下载矩阵或重分析。</li>
+</ol>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ul>
+<li><strong>空间邻域能否预测将来发生转移？</strong> 限治疗前原发腺癌，预先锁定GM16、AREG细胞状态与邻域半径，以术后远处复发为结局；按患者训练/验证并整中心外部留出，调整原发位置、分期、切缘和组织面积。无随访时只报告共定位，不写成预测或因果。</li>
+<li><strong>ERBB2拷贝、蛋白和药效为何不一致？</strong> 在同一原发及配对转移灶，盲法对照IHC、ISH、肿瘤细胞比例和蛋白/磷酸化；独立验证必须有真实经治用药、基线组织和盲审RECIST结局。手术队列、类器官敏感及相关分型不能替代临床疗效验证。</li>
+<li><strong>一线联合治疗在不同胆囊患者中有多大绝对获益？</strong> 分层原发部位、既往辅助治疗、PS、梗阻/胆道感染、HER2与转移负担，在独立胆囊队列或预设随机试验报告风险差、毒性与治疗交互的不确定性。混合BTC总体OS不能当胆囊癌效应；胆囊亚组不显著也不证明无效。</li>
+</ul>
+
+</main></body></html>

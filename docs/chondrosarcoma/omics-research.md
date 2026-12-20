@@ -1,8 +1,8 @@
-# 常规型骨软骨肉瘤｜多组学
+# 常规型软骨肉瘤｜多组学
 
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
-> 核对 2026-12-19。骨原发、以中央型及继发周围型为主；不把去分化型、间叶型或软骨母细胞型骨肉瘤合并计数。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
+> 核对 2026-12-19。骨原发、以中央型及继发周围型为主；不将去分化型软骨肉瘤、间叶型软骨肉瘤或软骨母细胞型骨肉瘤算作常规型。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
 
 ## 可用数据集与访问状态
 
@@ -21,4 +21,4 @@
 2. **细胞间联系是否真在肿瘤中发生？** 小样本发现以 SPP1/HBEGF 等为线索；在独立、多区域且有病理标注的常规型病例内，检验肿瘤细胞与血管内皮的邻近是否超出考虑血管密度和等级后的背景，再做蛋白定位。统计单位是患者，不是切片数或细胞数；邻近仍不证明单向因果。所列 GEO 单细胞和 bulk 文件不是带坐标的整张空间切片，本轮未核实合适的公开病理配准空间矩阵。[Wang 原文及局限](https://link.springer.com/article/10.1007/s10565-026-10188-x)。
 3. **分子分型增加的是什么？** 在新中心以患者为单位冻结分层、排除去分化型或独立成层；比较在等级、部位与大小之外能否提高复发预测，并报告校准。若问题是预测**药物**获益，则要检验与治疗分组的交互，而不是以同一治疗组内的生存相关代替。CHONQUER 仅针对特定 IDH1 人群；ChonDRAgon 的 PFS、总生存和毒性又是不同终点。[整合分型](https://pubmed.ncbi.nlm.nih.gov/40976495/)；[CHONQUER](https://clinicaltrials.gov/study/NCT06127407)；[ChonDRAgon](https://www.asco.org/abstracts-presentations/259373)。
 
-核查范围（2026-12-19）：常规型/中央型/周围型骨软骨肉瘤、conventional/central/peripheral chondrosarcoma 与 IDH、DDIT3、单细胞/空间研究。优先中国专科学会、欧洲及英国原指南、研究原文、GEO/ArrayExpress 和试验登记；不等同于穷尽所有病理实体或已完成临床审核。
+核查范围（2026-12-19）：常规型/中央型/周围型软骨肉瘤、conventional/central/peripheral chondrosarcoma 与 IDH、DDIT3、单细胞/空间研究。优先中国专科学会、欧洲及英国原指南、研究原文、GEO/ArrayExpress 和试验登记；不等同于穷尽所有病理实体或已完成临床审核。

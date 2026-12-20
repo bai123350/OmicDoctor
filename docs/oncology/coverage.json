@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-19",
+  "revision": "2026-12-20",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -11,7 +11,7 @@
   "families": [
     {
       "name": "胸部",
-      "scope": "首版 2；研究补充 0；待写 4"
+      "scope": "首版 3；研究补充 0；待写 3"
     },
     {
       "name": "乳腺",
@@ -19,11 +19,11 @@
     },
     {
       "name": "肝胆胰与腹膜",
-      "scope": "首版 5；研究补充 0；待写 4"
+      "scope": "首版 6；研究补充 0；待写 3"
     },
     {
       "name": "消化道",
-      "scope": "首版 3；研究补充 0；待写 3"
+      "scope": "首版 4；研究补充 0；待写 2"
     },
     {
       "name": "妇科",
@@ -555,7 +555,7 @@
     },
     {
       "slug": "chondrosarcoma",
-      "title": "常规型骨软骨肉瘤",
+      "title": "常规型软骨肉瘤",
       "language": "zh-CN",
       "directory": "docs/chondrosarcoma/",
       "guide": "docs/chondrosarcoma/complete-guide.md",
@@ -610,6 +610,68 @@
         "皮肤鳞癌",
         "cutaneous squamous cell carcinoma"
       ]
+    },
+    {
+      "slug": "pleural-mesothelioma",
+      "title": "弥漫性胸膜间皮瘤",
+      "language": "zh-CN",
+      "directory": "docs/pleural-mesothelioma/",
+      "guide": "docs/pleural-mesothelioma/complete-guide.md",
+      "biomarkers": "docs/pleural-mesothelioma/biomarker-research.md",
+      "omics": "docs/pleural-mesothelioma/omics-research.md",
+      "timeline": "docs/pleural-mesothelioma/paper-discovery-timeline.md",
+      "milestones": 16,
+      "status": "evidence-draft",
+      "aliases": [
+        "胸膜间皮瘤",
+        "恶性胸膜间皮瘤",
+        "弥漫性恶性胸膜间皮瘤",
+        "pleural mesothelioma",
+        "diffuse pleural mesothelioma",
+        "malignant pleural mesothelioma",
+        "MPM"
+      ],
+      "offline_path": "docs/pleural-mesothelioma/index.html"
+    },
+    {
+      "slug": "gallbladder-cancer",
+      "title": "胆囊癌",
+      "language": "zh-CN",
+      "directory": "docs/gallbladder-cancer/",
+      "guide": "docs/gallbladder-cancer/complete-guide.md",
+      "biomarkers": "docs/gallbladder-cancer/biomarker-research.md",
+      "omics": "docs/gallbladder-cancer/omics-research.md",
+      "timeline": "docs/gallbladder-cancer/paper-discovery-timeline.md",
+      "milestones": 17,
+      "status": "evidence-draft",
+      "aliases": [
+        "胆囊腺癌",
+        "gallbladder carcinoma",
+        "gallbladder adenocarcinoma",
+        "GBC"
+      ],
+      "offline_path": "docs/gallbladder-cancer/index.html"
+    },
+    {
+      "slug": "small-bowel-adenocarcinoma",
+      "title": "小肠腺癌",
+      "language": "zh-CN",
+      "directory": "docs/small-bowel-adenocarcinoma/",
+      "guide": "docs/small-bowel-adenocarcinoma/complete-guide.md",
+      "biomarkers": "docs/small-bowel-adenocarcinoma/biomarker-research.md",
+      "omics": "docs/small-bowel-adenocarcinoma/omics-research.md",
+      "timeline": "docs/small-bowel-adenocarcinoma/paper-discovery-timeline.md",
+      "milestones": 16,
+      "status": "evidence-draft",
+      "aliases": [
+        "原发性小肠腺癌",
+        "非壶腹十二指肠腺癌",
+        "空肠腺癌",
+        "回肠腺癌",
+        "small bowel adenocarcinoma",
+        "SBA"
+      ],
+      "offline_path": "docs/small-bowel-adenocarcinoma/index.html"
     }
   ],
   "research_supplements": [
@@ -670,11 +732,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 32,
-    "evidence_milestones": 680,
+    "first_version_topics": 35,
+    "evidence_milestones": 729,
     "editorial_topics": 118,
     "research_supplements": 1,
-    "planned_topics": 85
+    "planned_topics": 82
   },
   "topic_inventory": [
     {
@@ -710,8 +772,9 @@
         },
         {
           "slug": "pleural-mesothelioma",
-          "title": "胸膜间皮瘤",
-          "status": "planned"
+          "title": "弥漫性胸膜间皮瘤",
+          "status": "evidence-draft",
+          "path": "docs/pleural-mesothelioma/README.md"
         }
       ]
     },
@@ -763,7 +826,8 @@
         {
           "slug": "gallbladder-cancer",
           "title": "胆囊癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/gallbladder-cancer/README.md"
         },
         {
           "slug": "combined-hepatocellular-cholangiocarcinoma",
@@ -813,7 +877,8 @@
         {
           "slug": "small-bowel-adenocarcinoma",
           "title": "小肠腺癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/small-bowel-adenocarcinoma/README.md"
         },
         {
           "slug": "anal-squamous-cell-carcinoma",
@@ -1133,7 +1198,7 @@
         },
         {
           "slug": "chondrosarcoma",
-          "title": "常规型骨软骨肉瘤",
+          "title": "常规型软骨肉瘤",
           "status": "evidence-draft",
           "path": "docs/chondrosarcoma/README.md"
         },
