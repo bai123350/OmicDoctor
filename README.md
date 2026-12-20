@@ -60,6 +60,9 @@
 
 - [肥厚型心肌病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hypertrophic-cardiomyopathy/README.md)
 
+- [成人慢性自发性荨麻疹](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-spontaneous-urticaria/README.md)
+- [子宫腺肌病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adenomyosis/README.md)
+
 ### 肿瘤
 
 [肿瘤专题总目录与覆盖进度](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oncology/README.md)
@@ -74,7 +77,7 @@
 - [乳腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/breast-cancer/README.md)
 - [胃腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/gastric-cancer/README.md)
 
-- [常规型骨软骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chondrosarcoma/README.md)
+- [常规型软骨肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chondrosarcoma/README.md)
 - [经典型霍奇金淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hodgkin-lymphoma/README.md)
 - [皮肤鳞状细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/cutaneous-squamous-cell-carcinoma/README.md)
 

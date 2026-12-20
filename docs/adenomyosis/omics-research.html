@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>子宫腺肌病｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main>
+<h1 id="子宫腺肌病多组学">子宫腺肌病｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../diseases/index.html">常见病目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-20。子宫肌层内的良性子宫内膜样腺体/间质病变，覆盖弥漫型与局灶型（包括腺肌瘤）。子宫外内异症、子宫平滑肌瘤即使共存也须单列，不讨论恶性肿瘤治疗。 不替代面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="scroll" tabindex="0" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr class="header">
+<th>登录号</th>
+<th>入组、测量与可获取文件</th>
+<th>可问与不可问</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78851">GSE78851</a></td>
+<td>人增殖期在位内膜；3名病理证实弥漫型腺肌病患者、5名无腺肌病对照，8个芯片样本；Affymetrix Human Gene 1.0 ST。GEO列有30.3 MB原始CEL压缩包。</td>
+<td>可作小规模方向复核；并非病灶测序，不宜据3名病例训练诊断工具。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190580">GSE190580</a> / <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA787586">PRJNA787586</a></td>
+<td>增殖期：6名有、5名无弥漫型腺肌病者，各自测在位内膜与肌层，合计22个GSM；两组均有肌瘤背景。GEO列有6.6 MB原始计数XLSX，原始读段在SRA；该论文全研究招募16例、15对照，不是31人均测序。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9976941/">论文方法</a></td>
+<td>分组织比较与按人建模，适合检验ECM/炎症表达方向；肌层标本不是逐细胞分离的病灶，不能称对照为健康人。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303150">GSE303150</a></td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13292934/">原始论文</a>：10名经子宫切除的绝经前患者，每人配对在位内膜及含病灶肌层，GeoMx对ROI内的目标区域分割测量。例：<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9118933">GSM9118933</a>列65.5 kB DCC及SRA入口；<a href="https://github.com/CBFLivUni/AdenomyosisGeoMX">作者代码</a>。</td>
+<td>能做同一人内基底层/功能层/病灶比较，不能拿区域当独立患者或单细胞；患者自身在位内膜不是无病者，研究不含疗效对照。</td>
+</tr>
+</tbody>
+</table></div>
+<p>以上核对到库记录、文件清单或样本记录；未下载全库或重算表达结果。另有<a href="https://doi.org/10.1093/procel/pwae012">2024单细胞与空间图谱</a>：scRNA-seq来自3名腺肌病患者、1名肌瘤对照的15份组织，共54,658个细胞；空间部分只取其中<strong>1名病例的2张切片</strong>。可用于定位候选细胞、不能当作四人空间复现。2026年<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13846708/">局灶腺肌瘤组学文</a>写明受控序列向芬兰FEGA提交中、原文未提供登录号，不列作已可下载数据。</p>
+<h2 id="当前研究空白与可检验问题">当前研究空白与可检验问题</h2>
+<ol type="1">
+<li><strong>超声究竟增加了多少鉴别价值？</strong> 连续招募同样因痛经或经量过多而就诊的患者，纳入单纯肌瘤、子宫外内异症、合并及以上均无的人；双阅片者按修订MUSA盲评，记录不能判读项。在有临床指征手术的子集中与盲法病理核对，另报告未手术人群的适用性、读者一致性及对单靠间接征象的误判。</li>
+<li><strong>纤毛/ECM信号来自细胞状态，还是取样位置和细胞比例？</strong> 同一患者配对病灶、结合带和在位内膜，另纳入相同周期的无腺肌病肌瘤对照，按供者作重复、留整位患者外部验证；用独立切片的蛋白或组织染色验证定位，不把同一人的两张切片当作复现。</li>
+<li><strong>谁真正从移植前预处理获益？</strong> 多中心按局灶/弥漫、年龄、合并内异症、胚胎来源和移植方案预设分层，用随机分配和每位入组者的累计活产为主终点；同时报告取消移植、流产与不良反应，不以着床率或单次移植率替代。</li>
+<li><strong>保宫后的持久疗效与代价？</strong> 用相同问卷和随访窗比较药物、介入及病灶切除，在6/12/24个月分别记录出血/贫血、疼痛、生活质量、再干预；单列近期生育意愿者的妊娠安全结局。若非随机，单独处理严重度、治疗偏好和适应证混杂。</li>
+</ol>
+
+</main></body></html>

@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "血清自身反应与功能并非同一读数",
+    "summary": "早期慢性荨麻疹样本中，释放组胺与检测到的抗FcεRI结合并非总是一致，不能把结合阳性直接当成功能阳性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9111489/"
+  },
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "自体血清皮试作为筛查方法",
+    "summary": "自体血清皮试研究比较了不同反应阈值；该试验反映血清反应性，不单独证明哪种抗体致病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10233264/"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "环孢素：在经选择的严重病例中随机验证",
+    "summary": "30例抗组胺药反应差且ASST阳性的患者随机，29例完成随机期；4周应答8/19对0/10，外推受入组标准限制。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10951147/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "两种二代H1抗组胺药的逐阶加量研究",
+    "summary": "针对难治慢性荨麻疹比较左西替利嗪和地氯雷他定的逐阶加量；不是所有剂型或人群的剂量研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20226302/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "抗TPO-IgE作为自身过敏线索",
+    "summary": "研究针对IgE识别甲状腺过氧化物酶，与常规甲状腺自身抗体IgG检测不是同一项目。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21532759/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "ASTERIA II验证抗IgE对瘙痒的改善",
+    "summary": "323名H1治疗后仍有症状者随机；12周每周瘙痒分300 mg试验组较基线降低9.8分，安慰剂降低5.1分。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23432142/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "UCT把控制水平与活动度区分",
+    "summary": "在508人的开发样本中筛出4项，另在120人验证；回顾过去4周，补充需连续记录的UAS7。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24522090/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "病例自身配对的皮肤转录研究",
+    "summary": "历史诊断CIU的皮肤芯片比较病灶、同人非病灶与健康皮肤；技术缺失使实际入分析样本少于招募样本。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26302730/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "同时观察皮肤与外周血",
+    "summary": "中重度活动患者的两类样本采自同一研究；血、皮肤及GEO父系列不能相互充当独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28407332/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "PURIST：严格三联阳性不是常规化验异常",
+    "summary": "182名CSU患者中15人同时满足ASST、嗜碱细胞功能试验和相应IgG自身抗体阳性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31228881/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国荨麻疹通用指南更新",
+    "summary": "中国指南区分病型，按病史决定检查，并梳理抗组胺药控制不足后的路径；是指南，不是药品标签。",
+    "source": "https://doi.org/10.35541/cjd.20220609"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "分选血液祖细胞并非单一肥大细胞谱系",
+    "summary": "单细胞子队列为8例CSU与4名健康者；候选血液表型与抗IgE应答相关，仍须独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38634175/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "CUPID-A与B按既往抗IgE暴露分开",
+    "summary": "初治A达到主要终点，奥马珠不耐受或应答不全的B未达到预设主要终点，二者不能合并判断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38431226/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国发布难治性CSU专门指南",
+    "summary": "适用对象是对H1抗组胺药治疗抵抗者；不同于对所有瘙痒、风团做同一套难治性评估。",
+    "source": "https://doi.org/10.35541/cjd.20240674"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "REMIX-1/2：成人口服BTK抑制剂随机证据",
+    "summary": "两试验各随机470和455人；12周瑞米布替尼组风团和瘙痒组成的UAS7改善均优于安慰剂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40043237/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CUPID-C独立重复抗IgE初治者研究",
+    "summary": "151名参与者，24周度普利尤组相对安慰剂的UAS7变化差−4.65分，不代表对既往奥马珠失败人群同等有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41706458/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "国际指南更新有限检查与分层管理",
+    "summary": "强调疾病活动与控制分别评估；常规检查不能单独判断内型，指南建议需与各地区说明书分开使用。",
+    "source": "https://doi.org/10.1111/all.70210"
+  }
+]

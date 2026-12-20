@@ -498,6 +498,29 @@ const offlineDiseaseTopics = [
       "免疫球蛋白 A 肾病"
     ],
     "topicPath": "docs/iga-nephropathy/index.html"
+  },
+  {
+    "id": "chronic-spontaneous-urticaria",
+    "name": "成人慢性自发性荨麻疹",
+    "aliases": [
+      "慢性自发性荨麻疹",
+      "CSU",
+      "chronic spontaneous urticaria",
+      "慢性特发性荨麻疹（历史称谓）",
+      "CIU"
+    ],
+    "topicPath": "docs/chronic-spontaneous-urticaria/index.html"
+  },
+  {
+    "id": "adenomyosis",
+    "name": "子宫腺肌病",
+    "aliases": [
+      "子宫腺肌症",
+      "子宫肌腺症",
+      "uterine adenomyosis",
+      "局灶性子宫腺肌病（腺肌瘤）"
+    ],
+    "topicPath": "docs/adenomyosis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-19",
+  "review_date": "2026-12-20",
   "status": "evidence-draft",
   "topics": [
     {
@@ -613,6 +613,35 @@
         "IgAN",
         "Berger 病",
         "免疫球蛋白 A 肾病"
+      ]
+    },
+    {
+      "slug": "chronic-spontaneous-urticaria",
+      "title": "成人慢性自发性荨麻疹",
+      "path": "docs/chronic-spontaneous-urticaria/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-spontaneous-urticaria/index.html",
+      "aliases": [
+        "慢性自发性荨麻疹",
+        "CSU",
+        "chronic spontaneous urticaria",
+        "慢性特发性荨麻疹（历史称谓）",
+        "CIU"
+      ]
+    },
+    {
+      "slug": "adenomyosis",
+      "title": "子宫腺肌病",
+      "path": "docs/adenomyosis/README.md",
+      "milestones": 17,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adenomyosis/index.html",
+      "aliases": [
+        "子宫腺肌症",
+        "子宫肌腺症",
+        "uterine adenomyosis",
+        "局灶性子宫腺肌病（腺肌瘤）"
       ]
     }
   ]
