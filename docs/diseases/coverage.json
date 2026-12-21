@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-20",
+  "review_date": "2026-12-21",
   "status": "evidence-draft",
   "topics": [
     {
@@ -643,6 +643,35 @@
         "uterine adenomyosis",
         "局灶性子宫腺肌病（腺肌瘤）"
       ]
+    },
+    {
+      "slug": "attention-deficit-hyperactivity-disorder",
+      "title": "注意缺陷多动障碍（ADHD）",
+      "aliases": [
+        "ADHD",
+        "注意缺陷多动障碍",
+        "多动症",
+        "attention deficit hyperactivity disorder"
+      ],
+      "milestones": 17,
+      "offline_path": "docs/attention-deficit-hyperactivity-disorder/index.html",
+      "path": "docs/attention-deficit-hyperactivity-disorder/README.md",
+      "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "bipolar-disorder",
+      "title": "双相障碍",
+      "aliases": [
+        "双相情感障碍",
+        "躁郁症",
+        "bipolar disorder",
+        "bipolar I",
+        "bipolar II"
+      ],
+      "milestones": 16,
+      "offline_path": "docs/bipolar-disorder/index.html",
+      "path": "docs/bipolar-disorder/README.md",
+      "coverage": "initial curated; update in place"
     }
   ]
 }

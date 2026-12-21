@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "自识别复发预警的随机试验",
+    "summary": "69 人参加；识别前驱征兆并尽早求诊延后首次躁狂复发，未同样证明对抑郁复发有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9888904/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "心理教育进入维持期证据",
+    "summary": "120 名已缓解者在药物基础上随机接受结构化教育或同次数非结构化小组活动；两年内复发较少。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12695318/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "早期死后皮层表达芯片",
+    "summary": "GSE5388 最终比较背外侧前额叶 30 例双相、31 位对照；混合组织差异不能指定细胞来源。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5388"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "STEP-BD 辅助抗抑郁药",
+    "summary": "持续恢复 23.5% 对 27.3%，P=0.40；检验的是附加治疗而非单药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17392295/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "常见变异与离子通道线索",
+    "summary": "联合 GWAS 支持 ANK3 与 CACNA1C 关联，不是单基因病或基因处方。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18711365/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "BALANCE 比较维持方案",
+    "summary": "330 位Ⅰ型患者在联合导入后随机；因新发心境发作需新干预者联合、锂、丙戊酸分别 59、65、76 人，每组 110；联合相对锂的优势不确定。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20092882/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "患者来源神经元对锂的实验反应",
+    "summary": "诱导多能干细胞来源的神经元呈过度兴奋，锂对不同临床反应来源细胞的作用不同；不是临床选药试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26524527/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "GWAS 汇总到 30 个位点",
+    "summary": "欧洲祖源发现阶段 20,352 例、31,358 对照，另作后续分析；位点是统计关联。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31043756/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国国家诊疗规范",
+    "summary": "双相相关章节把纵向病史、精神检查、躯体鉴别及照护纳入路径。",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/763f4289c2304524a429b79370cb56f3.pdf"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "GWAS 扩展到 64 个位点",
+    "summary": "41,917 例与 371,549 欧洲祖源对照，支持突触和脑表达富集；不是 64 种确诊指标。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34002096/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "外显子罕见变异与共享遗传",
+    "summary": "BipEx 比较 13,933 例与 14,422 对照，与精神分裂症外显子研究联合后支持 AKAP11。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35410376/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "抑郁缓解后辅助用药时长",
+    "summary": "BEAM-BD 比较 52 周与 8 周；主要结局 HR 0.68，置信区间跨 1，不建立统一疗程。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37530824/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "跨祖源位点与纳入方式",
+    "summary": "158,036 例及约 280 万对照检出 298 个位点；病例来源会影响遗传结构。",
+    "source": "https://www.nature.com/articles/s41586-024-08468-9"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "配对丘脑和皮层单核图谱",
+    "summary": "41 位供体、82 份脑标本；定位室旁核兴奋性神经元，非独立人群药物响应验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41501055/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "难治性双相抑郁短期对照试验",
+    "summary": "Ket-BD 随机 68 人，63 人进入最终疗效分析；主要终点是第 14 天抑郁量表而非长期复发。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42684694/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "遗传风险与真实世界病程",
+    "summary": "爱沙尼亚 1,625 人为两大诊断谱系合计，中位随访 11.3 年；购药重建暴露并不等于服用，更不等于随机化。",
+    "source": "https://doi.org/10.1038/s44184-026-00265-8"
+  }
+]

@@ -31,6 +31,8 @@ Evangelou 等 2018 对逾百万主要欧洲血统参与者整合收缩压、舒�
 | [Keaton GWAS](https://www.nature.com/articles/s41588-024-01714-w) | 1,028,980 名欧洲祖源参与者；[收缩压](https://www.ebi.ac.uk/gwas/studies/GCST90310294)、[舒张压](https://www.ebi.ac.uk/gwas/studies/GCST90310295)、[脉压](https://www.ebi.ac.uk/gwas/studies/GCST90310296)汇总统计，不含个体原始值 | 可做祖源匹配 LD 的共定位/富集，不直接证明中国人群预测或组织表达 |
 | [SPRINT BioLINCC](https://biolincc.nhlbi.nih.gov/studies/sprint/) | 9,361 名高心血管风险无糖尿病或卒中史成人随机；需申请临床与 MRI、MIND 等子研究数据 | 诊疗结局不等同组织机制，各子研究分母另列 |
 
+**人体药物暴露后的血浆代谢组（2026-12-21）。** [GENRES 原文](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0187729) 采用药物与安慰剂交替的交叉设计，血浆子集为 44 名芬兰男性。氨氯地平 38、氯沙坦 42 个药物期样本不能相加为 80 人。[公开 S1 补表](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0187729.s001&type=supplementary) 是 617 项代谢物的汇总，不含单人轨迹。第 275 行 C16 棕榈酰肉碱的归一化相对信号，分别相对安慰剂低 6.52% 和 7.04%，名义 P=0.02907 和 0.0001633，均未达到论文筛选阈值约 2×10⁻⁵。不是两药直接对照、绝对浓度、基因表达或人器官机制；需更大、不同性别及独立人群的配对采样和标靶定量确认。[原图 1](https://doi.org/10.1371/journal.pone.0187729.g001)。
+
 ## 当前研究空白与可检验问题
 
 1. **人高血压本身与继发肾损伤难分。** 对三模型共有信号先核动物层重复，再在人肾按同期肾功能、药物和病因分层，用非高血压肾病及非晚期高血压作对照；三份病肾不够建立特异性。[人肾登记](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210898)
@@ -44,7 +46,7 @@ Evangelou 等 2018 对逾百万主要欧洲血统参与者整合收缩压、舒�
 
 ## 两种降压药的转录响应不同｜心脏内皮
 
-[Nelson 等，Fig. 6C](https://journals.physiology.org/doi/full/10.1152/physiolgenomics.00111.2017)：成年雄性 BPH/2J 小鼠治疗 14 日，分离心脏内皮细胞做靶向 qPCR（载体 4、氯沙坦 3、氨氯地平 4）。相比载体，两药均使 Gdf15 增加；氯沙坦下调 Tbxa2r，氨氯地平下调 Lepr 及 Klf15，其中 Klf15 方向更远离 BPN/3J 正常血压参考。两药在该时间点血压差异未检出，未经等效性设计，不等于疗效相同。仅为小样本、10 个选定转录本，不能把 RNA 当作药物结合、蛋白或纤维化逆转。
+[Nelson 等，Fig. 6C](https://journals.physiology.org/doi/full/10.1152/physiolgenomics.00111.2017)：成年雄性 BPH/2J 小鼠治疗 14 日，分离心脏内皮细胞做靶向 qPCR（载体 4、氯沙坦 3、氨氯地平 4）。相比载体，两药均使 Gdf15 增加；氯沙坦下调 Tbxa2r，氨氯地平组 Lepr 下调；Klf15 方向较低但 P=0.0771，不作显著下调解释，其方向更远离 BPN/3J 正常血压参考。两药在该时间点血压差异未检出，未经等效性设计，不等于疗效相同。仅为小样本、10 个选定转录本，不能把 RNA 当作药物结合、蛋白或纤维化逆转。
 
 同文 [GSE104530](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104530) 的 9 个 bulk RNA-seq 文库为成年 BPH、幼年 BPH、成年 BPN × 3，仅适合背景比较；尽管数据集摘要提及氨氯地平，样本表没有给药组，不能在该矩阵上直接计算药效。与前一节的 SHR 肾皮质研究不是相同模型、组织或随访。
 

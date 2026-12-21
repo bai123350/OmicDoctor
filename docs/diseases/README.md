@@ -2,6 +2,9 @@
 
 以下为持续维护的证据草稿，不是系统综述、完整知识覆盖或临床决策工具。
 
+- [注意缺陷多动障碍（ADHD）](../attention-deficit-hyperactivity-disorder/README.md)：儿童与成人 ADHD；临床诊断不由量表、遗传评分或影像独立决定。（17 个时间线节点）
+- [双相障碍](../bipolar-disorder/README.md)：双相 I 型与 II 型、发作期与维持期；不把普通心情波动、药物影响或单相抑郁当成双相障碍。（16 个时间线节点）
+
 - [高血压](../hypertension/README.md)：成人非妊娠高血压，优先中国基层路径。（24 个时间线节点）
 - [2 型糖尿病](../type-2-diabetes/README.md)：成人非妊娠 2 型糖尿病；1 型、妊娠期、单基因和胰腺疾病相关糖尿病另列。（13 个时间线节点）
 - [慢性肾脏病](../chronic-kidney-disease/README.md)：成人 CKD 总览。病因特异的肾小球病、遗传病、儿童和移植另列。（13 个时间线节点）
@@ -56,6 +59,11 @@
 新增主题与回查既有主题并行。增量检索至少记录数据库、检索日期、关键词与覆盖日期范围；按 DOI/PMID 或注册号去重。临床推荐以本地区官方指南或监管标签为先，研究数据优先链接 PubMed 原文、试验注册、GEO 等；预印本、观察性关联、动物实验、试验代理终点与临床应用分开标注。新证据放回原小节与时间线；更正与撤回保留变更说明。未核实的候选不占计数。知乎等二手页面仅用作检索线索，不作临床结论的唯一依据。
 
 ## 本轮新增
+
+- [注意缺陷多动障碍（ADHD）](../attention-deficit-hyperactivity-disorder/README.md)：17 个证据节点。
+- [双相障碍](../bipolar-disorder/README.md)：16 个证据节点。
+
+### 较早一轮记录
 
 - [镰状细胞病](../sickle-cell-disease/README.md)：16 个证据节点。
 - [肥厚型心肌病](../hypertrophic-cardiomyopathy/README.md)：18 个证据节点。

@@ -521,6 +521,29 @@ const offlineDiseaseTopics = [
       "局灶性子宫腺肌病（腺肌瘤）"
     ],
     "topicPath": "docs/adenomyosis/index.html"
+  },
+  {
+    "id": "attention-deficit-hyperactivity-disorder",
+    "name": "注意缺陷多动障碍（ADHD）",
+    "aliases": [
+      "ADHD",
+      "注意缺陷多动障碍",
+      "多动症",
+      "attention deficit hyperactivity disorder"
+    ],
+    "topicPath": "docs/attention-deficit-hyperactivity-disorder/index.html"
+  },
+  {
+    "id": "bipolar-disorder",
+    "name": "双相障碍",
+    "aliases": [
+      "双相情感障碍",
+      "躁郁症",
+      "bipolar disorder",
+      "bipolar I",
+      "bipolar II"
+    ],
+    "topicPath": "docs/bipolar-disorder/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

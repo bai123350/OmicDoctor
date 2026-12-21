@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>双相障碍｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main>
+<h1 id="双相障碍多组学">双相障碍｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../diseases/index.html">分类总目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-21。双相 I 型与 II 型、发作期与维持期；不把普通心情波动、药物影响或单相抑郁当成双相障碍。 不替代临床面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>数据与来源</th>
+<th>人群、组织和分母</th>
+<th>可取层级、用途与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306819">GSE306819</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/41501055/">原文</a></td>
+<td>人死后内侧丘脑、额极 BA10；21 例双相 + 20 对照，每人两区，82 份标本；383,130 个核为质控前总数。</td>
+<td>公开记录列共用 features 和 RAW.tar；作者明确归档的是 Cell Ranger 计数，包名不是 FASTQ 证明。按供体、脑区、细胞类做 pseudobulk，跨区比较保留配对；脑区不是第二个独立队列。<a href="https://figshare.com/articles/dataset/BDsnRNAseq/29876237">作者衍生文件</a>不另计人。</td>
+</tr>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254569">GSE254569</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/42324251/">再分析</a></td>
+<td>人死后眶额叶 BA11 单核；GEO 整个队列 35 位无精神科诊断对照 + 57 位有不同精神疾病的供体，非 57 位双相；2026 论文所用子集为 5 双相、5 重性抑郁、26 对照。</td>
+<td>GEO 列压缩处理后 AnnData 对象。优先按供体映射诊断，按供体而非细胞交叉验证；不要把原系列与这一再分析当两个独立队列。</td>
+</tr>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5388">GSE5388</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/16894394/">原始研究</a></td>
+<td>人死后背外侧前额叶 Affymetrix HG-U133A 混合组织芯片；初始考察 70 人，最终纳入 30 双相、31 对照。</td>
+<td>GEO 列 RAW.tar，为芯片而非单细胞计数；是 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE5392">GSE5392</a> 的子系列，不以母子记录作独立复现。适合检验通路方向，细胞组成变化可能影响混合表达。</td>
+</tr>
+<tr>
+<td><a href="https://pgc.unc.edu/for-researchers/download-results/">PGC 双相汇总统计</a>；<a href="https://www.nature.com/articles/s41586-024-08468-9">数据声明</a></td>
+<td>人类多祖源病例/对照 GWAS，非脑组织测序；病例定义不完全相同。</td>
+<td>PGC 提供汇总统计入口；含全部 23andMe 数据的版本需另行申请。不是可自由取得的个人基因型、情绪量表或治疗随访；应检查具体发布版本、祖源、等位基因、样本重叠。</td>
+</tr>
+</tbody>
+</table></div>
+<p>2026-12-21 复核 GEO 的系列级设计、附件名与论文；未下载大矩阵、未复算差异，不将公开索引说成已重分析或许可无限制。</p>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol>
+<li><strong>如何在首次抑郁时识别未来确有双相病程的人？</strong> 现有死后眶额叶子集只有各 5 位双相与重性抑郁供体，不能评估门诊新发患者的预测效用。需要首发抑郁前瞻队列、盲态纵向确认躁狂/轻躁狂，同临床病史基线比较增量、校准和假阳性；按医院/患者外部验证，不能随机分细胞。<a href="https://www.nature.com/articles/s41398-026-04200-5">GSE254569 再分析</a>；<a href="https://www.nice.org.uk/guidance/cg185/chapter/Recommendations">NICE 评估建议</a>。</li>
+<li><strong>室旁核相对减少是细胞数量、状态还是取材差异？</strong> 现有两区配对单核资料与解剖定位是起点；独立脑库需按丘脑解剖层面和取材体积配准，结合定量组织学、用药记录、死后间隔、RNA 质量，比较每单位组织密度和相对核比例。预先锁定细胞分类，按供体估计方差，不用同供体另一脑区冒充复制。<a href="https://www.nature.com/articles/s41467-025-68094-5">原始研究及其局限</a>。</li>
+<li><strong>发现位点能否跨人群转化为有用的临床分层？</strong> 多祖源整合不等于各祖源、诊断方式和Ⅰ/Ⅱ型均有相同分辨率。需要与发现队列不重叠且有结构化诊断和随访的东亚等外部样本，在预先规定亚组比较纯临床模型和加遗传分数后的校准/净获益。不能只报同一 GWAS 内部拟合，不能据候选基因指导用药。<a href="https://www.nature.com/articles/s41586-024-08468-9">PGC 2025</a>。</li>
+<li><strong>药物响应要区分短期症状与长期复发。</strong> 第 14 天抑郁量表改善不回答长期功能、复发、罕见危害或转躁。需要更长盲法随访，以人和发作为统计单位，按Ⅰ/Ⅱ型与背景治疗分层，在独立样本检验候选预测因素。爱沙尼亚生物库 2026 年研究混合了原发精神病性障碍和双相：1,625 人中首次记录双相 678 人，随访中位 11.3 年；依据购药记录推算治疗期，不等于实际服用，也不能替代随机比较。<a href="https://pubmed.ncbi.nlm.nih.gov/42684694/">Ket-BD</a>；<a href="https://doi.org/10.1038/s44184-026-00265-8">真实世界研究</a>。</li>
+</ol>
+<p>本轮核对原始论文和登记，未声称下载、重分析个体数据或独立验证。</p>
+</main></body></html>

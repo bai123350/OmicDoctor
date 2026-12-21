@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>注意缺陷多动障碍（ADHD）｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main>
+<h1 id="注意缺陷多动障碍adhd多组学">注意缺陷多动障碍（ADHD）｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../diseases/index.html">分类总目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-21。儿童与成人 ADHD；临床诊断不由量表、遗传评分或影像独立决定。 不替代临床面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>来源与原始研究</th>
+<th>材料、分母与对照</th>
+<th>能取什么；不能据此推断什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159104">GSE159104</a> / <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA667703">PRJNA667703</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/33115496/">研究</a></td>
+<td>人外周全血、HeliScope 单分子测序；不一致同卵双生子加非双生病例/对照。后续明确映射出 76 人（39/37），含 16 对双生子；这是该次分析分母。</td>
+<td>GEO 列有 GSE159104_DGE_raw_154samples.txt.gz，19.8 MB，是表达文件，不是 154 位供体的 FASTQ；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4819526">样本示例</a>含 rep1。两 accession 为同一研究；先映射技术重复与家系，勿按列随机切训练集。</td>
+</tr>
+<tr>
+<td><a href="https://nda.nih.gov/study.html?id=2395">NIMH NDA Study 2395</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/36380233/">论文</a></td>
+<td>60 名 ADHD 或非 ADHD 供体的死后脑组织，前扣带皮层/尾状核 bulk RNA；区域取样不等于独立人。</td>
+<td>研究页公开，个人层资料遵循 NDA 授权。未实际下载或确认每名供体两区齐全；先查供体—区室清单、RNA 质量与共病。不能据组织平均表达读取单细胞亚群。</td>
+</tr>
+<tr>
+<td><a href="https://sites.google.com/broadinstitute.org/pgcadhd/downloads">PGC-ADHD 下载说明</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/36702997/">2023 论文</a></td>
+<td>人基因组，多队列病例对照 meta 分析；38,691 例对 186,843 对照，是论文总体分母，不保证每 SNP 的有效 N 相同。</td>
+<td>可按 PGC 条款取 GWAS 汇总统计，不是个体基因型或有临床史的训练表；先核参考基因组、效应等位基因、LD 参考人群及队列重用。</td>
+</tr>
+<tr>
+<td><a href="https://preprocessed-connectomes-project.org/adhd200/">ADHD-200 预处理项目</a>；<a href="https://fcon_1000.projects.nitrc.org/indi/adhd200/results.html">竞赛结果及表型入口</a></td>
+<td>该预处理项目页面列 8 个站点、362 名 ADHD 与 585 名典型发育对照儿童青少年；为项目页面的 947 份资料，不是所有发布版本均有相同人数。</td>
+<td>结构与静息态 MRI 的处理产物与表型；按站点、受试者及实际可用模态对齐。原始/衍生资料及预处理管线不构成独立病例；本轮未下载全库，未核商业使用权。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.6084/m9.figshare.29414744.v1">TNS 随机试验 Figshare v1</a>；<a href="https://www.nature.com/articles/s41591-025-04075-x">试验</a></td>
+<td>150 名 ADHD 儿童青少年、真/假刺激各 75；同一儿童多时点评分不应重复计算人数。</td>
+<td>论文指定此处为图表源数据。未核个人级各字段完整性，不把图表数据说成药物反应研究、单细胞或全套病历。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol>
+<li><strong>血液标志在独立队列能否超越临床基础信息？</strong> GSE159104 的重复分析不是第二个队列。预先锁定基因集，使用独立机构招募且含相似症状但不是 ADHD 的对照；按家系/供体留出，所有特征选择及训练轮次只在内层训练数据决定。同时报告校准、敏感度、特异度及相对年龄、性别、既往用药和临床量表的增益。<a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359656">重分析的实证警示</a>。</li>
+<li><strong>单核细胞 RPS26 是人群信号还是特定样本的背景？</strong> 在不同家庭的独立供体采血，按药物暴露、感染/炎症和采样时间记录，按供体比较同类细胞 pseudobulk，再以独立样本做蛋白/功能验证；要连接到心血管临床结局还需纵向资料。未定位可核实的同人脑—血配对空间表达队列，不能把外周血和尸检脑当作同一人的时间线。<a href="https://pubmed.ncbi.nlm.nih.gov/40653146/">单细胞发现与体外验证</a>；<a href="https://nda.nih.gov/study.html?id=2395">脑组织资料</a>。</li>
+<li><strong>影像指标能否在新医院改善决策？</strong> 训练和验证要把同一人及同一人的衍生图像放在同一侧，再整站留出并控制头动、年龄、扫描协议；比较“仅临床资料”和“临床加影像”对实际转诊人群的校准、假阳性与新增临床收益。典型发育对照并不能替代焦虑、睡眠或学习障碍等真实鉴别类别。<a href="https://fcon_1000.projects.nitrc.org/indi/adhd200/results.html">ADHD-200</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/28219628/">ENIGMA</a>。</li>
+<li><strong>短期量表变化与多年功能改善能否接起来？</strong> MTA 前 14 个月随机分配，但离开随机阶段后路径会变化；瑞典登记的目标试验模拟也不消除未测混杂。跨地区新发队列应预设时间零点、治疗启动/换药、行为支持与失访，分别报告症状、学习或工作、伤害与不良反应。明确标记观察性估计，不能把瑞典人群结果直接解释为中国某个制剂的长期因果效果。<a href="https://pubmed.ncbi.nlm.nih.gov/19318991/">MTA 随访</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/40803836/">瑞典登记</a>。</li>
+</ol>
+<p>本轮核对原始论文和登记，未声称下载、重分析个体数据或独立验证。</p>
+</main></body></html>

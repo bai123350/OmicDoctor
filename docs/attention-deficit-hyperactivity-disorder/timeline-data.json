@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "结构 MRI 的早期比较",
+    "summary": "57 名 ADHD 男孩与 55 名对照比较脑结构；组均值不是个人诊断阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8660127/"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "MTA 四组随机试验",
+    "summary": "579 名 7–9.9 岁混合型儿童随机接受 14 个月管理；系统药物管理或联合干预对多数核心症状优于单独强化行为干预和常规社区照护。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10591283/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "PATS 单独检验学龄前人群",
+    "summary": "3–5.5 岁儿童的即释哌甲酯受控研究，不能把学龄期的效果和耐受性直接移植。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17023867/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "由单张 MRI 转向皮层成熟轨迹",
+    "summary": "纵向 MRI 研究估计皮层厚度峰值的年龄；展示群体发育时间差异，而非靠单次扫描确定个人脑龄或诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18024590/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "MTA 八年随访",
+    "summary": "原 14 个月随机分组不能预测 6–8 年后功能；其后治疗不再由原随机分配决定，不据此断言所有长期治疗无效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19318991/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "成人残余症状的心理治疗",
+    "summary": "86 名已用药而仍有症状的成人随机接受针对 ADHD 的认知行为治疗或放松加教育支持，不能外推为所有人的单药替代。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20736471/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "ENIGMA 跨中心皮层下 MRI",
+    "summary": "汇集 23 站点、1,713 例与 1,529 对照；分布重叠、组效应小，不是读片确诊法。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28219628/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "美国儿科路径分年龄管理",
+    "summary": "AAP 要求跨场景记录功能、排除替代解释、筛查共病；适用 4 岁至未满 18 岁，不是中国标签。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31570648/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国儿科共识",
+    "summary": "以早期识别、规范诊断和治疗连接儿保、全科与发育行为儿科评估。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32135589/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "死后脑的组织转录组",
+    "summary": "论文 2022 年在线、2023 年卷期；60 名供体，两脑区整体 RNA 描述回路层面变化而非细胞间因果。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36380233/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "27 个诊断相关遗传位点",
+    "summary": "38,691 例和 186,843 对照的 GWAS 给出群体易感证据，不能当作个人筛查面板。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36702997/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国成人诊疗共识",
+    "summary": "以 ICD-11 为基础，同时处理共病、功能损害与心理支持，而非照搬儿科路径。",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2023432883"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "数字评估工具的边界",
+    "summary": "NICE 将 QbTest 纳入 6–17 岁辅助评估选项，不能脱离临床访谈单独确诊。",
+    "source": "https://www.nice.org.uk/guidance/htg729"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "症状维度和病例遗传结果整合",
+    "summary": "70,953 人提供 290,134 次测量；与病例诊断资料合并识别 39 个独立位点，不能把评分次数当人数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40962958/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "血液单细胞提出 RPS26 线索",
+    "summary": "发现阶段仅一对诊断不一致的异卵双生子；后续 qPCR 和体外结果不是脑机制或心血管临床结局的证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40653146/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "真/假三叉神经刺激的确认试验",
+    "summary": "两组各 75 人，第 4 周 ADHD-RS 调整均差 0.83（95% CI −2.47 至 4.13），未证优于假刺激。",
+    "source": "https://www.nature.com/articles/s41591-025-04075-x"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "血液模型能否胜过置换标签？",
+    "summary": "同一资料 76 人重新按亲缘与验证折分析；匹配预算置换检验 P=0.327，无新增独立临床验证。",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359656"
+  }
+]
