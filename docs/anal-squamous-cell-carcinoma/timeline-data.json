@@ -1,0 +1,114 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "英国 ACT I",
+    "summary": "放疗加氟尿嘧啶、丝裂霉素较单独放疗改善局部控制，奠定保肛治疗依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8874455/"
+  },
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "EORTC 随机试验",
+    "summary": "局部晚期患者同步放化疗较单放疗改善局部控制及保留无造口状态。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9164216/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "ACT I 长期复查",
+    "summary": "随访中位 13.1 年仍见局部控制优势；不是另一批独立患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20354531/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "疫苗预防癌前病变",
+    "summary": "602 位年轻男男性行为者随机接受四价 HPV 疫苗或安慰剂；终点不是已患癌者的治疗反应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22029979/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "ACT II",
+    "summary": "940 人析因试验，未见常规维持化疗改善三年无进展生存。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23578724/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "应答评估的时间",
+    "summary": "ACT II 事后分析表明有患者至从治疗开始第 26 周才完全缓解，不能仅凭早期未消退就认定失败。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28209296/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "InterAACT",
+    "summary": "晚期 91 人 II 期随机试验，两组反应率相近，卡铂与紫杉醇成为后续研究骨架。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32530769/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ANCHOR",
+    "summary": "活检证实 HSIL、合并 HIV 的特定人群中，治疗癌前病变降低进展为癌的风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35704479/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "空间蛋白和 RNA",
+    "summary": "48 人回顾性分组比较，复发与部分区域蛋白有关；未见显著 RNA 差异。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36980587/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "贯穿病变级别的转录谱",
+    "summary": "70 名参与者的横断面活检，不是个体内纵向演变的证明。",
+    "source": "https://insight.jci.org/articles/view/180907"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国 CACA 肛管癌指南",
+    "summary": "诊断流程增加 HPV 检测，局限、复发、远处转移按不同路径评估。",
+    "source": "https://zhjzcjbdzzz.cma-cmc.com.cn/CN/abstract/article/2095-3224/37953"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "HPV ctDNA 采样窗口",
+    "summary": "放化疗后至少三月的血浆病毒 ctDNA 与复发相关，并非据此调整治疗的随机证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39873618/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "POD1UM-303",
+    "summary": "不可手术局部复发或转移患者一线免疫加化疗延长盲评 PFS，不能类推至局限病辅助治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40517007/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ACT4 短期报告",
+    "summary": "在选定早期患者考察降剂量；六月临床缓解不能证明普遍可减量。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40334666/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "肿瘤知情型 ctDNA",
+    "summary": "84 人、647 份血浆的两中心研究关联复发，尚未检验阳性即干预能否获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41748568/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "POD1UM-303 最终 OS",
+    "summary": "同试验更新中位总生存数值获益，HR 区间跨 1，须与其阳性主要终点区分。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42097353/"
+  }
+]

@@ -34,6 +34,8 @@ Blanke 等先用公开单细胞 RNA 与空间转录组识别候选 CAF 状态，
 | [EGAD50000000603](https://ega-archive.org/datasets/EGAD50000000603) | Kiviaho 验证队列，32 个标本/8 人，需申请；并非已验证 PRG4 或 MIF。 | 独立供体空间复核候选。 |
 | [GSE141445](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141445) · [HRA000312](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000312) | 同一发现队列的处理矩阵与受控数据路径，不计成两个研究。 | 核同一供体与治疗来源。 |
 
+**骨转移数据（2026-12-21）。** [GSE143791](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143791) 为 [Kfoury 等](https://doi.org/10.1016/j.ccell.2021.09.005) 人前列腺癌骨转移 scRNA-seq。同一 9 名转移患者留 25 个标本记录（9 个转移实体、8 受累骨髓、8 远端骨髓），另有 7 个不同的良性骨髓对照。按公开样本名计算，实体—受累最多 8 对、实体—远端最多 8 对、受累—远端最多 7 对，按细胞型过滤后需重算。[GSM4274682](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4274682) 列 2.8 MB 处理后计数 CSV，系列另列人细胞注释；未下载矩阵。[Dreamlet 图 4](https://www.nature.com/articles/s41467-026-75680-8#Fig4) 重分析同队列；[原作者代码](https://github.com/GabrielHoffman/dreamlet_analysis/blob/devel/Kfoury_CancerCell_2021/Kfoury_CancerCell_2021.Rmd) 先按标本与细胞类型汇总，再以患者作为随机效应。这是不同解剖区室比较，不是同一人时间序列或原发前列腺 PRG4/MIF 空间邻域验证。
+
 ## 当前研究空白与可检验问题
 
 1. **PRG4 邻域能跨患者、跨病理区室复现吗？** 在外部队列按患者留出，预设同一组织区室内的局部背景和比较窗口；现有相对髓系权重中位数约 1.0191 倍只描述空间关联，不证明细胞接触或 MIF 因果。[原始 Visium 研究](https://www.nature.com/articles/s41467-024-54364-1)

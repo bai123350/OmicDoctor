@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>肺类癌（典型与不典型）｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main>
+<h1 id="肺类癌典型与不典型多组学">肺类癌（典型与不典型）｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../oncology/index.html">分类总目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-21。原发支气管肺典型和不典型类癌；不包括肺大细胞神经内分泌癌、小细胞肺癌和肺外原发转移。 不替代临床面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>资源</th>
+<th>设计、可拿到什么</th>
+<th>研究边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196303">GSE196303</a>；<a href="https://doi.org/10.1002/ijc.33995">Bischoff 原文</a></td>
+<td>人，3 位初治肺类癌手术患者肿瘤/非肿瘤肺 3 对，另有 7 位肺腺癌患者非肿瘤肺；13 条 GSM。10x 3′ v3。GEO 列出 373.5 MB H5/TSV 打包处理数据和上皮、间质、免疫细胞注释表；原始 reads 因隐私未提供。</td>
+<td>不是 10 位肺类癌，也不是健康志愿者。病例 2 和 4–10 的非肿瘤肺已见于之前研究，不算外部验证；以供体为重复，而非细胞数。</td>
+</tr>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118133">GSE118133</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118131">RNA GSE118131</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118132">甲基化 GSE118132</a></td>
+<td>宏切人肺类癌。论文靶向 354 基因面板 29 份、RNA 30 份、450K 甲基化 18 份。RNA 为 log2(TPM+1)；甲基化记录列出 328.8 MB IDAT 压缩包。</td>
+<td>同一项目不同模态，不能当独立验证或当 77 人。先做样本对照表；表达不是整数原始计数，不能直接用负二项计数模型。</td>
+</tr>
+<tr>
+<td><a href="https://zenodo.org/records/21453000">lungNENomics Zenodo v1.1</a>、<a href="https://github.com/IARCbioinfo/MS_lungNENomics">图表代码</a>、<a href="https://ega-archive.org/studies/EGAS00001005979">EGA</a></td>
+<td>人原发肺 NET 与比较队列。开放处理库有样本元数据、表达、甲基化、变异、DSP 蛋白、4 份 Visium 空转标本等；例如 LNEN107 的 RDS 68.4 MB。另有受控测序访问路径；<a href="https://www.ncbi.nlm.nih.gov/sra/ERX16608966">SRA 示例 ERX16608966</a> 为 Visium 实验，不等于一名新增患者。</td>
+<td>原文 319 个肺 NET 不等于 319 个空间样本；库中还重新处理了 276 份既往肺神经内分泌肿瘤相关标本。按 metadata 的 source、个体和区域拆分；spot 细胞成分、推断 CNV 不是实测单细胞组成或 DNA。</td>
+</tr>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108055">GSE108055</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/29351916/">Asiedu 原文</a></td>
+<td>人组织表达芯片，64 个样本记录涵盖正常肺、TC、AC 和 SCLC。GEO 提供标准化和未标准化 TXT 以及 RAW.tar。</td>
+<td>比较组分开，64 不是 64 位肺类癌患者。要区分该芯片与原文其他平台，先核病理、供体配对、预处理与平台批次。</td>
+</tr>
+<tr>
+<td>本轮仅核验归档类型与公开文件清单，未下载整套矩阵或申请受控文件；公开的处理数据并不代表可以获取个人层面的完整医疗信息。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol>
+<li><strong>组织学之外能否增加真正有用的预后信息？</strong> 在不同中心新入组、手术完整并有长期随访的队列，先锁定分型和阈值，再以患者为单位，与 TC/AC、TNM、切缘共同建模，比较复发风险校准。PACMOS 对既有外部表达分群的一致性不能替代结局验证；治疗效用需另作比较。<a href="https://doi.org/10.1186/s12943-026-02721-7">研究原文</a>。</li>
+<li><strong>空间邻近反映细胞状态互作还是病理区室和肿瘤纯度？</strong> 从四份 Visium 样本配病理区域，按供体与病理区分层并设区室内空间对照；再在完全独立的 TC 和 AC 多中心切片用多标记原位检测。三位患者的 scRNA 只适合辅助选择候选细胞类型。另有日本 Xenium 论文的 18 份标本中仅 1 份 AC，16 份为 SCLC，1 份正常；不能用 SCLC 的 MMP12+ 巨噬细胞结果作肺类癌独立重复。<a href="https://zenodo.org/records/21453000">空间资料</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/42860723/">日本 Xenium 原文</a>。</li>
+<li><strong>什么样的患者从哪类药物中获益更多？</strong> 现有随机试验混合原发部位，肺亚组常小，SPINET 又提前停招。需要肺原发、按 TC/AC、SSTR、进展速度分层的直接比较，并记录患者报告结局、治疗毒性和生存；SSTR 或分子分型是预后相关，还是预测两种治疗的相对获益，应检验治疗交互作用，不能靠分别画两条单臂曲线。<a href="https://pubmed.ncbi.nlm.nih.gov/38913539/">SPINET</a>；<a href="https://clinicaltrials.gov/study/NCT05918302">LEVEL 登记</a>。</li>
+<li><strong>随访多密才划算？</strong> 将术后 pTNM、切缘、TC/AC 和复发时间预先定义，同时看提前发现能否改变治疗、累计辐射及误报，而不是仅数影像发现多少；回顾队列内的复发率不能确定最优间隔。<a href="https://pubmed.ncbi.nlm.nih.gov/23915584/">术后队列</a>；<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13053111/">ENETS Q13</a>。</li>
+</ol>
+<p>本轮核对原始论文和登记，未声称下载、重分析个体数据或独立验证。</p>
+</main></body></html>

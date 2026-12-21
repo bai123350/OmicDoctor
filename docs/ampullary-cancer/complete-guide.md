@@ -21,9 +21,11 @@
 | 侧视内镜与取样 | 是否见乳头病变，取样为表面腺瘤、原位病变还是浸润癌；病理与影像是否一致 | 小块表面活检不能可靠排除深部浸润；不把乳头切除当作浸润癌的普遍处置 |
 | 手术病理 | 原发部位、最大浸润范围、组织型、切缘、脉管/神经侵犯、阳性及总淋巴结数 | 肿块直径不能替代浸润深度；“胰胆型”也不等于原发于胰腺 |
 
-[ESGE 指南](https://pubmed.ncbi.nlm.nih.gov/33728632/) · [CAP 病理模板 4.3.0.0](https://www.cap.org/wp-content/uploads/documents/New-Cancer-Protocols-June-2025/Ampulla_4.3.0.0.REL_CAPCP.pdf?download=true)
+[ESGE 指南](https://pubmed.ncbi.nlm.nih.gov/33728632/) · [CAP 病理模板 4.4.0.0](https://www.cap.org/wp-content/uploads/2026/12/Ampulla_4.4.0.0.REL_CAPCP.pdf)
 
-**模拟报告（虚构，教学示意）：** “肿瘤中心在壶腹，胰胆型腺癌；直接侵入胰腺 0.4 cm；区域淋巴结 2/18；切缘未见癌；影像未见远处转移。”按 CAP 所列 AJCC 第 8 版，0.4 cm 胰腺浸润符合 pT3a；2 枚阳性为 pN1；无远处转移证据写 cM0，不写 pM0。分期、病理亚型、切缘和神经侵犯各回答不同问题；即使 R0，也仍需讨论复发风险和随访。[CAP 模板](https://www.cap.org/wp-content/uploads/documents/New-Cancer-Protocols-June-2025/Ampulla_4.3.0.0.REL_CAPCP.pdf?download=true) · [NHS TNM8](https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets/ampulla-of-vater)
+**版本核对（2026-12-21）：** [CAP 4.4.0.0](https://www.cap.org/wp-content/uploads/2026/12/Ampulla_4.4.0.0.REL_CAPCP.pdf) 于 2026 年 12 月发布，CAP 认证规定实施月为 2027 年 9 月；调整 WHO 第 6 版组织学与切缘等报告字段，分期仍为 AJCC 8，不沿用结直肠癌第 9 版。该表用于特定壶腹原发切除标本，不是活检标准或中国分期规定。
+
+**模拟报告（虚构，教学示意）：** “肿瘤中心在壶腹，胰胆型腺癌；直接侵入胰腺 0.4 cm；区域淋巴结 2/18；切缘未见癌；影像未见远处转移。”按 CAP 所列 AJCC 第 8 版，0.4 cm 胰腺浸润符合 pT3a；2 枚阳性为 pN1；无远处转移证据写 cM0，不写 pM0。分期、病理亚型、切缘和神经侵犯各回答不同问题；即使 R0，也仍需讨论复发风险和随访。[CAP 模板](https://www.cap.org/wp-content/uploads/2026/12/Ampulla_4.4.0.0.REL_CAPCP.pdf) · [NHS TNM8](https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets/ampulla-of-vater)
 
 ## 治疗与照护路线
 

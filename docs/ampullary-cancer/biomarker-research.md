@@ -13,6 +13,6 @@
 | MMR IHC/MSI、ERBB2/HER2、其他可行动变异 | 晚期可按团队评估检测方法、阳性标准、治疗线数和辖区标签 | ERBB2 扩增、蛋白 IHC 高表达、激活突变三者不可互换；癌种泛适应证不等于壶腹专病疗效 |
 | KRAS/APC/ELF3、CD8 空间位置、肿瘤 RNA 状态 | 描述群体差异、生成研究假设 | 单患者不据此判断病理原发、预后或免疫治疗反应 |
 
-[CAP](https://www.cap.org/wp-content/uploads/documents/New-Cancer-Protocols-June-2025/Ampulla_4.3.0.0.REL_CAPCP.pdf?download=true) · [PERIPAN](https://doi.org/10.1002/ueg2.70074) · [Hechtman](https://pubmed.ncbi.nlm.nih.gov/25975284/) · [Yachida](https://pubmed.ncbi.nlm.nih.gov/26806338/) · [FDA HER2 泛实体瘤标签情境](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-fam-trastuzumab-deruxtecan-nxki-unresectable-or-metastatic-her2)
+[CAP](https://www.cap.org/wp-content/uploads/2026/12/Ampulla_4.4.0.0.REL_CAPCP.pdf) · [PERIPAN](https://doi.org/10.1002/ueg2.70074) · [Hechtman](https://pubmed.ncbi.nlm.nih.gov/25975284/) · [Yachida](https://pubmed.ncbi.nlm.nih.gov/26806338/) · [FDA HER2 泛实体瘤标签情境](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-fam-trastuzumab-deruxtecan-nxki-unresectable-or-metastatic-her2)
 
 Hechtman 的后续组织系列有 100 例，约 13% 见 ERBB2 扩增及蛋白过表达；这是该样本系列比例，不是人群筛查指征。报告 HER2 时要保留试剂、标本和评分规则。如讨论美国 FDA 的泛实体瘤加速批准，需区分 IHC3+、不可切除或转移、既往系统治疗及无满意替代方案等适用条件，不把其他 HER2 改变写成同一适应证。

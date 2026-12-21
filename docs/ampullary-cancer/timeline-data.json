@@ -103,5 +103,12 @@
     "title": "ENS-CCA 壶腹癌专题共识",
     "source": "https://pubmed.ncbi.nlm.nih.gov/43099110/",
     "summary": "12 国专家明确从原发与病理到治疗和研究缺口；专家共识不提升外推证据等级。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CAP 4.4.0.0 更新壶腹报告",
+    "source": "https://www.cap.org/wp-content/uploads/2026/12/Ampulla_4.4.0.0.REL_CAPCP.pdf",
+    "summary": "2026 年 12 月发布，按 WHO 第 6 版更新报告字段与切缘；仍用 AJCC 8。CAP 认证规定实施月为 2027 年 9 月。"
   }
 ]

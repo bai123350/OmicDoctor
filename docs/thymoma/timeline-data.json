@@ -1,0 +1,121 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "含铂三药的早期参照",
+    "summary": "单臂 29 胸腺瘤+1 胸腺癌，30 例中 3 完全、12 部分缓解；不是头对头。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8201378/"
+  },
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "不可切除病例的序贯治疗",
+    "summary": "26 人入组，复核排除 3 例其他病，23 人可评价，16 人化疗缓解；序贯放疗未与单独放疗随机比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9294472/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "诱导后再评估手术",
+    "summary": "22 例起始不可切除胸腺瘤中 17 缓解，21 例探查、16 完整切除，分母不同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15140551/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "卡铂紫杉醇按组织型报告",
+    "summary": "非随机 II 期胸腺瘤 21 例，9 缓解；与胸腺癌分层，非头对头。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21502559/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "A与AB型的GTF2I热点",
+    "summary": "274 份胸腺上皮肿瘤系列揭示分型富集，非通用诊断或靶向指标。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24974848/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "舒尼替尼效果依组织型",
+    "summary": "单臂胸腺瘤 1/16 部分缓解，胸腺癌 6/23，疾病稳定不等于缩小。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25592632/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "TCGA 多平台分群",
+    "summary": "117 例组织型整合出 4 个分子组，非治疗预测验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29438696/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "免疫治疗的毒性警讯",
+    "summary": "首次在线发表；7 名胸腺瘤患者中 5 例 ≥3 级免疫相关不良事件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29906252/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "完整切除后放疗随机登记",
+    "summary": "IIB/III 比较放疗与观察；登记不是结果。",
+    "source": "https://clinicaltrials.gov/study/NCT04731610"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "上皮状态连接肌无力",
+    "summary": "单细胞与 bulk 揭示神经肌肉相关分子表达，并非血清诊断试剂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35869073/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "STYLE 的 B3 阴性结果",
+    "summary": "纯 B3 队列首阶段 ORR 0%，停扩招。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37094664/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "定位 MG 相关空间生态位",
+    "summary": "9 人 10 标本，髓质样区与生发中心空间观察，不是干预证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39180749/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国可读 CACA 指南发表",
+    "summary": "2023 版、英文 2024 刊，强调多学科和可切除性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38881812/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PECATI 后线联合边界",
+    "summary": "经治 43 人中仅 7 B3；总体 5 月无进展不能代替该组织型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40907517/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "分子来源模型与公共队列重用",
+    "summary": "20 新测与 117 公共病例加小鼠参照，不是人类谱系追踪。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41671387/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "跨发育阶段的单细胞图谱",
+    "summary": "GSE228033 仅 4 B 型 GSM，另有增生与胸腺癌；并非整篇分母。",
+    "source": "https://www.nature.com/articles/s41467-026-72760-7"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ESMO整合TNM9和分层照护",
+    "summary": "继续保留 Masaoka–Koga 解读既有放疗证据，明确特定 B3 条件及免疫风险。",
+    "source": "https://doi.org/10.1016/j.esmoop.2026.108635"
+  }
+]
