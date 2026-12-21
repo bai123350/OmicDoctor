@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 12 月 21 日新增专题
+
+- [肛管鳞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/anal-squamous-cell-carcinoma/README.md)
+- [胸腺瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/thymoma/README.md)
+- [肺类癌（典型与不典型）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/pulmonary-carcinoid/README.md)
+- [注意缺陷多动障碍（ADHD）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/attention-deficit-hyperactivity-disorder/README.md)
+- [双相障碍](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/bipolar-disorder/README.md)
+
 每个专题都有独立入口。首版按「疾病指南 → 标志物 → 多组学 → 论文时间线」组织。以下链接直接打开 GitHub 上的草稿专题；正文尚未合并到 `main`。
 
 ### 神经退行性疾病
