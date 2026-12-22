@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **25/39** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **28/42** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,10 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [胸腺癌](thymic-carcinoma/omics-research.md)
+- [肺大细胞神经内分泌癌](large-cell-neuroendocrine-lung-carcinoma/omics-research.md)
+- [阑尾杯状细胞腺癌](appendiceal-goblet-cell-adenocarcinoma/omics-research.md)
 
 - [肛管鳞癌](anal-squamous-cell-carcinoma/omics-research.md#可用数据集与访问状态)
 - [胸腺瘤](thymoma/omics-research.md#可用数据集与访问状态)

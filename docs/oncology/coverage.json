@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-21",
+  "revision": "2026-12-22",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -11,7 +11,7 @@
   "families": [
     {
       "name": "胸部",
-      "scope": "首版 5；研究补充 0；待写 2"
+      "scope": "首版 7；研究补充 0；待写 0"
     },
     {
       "name": "乳腺",
@@ -23,7 +23,7 @@
     },
     {
       "name": "消化道",
-      "scope": "首版 5；研究补充 0；待写 1"
+      "scope": "首版 6；研究补充 0；待写 1"
     },
     {
       "name": "妇科",
@@ -728,6 +728,54 @@
       "omics": "docs/pulmonary-carcinoid/omics-research.md",
       "timeline": "docs/pulmonary-carcinoid/paper-discovery-timeline.md",
       "status": "evidence-draft"
+    },
+    {
+      "slug": "thymic-carcinoma",
+      "title": "胸腺癌",
+      "language": "zh-CN",
+      "directory": "docs/thymic-carcinoma/",
+      "guide": "docs/thymic-carcinoma/complete-guide.md",
+      "biomarkers": "docs/thymic-carcinoma/biomarker-research.md",
+      "omics": "docs/thymic-carcinoma/omics-research.md",
+      "timeline": "docs/thymic-carcinoma/paper-discovery-timeline.md",
+      "milestones": 20,
+      "status": "evidence-draft",
+      "aliases": [
+        "thymic-carcinoma",
+        "胸腺癌"
+      ]
+    },
+    {
+      "slug": "large-cell-neuroendocrine-lung-carcinoma",
+      "title": "肺大细胞神经内分泌癌",
+      "language": "zh-CN",
+      "directory": "docs/large-cell-neuroendocrine-lung-carcinoma/",
+      "guide": "docs/large-cell-neuroendocrine-lung-carcinoma/complete-guide.md",
+      "biomarkers": "docs/large-cell-neuroendocrine-lung-carcinoma/biomarker-research.md",
+      "omics": "docs/large-cell-neuroendocrine-lung-carcinoma/omics-research.md",
+      "timeline": "docs/large-cell-neuroendocrine-lung-carcinoma/paper-discovery-timeline.md",
+      "milestones": 19,
+      "status": "evidence-draft",
+      "aliases": [
+        "large-cell-neuroendocrine-lung-carcinoma",
+        "肺大细胞神经内分泌癌"
+      ]
+    },
+    {
+      "slug": "appendiceal-goblet-cell-adenocarcinoma",
+      "title": "阑尾杯状细胞腺癌",
+      "language": "zh-CN",
+      "directory": "docs/appendiceal-goblet-cell-adenocarcinoma/",
+      "guide": "docs/appendiceal-goblet-cell-adenocarcinoma/complete-guide.md",
+      "biomarkers": "docs/appendiceal-goblet-cell-adenocarcinoma/biomarker-research.md",
+      "omics": "docs/appendiceal-goblet-cell-adenocarcinoma/omics-research.md",
+      "timeline": "docs/appendiceal-goblet-cell-adenocarcinoma/paper-discovery-timeline.md",
+      "milestones": 19,
+      "status": "evidence-draft",
+      "aliases": [
+        "appendiceal-goblet-cell-adenocarcinoma",
+        "阑尾杯状细胞腺癌"
+      ]
     }
   ],
   "research_supplements": [
@@ -788,11 +836,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 38,
-    "evidence_milestones": 779,
-    "editorial_topics": 119,
+    "first_version_topics": 41,
+    "evidence_milestones": 837,
+    "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 80
+    "planned_topics": 78
   },
   "topic_inventory": [
     {
@@ -820,7 +868,8 @@
         {
           "slug": "large-cell-neuroendocrine-lung-carcinoma",
           "title": "肺大细胞神经内分泌癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/large-cell-neuroendocrine-lung-carcinoma/README.md"
         },
         {
           "slug": "thymoma",
@@ -830,8 +879,9 @@
         },
         {
           "slug": "thymic-carcinoma",
-          "title": "胸腺癌（与胸腺瘤分列）",
-          "status": "planned"
+          "title": "胸腺癌",
+          "status": "evidence-draft",
+          "path": "docs/thymic-carcinoma/README.md"
         },
         {
           "slug": "pleural-mesothelioma",
@@ -951,8 +1001,14 @@
         },
         {
           "slug": "appendiceal-epithelial-neoplasms",
-          "title": "阑尾上皮性恶性肿瘤",
+          "title": "其他阑尾上皮性恶性肿瘤（不含杯状细胞腺癌）",
           "status": "planned"
+        },
+        {
+          "slug": "appendiceal-goblet-cell-adenocarcinoma",
+          "title": "阑尾杯状细胞腺癌",
+          "status": "evidence-draft",
+          "path": "docs/appendiceal-goblet-cell-adenocarcinoma/README.md"
         }
       ]
     },

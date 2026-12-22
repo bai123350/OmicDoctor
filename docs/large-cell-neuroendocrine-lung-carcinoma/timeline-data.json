@@ -1,0 +1,135 @@
+[
+  {
+    "year": 1991,
+    "lane": "up",
+    "title": "提出 LCNEC 的病理概念",
+    "summary": "35 例多种肺神经内分泌肿瘤的形态与免疫等比较，提出三类以外的实体；非 35 例全部 LCNEC。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1709558/"
+  },
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "200 例检验形态与预后分界",
+    "summary": "用肺神经内分泌肿瘤群划分类癌和高级别癌，不把全队列生存视作 LCNEC 的预后。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9706973/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "表达谱跨越既有形态标签",
+    "summary": "38 份切除样本和 11 株细胞系用于表达分析，分子簇不完全服从小/大细胞标签。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15016488/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "多中心切除队列复核",
+    "summary": "366 例接受病理复核的标本中确认 318 例神经内分泌肿瘤，141 例 LCNEC；仅代表手术队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16382115/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "GFPC 0302：进展期 EP",
+    "summary": "42 人单臂试验，中位 PFS 5.2 月；中心病理将 11/40 例改判为其他组织学。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23406729/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "日本多中心伊立替康研究",
+    "summary": "晚期单臂研究，复核病理后须分别报告 LCNEC 与 SCLC；不是与 EP 的随机比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23774385/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "45 对肿瘤-正常组织测序",
+    "summary": "共变异模式划出 SCLC 样和 NSCLC 样的主要亚群；分子相似不是改变病理诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26960398/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "RB1 与不同方案的关联（在线）",
+    "summary": "RB1 野生型患者按实际化疗观察到 OS 差异；非随机人群，不能据此下治疗指令。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29066508/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "75 例整合遗传和转录信息",
+    "summary": "60 例基因组、69 例转录组；识别不同失活模式，19 例混合组织取 LCNEC 成分。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29535388/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "在 LCNEC 与非典型类癌之间比较",
+    "summary": "发现组各 14 例；验证 21 例非典型类癌与 18 例 LCNEC，分子簇和组织学不一一对应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31085341/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "DLL3 蛋白与谱系",
+    "summary": "组织表达可用于研究病人分层；表达不能代替 LCNEC 专属疗效或适应证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31678831/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "术后 JCOG 随机试验首报",
+    "summary": "两组 111 与 110 人，包括不同高级别肺 NEC，主要终点 RFS 未显示 IP 优于 EP。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33136471/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "结合型与同发两癌实测",
+    "summary": "10/10 结合型和 1/5 同发肿瘤两部分至少共享一处变异，强调取材空间关系。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34674268/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "中国肺与胸腺 NEN 共识",
+    "summary": "整理诊断、分期、治疗与随访；区分高级别 NEC 和肺类癌，勿照搬其他实体路径。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34695888/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "590 人分子与临床对读",
+    "summary": "两组回顾性队列中不同实际方案 OS 接近；不是等效试验，表达与基因组标签也不总相同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40830141/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "同一术后试验长期随访",
+    "summary": "JCOG1205/1206 的 5 年 RFS 为 EP 65.7%、IP 65.2%；没有新增 221 名独立患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42000139/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "提出 NET G3 的边界证据",
+    "summary": "9 个机构的 28 例类癌形态伴分裂增多病例，提醒勿只凭高分裂率归入典型 LCNEC。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42790640/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "一线免疫联合的前瞻性信号",
+    "summary": "原拟 22 例，早停时 12 例已治疗；12 月 PFS 25%，区间宽且无对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42334618/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "空间分辨的多层组学图谱",
+    "summary": "27 例 LCNEC、7 例 SCLC 的 37 张 Xenium 切片显示不同谱系及部分模糊状态；并非疗效预测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43058127/"
+  }
+]

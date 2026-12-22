@@ -1,0 +1,142 @@
+[
+  {
+    "year": 1994,
+    "lane": "up",
+    "title": "CD5 的阳性细胞是谁",
+    "summary": "早期组织学小系列中 7/7 明确胸腺癌上皮染色；样本量及旧分类限制外推。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7519823/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "可切除性与预后",
+    "summary": "日本 115 家机构胸腺肿瘤回顾队列；胸腺癌完整切除、部分切除、不可手术三组 5 年生存不同，不是随机手术效果。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12963221/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "含铂双药按组织型报告",
+    "summary": "前瞻性研究把胸腺瘤与胸腺癌分开报告；旧入组病理口径不自动等于现代分型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21502559/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "GTF2I 的组织型差异",
+    "summary": "热点主要富集于 A/AB 胸腺瘤，说明混合胸腺肿瘤队列不能直接代表胸腺癌。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24974848/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "舒尼替尼后线信号",
+    "summary": "含铂后单臂试验的胸腺癌可评估人群 6/23 部分缓解；不要与胸腺瘤队列合并。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25592632/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "TCGA 多组学分群",
+    "summary": "117 人混合队列只有少数为胸腺癌，表达谱与组织型有关。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29438696/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "PD-1 单药的双面结果",
+    "summary": "可评估 40 人中 9 人缓解；也观察到严重免疫毒性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29395863/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "PRIMER 检验另一种 PD-1 单药",
+    "summary": "经治胸腺癌单臂研究未观察到客观缓解；不能由此做药物头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30991261/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "REMORA：铂后抗血管治疗",
+    "summary": "42 人中 16 人部分缓解，27 人出现 3 级治疗相关高血压。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32502444/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "原试验病例的应答组学",
+    "summary": "从原试验选取 5 位应答、5 位不应答者，分析候选分子；不构成独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34622229/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国分层随访建议",
+    "summary": "2023 版 CACA 英文全文此年发表，把术后胸腺癌归为高复发风险。",
+    "source": "https://med.amegroups.org/article/view/8683/html"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "RELEVENT 与评审者差异",
+    "summary": "一线雷莫西尤单抗加化疗的单臂研究，33 例可中央评审者 ORR 57.6%；避免与研究者读片或不同对照直接比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38857846/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "S1701 提供有限随机证据",
+    "summary": "拟招 66 人，实际招 21 人后提前关闭；PFS 差异未达预设显著性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39619274/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "第九版 TNM",
+    "summary": "5 cm 仅用于 T1 内分层；直接侵犯肺或膈神经也进入 T2。",
+    "source": "https://itmig.org/about-thymic-tumors/staging/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "MARBLE：一线联合免疫",
+    "summary": "日本 48 人研究，27 人部分缓解，非与化疗随机比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40049197/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PECATI：5 个月无进展",
+    "summary": "经治混合 43 人中 36 名胸腺癌，5 个月 PFS 88.4% 是总人群数字。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40907517/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "按细胞状态重看胸腺癌",
+    "summary": "全研究整合 53 个数据集，原 GEO 混合系列只有 2 个胸腺癌样本。",
+    "source": "https://www.nature.com/articles/s41467-026-72760-7"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "CDH3 与免疫微环境",
+    "summary": "多组学、体外与模型证据提供候选；混合 TET 签名不是胸腺癌临床伴随诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42603286/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "PECATI 最终随访",
+    "summary": "同一试验随访中位 24.6 个月，总体 mPFS 22.1 个月，非独立新队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43025701/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "欧洲指南整合新证据",
+    "summary": "讨论分期、可切除性和系统治疗；新联合方案的推荐强度不同于药品注册。",
+    "source": "https://doi.org/10.1016/j.esmoop.2026.108635"
+  }
+]

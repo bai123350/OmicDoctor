@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-21：14 个目录分组，119 个编辑单元。**38 个证据首版、1 个研究补充、80 个待写**。首版共有 779 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-22：14 个目录分组，120 个编辑单元。**41 个证据首版、1 个研究补充、78 个待写**。首版共有 837 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [胸腺癌](../thymic-carcinoma/README.md)：20 个证据节点。
+- [肺大细胞神经内分泌癌](../large-cell-neuroendocrine-lung-carcinoma/README.md)：19 个证据节点。
+- [阑尾杯状细胞腺癌](../appendiceal-goblet-cell-adenocarcinoma/README.md)：19 个证据节点。
+
+### 上一轮（12 月 21 日）
 
 - [肛管鳞癌](../anal-squamous-cell-carcinoma/README.md)：16 个证据节点。
 - [胸腺瘤](../thymoma/README.md)：17 个证据节点。
@@ -36,11 +42,11 @@
 
 - [首版｜肺类癌（典型与不典型）](../pulmonary-carcinoid/README.md) · [临床指南与报告](../pulmonary-carcinoid/complete-guide.md) · [标志物](../pulmonary-carcinoid/biomarker-research.md) · [多组学与数据](../pulmonary-carcinoid/omics-research.md) · [横向论文时间线](../pulmonary-carcinoid/paper-discovery-timeline.md)
 
-- 待写｜肺大细胞神经内分泌癌
+- [首版｜肺大细胞神经内分泌癌](../large-cell-neuroendocrine-lung-carcinoma/README.md) · [临床指南与报告](../large-cell-neuroendocrine-lung-carcinoma/complete-guide.md) · [标志物](../large-cell-neuroendocrine-lung-carcinoma/biomarker-research.md) · [多组学与数据](../large-cell-neuroendocrine-lung-carcinoma/omics-research.md) · [时间线](../large-cell-neuroendocrine-lung-carcinoma/paper-discovery-timeline.md)（19 个证据节点）
 
 - [首版｜胸腺瘤](../thymoma/README.md) · [临床指南与报告](../thymoma/complete-guide.md) · [标志物](../thymoma/biomarker-research.md) · [多组学与数据](../thymoma/omics-research.md) · [横向论文时间线](../thymoma/paper-discovery-timeline.md)
 
-- 待写｜胸腺癌（与胸腺瘤分列）
+- [首版｜胸腺癌](../thymic-carcinoma/README.md) · [临床指南与报告](../thymic-carcinoma/complete-guide.md) · [标志物](../thymic-carcinoma/biomarker-research.md) · [多组学与数据](../thymic-carcinoma/omics-research.md) · [时间线](../thymic-carcinoma/paper-discovery-timeline.md)（20 个证据节点）
 
 - [首版｜弥漫性胸膜间皮瘤](../pleural-mesothelioma/README.md) · [临床指南与报告](../pleural-mesothelioma/complete-guide.md) · [标志物](../pleural-mesothelioma/biomarker-research.md) · [多组学与数据](../pleural-mesothelioma/omics-research.md) · [横向论文时间线](../pleural-mesothelioma/paper-discovery-timeline.md)
 
@@ -88,7 +94,8 @@
 
 - [首版｜肛管鳞癌](../anal-squamous-cell-carcinoma/README.md) · [临床指南与报告](../anal-squamous-cell-carcinoma/complete-guide.md) · [标志物](../anal-squamous-cell-carcinoma/biomarker-research.md) · [多组学与数据](../anal-squamous-cell-carcinoma/omics-research.md) · [横向论文时间线](../anal-squamous-cell-carcinoma/paper-discovery-timeline.md)
 
-- 待写｜阑尾上皮性恶性肿瘤
+- [首版｜阑尾杯状细胞腺癌](../appendiceal-goblet-cell-adenocarcinoma/README.md) · [临床指南与报告](../appendiceal-goblet-cell-adenocarcinoma/complete-guide.md) · [标志物](../appendiceal-goblet-cell-adenocarcinoma/biomarker-research.md) · [多组学与数据](../appendiceal-goblet-cell-adenocarcinoma/omics-research.md) · [时间线](../appendiceal-goblet-cell-adenocarcinoma/paper-discovery-timeline.md)（19 个证据节点）
+- 待写｜其他阑尾上皮性恶性肿瘤（不含杯状细胞腺癌）
 
 ### 妇科
 

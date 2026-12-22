@@ -33,6 +33,12 @@
 | [Fang Ren 等 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11306564/) / [HRA006322](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006322) | 论文含 10 例内膜样、4 例浆液性、3 例透明细胞和 1 份非恶性背景样本；数据入口受控，与 2022 年 Ren 内膜样进展队列不同。 | 开放论文不等于开放计数。获得许可且核对组织学、取样与批次后，才能测试非内膜样参考。 |
 | [GDC TCGA-UCEC](https://portal.gdc.cancer.gov/projects/TCGA-UCEC) / [STAR Counts 说明](https://docs.gdc.cancer.gov/Data/Bioinformatics_Pipelines/Expression_mRNA_Pipeline/) | Bulk 对照。锁定清单、病例－样本－分装映射、一个原发肿瘤分装／病例与基因 ID；表达单位按实际采用方法选择。 | Bulk 不提供逐病例真实细胞比例，不能作训练参考真值。García-Alonso 健康上皮程序评估不是细胞比例；其浆液性历史分母图注与方法不一致，复用前按 Supplementary Table 3 核对。 |
 
+### Regner RNA 标注与矩阵：一位供体的可复现实测（2026-12-22 补录）
+
+将 [GSM5276933 公开矩阵](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5276933) 与 [原文补充表 S2，EEC Cohort](https://ars.els-cdn.com/content/image/1-s2.0-S109727652100842X-mmc3.xlsx) 对照。矩阵 33,538 个特征 × 5,697 个条形码；用样本键加 `cell.barcode`，保留原始 GEM 的 `-1` 后缀，不把作者 Seurat 条形码尾部的 `_1` 误作 GEM 编号。作者标签 5,279/5,279 一对一匹配，418 个条形码只在矩阵。直接以全特征计算并非全部复现作者 QC；按 [作者脚本 `min.cells=3`](https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/a38d06686605d6971e0a09bb6819821787afcc9a/scRNA-seq%20Processing%20Scripts/Individual_Samples/Patient1_scRNA-seq.R#L70-L78)，在全部 5,697 个条形码上先筛至少在 3 个细胞检出的基因，保留 21,977 个基因，再核这 5,279 个匹配条目，其 `nCount_RNA` 和 `nFeature_RNA` 均与 S2 一致。
+
+S2 的内膜样标签总计 32,234 条（5,279/7,277/4,974/7,413/7,291），仅第一位供体完成矩阵级核对。不能把作者聚类标签当独立真值，也不据此把所有上皮叫作恶性细胞；未对另外四份矩阵做匹配、未拟合 TCGA 反卷积。
+
 ## 当前研究空白
 
 - **完整谱系不等于完整组织学。** 对预先限定的原发内膜样分析，保留合格的上皮、免疫、基质、内皮等主要谱系；在挑基因和估计模型前拆开整名供体。按已知比例构建留出供体伪 bulk，改变肿瘤纯度和谱系组成，并对省略一个恶性状态作反事实测试。按谱系报告绝对误差和系统性偏差，不能仅看残差或相关性。跨组织学应用需匹配参考后另验。

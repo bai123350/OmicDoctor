@@ -79,6 +79,24 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="regner-rna-标注与矩阵一位供体的可复现实测2026-12-22-补录">Regner
+RNA 标注与矩阵：一位供体的可复现实测（2026-12-22 补录）</h3>
+<p>将 <a
+href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5276933">GSM5276933
+公开矩阵</a> 与 <a
+href="https://ars.els-cdn.com/content/image/1-s2.0-S109727652100842X-mmc3.xlsx">原文补充表
+S2，EEC Cohort</a> 对照。矩阵 33,538 个特征 × 5,697 个条形码；用样本键加
+<code>cell.barcode</code>，保留原始 GEM 的 <code>-1</code>
+后缀，不把作者 Seurat 条形码尾部的 <code>_1</code> 误作 GEM
+编号。作者标签 5,279/5,279 一对一匹配，418
+个条形码只在矩阵。直接以全特征计算并非全部复现作者 QC；按 <a
+href="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/a38d06686605d6971e0a09bb6819821787afcc9a/scRNA-seq%20Processing%20Scripts/Individual_Samples/Patient1_scRNA-seq.R#L70-L78">作者脚本
+<code>min.cells=3</code></a>，在全部 5,697 个条形码上先筛至少在 3
+个细胞检出的基因，保留 21,977 个基因，再核这 5,279 个匹配条目，其
+<code>nCount_RNA</code> 和 <code>nFeature_RNA</code> 均与 S2 一致。</p>
+<p>S2 的内膜样标签总计 32,234
+条（5,279/7,277/4,974/7,413/7,291），仅第一位供体完成矩阵级核对。不能把作者聚类标签当独立真值，也不据此把所有上皮叫作恶性细胞；未对另外四份矩阵做匹配、未拟合
+TCGA 反卷积。</p>
 <h2 id="当前研究空白">当前研究空白</h2>
 <ul>
 <li><strong>完整谱系不等于完整组织学。</strong> 对预先限定的原发内膜样分析，保留合格的上皮、免疫、基质、内皮等主要谱系；在挑基因和估计模型前拆开整名供体。按已知比例构建留出供体伪 bulk，改变肿瘤纯度和谱系组成，并对省略一个恶性状态作反事实测试。按谱系报告绝对误差和系统性偏差，不能仅看残差或相关性。跨组织学应用需匹配参考后另验。</li>

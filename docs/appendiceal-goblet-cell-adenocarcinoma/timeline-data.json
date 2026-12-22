@@ -1,0 +1,135 @@
+[
+  {
+    "year": 1974,
+    "lane": "up",
+    "title": "旧称的起点",
+    "summary": "病理报告以 goblet cell carcinoid 命名；今天读旧文须按原形态复核，不能等同典型 NET。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/4852178/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "原发病理的三组谱系",
+    "summary": "63 例回顾按典型、印戒样和低分化型比较临床行为；历史 Tang A/B/C 不简单换算现行 G1/G2/G3。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18685490/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "丹麦队列提示异质性",
+    "summary": "1992–2013 年诊断的 83 名患者，按历史 Tang 分组总生存不同；分期及治疗完整性也影响结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25671432/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "按结构比例评估风险",
+    "summary": "Yozu 将保留管状或簇状结构的比例与总体生存对照，提出以腺癌命名和分级。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29579011/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "靶向测序比较不同原发类型",
+    "summary": "25 例分三种形态，用 32 基因面板比较；不把结直肠型阑尾癌或结肠癌突变谱直接移植到 GCA。",
+    "source": "https://doi.org/10.1038/modpathol.2017.184"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "加拿大人群队列核对术后结局",
+    "summary": "回顾 1984–2014 年确诊者；67 名 I–III 期患者中 51 名追加半结肠切除。非随机设计，未回答手术与观察是否等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29916007/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "混合队列细分检测类别",
+    "summary": "53 份历史 GCC 在 495 份标本中的面板和免疫检测显示区别于其他亚型的分布；不是用药试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33037134/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "辅助化疗证据按结状态分层",
+    "summary": "NCDB 867 人中 124 人接受辅助治疗；治疗组与未治疗组基础风险不同，关联主要在结阳性层。按线上首发年列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33231767/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "中国多学科综合治疗共识",
+    "summary": "中国医师协会结直肠肿瘤专业委员会梳理阑尾肿瘤诊断、治疗及随访；需按组织学实体选择相应路径。",
+    "source": "https://zhjzcjbdzzz.cma-cmc.com.cn/CN/10.3877/cma.j.issn.2095-3224.2021.03.001"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "按 T 层级检视追加切除",
+    "summary": "NCDB 1,083 人：T 分期愈高，结阳性愈多。T3/T4 中粗分析与校正后结论强度不同；不能推出早期省略手术已被证实安全。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34409541/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "英格兰疾病登记提供地域基准",
+    "summary": "1995–2018 年 1,225 例 GCA，在不同分期人群中的预后不同；区分本地登记观察与对中国患者的外推。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35903705/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "腹膜转移单细胞计数公开",
+    "summary": "GSE244031 同时收录多种病理，16 份标本中只有 2 份明确标为 GCA；此年指数据库公开。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244031"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "小型单细胞研究比较基质",
+    "summary": "3 名阑尾癌与 1 名结直肠癌腹膜转移患者，阑尾组仅 1 名杯状细胞型；基质比较是探索，不是亚型诊断器。",
+    "source": "https://doi.org/10.1016/j.esmogo.2024.100094"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "非转移和腹膜受累路径分开",
+    "summary": "ASCRS 非转移阑尾腺癌推荐右半结肠切除；临床解释需与病理和适用人群相匹配。",
+    "source": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982016/all/Management_of_Appendiceal_Neoplasms__2025_"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国腹膜转移专门共识",
+    "summary": "中国抗癌协会专业委员会讨论追加切除、腹膜减瘤、热灌注及围术期康复；适用阑尾上皮肿瘤，不是 GCA 随机试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41290232/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "把手术风险与肿瘤控制同时报告",
+    "summary": "183 名首程 CRS/HIPEC 患者中 153 名有腹膜病灶；该组重大并发症 33%，无非手术对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41740516/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "重新检验分级与治疗交互假说",
+    "summary": "专科中心 210 人，135 人接受 CRS、85 人接受系统治疗。两级分层为回顾性探索，不能直接替代现行病理分级。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42413326/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "以首次腹膜复发为终点",
+    "summary": "Mayo 三院区 125 名根治意图手术患者，22 名复发且均涉及腹膜；pT4 在竞争风险敏感性分析中仍有关联。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43044810/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "最新规范明确 GCA 独立分级",
+    "summary": "CAP 阑尾癌 5.2.0.0（12 月发布）采用 AJCC 9，更新 WHO 第六版内容，神经周围侵犯改为必报；低级别结构比例见表 2。",
+    "source": "https://www.cap.org/wp-content/uploads/2026/12/Appendix_5.2.0.0.REL_CAPCP.pdf"
+  }
+]
