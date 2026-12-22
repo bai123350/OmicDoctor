@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 12 月 22 日新增专题
+
+- [胸腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/thymic-carcinoma/README.md)
+- [肺大细胞神经内分泌癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/large-cell-neuroendocrine-lung-carcinoma/README.md)
+- [阑尾杯状细胞腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/appendiceal-goblet-cell-adenocarcinoma/README.md)
+- [精神分裂症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/schizophrenia/README.md)
+- [成人急性肺血栓栓塞症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/pulmonary-embolism/README.md)
+
 ### 12 月 21 日新增专题
 
 - [肛管鳞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/anal-squamous-cell-carcinoma/README.md)
