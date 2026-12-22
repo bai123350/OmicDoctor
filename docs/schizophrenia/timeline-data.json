@@ -1,0 +1,142 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "难治住院患者随机比较",
+    "summary": "VA 15 个中心将 423 位难治患者随机分至氯氮平或氟哌啶醇；一年持续最初治疗的比例为 57% 对 28%。意向治疗的生活质量差异不显著，不能由继续用药直接推断恢复。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9295240/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "InterSePT：区分自杀行为与死亡",
+    "summary": "980 名自杀高风险精神分裂症或分裂情感性障碍患者比较氯氮平与奥氮平，两年自杀行为复合结局 HR 0.76（95% CI 0.58–0.97）。不等于证明减少自杀死亡。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12511175/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "CATIE 比较持续用药",
+    "summary": "1,493 位入组者中实际服药 1,432 位，其中 1,061 位提前停用获分配药。终点包含耐受、效果等，不是对所有药的失败率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16172203/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "前额叶表达按病程比较",
+    "summary": "研究在死后 BA46 比较不同病程病例和匹配对照，提示早期与长期群体的不同表达特征；横断面分组并非病人内部轨迹。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18778695/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "风险不止一个基因",
+    "summary": "ISC 用常见变异的聚合信号研究精神分裂症风险，还发现其与双相障碍部分共享；不是二者临床诊断等同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19571811/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "GWAS 达到 108 个位点",
+    "summary": "多队列病例对照发现 108 个常见变异风险位点，提示广泛的多基因结构；位点不等于可直接成药的基因。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25056061/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "首次发作的服务模式接受随机检验",
+    "summary": "RAISE-ETP 2015 年在线发表、2016 年刊出：404 位早期患者，综合门诊服务改善生活质量等结局。是整套干预的证据，不是单一药比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26481174/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "C4 将遗传区域与突触研究联系",
+    "summary": "复杂 C4 遗传结构与脑内 C4A 表达及患病风险关联；结合模型支持补体参与突触改变的机制假说，非血清诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26814963/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "东亚与欧洲遗传架构比较",
+    "summary": "跨祖源比较显示总体共享不代表预测性能可直接移植，变异频率和连锁结构差异会影响应用。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31740837/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "相同脑区跨诊断比较",
+    "summary": "四组匹配的人脑组织研究跨前额叶、海马和纹状体检验表达；不同脑区样本不能重复计为新供体。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31123247/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国诊疗规范",
+    "summary": "国家卫健委规范从症状评估到鉴别、治疗和管理提供本地临床框架；读临床条目时注明版本。",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/763f4289c2304524a429b79370cb56f3.pdf"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "常见变异图谱扩大到 287 个区域",
+    "summary": "最多 76,755 例与 243,649 位对照的 GWAS 定位 287 个风险区域，关联富集于神经元和突触生物学；不是诊断阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35396580/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "十个超罕见变异风险基因",
+    "summary": "SCHEMA 汇总 24,248 位病例及 97,322 位对照的外显子，提示十个基因的超罕见编码变异与风险相关；不是十种单基因病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35396579/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "尸检脑组织转向细胞类型",
+    "summary": "两个独立队列合计 140 位供体，兴奋性神经元有明显转录差异；是组间关联，不能定位个体起病时刻。",
+    "source": "https://doi.org/10.1126/science.adg5136"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EMERGENT-3 的五周结局",
+    "summary": "256 人随机。相对安慰剂，5 周 PANSS 总分多下降 8.4 分；没有比较长期功能或其他抗精神病药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38691387/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "美国批准新机制治疗",
+    "summary": "FDA 批准 xanomeline/trospium 治疗成人精神分裂症；新机制不等于优于标准治疗或无不良反应。",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "美国取消氯氮平 REMS",
+    "summary": "6 月 13 日起取消集中登记制度；药物相关严重中性粒细胞减少风险及临床 ANC 监测仍然存在。",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "国内成人适应证获批公告",
+    "summary": "上市许可方于 12 月 23 日公告中国批准呫诺美林曲司氯铵；批准、医保支付与每位患者是否适合使用是不同问题。",
+    "source": "https://zailab.gcs-web.com/zh-hans/news-releases/news-release-details-85"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "52 周开放观察补充短期试验",
+    "summary": "EMERGENT-5 有 566 位用药者（安全性人群），描述开放治疗中的长期表现；因无同步对照，不能用于宣称降低复发率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41506001/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "东亚罕见拷贝数变异",
+    "summary": "20,903 位病例和 23,258 位对照中发现 9 个显著位点；与欧洲数据合并后 14 个显著位点，其中 8 个首次达到该水平。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42728386/"
+  }
+]

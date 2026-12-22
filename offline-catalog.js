@@ -544,6 +544,24 @@ const offlineDiseaseTopics = [
       "bipolar II"
     ],
     "topicPath": "docs/bipolar-disorder/index.html"
+  },
+  {
+    "id": "schizophrenia",
+    "name": "精神分裂症",
+    "aliases": [
+      "schizophrenia",
+      "精神分裂症"
+    ],
+    "topicPath": "docs/schizophrenia/index.html"
+  },
+  {
+    "id": "pulmonary-embolism",
+    "name": "成人急性肺血栓栓塞症",
+    "aliases": [
+      "pulmonary-embolism",
+      "成人急性肺血栓栓塞症"
+    ],
+    "topicPath": "docs/pulmonary-embolism/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

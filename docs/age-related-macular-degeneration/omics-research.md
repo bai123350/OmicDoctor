@@ -31,6 +31,10 @@
 | [GSE262151](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262151) · [GSE312791](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312791) · [GSE318037](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318037) | 扩展数据入口；优先查看 GSE312791 的供体配对；GSE318037 不用于 TIMP3 测量。未逐文件下载。 | 比较同一供体部位差异，先核面板覆盖。 |
 | [PXD080419](https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD080419) | iProX 登记；4 名非病变供体、8 个配对 RPE–脉络膜外植体。培养液合并上下侧；未复核单蛋白检出和单文件可下载。 | 基线区域蛋白参考，不是 AMD 队列或细胞来源证据。 |
 
+### 补体蛋白的实测与 RNA 推断不能互换（2026-12-22 核对）
+ 
+[Jensen 等预印本](https://pubmed.ncbi.nlm.nih.gov/42818647/)在 4 只老年人供体眼的 RPE／脉络膜样本同时读取转录本和抗体标记蛋白，对应细胞表面补体终末复合物 MAC、CD55、CD59 等；观察到 MAC 信号在巨噬细胞谱系、平滑肌细胞及周细胞较强，并以免疫组织化学定位脉络膜毛细血管周细胞。读数可用于解释组织信号来自哪里，不能把 CLU RNA 当作 MAC 沉积量，也不能用年龄样本推断 AMD 病例效应、临床疗效或某一患者的用药。PubMed 标为预印本，本轮未确认可直接获取并重分析的独立矩阵。下一步需要组织学分期与同区室独立供体对照，分别检验抗体信号、转录信号和沉积位置，而非按细胞数增加独立样本量。
+
 ## 当前研究空白与可检验问题
 
 1. **能否把 TIMP3 的基质滞留与 RPE 来源分开？** 以患者和区域为单位配对，用独立 AMD 组织验证转录与蛋白位置，再检验 MMP14 活性；不能以健康外植体合并培养液或转录推断证实成纤维细胞响应。[蛋白组登记](https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD080419)

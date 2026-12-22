@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "ICOPER：关注死亡风险",
+    "summary": "7 国 52 家医院登记 2,454 例，观察 3 个月全因死亡；历史登记而非现代药物比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10227218/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "床旁排除流程",
+    "summary": "930 位连续疑似患者中以前验概率结合 D-二聚体评估，不是给阳性化验直接确诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11453709/"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "PESI 分层",
+    "summary": "11 项临床特征区分确诊患者 30 日死亡风险，预测疾病严重程度并非诊断 PE。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2718410/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "PIOPED II：CTPA 质量",
+    "summary": "有参照诊断又完成 CT 的 824 例中，51 例 CTA 不能判读；不能只看结论正负。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16738268/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "全血表达的边界",
+    "summary": "GEO 开放 70 位服华法林的 VTE 患者和 63 位健康者；全血分类未区分单纯 DVT 与 PE。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19151"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "EINSTEIN-PE",
+    "summary": "4,832 位急性症状性 PE 患者随机比较利伐沙班与标准方案，以症状性 VTE 复发检验非劣效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22449293/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "ADJUST-PE",
+    "summary": "3,346 位疑似 PE 患者：临床非高概率下评估年龄校正阈值，不能移植到任意试剂与人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24643601/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "PEITHO 全身溶栓",
+    "summary": "中危患者早期死亡或失代偿减少，同时严重出血、卒中增多，不能只看获益端。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24716681/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "YEARS",
+    "summary": "前瞻管理队列按三项临床线索选择 D-二聚体阈值，以随访事件而非单次化验评价安全性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28549662/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "欧洲风险路径",
+    "summary": "ESC/ERS 分开评估血流动力学、临床风险、右心和标志物，指导确诊后处置。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31504429/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "血浆蛋白候选",
+    "summary": "45 份发现阶段血浆蛋白组提示 SAA1、S100A8 等；有选择偏倚，不是获批诊断指标。",
+    "source": "https://doi.org/10.1111/jth.15324"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "HOME-PE",
+    "summary": "在 1,975 名血压正常的患者中比较 Hestia 与 sPESI 两类分诊策略，而非随机所有人出院。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34363386/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "FOCUS 纵向结局",
+    "summary": "德国多中心主要分析 1,017 位，随访区分持续功能障碍与确诊 CTEPH。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35484821/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "慢性组织单细胞基准",
+    "summary": "5 位 CTEPH 患者远端内膜剥脱组织，明确慢性手术标本边界，不是急性病例矩阵。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224143"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "循环 miR-let7a",
+    "summary": "20＋20 血浆发现及扩大验证，探索急性期与后续 CTEPH 诊断关联；不能代替诊断标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38402278/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "PEERLESS 两种器械策略",
+    "summary": "550 例随机，比机械取栓与导管溶栓而不是与单纯抗凝比；分层复合终点包含重症监护利用。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39470698/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国产生两份专业指南",
+    "summary": "呼吸及肺血管学组版覆盖预防、急性期与管理；另有心血管分会急性诊疗版。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40574348/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "急性与慢性组织横断面",
+    "summary": "急性取栓 6 例与既有 5 名慢性患者中的 3 份单细胞样本比较，不能据此还原同人病程。",
+    "source": "https://doi.org/10.3389/fimmu.2025.1681485"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国 A–E 分层",
+    "summary": "从无症状到心肺衰竭，强调不同危险程度及持续症状随访；不是中国分级更新。",
+    "source": "https://doi.org/10.1016/j.jacc.2025.11.005"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "HI-PEITHO",
+    "summary": "544 人：7 日复合事件 11/273 对 28/271，主要差在心肺失代偿；非全体中危患者的死亡获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41910345/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "PRAGUE-26",
+    "summary": "558 人：导管溶栓加抗凝 vs 单纯抗凝，7 日复合事件 2/280 对 19/278。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42678032/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "急性 PE 外周血单细胞",
+    "summary": "5 名病例与外部 4 名健康对照，不是同批配对；病例数据需向通讯作者申请。",
+    "source": "https://doi.org/10.1002/ctd2.70208"
+  }
+]

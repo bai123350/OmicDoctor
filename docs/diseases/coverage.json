@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-21",
+  "review_date": "2026-12-22",
   "status": "evidence-draft",
   "topics": [
     {
@@ -672,6 +672,30 @@
       "offline_path": "docs/bipolar-disorder/index.html",
       "path": "docs/bipolar-disorder/README.md",
       "coverage": "initial curated; update in place"
+    },
+    {
+      "slug": "schizophrenia",
+      "title": "精神分裂症",
+      "path": "docs/schizophrenia/README.md",
+      "milestones": 20,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/schizophrenia/index.html",
+      "aliases": [
+        "schizophrenia",
+        "精神分裂症"
+      ]
+    },
+    {
+      "slug": "pulmonary-embolism",
+      "title": "成人急性肺血栓栓塞症",
+      "path": "docs/pulmonary-embolism/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/pulmonary-embolism/index.html",
+      "aliases": [
+        "pulmonary-embolism",
+        "成人急性肺血栓栓塞症"
+      ]
     }
   ]
 }
