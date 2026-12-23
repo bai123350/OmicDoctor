@@ -6,6 +6,12 @@
 
 ## 疾病专题
 
+### 12 月 23 日新增专题
+
+- [口腔鳞状细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oral-cavity-squamous-cell-carcinoma/README.md)
+- [上尿路尿路上皮癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/upper-tract-urothelial-carcinoma/README.md)
+- [卵巢透明细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-clear-cell-carcinoma/README.md)
+
 ### 12 月 22 日新增专题
 
 - [胸腺癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/thymic-carcinoma/README.md)

@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-22：14 个目录分组，120 个编辑单元。**41 个证据首版、1 个研究补充、78 个待写**。首版共有 837 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-23：14 个目录分组，120 个编辑单元。**44 个证据首版、1 个研究补充、75 个待写**。首版共有 904 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [口腔鳞状细胞癌](../oral-cavity-squamous-cell-carcinoma/README.md)：22 个证据节点。
+- [上尿路尿路上皮癌](../upper-tract-urothelial-carcinoma/README.md)：22 个证据节点。
+- [卵巢透明细胞癌](../ovarian-clear-cell-carcinoma/README.md)：22 个证据节点。
+
+### 上一轮（12 月 22 日）
 
 - [胸腺癌](../thymic-carcinoma/README.md)：20 个证据节点。
 - [肺大细胞神经内分泌癌](../large-cell-neuroendocrine-lung-carcinoma/README.md)：19 个证据节点。
@@ -109,7 +115,7 @@
 
 - 待写｜低级别浆液性卵巢癌
 
-- 待写｜卵巢透明细胞癌
+- [首版｜卵巢透明细胞癌](../ovarian-clear-cell-carcinoma/README.md) · [临床指南与报告](../ovarian-clear-cell-carcinoma/complete-guide.md) · [标志物](../ovarian-clear-cell-carcinoma/biomarker-research.md) · [多组学与数据](../ovarian-clear-cell-carcinoma/omics-research.md) · [时间线](../ovarian-clear-cell-carcinoma/paper-discovery-timeline.md)（22 个证据节点）
 
 - 待写｜卵巢子宫内膜样癌
 
@@ -137,7 +143,7 @@
 
 - 待写｜膀胱少见组织类型（需按组织学细分）
 
-- 待写｜上尿路尿路上皮癌
+- [首版｜上尿路尿路上皮癌](../upper-tract-urothelial-carcinoma/README.md) · [临床指南与报告](../upper-tract-urothelial-carcinoma/complete-guide.md) · [标志物](../upper-tract-urothelial-carcinoma/biomarker-research.md) · [多组学与数据](../upper-tract-urothelial-carcinoma/omics-research.md) · [时间线](../upper-tract-urothelial-carcinoma/paper-discovery-timeline.md)（22 个证据节点）
 
 - [首版｜前列腺癌](../prostate-cancer/README.md) · [临床指南与报告](../prostate-cancer/complete-guide.md) · [标志物](../prostate-cancer/biomarker-research.md) · [多组学与数据](../prostate-cancer/omics-research.md) · [横向论文时间线](../prostate-cancer/paper-discovery-timeline.md)
 
@@ -153,7 +159,7 @@
 
 - [首版｜鼻咽癌](../nasopharyngeal-carcinoma/README.md) · [临床指南与报告](../nasopharyngeal-carcinoma/complete-guide.md) · [标志物](../nasopharyngeal-carcinoma/biomarker-research.md) · [多组学与数据](../nasopharyngeal-carcinoma/omics-research.md) · [横向论文时间线](../nasopharyngeal-carcinoma/paper-discovery-timeline.md)
 
-- 待写｜口腔鳞癌
+- [首版｜口腔鳞状细胞癌](../oral-cavity-squamous-cell-carcinoma/README.md) · [临床指南与报告](../oral-cavity-squamous-cell-carcinoma/complete-guide.md) · [标志物](../oral-cavity-squamous-cell-carcinoma/biomarker-research.md) · [多组学与数据](../oral-cavity-squamous-cell-carcinoma/omics-research.md) · [时间线](../oral-cavity-squamous-cell-carcinoma/paper-discovery-timeline.md)（22 个证据节点）
 
 - 待写｜口咽癌（HPV 相关与非相关分轨）
 

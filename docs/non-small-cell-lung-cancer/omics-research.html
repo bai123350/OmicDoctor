@@ -8,4 +8,44 @@
 <h2>03｜在空间蛋白图里，邻近和疗效要分开</h2>
 <p>Sorin 等用成像质谱对肺腺癌的细胞与空间免疫组织作定位，并比较不同微环境和临床结局。空间测量能补上解离数据缺少的位置信息；但切片取样、细胞分割和抗体面板都会影响邻域。以供体而不是细胞为分析单位，先验证同类型、同阶段的重复性，再谈是否能为现行标志物提供增量价值。<a href="https://doi.org/10.1038/s41586-022-05672-3">Sorin 等图文</a></p>
 <p><strong>证据边界：</strong> 研究关联、独立验证、临床适用性分开标注；未重跑原始数据。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<p>核对日期：2026-12-23。检索范围：人类非小细胞肺癌（NSCLC）、肺腺癌（LUAD）、肺鳞癌（LUSC）的单细胞、空间蛋白及多区域测序；核对原始论文与 GEO、EGA、Zenodo。<strong>先选人群，再选矩阵</strong>：切除的早期腺癌不能直接替代晚期鳞癌；一个人的多区域、同一标本的多个细胞都不是独立患者。</p>
+<div class="scroll" style="max-width:100%;overflow-x:auto" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>资料与用途</th>
+<th>样本、比较和统计单位</th>
+<th>能拿到什么，不能据此推出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131907">Kim 等：GSE131907</a>；<a href="https://doi.org/10.1038/s41467-020-16164-1">论文</a>。可问不同取材部位有哪些上皮、免疫和基质细胞状态。</td>
+<td>44 位未接受治疗的肺腺癌患者，58 份样本；涉及肺原发灶、非肿瘤肺、淋巴结、脑转移与胸腔积液，并非 44 套以上所有部位的逐人配对。</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/">GEO 文件目录</a>公开 UMI、log2TPM、细胞标注与样本表；小型标注表实读得到 208,506 个不同 Index、58 个 Sample、7 种 Sample_Origin，未与全量表达矩阵逐列比对。原始测序另走 <a href="https://ega-archive.org/datasets/EGAD00001005054">EGA 受控入口</a>，和 GEO 是同一研究。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148071">Wu 等：GSE148071</a>；<a href="https://doi.org/10.1038/s41467-021-22801-0">原文及补表 1</a>。可作晚期活检和不同病理类型的对照。</td>
+<td>III/IV 期 NSCLC，42 位患者、42 份诊断活检，含腺癌、鳞癌等；35 位在系统治疗前取样，另 7 位分别在靶向治疗、免疫治疗或化疗失败后取样。按组织学和治疗状态分层，不把 7 人当作 35 人的治疗后随访。</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148071/suppl/">GEO 处理档</a>列约 172M 的 RAW.tar；抽查首个成员为压缩的 exp.txt 表，<strong>不是 FASTQ</strong>。提交方注明原始读段未在该系列开放；本轮没有解开整包或重做质控。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.1038/s41586-022-05672-3">Sorin 等空间蛋白论文</a>；<a href="https://zenodo.org/records/7760826">Zenodo v2</a>。适合验证“这些细胞在哪里”，不是空间转录本测量。</td>
+<td>416 位肺腺癌患者的组织芯，五种组织学形态；35 重抗体成像质谱（IMC）共分割出 1,644,178 个细胞。单个约 1 mm² 芯片区域不能代表整个肿瘤；五类形态不是五次独立临床验证。</td>
+<td>作者存有图像掩膜、分割、细胞类型和临床资料；v2 文件清单核到 LungData.zip（约 2.09 GB），本轮没有下载整包。感兴趣的蛋白要先查原文补表 2 是否在面板内，面板外不能当阴性。</td>
+</tr>
+<tr class="even">
+<td><a href="https://ega-archive.org/datasets/EGAD00001009825">TRACERx 多区域 WES</a> 和 <a href="https://ega-archive.org/datasets/EGAD00001009862">多区域 RNA</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/37046096/">组织主论文</a>。适合检验同一肿瘤不同区域的克隆差异。</td>
+<td>组织主文是 421 位入组者、1,644 个肿瘤区域，不是 1,644 位患者；RNA 与 WES 的交集须按病例和区域核对。另一个<a href="https://pubmed.ncbi.nlm.nih.gov/37055640/">血浆研究</a>在同一项目 197 位患者取得 1,069 份纵向血浆，不是额外 197 位独立验证者。</td>
+<td>EGA 公开项目说明，文件访问需数据访问委员会审核、签使用协议；本轮未申请、未下载。重读原图时使用<a href="https://doi.org/10.1038/s41586-024-07738-w">作者更正</a>：原有图中死亡与删失符号曾互换。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol type="1">
+<li><strong>“转移相关状态”是疾病变化还是取材差异？</strong> 脑转移、积液和肺切除组织有不同的正常背景，不能把 <a href="https://doi.org/10.1038/s41467-020-16164-1">Kim 图谱</a>按病期排好就当作同一人随时间变化。可先限定同一组织学、相近治疗背景，分别用患者内可匹配标本和非配对标本估计差异；再用<a href="https://doi.org/10.1038/s41467-021-22801-0">晚期活检队列</a>单独检验方向，按患者报告效应和不确定性，而非按细胞数计算显著性。</li>
+<li><strong>空间邻域能否提供超出病理分期的预测？</strong> 对 <a href="https://doi.org/10.1038/s41586-022-05672-3">IMC</a>先锁定细胞标注、阳性阈值、邻域半径和一个预先定义的结局。对同一肿瘤多区域做抽样稳定性测试，再在独立医院按患者验证加入邻域前后风险模型的校准、区分度；还需说明针吸/小活检是否能复现手术芯片的结果。邻近不证明细胞间信号传递，更不能从单臂观察推断免疫药物的增益。</li>
+<li><strong>更早检出复发与改善患者结局相隔一步。</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/37055640/">TRACERx 血浆研究</a>把组织克隆与多时点血样相联，但阴性既可能是残留少，也可能是释放量或检测灵敏度不足。评估增量风险时，预先固定术后取血窗口、复查频率和影像终点，同一患者全部时点留在同一训练/验证组；评估临床效用则需比较“由检测结果触发干预”与标准随访的结局和代价，而不只比较提前多少天发现。</li>
+</ol>
+
 </main></body></html>

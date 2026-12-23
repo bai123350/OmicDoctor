@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "III 期按病理类型比较",
+    "summary": "24 例 III 期 OCCC 对照 34 例乳头状浆液性癌，回顾资料提示不能按卵巢癌总体反应预测每例。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8774649/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "HNF-1β 辅助组织分型",
+    "summary": "先比较细胞系，再在手术组织验证；21/22 例 OCCC 核染色阳性，并非筛查或用药试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14633622/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "PIK3CA 反复出现激活变异",
+    "summary": "原始检测的 97 份材料包含 10 个细胞系；不能把材料数说成 97 位患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19349352/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "ARID1A 与内异病灶",
+    "summary": "55/119 例 OCCC 有突变；两例相邻病灶共享改变，支持克隆联系而非个人癌变概率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20942669/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "仅凭 CA125 提前治疗？",
+    "summary": "完全缓解后的卵巢癌随机试验未显示仅按指标升高提前治疗有总生存优势，非 OCCC 专属。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20888993/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "内异症关联依组织型而异",
+    "summary": "13 项病例对照研究合并，OCCC 与自报内异症史的调整比值比为 3.05，非绝对风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22361336/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "FIGO I 期细分",
+    "summary": "2014 分期版（2013 年先在线发表）区分 IC1、IC2、IC3，需同时看手术记录和细胞学。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24219974/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "Napsin A 病理验证",
+    "summary": "36 份 OCCC 全部阳性，但部分子宫内膜样癌也阳性；须结合形态、部位和组合染色。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25389337/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "外观看似早期仍可分期上调",
+    "summary": "四中心选择性队列 145 人均作分期并取至少 10 枚结点，7 人发现淋巴结转移。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26509849/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "JGOG3017：两种含铂方案",
+    "summary": "667 人随机、619 人符合分析；伊立替康＋顺铂未显示较紫杉醇＋卡铂改善两年 PFS。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27400948/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "胚系与肿瘤检测分开",
+    "summary": "ASCO 上皮性卵巢癌指南推荐胚系易感基因检测，并建议透明细胞型接受肿瘤 dMMR 检测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31986064/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "前一随机试验的复发子集",
+    "summary": "JGOG3017 中 166 例持续或复发患者再分析，初始分期及铂反应与进展后生存相关；非新随机队列。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7593225/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国专病共识",
+    "summary": "由不同组织型共用的卵巢癌大纲转向 OCCC 专病管理，本版用于理解后续 2024 指南的来源。",
+    "source": "https://www.zgsyz.com/zgsyfck/CN/10.19538/j.fk2022050110"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "日本 JGOG3025 基因面板",
+    "summary": "701 例上皮性卵巢癌含 189 例 OCCC；研究定义的 HR 基因变异不等于商业 HRD 瘢痕阳性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36747324/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "单核与空间定位耐药生态位",
+    "summary": "10 例单核、2 例子集 Visium；HIF 活性与 CAF 邻近，功能证据来自模型，不是临床疗效。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149410/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "单细胞免疫谱与治疗暴露",
+    "summary": "13 人单细胞主体另加 31 份 FFPE；空间部分复用 Mori 双样本，不能重复计算。",
+    "source": "https://jitc.bmj.com/content/12/11/e010069"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国专病指南升级",
+    "summary": "2024 版专病指南更新 2022 共识；读早期辅助治疗时先核病理亚期和手术分期情况。",
+    "source": "https://opaj.napstic.cn/periodicalArticle/0120250101679413"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "INOVA 联合方案",
+    "summary": "41 人用药、37 人有疗效评估、15 人缓解。中国多中心研究，但不是随机比较或批准文件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39276785/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "MOCCA：度伐利尤单抗随机比较",
+    "summary": "31 人对 17 人，单药 PFS 未优于医师选择化疗；不能推广到所有免疫组合。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40705396/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "免疫转录组分型受分期影响",
+    "summary": "JGOG3025-TR1 189 例；多变量调整后免疫型未呈独立总生存预测价值。",
+    "source": "https://link.springer.com/article/10.1007/s00262-026-04324-z"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国免疫联合标签",
+    "summary": "FDA 限既往 1–2 线、PD-L1 CPS≥1 的铂耐药上皮性卵巢等癌种；并非 OCCC 全人群适应证。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "PIK3CA 靶向进入日本标签",
+    "summary": "日本 PMDA 提供化疗后进展、PIK3CA 突变 OCCC 的瑞索利塞说明书。支持性单臂试验疗效集 29/84 缓解，不等于已证实优于化疗。",
+    "source": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/4291100F1028_1?user=1"
+  }
+]

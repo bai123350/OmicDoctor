@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-22",
+  "revision": "2026-12-23",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -27,15 +27,15 @@
     },
     {
       "name": "妇科",
-      "scope": "首版 3；研究补充 0；待写 9"
+      "scope": "首版 4；研究补充 0；待写 8"
     },
     {
       "name": "泌尿与男性生殖",
-      "scope": "首版 3；研究补充 0；待写 6"
+      "scope": "首版 4；研究补充 0；待写 5"
     },
     {
       "name": "头颈",
-      "scope": "首版 1；研究补充 0；待写 6"
+      "scope": "首版 2；研究补充 0；待写 5"
     },
     {
       "name": "皮肤",
@@ -112,7 +112,7 @@
       "biomarkers": "docs/colorectal-adenocarcinoma/biomarker-research.md",
       "omics": "docs/colorectal-adenocarcinoma/omics-research.md",
       "timeline": "docs/colorectal-adenocarcinoma/paper-discovery-timeline.md",
-      "milestones": 11,
+      "milestones": 12,
       "status": "evidence-draft"
     },
     {
@@ -776,6 +776,67 @@
         "appendiceal-goblet-cell-adenocarcinoma",
         "阑尾杯状细胞腺癌"
       ]
+    },
+    {
+      "slug": "oral-cavity-squamous-cell-carcinoma",
+      "title": "口腔鳞状细胞癌",
+      "language": "zh-CN",
+      "directory": "docs/oral-cavity-squamous-cell-carcinoma/",
+      "guide": "docs/oral-cavity-squamous-cell-carcinoma/complete-guide.md",
+      "biomarkers": "docs/oral-cavity-squamous-cell-carcinoma/biomarker-research.md",
+      "omics": "docs/oral-cavity-squamous-cell-carcinoma/omics-research.md",
+      "timeline": "docs/oral-cavity-squamous-cell-carcinoma/paper-discovery-timeline.md",
+      "milestones": 22,
+      "status": "evidence-draft",
+      "aliases": [
+        "oral-cavity-squamous-cell-carcinoma",
+        "口腔鳞状细胞癌",
+        "OSCC",
+        "oral cavity squamous cell carcinoma",
+        "舌体鳞癌",
+        "口腔鳞癌",
+        "口底癌",
+        "颊黏膜鳞癌"
+      ]
+    },
+    {
+      "slug": "upper-tract-urothelial-carcinoma",
+      "title": "上尿路尿路上皮癌",
+      "language": "zh-CN",
+      "directory": "docs/upper-tract-urothelial-carcinoma/",
+      "guide": "docs/upper-tract-urothelial-carcinoma/complete-guide.md",
+      "biomarkers": "docs/upper-tract-urothelial-carcinoma/biomarker-research.md",
+      "omics": "docs/upper-tract-urothelial-carcinoma/omics-research.md",
+      "timeline": "docs/upper-tract-urothelial-carcinoma/paper-discovery-timeline.md",
+      "milestones": 22,
+      "status": "evidence-draft",
+      "aliases": [
+        "upper-tract-urothelial-carcinoma",
+        "上尿路尿路上皮癌",
+        "UTUC",
+        "upper tract urothelial carcinoma",
+        "肾盂尿路上皮癌",
+        "输尿管尿路上皮癌"
+      ]
+    },
+    {
+      "slug": "ovarian-clear-cell-carcinoma",
+      "title": "卵巢透明细胞癌",
+      "language": "zh-CN",
+      "directory": "docs/ovarian-clear-cell-carcinoma/",
+      "guide": "docs/ovarian-clear-cell-carcinoma/complete-guide.md",
+      "biomarkers": "docs/ovarian-clear-cell-carcinoma/biomarker-research.md",
+      "omics": "docs/ovarian-clear-cell-carcinoma/omics-research.md",
+      "timeline": "docs/ovarian-clear-cell-carcinoma/paper-discovery-timeline.md",
+      "milestones": 22,
+      "status": "evidence-draft",
+      "aliases": [
+        "ovarian-clear-cell-carcinoma",
+        "卵巢透明细胞癌",
+        "OCCC",
+        "ovarian clear cell carcinoma",
+        "卵巢透明细胞腺癌"
+      ]
     }
   ],
   "research_supplements": [
@@ -836,11 +897,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 41,
-    "evidence_milestones": 837,
+    "first_version_topics": 44,
+    "evidence_milestones": 904,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 78
+    "planned_topics": 75
   },
   "topic_inventory": [
     {
@@ -1042,7 +1103,8 @@
         {
           "slug": "ovarian-clear-cell-carcinoma",
           "title": "卵巢透明细胞癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/ovarian-clear-cell-carcinoma/README.md"
         },
         {
           "slug": "ovarian-endometrioid-carcinoma",
@@ -1110,7 +1172,8 @@
         {
           "slug": "upper-tract-urothelial-carcinoma",
           "title": "上尿路尿路上皮癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/upper-tract-urothelial-carcinoma/README.md"
         },
         {
           "slug": "prostate-cancer",
@@ -1147,8 +1210,9 @@
         },
         {
           "slug": "oral-cavity-squamous-cell-carcinoma",
-          "title": "口腔鳞癌",
-          "status": "planned"
+          "title": "口腔鳞状细胞癌",
+          "status": "evidence-draft",
+          "path": "docs/oral-cavity-squamous-cell-carcinoma/README.md"
         },
         {
           "slug": "oropharyngeal-cancer",

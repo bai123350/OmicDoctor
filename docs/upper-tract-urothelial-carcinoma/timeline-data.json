@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1999,
+    "lane": "up",
+    "title": "特定肾病人群的上尿路病理警报",
+    "summary": "研究 10 位草药相关肾病肾移植受者的原生上尿路标本，发现多灶原位病变。小组病例提示高暴露信号，不代表普通患者风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10352187/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "马兜铃酸相关肾病出现可计数的肿瘤负担",
+    "summary": "39 位终末期肾病患者的预防性手术病理中发现 18 例尿路上皮癌，其中 17 例为上尿路；这是高度选择人群，不能据此普遍建议手术。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10841870/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "巴尔干肾病中发现 DNA 损伤痕迹",
+    "summary": "组织中的马兜铃酸相关 DNA 加合物，与尿路肿瘤 TP53 突变谱互相印证，把地方病学观察推进到分子层。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17620607/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "ODMIT-C 验证术后膀胱内灌注思路",
+    "summary": "284 人随机；1 年修正意向分析膀胱复发 17% 对 27%（P=0.055）。分析集和复发部位均不可省略。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21684068/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "外显子层面的暴露指纹",
+    "summary": "比较 19 位已知马兜铃酸暴露者与 7 位无已知该暴露的吸烟者，辨认突变谱；不是仅凭一处突变作个人归因。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23926200/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "肿瘤与邻近尿路上皮配对测序",
+    "summary": "10 对样本提供患者内 RNA 比较，另设蛋白验证队列。配对设计降低个体差异，不能把邻近组织当作无疾病健康人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25408144/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "与膀胱癌直接对比的靶向测序",
+    "summary": "83 份 UTUC 与 102 份膀胱癌的比较显示两者共享通路但部分变异频率不同，为上尿路单列队列提供依据。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4675454/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "从 DNA 变异延伸至 RNA 与蛋白",
+    "summary": "两机构对 31 份未经治疗 UTUC 研究多层分子特征，提出分型方向；数量不足以直接定义个体用药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28601352/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "国内上尿路尿路上皮癌专家共识",
+    "summary": "中国共识专门讨论上尿路解剖部位、风险评估和治疗，与后来的系统治疗随机试验和药品标签应按年代区分。",
+    "source": "https://doi.org/10.3760/cma.j.issn.1000-6702.2018.07.002"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "POUT：根治术后辅助含铂化疗",
+    "summary": "261 人随机；主要报告显示比观察延长无病生存，推动高风险术后 M0 人群从经验性治疗转向 UTUC 专属随机证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32145825/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "OLYMPUS：低级别肾盂肾盏肿瘤化学消融",
+    "summary": "71 人实际治疗，42 人完全缓解（59%）；31 人出现输尿管狭窄（44%）。单臂研究不回答比根治术活得更久。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32631491/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "日本多组学队列建立分子分组",
+    "summary": "199 份上尿路肿瘤样本的基因组及其他分子数据揭示五种亚型和临床差异；并非每份标本都有所有模态。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34129823/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "单细胞勾勒原发灶与瘤栓生态",
+    "summary": "12 人、13 份组织、67,392 个质控后细胞；上皮、免疫和基质相互作用可以提出假设，但细胞数不是患者样本量。",
+    "source": "https://www.thno.org/v12p7745.htm"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "高危病例的术前含铂化疗研究",
+    "summary": "57 人单臂 II 期中 36 人术后 <ypT2N0；病理降期是结果，既不是 36 人病理完全缓解，也不是证实总生存获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36603175/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "POUT 五年结果更新",
+    "summary": "仍为原随机队列，5 年无病生存 62% 对 45%，HR 0.55；长期随访不是新的一批独立患者。",
+    "source": "https://doi.org/10.1200/JCO.23.01659"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EV-302 改变晚期尿路上皮癌的一线比较",
+    "summary": "886 人中，维恩妥尤单抗联合帕博利珠单抗比吉西他滨加铂延长生存；这是全尿路人群而非 886 例 UTUC。",
+    "source": "https://doi.org/10.1056/NEJMoa2312117"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "转录组-免疫分型区分五种微环境",
+    "summary": "Kim 等论文 2024 年在线、2025 年刊期；100 例原发肿瘤构建模型，另 13 例用于扩展，而非 113 例均有免疫治疗应答。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39550333/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "空间研究区分上尿路自采样本与膀胱参考",
+    "summary": "4 例新增 UTUC 与 4 份膀胱空间参考支持观察 MHC-II 相关上皮生态；来源不同，不能合计为 8 例 UTUC。",
+    "source": "https://www.ijbs.com/v21p6649.htm"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "RC48-C016：HER2 表达晚期人群的随机证据",
+    "summary": "484 人随机比较维迪西妥单抗联合特瑞普利单抗与含铂化疗；IHC 与既往治疗限定了可解释人群，不是局限期保肾试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41124210/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "疑似上尿路患者的尿液 DNA 甲基化",
+    "summary": "46 名 CT 疑似者的前瞻性研究提供诊断准确性数据；不能支持对无症状人群普筛或直接跳过确诊检查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42016063/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "基底样 UTUC 细胞-空间研究",
+    "summary": "7 位患者进入单细胞研究、其中 3 个选定基底样病例进行 Visium；SPP1 阳性髓系与 FAP 阳性基质是待独立验证的生态线索。",
+    "source": "https://doi.org/10.1002/ctm2.70782"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "DISTINCT-I：中国局限高危 UTUC 的保肾探索",
+    "summary": "两中心单臂 II 期共 20 人；中位随访 17 个月，1 年保肾无事件率 14/20（70%，95% CI 46%–88%），不能替代根治术标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43063963/"
+  }
+]

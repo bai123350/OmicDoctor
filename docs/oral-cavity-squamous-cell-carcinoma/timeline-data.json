@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "场癌变的克隆线索",
+    "summary": "87 处头颈病变对比：组织学程度不同的邻近部位可共享染色体变化；不是 87 名口腔癌患者的纵向追踪。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8653682/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "低级别异型增生的风险分层",
+    "summary": "116 个口腔早期癌前病变病例的回顾研究比较进展与未进展者的杂合性缺失模式；是风险关联而非单次检测确诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10690511/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "术后同步放化疗的局部控制证据",
+    "summary": "多部位头颈癌 RTOG 9501 入组 459 人。术后放疗加顺铂对比单放疗，改善局部区域控制；不能直接解释为每一例口腔鳞癌均需化疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15128893/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "口腔视诊筛查进入整群随机比较",
+    "summary": "印度 Kerala 13 个社区比较反复视诊和常规照护；总体死亡率差异未达显著，烟酒暴露亚组有信号。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15936419/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "上海试验：切除前加 TPF 未证实延寿",
+    "summary": "2012 年在线、2013 年刊发。256 人随机比较术前 TPF 加手术／术后放疗与直接手术／术后放疗，未见显著 OS 或 DFS 改善。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569675/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "不同口腔亚部位需要单独看",
+    "summary": "印度龈颊癌研究在 50 例外显子发现组及 60 例复核组描述 CASP8 等改变；暴露和亚部位限制外推。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24292195/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "DOI 为尺寸之外补充预后信息",
+    "summary": "11 中心 3,149 名手术患者的回顾分析显示浸润深度能增加风险分层信息。研究性分界与后来正式分期版本应分别标明。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25075712/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "临床颈阴性也可能有隐匿转移",
+    "summary": "早期侧化口腔癌试验：入组 596，首次报告 500；立即择期清扫组 3 年总生存 80.0%，观察后有需再清扫组 67.5%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26027881/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "TCGA：口腔占多数，但不等于整个项目",
+    "summary": "最初 279 个头颈肿瘤中 172 个来自口腔，其余部位和 HPV 结构不同；分析需限亚部位、按病例去重。",
+    "source": "https://doi.org/10.1038/nature14129"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "唾液与血浆不是可互换的样本",
+    "summary": "已诊断头颈癌病例中比较体液肿瘤 DNA 的可检出性；结果受部位影响，未验证普通人群筛查的净获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26109104/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "单细胞拆开上皮和间质信号",
+    "summary": "Puram 等分析约 6,000 个细胞，包含 5 对原发／转移淋巴结；部分 EMT 程序与前沿和不良病理相关。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29198524/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "颈部管理形成部位专属路径",
+    "summary": "ASCO 分别讨论口腔与口咽，细分清扫、术后辅助以及未清扫颈部的照射，避免单按 HPV 或结节尺寸套用。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098829/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "KEYNOTE-048 界定复发转移一线比较",
+    "summary": "882 人随机至三组，按 CPS 与不同治疗比较预设分析 OS、PFS；不可把晚期证据直接移到可手术早期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31679945/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "有经验中心检验前哨淋巴结路径",
+    "summary": "日本 16 中心随机，134 vs 137；前哨导航与直接预防性颈清扫 3 年 OS 在预设界值内非劣，阳性患者仍需处理。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33877855/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "空间图谱区分核心与浸润前缘",
+    "summary": "10 位患者、12 份切除标本，24,876 个组织 spot；结合独立来源的单细胞参考开展去卷积，药敏来自计算推断。",
+    "source": "https://www.nature.com/articles/s41467-023-40271-4"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "同一患者的多区域转录组",
+    "summary": "10 名 HPV 阴性转移性口腔癌患者的 36 份组织、268,131 个细胞，能对照区域，却不能作为预测会否转移的病例对照队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41054545/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "围手术期免疫治疗改变事件风险",
+    "summary": "KEYNOTE-689 比较标准手术／辅助治疗是否加围术期帕博利珠单抗；多部位人群 CPS≥1 中 36 月 EFS 58.2% 比 44.9%，不是纯口腔人群 OS。",
+    "source": "https://doi.org/10.1056/NEJMoa2415434"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "已切除高危患者的另一项强化试验",
+    "summary": "NIVOPOST-OP 于 2025 年 12 月在线（2026 年卷期），680 入组、666 人纳入截止分析；DFS HR 0.76，4 级相关毒性更多。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41448222/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "口腔病理规范：标出版本及适用标本",
+    "summary": "CAP 4.3.0.0，4 月发布，2027 年 1 月为认证要求实施日；覆盖湿唇、口腔的切除标本，用 AJCC 第八版，不能套到干唇红皮肤癌。",
+    "source": "https://www.cap.org/wp-content/uploads/protocols/HN.Oral_4.3.0.0.REL_CAPCP.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国围术期适应证公告",
+    "summary": "9 月 3 日中国持有人宣布获批用于可切除局部晚期、PD-L1 CPS≥1 的成人头颈鳞癌；不能解释成所有口腔肿瘤均适用或可报销。",
+    "source": "https://www.msdchina.com.cn/2026/09/03/company_news_09-03/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "随机窗口研究观察短期标志物",
+    "summary": "63 人假设检验围绕术前短疗程中组织指标变化，所得结果不等同于长期生存获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42832968/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "形态学空间分析需要真正的外部结局",
+    "summary": "12 月 1 日在线：TCGA 口腔亚组中 45 人内测，未有独立生存验证；H&E 的“巨噬样”外观不是蛋白表型鉴定。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43181164/"
+  }
+]
