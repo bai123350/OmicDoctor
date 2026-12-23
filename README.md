@@ -6,6 +6,11 @@
 
 ## 疾病专题
 
+### 12 月 23 日新增专题
+
+- [成人创伤后应激障碍（PTSD）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/post-traumatic-stress-disorder/README.md)
+- [下肢深静脉血栓形成](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/deep-vein-thrombosis/README.md)
+
 ### 12 月 22 日新增专题
 
 - [精神分裂症](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/schizophrenia/README.md)

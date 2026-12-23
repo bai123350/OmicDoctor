@@ -562,6 +562,34 @@ const offlineDiseaseTopics = [
       "成人急性肺血栓栓塞症"
     ],
     "topicPath": "docs/pulmonary-embolism/index.html"
+  },
+  {
+    "id": "post-traumatic-stress-disorder",
+    "name": "成人创伤后应激障碍（PTSD）",
+    "aliases": [
+      "post-traumatic-stress-disorder",
+      "成人创伤后应激障碍（PTSD）",
+      "PTSD",
+      "post-traumatic stress disorder",
+      "创伤后应激障碍",
+      "创伤后压力障碍"
+    ],
+    "topicPath": "docs/post-traumatic-stress-disorder/index.html"
+  },
+  {
+    "id": "deep-vein-thrombosis",
+    "name": "下肢深静脉血栓形成",
+    "aliases": [
+      "deep-vein-thrombosis",
+      "下肢深静脉血栓形成",
+      "成人下肢深静脉血栓形成",
+      "下肢DVT",
+      "lower-extremity deep vein thrombosis",
+      "DVT",
+      "deep vein thrombosis",
+      "下肢深静脉血栓"
+    ],
+    "topicPath": "docs/deep-vein-thrombosis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

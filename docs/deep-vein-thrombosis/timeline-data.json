@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "先估验前概率",
+    "summary": "Wells团队在593名疑似患者中检验临床分层，发现95例DVT；不同概率层可有明显不同的阳性比例。概率指导下一步检查，不是单独确诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9428249/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "滤器的短期与远期权衡",
+    "summary": "PREPIC将400名近端DVT患者随机分配研究滤器等策略，开启防PE收益与新DVT代价的比较；并非人人都应加滤器。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9459643/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "D-二聚体并入诊断路线",
+    "summary": "Wells等以前瞻随机研究比较诊断策略：将临床概率与D-二聚体结合，可使一部分疑似者免于超声；并非所有阴性检测均能排除DVT。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14507948/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "PREPIC同批患者随访8年",
+    "summary": "滤器组PE减少而DVT增多，未见生存获益。这是1998年试验同一队列的长期观察，不是新的独立样本。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16009794/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "口服抗凝的急性DVT非劣效试验",
+    "summary": "EINSTEIN-DVT：3,449名急性症状性患者，利伐沙班与传统序贯方案复发VTE为2.1%对3.0%，达到非劣效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21128814/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "全血表达需标记治疗背景",
+    "summary": "既往VTE接受华法林者和健康人的表达芯片尝试分离血液信号；病例并非急性未治疗下肢DVT，GSE19151提供复用入口。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21737128/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "髂股DVT导管溶栓：CaVenT",
+    "summary": "2011年在线、2012年见刊。209例随机，24个月有评估者中PTS为导管组37/90、常规组55/99，特定髂股人群结果不能外推至所有近端DVT。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22172244/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "弹力袜需经安慰剂检验",
+    "summary": "SOX于2013年在线、2014年见刊。主动袜与安慰袜的主要PTS结局14.2%对12.7%，不支持常规穿戴即可预防PTS；不否定按症状使用。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24315521/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "给血液表达加上临床史分层",
+    "summary": "Lewis等按既往VTE病史分类探索表达差异。GSE48000主矩阵132份，与同项目APS样本共同归一化，临床史分层不等于前瞻性复发预测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25684211/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "低风险小腿DVT：CACTUS",
+    "summary": "试验提前结束；6周主要复合结局4/122对7/130，未显著，临床相关出血5对0。纳入低风险首次症状性小腿DVT，不能解释为无需治疗所有远端DVT。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27836513/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "近端DVT不宜普遍药械溶栓",
+    "summary": "ATTRACT纳入692人，总体6–24月PTS约47%对48%，10天内大出血1.7%对0.3%。整体结果不等同于每个解剖亚组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29211671/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "超声报告区分慢性血栓后改变",
+    "summary": "SRU共识建议规范下肢静脉超声范围、加压和用词；残余改变描述为慢性血栓后改变，以免误当作急性复发。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29610129/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "CAVA未证实常规导管治疗收益",
+    "summary": "2019年在线、2020年见刊。184名急性髂股DVT患者随机，12个月PTS主要终点未显示显著降低，不同试验不可只按术后通畅率排名。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31786086/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "sPECAM-1辅助诊断探索",
+    "summary": "疑似者中44例DVT、115例非DVT；组合指标AUC 0.925、D-二聚体单项0.905。是否安全减少成像仍需前瞻性验证。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7366582/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "4D按临床概率调整检查",
+    "summary": "1,508名疑似者验证管理策略；基线未诊断近端DVT且未抗凝的1,275人中，3个月有8例症状性VTE。它不是年龄阈值研究。",
+    "source": "https://www.bmj.com/content/376/bmj-2021-067378"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "远端DVT：六周后是否再治六周",
+    "summary": "RIDTS随机402名已完成头六周疗程者，额外治疗与安慰剂24个月复发VTE为23/200对39/202，差异主要来自远端复发，并非证实减少PE。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36520715/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "单细胞视角进入血栓邻近静脉壁",
+    "summary": "小鼠DVT与假手术组分别5只与8只合池，每组只有一库。可提名局部细胞状态和分子，但不能给出人体疗效或动物级可重复性。",
+    "source": "https://www.nature.com/articles/s42003-023-04492-z"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "癌症相关VTE：延长期剂量",
+    "summary": "API-CAT在1,766名活动性癌症、近端DVT或PE且已抗凝至少6月者中，延长期较低剂量非劣效并减少临床相关出血；不能套用至初诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40162636/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "年龄校正阈值的DVT前瞻验证",
+    "summary": "ADJUST-DVT在非高/不太可能人群额外排除161人，3个月0例VTE，95%置信区间上限2.3%；不能作无条件排除。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771389/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "直接口服抗凝药的出血头对头证据",
+    "summary": "COBRRA急性PE或近端DVT人群，三个月主要安全终点临床相关出血3.3%对7.1%。未将混合VTE结果冒充下肢DVT单独疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41812192/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "慢性髂静脉梗阻不是急性DVT",
+    "summary": "C-TRACT在已有中重度PTS、髂静脉阻塞者比较介入加强化抗栓与标准治疗：6月症状评分改善，同时出血更多。同试验24月随访见静脉病特异生活质量改善，不是第二队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41972998/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "人血与小鼠静脉壁的RBMS1线索",
+    "summary": "研究复用既有GSE307102与GSE221978，另以人外周血验证候选分子。二次分析重用同一队列不是独立发现，更不是已获证实的人体治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42658652/"
+  }
+]

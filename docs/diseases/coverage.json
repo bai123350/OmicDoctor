@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-22",
+  "review_date": "2026-12-23",
   "status": "evidence-draft",
   "topics": [
     {
@@ -695,6 +695,40 @@
       "aliases": [
         "pulmonary-embolism",
         "成人急性肺血栓栓塞症"
+      ]
+    },
+    {
+      "slug": "post-traumatic-stress-disorder",
+      "title": "成人创伤后应激障碍（PTSD）",
+      "path": "docs/post-traumatic-stress-disorder/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/post-traumatic-stress-disorder/index.html",
+      "aliases": [
+        "post-traumatic-stress-disorder",
+        "成人创伤后应激障碍（PTSD）",
+        "PTSD",
+        "post-traumatic stress disorder",
+        "创伤后应激障碍",
+        "创伤后压力障碍"
+      ]
+    },
+    {
+      "slug": "deep-vein-thrombosis",
+      "title": "下肢深静脉血栓形成",
+      "path": "docs/deep-vein-thrombosis/README.md",
+      "milestones": 22,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/deep-vein-thrombosis/index.html",
+      "aliases": [
+        "deep-vein-thrombosis",
+        "下肢深静脉血栓形成",
+        "成人下肢深静脉血栓形成",
+        "下肢DVT",
+        "lower-extremity deep vein thrombosis",
+        "DVT",
+        "deep vein thrombosis",
+        "下肢深静脉血栓"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **21/44** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **26/46** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,13 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [类风湿关节炎（RA）](rheumatoid-arthritis/omics-research.md)
+- [帕金森病](parkinsons-disease/omics-research.md)
+- [代谢相关脂肪性肝病（MASLD／MASH）](masld-mash/omics-research.md)
+
+- [成人创伤后应激障碍（PTSD）](post-traumatic-stress-disorder/omics-research.md)
+- [下肢深静脉血栓形成](deep-vein-thrombosis/omics-research.md)
 
 - [精神分裂症](schizophrenia/omics-research.md)
 - [成人急性肺血栓栓塞症](pulmonary-embolism/omics-research.md)
@@ -39,12 +46,10 @@
 
 - 慢性冠脉综合征（稳定期冠心病）
 - 缺血性卒中（脑梗死）
-- 代谢相关脂肪性肝病（MASLD／MASH）
 - 心房颤动（房颤）
 - 成人阻塞性睡眠呼吸暂停（OSA）
 - 心力衰竭（心衰）
 - 偏头痛
-- 类风湿关节炎（RA）
 - 成人肥胖症
 - 1 型糖尿病
 - 成人抑郁障碍
@@ -52,7 +57,6 @@
 - 克罗恩病
 - 原发性开角型青光眼
 - 成人痛风
-- 帕金森病
 - 子宫内膜异位症
 - 癫痫
 - 系统性红斑狼疮（SLE）

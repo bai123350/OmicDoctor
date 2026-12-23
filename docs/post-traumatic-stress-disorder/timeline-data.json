@@ -1,0 +1,156 @@
+[
+  {
+    "year": 1995,
+    "lane": "down",
+    "title": "社区调查把分母带进患病估计",
+    "summary": "美国全国共病调查在 5,877 名 15–54 岁受访者的子样本中回顾性评估 DSM-III-R PTSD。最严重事件的询问方式限制暴露特异风险估计，不可当作中国现患率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7492257/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "早期治疗对象先要选对",
+    "summary": "24 名有急性应激障碍的平民在创伤后两周内接受 CBT 或支持性咨询；小试验结果支持继续研究有明显症状者，而不是对所有经历创伤者普遍复盘。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9803707/"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "用安慰剂检验药物的整体效应",
+    "summary": "187 名门诊患者在双盲试验中随机接受舍曲林（94）或安慰剂（93）。12 周时按研究的复合应答定义为 53% 对 32%；应答不等于完全缓解。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10770145/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "同卵双生子帮助拆解先因后果",
+    "summary": "在暴露不一致的同卵双生子中，未经历相同创伤的兄弟的海马体积也与患病者严重度相关，提示要考虑原有易感性；不能由一张事后影像推出先后顺序。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12379862/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "心理治疗接受主动对照检验",
+    "summary": "284 名女性退伍或现役军人分至 PE（141）或当下中心治疗（143）。失去 PTSD 诊断比例 41.0% 对 27.8%，完全缓解比例 15.2% 对 6.9%，显示终点不可互换。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17327524/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "DSM-5 改为四个症状簇",
+    "summary": "DSM-5 将 PTSD 列入创伤及应激相关障碍，拆开回避与负性认知/情绪，强调创伤暴露、持续与功能后果。不能把旧量表分数直接换成新量表分数。",
+    "source": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "汶川研究区分筛查与访谈",
+    "summary": "震后六个月调查有 14,207 人接受 GHQ-12 筛查、3,692 人进入精神科结构化访谈。前者不是 PTSD 诊断人数；灾后样本的分母也不能替代全国社区调查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23337407/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "多中心核对海马体积差异",
+    "summary": "ENIGMA-PGC 对 16 队列、1,868 人按统一流程测量，794 名 PTSD 患者；海马均值与暴露对照的标准化差异 −0.17。是群体效应，非个体诊断界值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29217296/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "大样本试验未重现噩梦获益",
+    "summary": "PACT 将 304 名退伍军人等分为哌唑嗪和安慰剂，10 周时恶梦条目、睡眠量表和临床整体变化的组间差异均无统计学意义。不由单项结果覆盖全部患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29414272/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "按早期症状强度管理",
+    "summary": "英国 NICE NG116 区分亚阈值症状主动随访和对明显症状的专业治疗；反对对所有创伤暴露者使用强制、一次性的心理复盘。",
+    "source": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "血液组学按症状簇提问",
+    "summary": "军人外周血芯片对 39 名 PTSD 与 27 名基线非 PTSD 对照比较；作者还研究高侵入症状亚组和睡眠治疗后的变化。不能把同一队列中多个分析当多次外部验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31039430/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "四个额叶亚区出现转录网络线索",
+    "summary": "晚期死后组织分析将抑制性中间神经元相关网络和 ELFN1 纳入候选；bulk 信号并不能单独鉴别细胞比例变化还是单细胞表达变化。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33349712/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "国内发布一般临床规范",
+    "summary": "国家卫健委《精神障碍诊疗规范》在第八章第三节系统列出创伤相关再体验、回避和警觉改变的评估、鉴别与治疗，并与急性应激障碍分节。",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/763f4289c2304524a429b79370cb56f3.pdf"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "两种一线心理治疗的真实取舍",
+    "summary": "916 名美国退伍军人随机接受 PE 或 CPT，两组均改善，主要 CAPS-5 组间平均差 2.42 分，未达到作者判断的临床意义，PE 脱落较多。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35044471/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国人群的暴露条件风险",
+    "summary": "9,378 人完成 PTSD 相关 CIDI 访谈；全体调查对象终生及 12 月患病率为 0.3%、0.2%；在经历创伤者中为 1.8%、1.1%。估计依赖访谈方案与分母。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37290364/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "VA/DoD 以创伤聚焦治疗为优先",
+    "summary": "指南区分评估、诊断和治疗，优先特定创伤聚焦心理治疗。疗法是否可获得及患者偏好影响选择；美国指南本身并不构成中国的处方适应证。",
+    "source": "https://www.healthquality.va.gov/guidelines/mh/ptsd/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "遗传风险从单基因走向多位点",
+    "summary": "GWAS 识别 95 个相关位点，整合得到 43 个优先候选基因。病例定义和祖源构成不均，不能由候选优先级诊断、预测疗效或决定职业资格。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38637617/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "前额叶核图谱加入空间验证",
+    "summary": "111 位供体的多组学关联指向抑制性神经元及血管内皮等；18 份前额叶样本的 366 基因 Xenium 面板检验部分候选细胞位置，非无偏全转录组复现。",
+    "source": "https://www.nature.com/articles/s41586-025-09083-y"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "职业性 PTSD 诊断边界单列",
+    "summary": "中国 GBZ 337—2025 自 8 月 1 日起实施，面向特定应急救援人员的职业病认定；有 PTSD 的普通患者无需满足这一职业接触条件才可获得医疗援助。",
+    "source": "https://www.nhc.gov.cn/wjw/pyl/202504/cc79eb35af324488bc1ba698cd868d85/files/1746003003172_89544.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "海马图谱提醒读者注意供体数",
+    "summary": "1 月 2 日电子发表的研究用人海马 3 PTSD 与 3 对照做单核测序；细胞类型、炎症富集和相互作用预测提供探索线索，不是病人中的真实细胞接触或病因验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41550935/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国限定处方器械用途",
+    "summary": "5 月 FDA De Novo 分类决定明确 Modius Spero 用于 ≥22 岁成人，在专业人员指导下配合综合治疗计划处理 PTSD 相关症状，非单独治疗，不等同中国市场授权。",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250013.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "DBR 对候补名单试验公布",
+    "summary": "12 月 11 日发表：124 人随机、113 人完成评估。八周后 CAPS-5 较基线降幅 42% 对 12%；随访至三月。候补对照和成像亚组机制不能证明优于既有疗法。",
+    "source": "https://www.nature.com/articles/s44220-026-00756-9"
+  }
+]

@@ -25,3 +25,20 @@
 
 **图像阅读入口：** [Kamath 原文 Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9076534/#Fig3) 将按供体比较的细胞比例与 smFISH 图像并列；不能从单张组织图判断群体大小。[Yoo 原文](https://www.nature.com/articles/s41392-026-02794-2) 的 Visium 及解卷积分布要对照供体与切片编号，不把同一供体两张切片算作复制。
 相关专题：[缺血性卒中（脑梗死）](../ischemic-stroke/README.md) · [成人抑郁障碍](../major-depressive-disorder/README.md)。
+
+## 可用数据集与访问状态
+
+2026-12-23 重查人/非人单核、病理与纵向临床入口，补充下载到的文件边界。
+
+| 入口 | 独立单位及适用问题 | 可访问内容 / 复核结果 |
+|---|---|---|
+| [GSE178265](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178265)，[Kamath](https://pubmed.ncbi.nlm.nih.gov/35513515/) | 人 SNpc 病例 10（含 PD/LBD）与 8 对照，另有人尾状核及鼠、猕猴、树鼩；101 条 GSM 并非 101 个病人。 | 系列列每物种合并的 DGE 稀疏矩阵、基因、条形码（Homo、Macaca、Rattus、Tupaia），人原始读段拟交 dbGaP（GEO 明示隐私限制）。样本级 [GSM5386650](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5386650) 是 SNpc、status=LBD、hg19、FACS Positive；[GSM5386624](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5386624) 是树鼩、tupBel1。两者不可拼到相同参考的病例组；单样本补充栏 NONE 不是系列没有文件。未下载整套人矩阵。 |
+| [GSE202210](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202210)，[原文](https://pubmed.ncbi.nlm.nih.gov/39475571/) | 12 位人死后前额叶（晚期 PD 6、对照 6），单核 RNA、另有组织蛋白组。 | GEO 12 个测序记录，公开过滤计数文件。实取对照 [GSM6106340](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106340) 的 genes 与 barcodes：33,538 个特征行、4,813 个条形码行，参考为 GRCh38-premRNA，不是蛋白质；矩阵文件已列出但此轮未完成计数核验。 |
+| [AMP-PD](https://www.amp-pd.org/) · [五脑区 WGS/snRNA 原文](https://pubmed.ncbi.nlm.nih.gov/39580497/) | 100 位死后供体跨脑区，适于比较区域选择性、遗传与表达。 | 平台访问/申请层级按项目文件核实，[研究代码](https://github.com/DiseaseNeuroGenomics/AMP-PD_SciData) 公开；不能默认 WGS 与五区均完整配对，未实际申请下载。 |
+| [PPMI](https://bank.ppmi-info.org/access-data-specimens/download-data) · [GP2](https://gp2.broadinstitute.org/) | 纵向临床/影像/体液，GP2 为遗传研究平台；按入组人及访视追踪，二者可能存在共享队列，不能直接合并人数。 | PPMI 需注册/协议、按数据字典核查访视与样本；GP2 的公共汇总与个人数据权限不同。本轮只核对入口，不宣称所有模态均齐备。 |
+
+## 当前研究空白
+
+- **易感神经元因果/绝对变化。** SOX6/AGTR1 亚群的人黑质比例下降可能受病理、捕获、死亡后间隔影响；同批跨物种空间投射不是独立人体病例。需在独立病理分层 SNpc 供体中，以组织学绝对密度和分层 RNA 双重核实；供体级模型处理合并 LBD/AD、年龄、死亡后间隔。[Kamath](https://pubmed.ncbi.nlm.nih.gov/35513515/)。
+- **脑区信号是否解释临床进展。** 死后多脑区数据是不同人的横截面，不可把病理分期作同一人随访。将锁定的脑区细胞状态评分与独立 PPMI 访视中的 SAA/DAT/运动轨迹联系前，须明确可测的体液代理、采集时点和外部验证；区分临床预测与诊断增益。[五脑区研究](https://pubmed.ncbi.nlm.nih.gov/39580497/)；[PPMI](https://bank.ppmi-info.org/access-data-specimens/download-data)。
+- **细胞 RNA 与组织蛋白差异。** GSE202210 仅 6+6 晚期供体，蛋白组织匀浆信号不归属于单核亚群。需独立早期与非典型帕金森症供体，在既定脑区做细胞定位和蛋白/病理的正交检测，按供体分析，不能直接推到早诊或药物靶点。[原文](https://pubmed.ncbi.nlm.nih.gov/39475571/)。
