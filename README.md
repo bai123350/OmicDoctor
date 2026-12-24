@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 12 月 24 日新增专题
+
+- [多发性骨髓瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/multiple-myeloma/README.md)
+- [慢性髓性白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chronic-myeloid-leukemia/README.md)
+- [胃肠间质瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/gastrointestinal-stromal-tumor/README.md)
+- [特发性肺纤维化（IPF）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/idiopathic-pulmonary-fibrosis/README.md)
+- [糖尿病视网膜病变（DR）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/diabetic-retinopathy/README.md)
+
 ### 12 月 23 日新增专题
 
 - [口腔鳞状细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/oral-cavity-squamous-cell-carcinoma/README.md)
