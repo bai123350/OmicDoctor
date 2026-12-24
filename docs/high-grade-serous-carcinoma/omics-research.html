@@ -8,4 +8,41 @@
 <h2>03｜腹水与组织切片各回答不同问题</h2>
 <p>腹水单细胞对游离肿瘤及免疫细胞有信息，但不代表所有实体病灶；治疗前实体切片的空间研究能定位肿瘤和基质，却只看见取材区域。整合时保留患者、部位和采样时点，区分治疗相关的变化与取材差异；不同模态观察一致可加强假说，不能直接完成耐药验证。<a href="https://pubmed.ncbi.nlm.nih.gov/32572264/">Izar 等</a> · <a href="https://doi.org/10.1016/j.isci.2022.103923">Stur 等</a></p>
 <p><strong>证据边界：</strong> 研究关联、独立验证、临床适用性分开标注；未重跑原始数据。</p>
+<h2 id="可用数据集">可用数据集</h2>
+<p>这里分别选能回答<strong>不同病灶是否相同、同一人化疗前后有何改变、治疗前切片是否留下复发线索</strong>的资源。GSM 是 GEO 的样本记录号，可以对应分选文库或组织切片，不是通用的患者编号。</p>
+<div class="scroll" style="max-width:100%;overflow-x:auto" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>数据与用途</th>
+<th>人、组织与测量</th>
+<th>可取材料与使用边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180661">GSE180661</a>：跨部位免疫生态；<a href="https://pubmed.ncbi.nlm.nih.gov/36517593/">原始研究</a></td>
+<td>单细胞表达子集：41 名初诊未治疗患者、158 份新鲜组织；GEO 有 283 条 GSM，含 CD45 分选组分。原论文<strong>所有模态</strong>为 42 人、160 个部位，不能把分母互换。</td>
+<td>GEO 提供表达矩阵 H5、细胞注释 TSV。细胞表表头有 patient_id 与 sample。先按同一患者比较附件和腹膜等部位，再分开检查 CD45 阳性/阴性分选；分选富集后的细胞占比不是天然浸润比例。GEO 另关联<a href="https://pubmed.ncbi.nlm.nih.gov/40670783/">全基因组加倍论文</a>，不能仅因题名不同就算成第二个独立 scRNA 队列。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165897">GSE165897</a>：新辅助化疗前后；<a href="https://pubmed.ncbi.nlm.nih.gov/35196078/">原始研究</a></td>
+<td>11 名 HGSOC 患者的前后配对组织，共 22 条 GSM；实读公开细胞注释：治疗前 21,761 个、治疗后 30,025 个，共 51,786 个细胞。研究观察到肿瘤细胞应激状态富集，并结合原位 RNA 等方法验证。</td>
+<td>公开文件为 UMI 计数和逐细胞注释；原始测序读段在受控 <a href="https://ega-archive.org/datasets/EGAD00001006922">EGA EGAD00001006922</a>。按人配对、保留时间点及取材部位；逐人去重后，11 对中只有 5 对的 anatomical_location 标签前后一致，6 对不同。因此要设同部位敏感性分析，不把变化都归因于药物。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263920">GSE263920</a>：治疗前空间转录组与复发；<a href="https://pubmed.ncbi.nlm.nih.gov/39135097/">原始研究</a></td>
+<td>8 名未经治疗接受减瘤术的患者、8 个 Visium GSM；按 60 个月复发标准分为 5 人与 3 人。</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8207499">NR1 样本</a>列有过滤后 H5、稀疏计数、坐标、比例因子、组织图。实际读取 NR1 的 MTX 文件头为 36,601 个特征 × 3,509 个空间条形码，并非 3,509 名患者或单细胞。先逐切片标出癌巢与间质，再比较每名患者的区域结果。一个 spot 可含多种细胞；GEO 的空间文件清单不等于提供每人可直接下载的 CT 原片。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>跨物种补充。</strong> <a href="https://doi.org/10.1021/acs.jproteome.6c00335">空间糖组原文（2026-11-11 在线）</a>用 MALDI 质谱成像比较三突变小鼠模型与对照（各 6 只），报告肿瘤区域核心岩藻糖基化和 α2,6-唾液酸化差异。作者给出<a href="https://metaspace2020.org/project/ma-OC_Glycan">空间注释</a>和<a href="https://doi.org/10.25345/C57659W3G">原始 MSI 存档</a>。这是<strong>小鼠糖链成像</strong>；不能用人 RNA 中某一糖基转移酶的表达代替糖链测量，也不能把小鼠信号称为人类筛查标志物。</p>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol type="1">
+<li><strong>复发前已存在耐药细胞，还是治疗后进入应激状态？</strong> 配对单细胞数据两种解释都容得下。先在 GSE165897 内按患者、部位和时间点汇总恶性上皮应激信号，报告缺失配对及各人效应；再用独立队列的治疗前、术后残余及复发材料，联合克隆 DNA 标记与原位 RNA，检验同一克隆内是否也出现变化。不把横断面拟时序当谱系证据。<a href="https://pubmed.ncbi.nlm.nih.gov/35196078/">配对证据</a></li>
+<li><strong>免疫排斥是部位差异，还是同源重组缺陷背景的差异？</strong> 多部位论文同时看到解剖位置与基因组过程有关。用同人多部位设计而非混合腹水、附件和网膜；把基因组分型与所取组织实际配对，报告每个比较剩余多少患者，再用独立中心的组织多重染色测量 CD8 与癌巢距离。研究关联不代表某一免疫疗法获益。<a href="https://pubmed.ncbi.nlm.nih.gov/36517593/">原文</a></li>
+<li><strong>影像／空间信号能比临床信息更好地预测复发吗？</strong> 8 人探索中 PTGDS 较低等线索不能定阈值。锁定指标、组织区室和时间起点，外院连续纳入治疗前病例，与分期、术后残余病灶等基线模型对照；保留随访不足与删失，不把“暂未复发”写成 60 个月无复发。以患者而非 spot 划分训练和验证，评估校准及增量价值。<a href="https://pubmed.ncbi.nlm.nih.gov/39135097/">空间与 CT 原文</a></li>
+</ol>
+<p>核对日期：2026-12-24。已核对上述 GEO 系列记录、文件清单及原文；三项人类队列论文的 PubMed 关联记录截至本次核对未见勘误或撤稿标记。未整库下载或重算表达、影像或质谱数据。</p>
+
 </main></body></html>

@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **33/45** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **39/48** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,14 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [高级别浆液性癌](high-grade-serous-carcinoma/omics-research.md)
+- [膀胱尿路上皮癌](bladder-urothelial-carcinoma/omics-research.md)
+- [小细胞肺癌](small-cell-lung-cancer/omics-research.md)
+
+- [多发性骨髓瘤](multiple-myeloma/omics-research.md)
+- [慢性髓性白血病](chronic-myeloid-leukemia/omics-research.md)
+- [胃肠间质瘤](gastrointestinal-stromal-tumor/omics-research.md)
 
 - [非小细胞肺癌](non-small-cell-lung-cancer/omics-research.md)
 - [结直肠腺癌](colorectal-adenocarcinoma/omics-research.md)
@@ -51,9 +59,6 @@
 
 ## 待逐专题核查
 
-- 高级别浆液性癌
-- 膀胱尿路上皮癌
-- 小细胞肺癌
 - 胰腺导管腺癌
 - 食管癌（鳞癌与腺癌）
 - 浸润性宫颈癌

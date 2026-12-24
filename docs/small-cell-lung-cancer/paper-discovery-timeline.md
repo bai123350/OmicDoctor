@@ -267,3 +267,8 @@
 **轴下：临床／指南。** n=724，芦比替定单药 8.7 vs 对照 10.7 月；与伊立替康联用 10.9 vs 对照 10.7 月，都未提高 OS。 12-05 在线；不否定 IMforte 的另一个用药场景。
 
 [原始来源](https://pubmed.ncbi.nlm.nih.gov/43143305/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%B0%8F%E7%BB%86%E8%83%9E%E8%82%BA%E7%99%8C%20LAGOON%EF%BC%9A%E8%8A%A6%E6%AF%94%E6%9B%BF%E5%AE%9A%E5%90%8E%E7%BA%BF%E4%B8%89%E6%9C%9F%E9%98%B4%E6%80%A7)
+### 42 · 2026｜DLL3 靶向 PET 探索性分期
+
+**轴上：机制／标志物及分期研究。** 2026-12-21，单中心开放研究 25 人同体双示踪，17 人有 IHC，DLL3 摄取和染色强度相关 ρ=0.92；FDG 下 15 人广泛期有 2 人重新分类。仅探索性诊断/分期，不代表生存改善或验证选药。
+
+[原始来源](https://pubmed.ncbi.nlm.nih.gov/43223350/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%B0%8F%E7%BB%86%E8%83%9E%E8%82%BA%E7%99%8C%20DLL3%20%E9%9D%B6%E5%90%91%20PET%20%E6%8E%A2%E7%B4%A2%E6%80%A7%E5%88%86%E6%9C%9F)

@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "t(4;14) 将 IGH 关联到 FGFR3",
+    "summary": "细胞及患者材料检出复发性易位，提示生物学亚型；不是证明用 FGFR 抑制剂有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9207791/"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "沙利度胺在难治患者出现活性",
+    "summary": "早期单臂研究在既往难治病例观察到单克隆蛋白下降，为免疫调节类药物打开临床验证路径。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10564685/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "MGUS 长期随访量化进展风险",
+    "summary": "长期观察证明总体持续存在、但并非人人进展的风险；终点包括骨髓瘤之外的相关疾病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11856795/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "ISS 用两项血液指标划分预后",
+    "summary": "β₂ 微球蛋白与白蛋白构成可重复的分期，不负责区分 MGUS 和活动性肿瘤。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15809451/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "APEX 验证蛋白酶体抑制策略",
+    "summary": "复发患者随机比较硼替佐米与大剂量地塞米松，进展时间等终点支持改变挽救治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15958804/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "冒烟型进展并非恒速",
+    "summary": "历史随访显示 SMM 的早期进展风险较高；今天已有 SLiM 重分类，不能直接照搬旧队列发生率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17582068/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "确诊前的留存血清找到前驱信号",
+    "summary": "前瞻性收集血样的回顾检测显示，许多患者在临床确诊数年前已存在单克隆免疫球蛋白。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19179464/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "第一批全基因组/外显子组描绘异质性",
+    "summary": "38 例肿瘤的测序把多条受影响通路连起来，提示骨髓瘤并非单一驱动突变疾病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21430775/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "检验自体移植后的维持治疗",
+    "summary": "随机研究显示来那度胺维持延长无进展生存，同时需要监测毒性及第二原发癌，获益不是无代价。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22571202/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "SLiM 加入诊断标准",
+    "summary": "IMWG 将三项具有高风险的定义事件纳入，使一部分无典型 CRAB 损伤者也能诊断活动性病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25439696/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "R-ISS 将肿瘤生物学纳入分期",
+    "summary": "在传统 ISS 之外合并高危染色体异常与 LDH，分开疾病负荷与克隆生物学。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26240224/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "MRD 有了可比较的标准",
+    "summary": "下一代流式、测序、影像及持续性结果被分层定义，让“未检出”有明确检测语境。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27511158/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "多部位取材看到同体不同克隆",
+    "summary": "51 位患者髂骨与局灶的测序揭示空间基因组异质性，单点穿刺并不是全部病灶的普查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28814763/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "MAIA 聚焦不适宜移植的新诊断人群",
+    "summary": "达雷妥尤单抗加来那度胺/地塞米松对比两药提高无进展生存，与适宜移植的试验分开解读。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31141632/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "单细胞追踪前驱阶段的免疫变化",
+    "summary": "比较健康、MGUS、SMM、MM 骨髓微环境，辅以小鼠和体外验证；跨阶段仍非同一人的完整轨迹。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33409501/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "KarMMa 报告 BCMA CAR-T 反应",
+    "summary": "重度经治复发/难治患者接受 ide-cel 后观察到缓解；单臂试验同时记录炎症与造血毒性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33626253/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "现代三药背景下重新检验早期移植",
+    "summary": "DETERMINATION 延长 PFS，首次分析未见 OS 优势；要把无进展生存与长期生存分开。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35660812/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "PERSEUS 的四药策略",
+    "summary": "试验首次线上发表于 12 月，709 人随机；整套诱导至维持策略改善 PFS，不等于只验证诱导第四药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38084760/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "CoMMpass 细分基因组与表达亚型",
+    "summary": "1,143 人的观察队列将拷贝数、表达与结局联系起来，各项分子测量分母不同。",
+    "source": "https://www.nature.com/articles/s41588-024-01853-0"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "AQUILA：高危 SMM 干预与观察直接比较",
+    "summary": "12 月在线发表，390 人随机；皮下达雷妥尤单抗延缓进展或死亡，不可外推至低危 SMM。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39652675/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "高危基因组定义强调组合与克隆比例",
+    "summary": "IMS/IMWG 将特定 IGH 易位与其他异常组合，及 17p 缺失比例等纳入共识高危定义。",
+    "source": "https://ascopubs.org/doi/10.1200/JCO-24-01893"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国指南修订确立本地治疗与分层口径",
+    "summary": "10 月修订纳入 CGS、优先含抗 CD38 的四药诱导，保留适宜患者早期移植，并更新首次复发选择。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42855750/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国加速批准新的抗 BCMA CAR-T",
+    "summary": "12 月 21 日 FDA 依据单臂缓解与持续时间批准 anitocabtagene autoleucel 的特定后线适应证。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "空间骨髓活检解析 CAR-T 后持续血细胞减少",
+    "summary": "12 月 23 日发表：24 位不同参与者，发现和验证组有重叠；组织关联与体外功能证据不是治疗试验。",
+    "source": "https://www.nature.com/articles/s43018-026-01289-x"
+  }
+]

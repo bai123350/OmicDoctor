@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>胃肠间质瘤｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main><h1 id="胃肠间质瘤多组学">胃肠间质瘤｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../oncology/index.html">分类总目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-24。以人胃肠间质瘤（GIST）为主，区分局限、晚期与罕见分子亚型；不等同胃腺癌、平滑肌瘤或全部消化道肉瘤。 不替代面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集按供者取材部位和测量层级选数据">可用数据集｜按供者、取材部位和测量层级选数据</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>数据与直接入口</th>
+<th>已核实的独立单位</th>
+<th>有哪些文件，适合什么、不能证明什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254762">GSE254762 存档</a>；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254762/suppl/filelist.txt">GSE254762 文件清单</a>；<a href="https://www.nature.com/articles/s41419-024-06571-3">Liu：耐药单细胞图谱、图 1 与补充资料</a></td>
+<td>晚期 GIST 7 人、9 份手术样本：耐药 3 人/4 样本，敏感 4 人/5 样本；原发、腹膜及肝灶；编号 01 与 07 均贡献两份</td>
+<td>9 个 GSM；系列 TAR 456,151,040 字节，包含各标本处理后归档，而不是整批原始 FASTQ。适合按供者分层比较细胞组成或状态；须区分未治疗原发 D842V、获得性耐药和转移部位，不能当作九个独立患者的配对干预实验。另 20 人作免疫组化验证，不是另 20 个单细胞文库。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203612">GSE203612 存档</a> 中的 GIST 子集；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177606">GSM6177606 存档</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177607">GSM6177607 存档</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177608">GSM6177608 存档</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177609">GSM6177609 存档</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/35931863/">Barkley：泛癌细胞状态与空间定位</a></td>
+<td>跨癌种系列共 31 条样本记录，其中 GIST1 和 GIST2 两个肿瘤编号各有一条 inDrop 和一条 Visium；这 4 个条目不是 4 个独立肿瘤</td>
+<td>GIST2 空间包给出过滤表达 H5、坐标、比例尺与组织 PNG。适合把细胞状态投影回原发胃肿瘤切片；同一编号的两种技术不作独立验证，泛癌系列中的小鼠胰腺癌材料也不是人 GIST 对照。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225978">GSE225978 存档</a>；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225978/suppl/filelist.txt">GSE225978 文件清单</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/37622176/">高危原发 GIST 的染色体、细胞周期与复发</a></td>
+<td>21 位高危、可切除病例，在治疗前取得原发标本；比较辅助伊马替尼完成后 3 年内转移与随访超过 5 年无复发两种结局</td>
+<td>GEO 为 NanoString 人 miRNA v3 的 21 个 GSM，RCC 原始仪器计数与样本处理值；此系列不是 RNA-seq FASTQ，也不等于论文所有 DNA/miRNA 数据均在这个 accession。筛入结局两端，不能直接估一般人群复发率。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8167">GSE8167 存档</a>；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE8nnn/GSE8167/suppl/filelist.txt">GSE8167 文件清单</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/18757323/">未治疗胃/小肠 GIST 的表达谱研究</a></td>
+<td>未治疗胃/小肠 32 份新鲜冻存手术肿瘤；保守按标本计</td>
+<td>芯片 CEL 归档 154,900,480 字节及样本处理值，可研究原发部位相关表达。平台为探针组而非单细胞；不同部位可能同时具有不同基因型。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51697">GSE51697 存档</a>；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51697/suppl/filelist.txt">GSE51697 文件清单</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/24323358/">人 GIST 的髓系细胞与治疗状态研究</a></td>
+<td>分选人 GIST 巨噬细胞的实验设计列出未治疗 12、敏感 5、耐药 4 份肿瘤，不能据此断言同一批人纵向取样</td>
+<td>有 CEL 和 MAS5 处理文件、附录归档 44,298,240 字节。可与单细胞髓系信号做方向性验证；分选群体的平均表达，不是每个细胞的测量。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="空间数据如何落在组织上一次确实打开过的坐标表">空间数据如何落在组织上：一次确实打开过的坐标表</h2>
+<p>以 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177609">GSM6177609 存档</a>（NYU_GIST2_Vis，原发胃间质瘤）为例：已读取<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6177nnn/GSM6177609/suppl/GSM6177609_NYU_GIST2_Vis_processed_spatial_tissue_positions_list.csv.gz">GIST2 组织坐标表（CSV.GZ）</a>，共 4,992 行阵列位置，其中 2,493 行的 in_tissue=1；过滤表达文件的前 2,048 字节可读取，文件头为 HDF5，整文件标称 7,545,036 字节。组织内 spot 数不是细胞数，更不是患者数；这里未核算表达矩阵行列、未把 2,493 当作已配准的表达列数。复用时用完整 barcode 连接坐标与表达，按比例尺对应组织图，以病理阅片确认坏死、肿瘤边界和免疫浸润区域。先在 GIST1 与 GIST2 分别查看，再谈是否在<strong>另一批患者</strong>复现；不要把来自两个编号的数千点用于伪造几千次独立的药物疗效比较。<a href="https://pubmed.ncbi.nlm.nih.gov/35931863/">Barkley：泛癌细胞状态与空间定位</a></p>
+<h2 id="免疫与表观组学的研究路线观察定位和干预要分层">免疫与表观组学的研究路线：观察、定位和干预要分层</h2>
+<p>Liu 等将耐药样本中 Treg 增多、IDO1 阳性树突状细胞及 TIGIT–NECTIN2 等配体受体候选联系起来。解离后单细胞共表达和染色支持“哪些细胞可能参与”，不直接证明两个蛋白在体内结合，更不证明阻断该轴可延长 GIST 患者生存。另一路线针对 SDH 缺陷：肿瘤内的 DNA 高甲基化与 CTCF 边界占位变化相关，Flavahan 等在 GIST 模型中扰动局部边界，观察到增强子邻域和 FGF4 表达改变。它提供代谢异常与染色质三维结构之间的机制证据，不能替代人的 FGFR 药物随机试验。临床分型先用成熟病理及分子标志；探索层则分别标记是 RNA、蛋白定位、甲基化、结构或功能实验。<a href="https://www.nature.com/articles/s41419-024-06571-3">Liu：耐药单细胞图谱、图 1 与补充资料</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/31666694/">Flavahan：SDH 缺陷、染色质边界与 FGF4</a></p>
+<h2 id="当前研究空白若要把一个发现变成临床决策还缺哪些对照">当前研究空白｜若要把一个发现变成临床决策，还缺哪些对照？</h2>
+<p><strong>① 谁真的从延长辅助治疗获益？</strong> 6 年试验研究的是已坚持完 3 年、复发风险较高且可继续治疗者；仍需长期 OS、生活质量，以及按破裂、基因型、耐受和较低风险分层的证据，不应用术后 3 年的幸存者反推所有初诊者。<a href="https://pubmed.ncbi.nlm.nih.gov/39241959/">IMADGIST：术后总疗程 6 年对 3 年</a></p>
+<p><strong>② 晚期双药是否改善长期结局、能否适用本地人群？</strong> PEAK 的 PFS 改善已支持美国批准；尚需成熟 OS、交叉用药后结局，以及不同继发变异、基础肝功能和后续治疗顺序下的安全性及净获益。不可把美国适应证或试验组中位数当作中国单一患者预期寿命。<a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors">美国 FDA：2026-11-24 PEAK 联合方案获批</a>；<a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221283s000lbl.pdf">FDA：Ekitna 正式说明书及肝毒性黑框警告</a></p>
+<p><strong>③ 细胞状态是耐药原因，还是转移部位/治疗史的印记？</strong> 单细胞 7 人包含同一个人的多部位病灶，也包含未治疗的原发耐药者。下一步应独立、多中心收集有基因型和药物史记录的同人配对标本；以人为统计单位，联合空间定位与蛋白层验证，区分先存在的状态与治疗后出现的状态，再谈干预。<a href="https://www.nature.com/articles/s41419-024-06571-3">Liu：耐药单细胞图谱、图 1 与补充资料</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/35931863/">Barkley：泛癌细胞状态与空间定位</a></p>
+<p><strong>④ SDH 亚型与液体活检如何避免选择偏倚？</strong> SDHx 胚系变异与 SDHC 甲基化不能视为同类病因；需分层自然史对照和预设疗效终点，避免把长期稳定全归于药物。晚期血浆可检出浓度与术后低病负荷不同，若要将 ctDNA 用于术后增减药，须有明确检测下限、锁定阳性界值、较影像提前多久，以及按结果改变治疗能否改善结局的前瞻验证。<a href="https://pubmed.ncbi.nlm.nih.gov/27011036/">NIH 野生型 GIST 专病队列</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/41184234/">奥雷巴替尼 SDH 缺陷人群 Ib 期</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/38182785/">INTRIGUE 基线血浆 ctDNA 探索分析</a></p>
+<h2 id="证据核查范围2026-12-24">证据核查范围（2026-12-24）</h2>
+<p>按论文首次在线/首次发表年份列时间线，另明确标记监管决定；如 GRID 与风险模型纸刊年份不同，不人为拆成两个发现。中国依据病理、外科和小 GIST 专家共识，另核对亚洲更新、国内研究和公开适应证；英国/GEIS 用于比较，不视作中国行政规定。公开数据核至 NCBI GEO SOFT 元数据、文件清单和一个空间样本的坐标文件/表达文件头。未全量下载矩阵、未重跑表达分析、未核验医院能否配药；无独立证据时不将研究标记写成获批诊断或疗法。</p>
+<h2 id="可追溯来源">可追溯来源</h2>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36207907/">中国病理诊断指南（2022）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/40866315/">中国外科共识（2025）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/41363821/">CSCO 小 GIST 中国专家共识（2025）</a></li>
+<li><a href="https://link.springer.com/article/10.1007/s10120-026-01773-4">亚洲共识（2025 版，2026 发表）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10467260/">GEIS 指南：诊断、病理与随访</a></li>
+<li><a href="https://www.nature.com/articles/s41416-024-02672-0">英国肉瘤协作组指南</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/9438854/">Hirota：KIT 驱动</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/11287975/">Joensuu：转移性 GIST 首例药物反应</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/12181401/">Demetri：晚期伊马替尼试验</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/12522257/">Heinrich：PDGFRA 驱动突变</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/14645423/">Heinrich：驱动基因与药物反应</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/15215166/">West：DOG1 组织芯片</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/15613856/">Miettinen：1,765 例胃 GIST</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/16625094/">Miettinen：906 例空肠/回肠 GIST</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/17046465/">舒尼替尼随机试验</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/17470865/">Choi：强化 CT 与 FDG-PET</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/19303137/">ACOSOG Z9001</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/20124181/">MetaGIST 患者级合并分析</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22153892/">Joensuu：术后风险模型与独立验证</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22453568/">SSG XVIII/AIO：术后 3 年对 1 年</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/23177515/">GRID 原始 III 期试验</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27011036/">NIH 野生型 GIST 专病队列</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/31666694/">Flavahan：SDH 缺陷、染色质边界与 FGF4</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/32469385/">SSG XVIII/AIO：十年随访</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/32615108/">NAVIGATOR：D842V 亚组</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/32511981/">INVICTUS：经多线治疗的 GIST</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35947817/">INTRIGUE 全球 III 期</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/38182785/">INTRIGUE 基线血浆 ctDNA 探索分析</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39241959/">IMADGIST：术后总疗程 6 年对 3 年</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39127063/">BFR14：晚期停药与持续治疗长期随访</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/41184234/">奥雷巴替尼 SDH 缺陷人群 Ib 期</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT06640361">POLARIS-3 注册（单臂 III 期）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37980854/">中国随机 II 期：伊马替尼后的瑞派替尼与舒尼替尼</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/41363834/">中国 II 期同一队列的更新</a></li>
+<li><a href="https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500131/YPSN202500131.pdf">国家医保局公示：阿伐替尼企业申报说明书适应证</a></li>
+<li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212608Orig1s000lbl.pdf">美国阿伐替尼 GIST 标签</a></li>
+<li><a href="https://www.ema.europa.eu/en/documents/product-information/ayvakyt-epar-product-information_en.pdf">欧盟 Ayvakyt 产品资料</a></li>
+<li><a href="https://zailab.gcs-web.com/zh-hans/news-releases/news-release-details/china-nmpa-approves-qinlockr-ripretinib-treatment-advanced/">再鼎：中国获批瑞派替尼原始公告</a></li>
+<li><a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors">美国 FDA：2026-11-24 PEAK 联合方案获批</a></li>
+<li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221283s000lbl.pdf">FDA：Ekitna 正式说明书及肝毒性黑框警告</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT05734105">INSIGHT 分子筛选随机试验注册</a></li>
+<li><a href="https://www.nature.com/articles/s41419-024-06571-3">Liu：耐药单细胞图谱、图 1 与补充资料</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35931863/">Barkley：泛癌细胞状态与空间定位</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37622176/">高危原发 GIST 的染色体、细胞周期与复发</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/24323358/">人 GIST 的髓系细胞与治疗状态研究</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/18757323/">未治疗胃/小肠 GIST 的表达谱研究</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254762">GSE254762 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203612">GSE203612 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177606">GSM6177606 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177607">GSM6177607 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177608">GSM6177608 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6177609">GSM6177609 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225978">GSE225978 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8167">GSE8167 存档</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51697">GSE51697 存档</a></li>
+<li><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254762/suppl/filelist.txt">GSE254762 文件清单</a></li>
+<li><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225978/suppl/filelist.txt">GSE225978 文件清单</a></li>
+<li><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE8nnn/GSE8167/suppl/filelist.txt">GSE8167 文件清单</a></li>
+<li><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51697/suppl/filelist.txt">GSE51697 文件清单</a></li>
+<li><a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6177nnn/GSM6177609/suppl/GSM6177609_NYU_GIST2_Vis_processed_spatial_tissue_positions_list.csv.gz">GIST2 组织坐标表（CSV.GZ）</a></li>
+</ul>
+</main></body></html>

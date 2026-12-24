@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "细胞模型验证“抑制激酶”",
+    "summary": "选择性小分子抑制 BCR-ABL 阳性材料的生长，从染色体标志走向药物靶点；这尚不是人体生存证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8616716/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "人体Ⅰ期：先看血象能否恢复",
+    "summary": "83 名干扰素治疗失败的慢性期患者入组；达到研究所述剂量层的 54 人中，53 人获完全血液学反应，不能等同分子阴性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11287972/"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "为什么初期有效后来又失效？",
+    "summary": "临床耐药标本中发现激酶区氨基酸替换及基因扩增，提示治疗施加选择压力；不是每个疗效不佳者都带突变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11423618/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "IRIS 改变初治慢性期的对照标准",
+    "summary": "1,106 人随机；18 个月估计主要细胞遗传学反应率为 87.1% 对 34.7%，比较伊马替尼与干扰素加低剂量阿糖胞苷。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12637609/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "把不同实验室的 PCR 放在同一把尺上",
+    "summary": "国际建议明确参照基因、转换与报告规则，解决同一个百分数跨中心含义不同的问题。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16522812/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "ENESTnd 比较新一代 ATP 位点抑制剂",
+    "summary": "初治随机对照支持尼洛替尼组更早获得分子反应；这里的里程碑是转录本下降，不是停药成功。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20525993/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "DASISION 检验达沙替尼一线治疗",
+    "summary": "与伊马替尼随机比较，12 个月确认的完全细胞遗传学反应更多；用的是细胞遗传学终点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20525995/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "STIM 首次系统检验严格筛选后停药",
+    "summary": "入组 100 人，报告中至少随访一年的 69 人中，12 个月持续完全分子缓解的估计概率 41%；当年的复发定义不同于今天的丧失 MMR。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20965785/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "PACE：后线 T315I 不是所有药都无效",
+    "summary": "总计 449 人，包含多个 CML 病期与 Ph+ ALL；其中慢性期 267 人，主要细胞遗传学反应率 56%，不可把总入组人数当慢性期分母。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24180494/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "深度反应判读加上检测下限",
+    "summary": "统一 MR4／MR4.5 等阈值与参考基因转录本要求，使“未检出”必须配合样本灵敏度解释。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25652737/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "IRIS 十年观察",
+    "summary": "初始伊马替尼组估计十年总生存率 83.3%；对照组常见交叉用药，长期结果不是一项新的独立试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28273028/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "同一干细胞同时定融合状态与转录状态",
+    "summary": "分析超过 2,000 个细胞，在长期治疗中观察到选择性持续的细胞状态，并比较同一疾病背景的非白血病干细胞。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28504724/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国 FESTnd 把氟马替尼与伊马替尼直接比较",
+    "summary": "394 人随机，氟马替尼与对照 6 个月 MMR 33.7% 对 18.3%。论文 2020 年在线，2021 年编入期刊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32928796/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "急变不仅是原始细胞百分比变高",
+    "summary": "对 216 人的慢性期与急变样本做外显子/靶向测序；遗传改变与急变谱系及既往治疗相关，并非每个改变都可用药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33990592/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "ASCEMBL 把变构抑制剂带入多线后随机比较",
+    "summary": "≥2 种 TKI 治疗后，阿思尼布和博苏替尼的 24 周 MMR 为 25.5% 和 13.2%，应与初治证据分开。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34407542/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "分期语言分叉：WHO 第五版不再单列加速期",
+    "summary": "WHO 将重点改作慢性期风险特征与急变，ICC 仍保留加速期；比较跨年代研究必须注明分类框架。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35732831/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "实验室指南补齐不典型融合与耐药检测路径",
+    "summary": "对定性、定量、参考基因和激酶区测序分别说明使用情境；避免用通用引物阴性排除不典型转录本。",
+    "source": "https://www.nature.com/articles/s41375-023-02048-y"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "EURO-SKI 说明分子复发不止出现在最初几个月",
+    "summary": "最终分析观察的持续 MMR 比例由 6 个月 61% 到 36 个月 46%，支持长期随访而不是一年后“毕业”。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38471049/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ASC4FIRST：变构抑制剂进入初治Ⅲ期随机比较",
+    "summary": "405 人随机；第 48 周 MMR 67.7% 对 49.0%。研究者预选对照含伊马替尼和二代 TKI，不是与每种药都有确证比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38820078/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "RNA 加表面蛋白描绘初诊骨髓的干／祖细胞",
+    "summary": "9 名初诊患者按后续分子反应分层，配合表面标志区分原始群；候选分层方式不能代替临床 PCR。",
+    "source": "https://elifesciences.org/articles/92074"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "用单集落全基因组重建确诊前的克隆生长",
+    "summary": "9 位患者的 1,013 个集落支持快速扩增模型；个体诊断前时间是系统发育推算，不是前瞻观察到的起病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40205062/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国新指南界定分期、换药与停药的边界",
+    "summary": "参照 ICC 修订分期，推荐按治疗目标个体化解读 3、6、12 个月分子里程碑；不依据一次升高自动换药。",
+    "source": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn121090-20250923-00437"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ASC4FIRST 第 144 周更新：分子深度不等于寿命",
+    "summary": "ASCO 会议摘要继续报告原随机队列的长期分子反应，是随访延伸而非独立复现；不据此断言延长总生存。",
+    "source": "https://doi.org/10.1200/JCO.2026.44.16_suppl.6583"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ASC4START 将耐受性设为研究重点",
+    "summary": "12 月 ASH 会议更新：568 人随机，566 人接受治疗；因不良事件停药为 28/284 对 64/282（阿思尼布对尼洛替尼）。非生存终点，也不是 ASC4FIRST。",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684002"
+  }
+]

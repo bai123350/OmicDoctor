@@ -12,4 +12,40 @@
 <p>DUTRENEO 对术前 TURBT 组织报告 WES 44、bulk RNA 66、Xenium 20，不能相加为 130 个独立患者。377 靶基因面板读到约 540 万细胞，这是测量量，不是临床队列样本量。原文在主试验选人未达预期后，探索 CD8 与恶性上皮的空间距离，并以病理降期分析空间应答，区别于主试验病理完全缓解；缩减面板、取样直径、距离阈值都是数据集内探索。分析时保留患者、区块、切片和区域 ID，先按病人聚合，按主要组织成分和取样量检查结果，留出独立患者而不是随机拆分细胞。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13400163/">原始论文，图1、图4与图6</a> · <a href="perioperative-biomarker-evidence.html">临床与空间结果逐图详读</a></p>
 <h2>05｜可复核的资源及限制</h2>
 <div class="table"><table><thead><tr><th scope="col">数据</th><th scope="col">到哪里找</th><th scope="col">对照检查</th></tr></thead><tbody><tr><td>TCGA 2017</td><td><a href="https://gdc.cancer.gov/about-data/publications/blca_2017">NCI GDC 论文关联数据</a></td><td>核对不同组学同一病例与标本的配对，不默认所有 412 名参与者均有同一模态；控制访问数据走官方流程。</td></tr><tr><td>Chen 2020</td><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135337">GSE135337</a></td><td>核对癌旁组织是否与肿瘤同人，筛细胞后按人汇总，保留基质与周细胞/平滑肌的标记差异。</td></tr><tr><td>DUTRENEO</td><td><a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1458521">WES PRJNA1458521</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328930">bulk GSE328930</a> · <a href="https://doi.org/10.5281/zenodo.19693316">空间 Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.19608038">空间脚本</a></td><td>先用论文图1组学交集梳理人和标本，再对照图6的区域与终点。不要把代表性样本的细胞数当人群样本量。</td></tr></tbody></table></div>
-<p>以上列的是原文与数据资源入口，未下载重跑原始组学。蛋白组、代谢组、表观单细胞和独立空间验证后续继续补，未把候选信号写成临床检测。核对日期 2026-12-05。</p></main></body></html>
+<p>以上列的是原文与数据资源入口，未下载重跑原始组学。蛋白组、代谢组、表观单细胞和独立空间验证后续继续补，未把候选信号写成临床检测。核对日期 2026-12-05。</p><h2 id="可用数据集">可用数据集</h2>
+<p>上文的 DUTRENEO 更适合看肌层浸润性膀胱癌（MIBC）的治疗与空间读数；下面三个补充资源分别用于研究<strong>复发、分型复现和细胞来源</strong>，不是同一试验的三个治疗组。</p>
+<div class="scroll" style="max-width:100%;overflow-x:auto" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>数据与用途</th>
+<th>标本构成</th>
+<th>能下载什么，先排查什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13507">GSE13507</a>：复发与进展；<a href="https://pubmed.ncbi.nlm.nih.gov/20059769/">原始研究</a></td>
+<td>膀胱尿路上皮癌表达芯片共 256 条 GSM：165 份原发癌、14 人贡献的 23 份复发非肌层浸润性癌、58 份癌周外观正常黏膜、10 份良性疾病患者膀胱黏膜。</td>
+<td>列有临床 XLS、基因分类表、Illumina 信号文件。先按人连接原发与复发组织、按分期拆分；膀胱内复发与进展到肌层浸润不是同一终点，癌周黏膜也不是无肿瘤人群对照。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32894">GSE32894</a>：复制分子类别；<a href="https://pubmed.ncbi.nlm.nih.gov/22553347/">原始研究</a></td>
+<td>308 份新鲜冷冻尿路上皮癌切除标本、308 条 GSM，Illumina HumanHT-12 v3 芯片；不能仅凭 GSM 数把每份标本当作一名独立患者。</td>
+<td>有 308 份肿瘤的背景校正、未进一步归一化的信号矩阵；技术重复及正常样本另有预处理说明和数据。提交者明确与 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32549">GSE32549</a> <strong>部分重叠</strong>。用共享样本名去重，而不是只比不同的杂交记录名；勿用两个系列互作独立验证。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130001">GSE130001</a>：肿瘤与基质基因来自哪些细胞；<a href="https://pubmed.ncbi.nlm.nih.gov/32111252/">原始分解研究</a></td>
+<td>两份 MIBC 标本、2 条 GSM。先依 CD45 分选，送单细胞测序的是 <strong>CD45 阴性</strong>组分；公开设计不支持推算总免疫浸润。</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3729178">样本 1</a>有 Cell Ranger 计数 MTX、基因及条形码；基因组版本 hg19；实读该样本 MTX 文件头为 32,738 个特征 × 3,532 个条形码。作者注明原始 FASTQ 在 dbGaP，不能据此宣称免申请下载。这里适合区分上皮/成纤维来源，不宜按细胞数做患者预后分析。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol type="1">
+<li><strong>尿中的“复发风险”与组织内“侵入肌层”如何分开验证？</strong> GSE13507 是组织数据。先把初发 NMIBC 患者作为队列，复发组织只作后续观测，分别建模首次复发与病理进展；按分期、分级、原位癌和膀胱灌注史核查可用变量。若要推向尿检，需独立前瞻收集同次尿液与膀胱镜/病理并随访，评估感染、血尿等干扰及额外漏诊，而不是直接将组织阈值移植到尿液。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13507">数据设计</a></li>
+<li><strong>化疗相关 GLUT1 升高：是局部缺氧、残余细胞富集，还是可预测疗效的标志？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/43212306/">2026-12-18 的原始研究</a>用离体组织切片与 Visium 观察顺铂/吉西他滨后的局部糖酵解程序；54 名接受新辅助治疗及膀胱切除的 MIBC 患者用于回顾性分析，另一组 38 人混有膀胱及上尿路尿路上皮癌。后者并非纯膀胱癌独立重复。下一步固定 TURBT 取材部位和 IHC 评分，盲评病理反应，分别报告上皮与间质、坏死比例；在新中心验证，并用适当治疗对照检验交互后，才讨论按 GLUT1 选药。</li>
+<li><strong>“富基质”能否超越组织成分与切取深度？</strong> 用带病理注释的全切片测量肌层、癌巢和间质占比，结合 CD45 阴性单细胞识别来源，再以另有免疫组分的队列检验免疫关系。测试同一患者不同切块的类别稳定性；训练和检验按人/中心切分并去除重叠 GSM。不能因一个 bulk 分数和生存相关，就称其能预测免疫治疗获益。<a href="https://pubmed.ncbi.nlm.nih.gov/22553347/">分型研究</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32111252/">单细胞研究</a></li>
+</ol>
+<p>核对日期：2026-12-24。已核对 GEO 系列设计、附件清单及所引原始研究的 PubMed 记录；抽查前两项的临床或预处理说明文件可访问，未见相关勘误或撤稿标记；未完整下载或重算芯片及单细胞矩阵。</p>
+
+</main></body></html>

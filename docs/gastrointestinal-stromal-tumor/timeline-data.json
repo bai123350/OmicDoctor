@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "KIT 把一组形态相似的肿瘤联系起来",
+    "summary": "人肿瘤测序与细胞实验支持部分 GIST 中 KIT 的功能获得性改变有驱动作用；并非以“CD117 阳性”证明具体突变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9438854/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "一例转移性患者对 STI571 产生反应",
+    "summary": "伊马替尼最早的临床个案提供靶向治疗可行性信号，但单个显著反应无法估计群体获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11287975/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "从个案走向 147 人晚期研究",
+    "summary": "两剂量随机分配而非与安慰剂比较；79/147 人部分缓解（53.7%），另有早期耐药，提示需要基因分层。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12181401/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "发现另一种驱动 PDGFRA",
+    "summary": "40 份未检出 KIT 变异的 GIST 中 14 份发现 PDGFRA 激活变异；35% 的分母是 KIT 阴性子集，不是所有 GIST。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12522257/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "DOG1 从表达谱进入组织诊断",
+    "summary": "组织芯片中 139 份可评估 GIST 有 136 份 DOG1 染色阳性，补充了仅依赖 KIT 染色的判读。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15215166/"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "胃部自然史不能只按大小判断",
+    "summary": "对既往分类的胃间叶肿瘤重新定性，确认 1,765 例胃 GIST；大小与核分裂共同关联进展，构成部位特异风险资料。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15613856/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "舒尼替尼证实伊马替尼失败后仍可控病",
+    "summary": "312 人随机试验：中位至肿瘤进展时间 27.3 周对 6.4 周（安慰剂）。这是至进展时间，非延长寿命的周数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17046465/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "伊马替尼早期反应有时先体现为密度下降",
+    "summary": "40 人、172 个病灶的 CT/PET 对照支持在单纯直径之外考虑增强 CT 密度。病灶数不是患者数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17470865/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "术后辅助治疗首次获得大型安慰剂对照支持",
+    "summary": "Z9001 纳入肉眼完整切除、≥3 cm、KIT 蛋白阳性者，359 对 354 人随机接受一年伊马替尼或安慰剂；改善无复发生存。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19303137/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "两项随机试验合并分析晚期用药剂量",
+    "summary": "MetaGIST 合并 1,640 人；KIT 外显子 9 子组提示较高剂量的无进展生存获益，不能自动外推至辅助治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20124181/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "估计术后复发风险的连续图",
+    "summary": "10 个队列 2,560 人建模、独立 920 人验证；结合部位、大小、核分裂及破裂解释风险。2011 年在线，2012 年纸刊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22153892/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "高危术后 3 年与 1 年正面比较",
+    "summary": "SSG XVIII/AIO 随机试验显示更长辅助疗程改善无复发和总生存；后续十年报告是同一研究，不是第二批独立人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22453568/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "GRID：在伊马替尼和舒尼替尼失败之后",
+    "summary": "瑞戈非尼对安慰剂的中位 PFS 为 4.8 对 0.9 个月；文章 2012 年在线、2013 年纸刊。不能用这两数推算后续治疗序列的 OS。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23177515/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "“野生型”拆成不同的分子疾病",
+    "summary": "NIH 罕见病门诊 95 例可分析肿瘤被区分为 SDH 保留、SDHx 变异和 SDHC 表观沉默三类；这不是人群抽样。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27011036/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "SDH 缺陷和染色质边界改变被联系起来",
+    "summary": "组织与模型研究连接高甲基化、CTCF 结合及 FGF4 调控；这是机制证据而非 FGFR 抑制药的患者疗效证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31666694/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "十年随访支持高危术后 3 年疗程",
+    "summary": "同一 SSG 试验的意向治疗集 397 人；3 年组与 1 年组的十年 OS 分别为 79.0% 与 65.3%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32469385/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "D842V 成为单独的治疗入口",
+    "summary": "NAVIGATOR 开放 I 期 D842V 晚期亚组 56 人，49 人获客观缓解；非随机、非术后辅助研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32615108/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "INVICTUS 为经多线治疗者提供随机证据",
+    "summary": "瑞派替尼对安慰剂：中位 PFS 6.3 对 1.0 个月；研究针对已接受既往多线治疗的晚期病例。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32511981/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "INTRIGUE 二线头对头未证实优效",
+    "summary": "453 人随机比较瑞派替尼与舒尼替尼；总体 PFS 8.0 对 8.3 个月，KIT 外显子 11 人群也未显著优于对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35947817/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "血浆二次突变描绘不同的候选耐药群",
+    "summary": "同一 INTRIGUE 的 362 例基线血样中有 280 例测到 ctDNA。ATP 结合区与活化环亚组呈现不同药效方向，尚属探索。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38182785/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "单细胞解析敏感与耐药肿瘤的免疫组成",
+    "summary": "7 位患者的 9 份原发或转移灶提示 Treg 和 IDO1 阳性树突状细胞等差异；有组织验证，未证明干预该细胞互作可逆转耐药。",
+    "source": "https://www.nature.com/articles/s41419-024-06571-3"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "IMADGIST：在完成 3 年后再比较 6 年",
+    "summary": "136 人随机；额外 3 年降低复发相关事件风险，DFS HR 0.40，未显示 OS 差异。适用对象是能进入这一延长阶段者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39241959/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "SDH 缺陷患者出现专门的早期药物信号",
+    "summary": "奥雷巴替尼试验中 26 位 TKI 治疗失败的 SDH 缺陷者有 6 位确认部分缓解；是单臂早期证据，不是新适应证获批。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41184234/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国二线出现双药获批，而非所有地区同时更新",
+    "summary": "11 月 24 日 FDA 依据随机 PEAK 批准 bezuclastinib＋舒尼替尼；413 人研究的中位 PFS 16.5 对 9.2 个月，OS 仍不成熟。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors"
+  }
+]

@@ -2,7 +2,7 @@
 
 [专题入口](README.md) · [疾病指南](complete-guide.md)
 
-横轴为年份，上方放病理、标志物、影像分层和组学，下方放筛查或干预。本图 18 个代表性节点，按先发表的论文年份定位（无论文电子日期则用卷期），监管行动单独注明，不重复计为独立临床试验。按年份排序但刻度不按时间间距等比；同年共用刻度。
+横轴为年份，上方放病理、标志物、影像分层和组学，下方放筛查或干预。本图 19 个代表性节点，按先发表的论文年份定位（无论文电子日期则用卷期），监管行动单独注明，不重复计为独立临床试验。按年份排序但刻度不按时间间距等比；同年共用刻度。
 
 ![膀胱尿路上皮癌 1997–2018：横轴上方为研究发现，下方为干预](images/paper-timeline-1.svg)
 
@@ -30,5 +30,6 @@
 - **2026 · 下方 · EV-303：与单独切除比**：2026 年正式论文，美国初次 2025 年标签；主要人群为不适合顺铂或拒绝顺铂，初次美国标签与入组不完全同义。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/41707170/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=41707170%20EV-303%EF%BC%9A%E4%B8%8E%E5%8D%95%E7%8B%AC%E5%88%87%E9%99%A4%E6%AF%94) · [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer)
 - **2026 · 下方 · EV-304：与术前 GC 比**：808 名顺铂适用者。美国标签 2026 年 7 月扩展。与 EV-303 的对照不同。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/42485627/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=42485627%20EV-304%EF%BC%9A%E4%B8%8E%E6%9C%AF%E5%89%8D%20GC%20%E6%AF%94) · [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-enfortumab-vedotin)
 - **2026 · 下方 · VOLGA：术后度伐单药**：三组共 695 人，获批方案术前度伐利尤单抗＋EV，术后仅度伐利尤单抗；第三组单列。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/42929692/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=42929692%20VOLGA%EF%BC%9A%E6%9C%AF%E5%90%8E%E5%BA%A6%E4%BC%90%E5%8D%95%E8%8D%AF) · [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer)
+- **2026 · 上方 · 化疗后 GLUT1 空间代谢适应**：2026-12-18，组织切片离体与 Visium 观察顺铂／吉西他滨后局部 SLC2A1/GLUT1 糖酵解程序；回顾验证 54 位 MIBC 及另一混合上尿路／膀胱癌 38 人；前者基线标记的模型 AUC 0.71（95% CI 0.59–0.83）。非前瞻随机选药证据。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/43212306/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E8%86%80%E8%83%B1%E5%B0%BF%E8%B7%AF%E4%B8%8A%E7%9A%AE%E7%99%8C%20%E5%8C%96%E7%96%97%E5%90%8E%20GLUT1%20%E7%A9%BA%E9%97%B4%E4%BB%A3%E8%B0%A2%E9%80%82%E5%BA%94)
 
-核对日期 2026-12-05，待扩影像和液体活检验证队列、早期防治及保膀胱原始研究；不等于文献系统综述。
+组学与时间线补核 2026-12-24，待扩影像和液体活检验证队列、早期防治及保膀胱原始研究；不等于文献系统综述。
