@@ -138,5 +138,12 @@
     "title": "跨祖源遗传接入空间组织",
     "summary": "Fujimoto 等日本 688 病例，跨四祖源汇总 29,374 病例，报告 22 个新易感位点，并在多模态转录组观察 T 细胞与内皮相关富集；未验证中国个体 PRS",
     "source": "https://pubmed.ncbi.nlm.nih.gov/42706308/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "EBV 抗原分辨单细胞与 TCR",
+    "summary": "2026-12-21：21 位治疗前 MS、19 位对照，潜伏 III 抗原特异 CD8 T 细胞 FDR P=0.04；刺激亚组 10+10，IFN 状态与 EBNA1 IgG 名义相关，未核实临床增益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43223929/"
   }
 ]

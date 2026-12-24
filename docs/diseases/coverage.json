@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-23",
+  "review_date": "2026-12-24",
   "status": "evidence-draft",
   "topics": [
     {
@@ -290,7 +290,7 @@
       "slug": "primary-open-angle-glaucoma",
       "title": "原发性开角型青光眼",
       "path": "docs/primary-open-angle-glaucoma/README.md",
-      "milestones": 14,
+      "milestones": 16,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/primary-open-angle-glaucoma/index.html",
       "aliases": [
@@ -448,7 +448,7 @@
       "slug": "multiple-sclerosis",
       "title": "多发性硬化（MS）",
       "path": "docs/multiple-sclerosis/README.md",
-      "milestones": 20,
+      "milestones": 21,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/multiple-sclerosis/index.html",
       "aliases": [
@@ -729,6 +729,42 @@
         "DVT",
         "deep vein thrombosis",
         "下肢深静脉血栓"
+      ]
+    },
+    {
+      "slug": "idiopathic-pulmonary-fibrosis",
+      "title": "特发性肺纤维化（IPF）",
+      "path": "docs/idiopathic-pulmonary-fibrosis/README.md",
+      "milestones": 24,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/idiopathic-pulmonary-fibrosis/index.html",
+      "aliases": [
+        "idiopathic-pulmonary-fibrosis",
+        "特发性肺纤维化（IPF）",
+        "IPF",
+        "idiopathic pulmonary fibrosis",
+        "特发性肺纤维化",
+        "特发性肺间质纤维化"
+      ]
+    },
+    {
+      "slug": "diabetic-retinopathy",
+      "title": "糖尿病视网膜病变（DR）",
+      "path": "docs/diabetic-retinopathy/README.md",
+      "milestones": 24,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/diabetic-retinopathy/index.html",
+      "aliases": [
+        "diabetic-retinopathy",
+        "糖尿病视网膜病变（DR）",
+        "糖网",
+        "糖尿病眼底病",
+        "diabetic retinopathy",
+        "diabetic macular edema",
+        "糖尿病性黄斑水肿",
+        "NPDR",
+        "PDR",
+        "DME"
       ]
     }
   ]

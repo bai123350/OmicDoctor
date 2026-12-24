@@ -96,5 +96,19 @@
     "title": "遗传与成像风险模型",
     "source": "https://pubmed.ncbi.nlm.nih.gov/42495699/",
     "summary": "严格和宽病例定义分开；不替代面诊和视野"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "筛板成纤维细胞应激与 ECM",
+    "summary": "2026-11-04：人筛板培养单细胞 3 位青光眼、2 位正常供体；6,131 分析细胞，ATF4 等应激、ECM 候选，离体验证非临床疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43028138/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "GWAS 联合单细胞效应基因候选",
+    "summary": "2026-12-16：仅核出版方摘要与 PubMed，约 300 万人/97,229 病例，495 位点、198 新；23andMe 114,468 病例外部评估，285 个候选基因。非全文核读，无因果或筛查阈值结论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43199521/"
   }
 ]

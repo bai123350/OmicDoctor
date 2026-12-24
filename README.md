@@ -6,6 +6,11 @@
 
 ## 疾病专题
 
+### 12 月 24 日新增专题
+
+- [特发性肺纤维化（IPF）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/idiopathic-pulmonary-fibrosis/README.md)
+- [糖尿病视网膜病变（DR）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/diabetic-retinopathy/README.md)
+
 ### 12 月 23 日新增专题
 
 - [成人创伤后应激障碍（PTSD）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/post-traumatic-stress-disorder/README.md)

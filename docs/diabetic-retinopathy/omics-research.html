@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>糖尿病视网膜病变（DR）｜多组学 · OmicDoctor</title><style>body{margin:0;background:#edf3fa;color:#152c48;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:65rem;margin:auto;padding:1.2rem clamp(.8rem,4vw,2.2rem) 3rem;background:#fff;min-height:100vh}a{color:#154f84;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7954a0;outline-offset:3px}h1,h2,h3{line-height:1.35}h2{margin-top:2rem}blockquote{margin:1rem 0;background:#fff8ec;padding:.55rem 1rem;border-left:4px solid #946937}.scroll{max-width:100%;margin:1rem 0;overflow:auto;border:1px solid #c5d3e4;border-radius:.45rem}.scroll img{display:block;max-width:none;height:auto}.route img{width:100%;min-width:730px}figcaption{padding:.4rem .6rem;font-size:.9rem}table{border-collapse:collapse;width:100%;min-width:42rem}th,td{border:1px solid #b5c7dc;padding:.45rem;text-align:left;vertical-align:top}th{background:#e1effa}li{margin:.38rem 0}</style></head><body><main><h1 id="糖尿病视网膜病变dr多组学">糖尿病视网膜病变（DR）｜多组学</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向时间线</a> · <a href="../diseases/index.html">分类总目录</a></p>
+<blockquote>
+<p>证据草稿，核对 2026-12-24。成人糖尿病视网膜病变（DR）与糖尿病黄斑水肿（DME）；区分分期与中心受累、筛查与诊治、人体观察与动物干预。非个体诊断处方。 不替代面诊、诊断或处方。</p>
+</blockquote>
+<h2 id="可用数据集人供体视网膜-bulk-与-mirnagse160306--gse160308">可用数据集｜人供体视网膜 bulk 与 miRNA：GSE160306 / GSE160308</h2>
+<p>GSE160310 是同一项目总入口，子系列分别为总 RNA（GSE160306）和小 RNA（GSE160308），不要作独立外部验证。原文为 43 名供者的 80 份死后视网膜组织，按黄斑/周边和糖尿病/病变状态取材，不是 80 名独立患者；GEO 摘要“80 patients”与该系列的 Overall design 和原文冲突，应依据原文和样本映射。总 RNA 页面列有压缩 counts（3.8 MB）和标准化 CPM（8.4 MB）；作者称因隐私未提供原始序列。分析时先核对供者、取材区、可用模态与质控后样本数：同供者两区保留配对，差异模型考虑组别×区域，不能把正常化 CPM 当原始整数计数。 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160306">mRNA：GEO</a>；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160308">miRNA：GEO</a>；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160310">总系列</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/34006945/">原论文与供者数</a>。</p>
+<h2 id="可用数据集pdr-手术纤维血管膜单细胞gse245561-和-gse165784">可用数据集｜PDR 手术纤维血管膜单细胞：GSE245561 和 GSE165784</h2>
+<p>GSE245561 对应 4 份手术切除的视网膜前纤维血管膜，GEO 列 4 个 GSM，102.8 MB 的 RAW.tar 是 MTX/TSV 矩阵而非 FASTQ；测序读段另在 SRA。健康眼没有对应的病理膜，不能把膜与正常全视网膜的差直接称为疾病效应。GSE165784 是另一研究：设计栏写 3 名 PDR、1 名增殖性玻璃体视网膜病变（PVR）患者，但数据库列出 6 个 GSM；先核实个体/眼/膜/文库映射，不能写成 6 名独立患者。36.3 MB 的系列补充包为处理数据，原始序列在 SRA；PVR 不是健康对照。两个系列适合查基质、内皮、髓系细胞状态是否重复出现，不适合估算社区早期患病率。 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245561">GSE245561</a>；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165784">GSE165784</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/35061025/">纤维膜与小胶质状态原研究</a>。</p>
+<h2 id="可用数据集idrid-眼底影像与病灶掩膜">可用数据集｜IDRiD 眼底影像与病灶掩膜</h2>
+<p>印度单中心 IDRiD 数据页列 516 张彩色眼底图；其中 81 张有像素级病灶标注，可用于微动脉瘤、出血、硬/软性渗出分割。另有图像级分级和黄斑水肿风险标签；二维眼底照片上的渗出与距离不是 OCT 确认的中心受累水肿。516 是图像数，不是已核验的独立患者数。需按原数据条款取用；使用缺失患者标识的数据时要披露无法排除双眼泄漏，另用独立中心/设备测试。这里核对了官方登记、文件说明和原论文，未下载或重分析原始矩阵或影像。 <a href="https://idrid.grand-challenge.org/Data/">IDRiD 数据与标注说明</a>；<a href="https://www.mdpi.com/2306-5729/3/3/25">IDRiD 原始数据论文</a>。</p>
+<h2 id="多组学与空间怎样把-rna蛋白和影像摆在同一张证据图上">多组学与空间：怎样把 RNA、蛋白和影像摆在同一张证据图上？</h2>
+<p>2026 年同行评审研究比较 20 份人视网膜样本（活体/死后来源），提出不同病程阶段相关的小胶质状态；样本数不是同一人纵向观察次数，计算推断的配体–受体关系不是记录到的信号传递。2026 年 10 月一篇明确标记为预印本的研究，按供体分为非糖尿病 21、有糖尿病无病变 23、轻度病变 11、较重病变 11，比较中央/周边组织的转录与蛋白；不是每种检测都可默认覆盖每个部位和供者。区域切块提供位置线索，但不等于带细胞坐标的空间转录组；真实定位需看组织切片共染或原位测量，且两名供者的同类部位也不是同一张切片。 <a href="https://pubmed.ncbi.nlm.nih.gov/42551805/">20 份视网膜的人体单细胞研究</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/42990541/">区域 RNA–蛋白研究：预印本</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/42601615/">组织定位证据</a>。</p>
+<h2 id="当前研究空白早期病程视力获益和抗纤维化如何获得可迁移的证据">当前研究空白｜早期病程、视力获益和抗纤维化如何获得可迁移的证据？</h2>
+<p>① 早期神经/胶质改变先于血管征象吗？晚期手术膜存在选择偏倚，可在独立前瞻队列按病人纳入糖尿病无 DR、不同级别 NPDR 和 PDR，固定视野/设备重复 OCT、OCTA 和功能检查，以实际转归而非伪时间验证。② 哪些中心水肿眼会在相同治疗下丢失视力？按病人而非眼或细胞拆分训练/测试，按起始视力、治疗史、肾病及设备分层，检验分子/影像模型能否超越基线视力和 CST，校准外部风险，而非只报内部 AUC。③ AEBP1、SOX15 等是细胞组成变化的读数还是可干预驱动因子？需独立供者、组织层次原位 RNA 与蛋白共定位，及人源功能、安全性和视功能结局验证。以上是由现有设计局限提出的问题，不是已建立的诊断面板或药物。 <a href="https://pubmed.ncbi.nlm.nih.gov/27114552/">早期神经变化的人体和实验研究</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/31037289/">DME 临床结局</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/37917183/">手术膜设计局限</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/42601615/">纤维化研究</a>。</p>
+<h2 id="可追溯来源">可追溯来源</h2>
+<ul>
+<li><a href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy">美国国立眼科研究所：病变与检查</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/7526212/">眼内液的人体 VEGF 研究</a></li>
+<li><a href="https://rs.yiigle.com/cmaid/1447843">中国眼底病学组指南（2022 年版，2023 年刊发）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/43182999/">ADA 2027 第 12 章</a></li>
+<li><a href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment">NEI：视网膜脱离警讯</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/13129861/">国际临床严重度共识</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/31037289/">Protocol V：中心水肿、视力良好人群</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/17651471/">OCT 与荧光造影对应研究</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/25896459/">OCTA 前瞻性试验</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27417658/">缺血性黄斑病变：OCTA 与 FA 比较</a></li>
+<li><a href="https://www.aaojournal.org/article/S0161-6420%2824%2900784-X/fulltext">AAO 临床指引</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/38905569/">LENS 原始随机试验</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/25692915/">Protocol T：三种抗 VEGF</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/30043039/">Protocol S 五年随访</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/33320223/">Protocol AB</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36749332/">Protocol W 四年结果</a></li>
+<li><a href="https://www.nice.org.uk/guidance/ng242/chapter/Recommendations">NICE NG242</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35085503/">YOSEMITE/RHINE</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37917183/">AEBP1：原始研究</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42601615/">SOX15–内皮素轴：原始研究</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160306">mRNA：GEO</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160308">miRNA：GEO</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160310">总系列</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/34006945/">原论文与供者数</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245561">GSE245561</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165784">GSE165784</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35061025/">纤维膜与小胶质状态原研究</a></li>
+<li><a href="https://idrid.grand-challenge.org/Data/">IDRiD 数据与标注说明</a></li>
+<li><a href="https://www.mdpi.com/2306-5729/3/3/25">IDRiD 原始数据论文</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42551805/">20 份视网膜的人体单细胞研究</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42990541/">区域 RNA–蛋白研究：预印本</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27114552/">早期神经变化的人体和实验研究</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/9732337/">UKPDS 38：降压进入护眼路径</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/10666428/">DCCT/EDIC：早期控糖影响随后数年的风险</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/17988728/">FIELD：需要首次激光的比例降低</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/20587587/">ACCORD Eye：不同全身干预的眼底效果并不同步</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/20427088/">Protocol I：注射与激光的顺序成为试验问题</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22330964/">RISE/RIDE：视力字母数而不只是厚度改善</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/25012934/">VISTA/VIVID：另一种抗 VEGF 药与激光直接比较</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/26565927/">Protocol S：PDR 不再只有一种起始策略</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/31304320/">基层自主 AI 从图像验证走向前瞻试验</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35833805/">Protocol AC：比较从哪一种药开始，而非孤立药效</a></li>
+</ul>
+</main></body></html>

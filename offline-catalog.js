@@ -590,6 +590,36 @@ const offlineDiseaseTopics = [
       "下肢深静脉血栓"
     ],
     "topicPath": "docs/deep-vein-thrombosis/index.html"
+  },
+  {
+    "id": "idiopathic-pulmonary-fibrosis",
+    "name": "特发性肺纤维化（IPF）",
+    "aliases": [
+      "idiopathic-pulmonary-fibrosis",
+      "特发性肺纤维化（IPF）",
+      "IPF",
+      "idiopathic pulmonary fibrosis",
+      "特发性肺纤维化",
+      "特发性肺间质纤维化"
+    ],
+    "topicPath": "docs/idiopathic-pulmonary-fibrosis/index.html"
+  },
+  {
+    "id": "diabetic-retinopathy",
+    "name": "糖尿病视网膜病变（DR）",
+    "aliases": [
+      "diabetic-retinopathy",
+      "糖尿病视网膜病变（DR）",
+      "糖网",
+      "糖尿病眼底病",
+      "diabetic retinopathy",
+      "diabetic macular edema",
+      "糖尿病性黄斑水肿",
+      "NPDR",
+      "PDR",
+      "DME"
+    ],
+    "topicPath": "docs/diabetic-retinopathy/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

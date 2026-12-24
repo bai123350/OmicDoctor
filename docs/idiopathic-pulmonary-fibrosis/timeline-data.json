@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "薄层 CT 比胸片更能描述肺内结构",
+    "summary": "29 名按当时标准归为 IPF 的患者基线及一年后做 HRCT。研究把磨玻璃和网格/蜂窝分开记录；历史队列并不等于今天严格分类后的 IPF，也不能据此推定所有磨玻璃都能用激素逆转。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8628937/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "复核老病理，发现“IPF”原来混有不同疾病",
+    "summary": "回顾 104 名原诊断 IPF 且有开胸活检的患者，复读可分出 UIP、NSIP 等病理类型，其生存不同。后来按更严格标准确诊的病例不能套用这个混合队列的寿命数字。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9445300/"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "国际共识把诊断前必须排除的病因列清",
+    "summary": "ATS/ERS 协调临床、影像和病理的诊断框架。此为历史起点，治疗推荐经历过随机试验修正，不当作今天的处方依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10673212/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "家族聚集找到端粒生物学解释",
+    "summary": "73 名家系先证者中 6 人有端粒酶组成基因变异。易感家族可在缺乏经典先天性角化不良表现时以肺纤维化发病；不意味着全部散发病例由端粒异常导致。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17392301/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "检测外周血中的基质重塑蛋白",
+    "summary": "MMP1/MMP7 在所研究的肺组织、BAL 或血液样本呈信号并进行验证。病例对照鉴别结果不能取代未分类 ILD 的真实诊断测试。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18447576/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "黏液相关的常见变异也影响风险",
+    "summary": "MUC5B 启动子 rs35705950 将肺纤维化易感性与远端气道黏蛋白联系起来。关联强并不表示携带者必发病，更不等于基于基因型有获批治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21506741/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "GAP 用四个常规量把群体风险分层",
+    "summary": "以性别、年龄、FVC、DLCO 建模，在独立队列检验。可用于沟通及研究分层，单次得分不是个人预后定数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22586007/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "PANTHER 改写稳定 IPF 的免疫抑制习惯",
+    "summary": "三联治疗的中期比较中死亡 8/77 对 1/78，住院 23/77 对 7/78，三联臂提前停止。结论针对具体组合和人群，不等于所有类型 ILD 均不能用免疫抑制。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22607134/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "易感性不止是一个基因",
+    "summary": "GWAS 发现阶段 1,616 例纤维化型特发性间质性肺炎、4,683 名对照，另作复制。涉及细胞黏附、宿主防御和 DNA 修复相关区域；研究表型比纯 IPF 更广。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23583980/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "ASCEND 证实吡非尼酮可减缓进展",
+    "summary": "555 人的安慰剂对照研究在 52 周观察到 FVC 显著下降或死亡组成的结局减少；不能将复合终点的相对下降写成单独死亡率或疤痕逆转。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24836312/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "INPULSIS 以两项重复试验检验尼达尼布",
+    "summary": "两项研究共随机 1,066 人，均见 FVC 年下降速度减慢；急性加重的次要结果不一致。两种抗纤维化药并非在此头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24836310/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "急性加重不再只限于完全找不到触发因素",
+    "summary": "国际工作组修订呼吸急性恶化的定义，强调原肺纤维化上新双侧肺泡阴影、时间过程和排除心源性/容量原因；感染等诱因与急性加重并非总是互斥。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27299520/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "PROFILE 将血清上皮信号放进时间轴",
+    "summary": "106 名 IPF 患者与 50 名对照用于发现，另 206 名 IPF 患者用于复验。基线和后续变化关联的预后问题不同，候选面板不是确诊检验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29150411/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "影像分四型，活检依背景决定",
+    "summary": "四学会诊断指南区分 UIP、很可能 UIP、不确定和提示其他诊断等模式，强调临床背景、多学科讨论与有选择的取材。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30168753/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "从整肺平均值看到病灶边缘异常上皮",
+    "summary": "Adams 等在 78 份人肺中的 312,928 个细胞发现异常基底样状态、血管和间质改变，并用组织染色等交叉核查。病例、COPD 和对照三组有助于拆解疾病特异性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32832599/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "另一图谱揭示参与基质重塑的细胞不止一类",
+    "summary": "Habermann 等将 10 份对照肺与 20 份多病因纤维化肺相比较；发现 KRT5 阴性/KRT17 阳性的异常上皮群与空间不同的成纤维细胞群，不是 20 名纯 IPF。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32832598/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "IPF 诊断路径与非 IPF 的 PPF 定义分流",
+    "summary": "更新指南允许在经验中心有条件使用冷冻活检代替外科活检，并明确定义非 IPF 肺纤维化的进展表型。诊断模式、临床进展与治疗适应证不可互代。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "染色质揭示肌成纤维细胞的候选调控因子",
+    "summary": "人肺 snATAC 的 3 例 IPF 与 2 例对照与较大 RNA 队列整合，观察到 TWIST1/E-box 开放性；动物模型的功能支持不能直接成为人体处方。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37142338/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "靶点有生物学理由仍可能在 III 期失败",
+    "summary": "ZEPHYRUS-1 随机 356 人；抑制 CTGF 的 pamrevlumab 对 48 周 FVC 的组间估计差为 70 mL（95% CI −60 至 190；P=0.29），主要终点不显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38762797/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "纤维化从细胞清单变成带位置的肺泡图谱",
+    "summary": "35 份不同人肺、约 160 万个细胞的空间研究按结构损伤排序，显示不同程度重塑时的上皮和巨噬细胞状态。跨组织重塑梯度不是真实个体纵向随访。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39901013/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "PDE4B 机制在 III 期得到 FVC 终点支持",
+    "summary": "FIBRONEER-IPF 在有或无背景标准药的入组者中显示那米司特减少一年 FVC 下降，同年美国与中国先后批准成人 IPF；研究患者两组平均 FVC 都在下降。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40387033/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "两个雾化曲前列尼尔试验获得一致的 FVC 方向",
+    "summary": "TETON-2 及 TETON-1 随机且用药者分别为 593、598 名，52 周估计组间差分别为 95.6、130.1 mL。TETON-1 报告还分析两研究合并结果；受理扩适应证申请不是获批。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42149993/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国活检共识强调先问“这次取材将改变什么”",
+    "summary": "共识从适应情况、取材方式、风险告知到多学科复核描述决策。对于未获得一致诊断者需复查资料或转诊，而不是默认侵入性检查或把局部病理当病因。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42811563/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "同是那米司特，生存与肺功能必须分别解读",
+    "summary": "FIBRONEER 两项目的生存汇总分析含 IPF 与非 IPF 的 PPF，不能当独立 IPF 生存验证。IPF 全随访中关键复合终点未达显著，单独 IPF 的死亡风险比区间也跨 1。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42532543/"
+  }
+]

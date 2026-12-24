@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "UKPDS 38：降压进入护眼路径",
+    "summary": "1,148 名合并高血压的 2 型糖尿病患者随机比较不同血压控制策略；较严格控制组九年时视网膜病变恶化两级的比例相对减少。历史试验的血压目标不是今天人人通用的处方。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9732337/"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "DCCT/EDIC：早期控糖影响随后数年的风险",
+    "summary": "1 型糖尿病原随机分组结束后随访四年，即便两组糖化血红蛋白差异缩小，原强化治疗组仍较少出现视网膜进展；这支持长期风险管理，而非短期逆转眼底出血。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10666428/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "国际分级把 DR 与 DME 分开记录",
+    "summary": "专家依 ETDRS 等研究凝练成临床五级 DR 量表，并另列黄斑水肿严重程度，便于眼科、内分泌和筛查机构通用同一套术语。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/13129861/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "FIELD：需要首次激光的比例降低",
+    "summary": "2 型糖尿病随机试验中，接受非诺贝特者首次因视网膜病变接受激光的比例为 3.4%，安慰剂为 4.9%；这是预设三级终点，摄影亚组全体的两级进展未显著减少。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17988728/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "ACCORD Eye：不同全身干预的眼底效果并不同步",
+    "summary": "2,856 名高心血管风险的 2 型糖尿病患者进入眼科子研究；四年时强化降糖及非诺贝特加他汀组进展较少，而该研究的更严格收缩压策略未显示优势，不能解读成高血压无需治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20587587/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "Protocol I：注射与激光的顺序成为试验问题",
+    "summary": "在合并视力受损的 DME 眼，雷珠单抗配合即时或延后激光的一年视功能结果优于对照激光方案；分清这是黄斑局部治疗，不是 PDR 的全视网膜光凝。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20427088/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "RISE/RIDE：视力字母数而不只是厚度改善",
+    "summary": "两项 III 期随机试验证实，对于入组的视力受损 DME 眼，雷珠单抗组中视力提高至少 15 个字母者在 24 个月多于假注射组，为功能获益提供证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22330964/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "VISTA/VIVID：另一种抗 VEGF 药与激光直接比较",
+    "summary": "两项 III 期试验中，阿柏西普两种试验给药方案在第 52 周的平均最佳矫正视力增益均优于激光；对该入组人群有效，不等于只能用这一个药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25012934/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "Protocol T：基线视力影响三药差异",
+    "summary": "随机比较阿柏西普、贝伐珠单抗和雷珠单抗。初始视力轻度下降者一年平均增益相近，起点较差者组间差异较大；不能不分视力起点宣称某药人人最佳。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25692915/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "Protocol S：PDR 不再只有一种起始策略",
+    "summary": "试验以两年平均视力变化为主要结局，雷珠单抗对全视网膜光凝达到预设非劣标准。处理 DME、注射随访负担和周边视野是选方案时仍要谈的差别。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26565927/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "人体纵向成像把神经退变列入早期病程",
+    "summary": "研究在部分几乎没有可见微血管病变的人群中随访视网膜内层厚度，并结合供者眼与动物证据。群体层面的变薄提供假说，不能用单眼 OCT 的薄层直接确诊早期 DR。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27114552/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "基层自主 AI 从图像验证走向前瞻试验",
+    "summary": "900 名既往无 DR 史的糖尿病受试者入组基层试验，以标准眼底图/读片中心加 OCT 为参考评价特定设备。结论是特定工作流可识别超过轻度的可转诊病变，不适用于任意相机或急性视力下降。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31304320/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "Protocol V：中心水肿但视力好，可先严密观察",
+    "summary": "两年时视力下降至少 5 个字母的比例在起始阿柏西普、激光、观察组分别为 16%、17%、19%，组间差异不显著；后二组达标准可补救注射。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31037289/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "Protocol AB：玻璃体积血的两种起始方法",
+    "summary": "PDR 玻璃体出血眼随机接受起始阿柏西普或玻切联合 PRP；最初 24 周平均视力差异未达统计显著，并非证明两法等效，也不能忽略视力恢复速度和后续交叉治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33320223/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "区域 RNA 联合 miRNA：组织不能当作人计数",
+    "summary": "研究在 43 名人体供者的 80 份黄斑/周边样本中寻找分期相关转录变化，并结合参考单细胞数据解释；这种计算定位不同于在每名病人实测配对的单细胞。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34006945/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "YOSEMITE/RHINE：双靶点与注射间隔",
+    "summary": "两项 III 期试验比较法瑞西单抗不同策略与阿柏西普，视力主要结局达到非劣；个体化间隔可延长至 16 周是试验中部分患者的路径，并非所有患者默认间隔。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35085503/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "Protocol AC：比较从哪一种药开始，而非孤立药效",
+    "summary": "中重度视力降低的中心受累 DME 眼，初始阿柏西普与先用贝伐珠单抗、按标准切换两策略的两年平均视力结果无显著差异；关键是后者有明确切换条件，非永久使用第一种药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35833805/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "Protocol W：病变事件减少不等于长期视力增益",
+    "summary": "328 名成人、399 眼，无中心受累 DME 的中度至重度 NPDR。预防性阿柏西普使四年 PDR 或伴视力下降的中心水肿累积风险从 56.9% 降至 33.9%，但视力变化未显著改善。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36749332/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "人手术膜单细胞：定位促纤维化候选 AEBP1",
+    "summary": "4 份 PDR 手术膜揭示内皮、炎症和间质细胞，作者再用组织染色和体外人周细胞干预评估 AEBP1；这种证据指向后续研究，不是支持临床选药的标志物。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37917183/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "LENS：用病变进展而非血脂作为主要问题",
+    "summary": "苏格兰筛查人群中 1,151 人随机；中位四年，进展至可转诊病变或接受眼科治疗的比例为非诺贝特 22.7%、安慰剂 29.2%（HR 0.73，95% CI 0.58–0.91）。这是复合终点，非视力恢复率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38905569/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "AAO 实践指引整合筛查、分期和治疗",
+    "summary": "美国眼科学会综合影像、激光、注射和手术证据，中心受累且视力受损的 DME 可获益于眼内抗 VEGF；区域临床路径与药品监管/支付范围仍须另查。",
+    "source": "https://www.aaojournal.org/article/S0161-6420%2824%2900784-X/fulltext"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "人体 PDR 图谱将纤维化线索落实到组织位置",
+    "summary": "SOX15 高表达基质细胞在人纤维血管膜富集，研究提出 EDN1–EDNRB 与胶质反应相关；具体敲除和眼内阻断的抗纤维化结果来自动物模型，尚非人体治疗结果。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42601615/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "不同分期人视网膜揭示小胶质状态",
+    "summary": "20 份涵盖无糖尿病、糖尿病和 DR 的人视网膜样本显示稳态与炎症样小胶质细胞呈连续变化；活体与死后取材混合，推断的病程轨迹不是同一眼的真实纵向记录。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42551805/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "12 月发布 ADA 2027 版：双年筛查有明确前提",
+    "summary": "新版 12.5b 指出，非孕者一次或多次年度检查均无 DR 且血糖指标达标时，可考虑每两年筛查；不能把这一间隔用于有病变、孕期或治疗中的人。年份指在线发布而非封面卷年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43182999/"
+  }
+]

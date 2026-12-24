@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **26/46** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **30/48** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,12 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [多发性硬化（MS）](multiple-sclerosis/omics-research.md)
+- [原发性开角型青光眼](primary-open-angle-glaucoma/omics-research.md)
+
+- [特发性肺纤维化（IPF）](idiopathic-pulmonary-fibrosis/omics-research.md)
+- [糖尿病视网膜病变（DR）](diabetic-retinopathy/omics-research.md)
 
 - [类风湿关节炎（RA）](rheumatoid-arthritis/omics-research.md)
 - [帕金森病](parkinsons-disease/omics-research.md)
@@ -55,12 +61,10 @@
 - 成人抑郁障碍
 - 原发性骨质疏松症
 - 克罗恩病
-- 原发性开角型青光眼
 - 成人痛风
 - 子宫内膜异位症
 - 癫痫
 - 系统性红斑狼疮（SLE）
-- 多发性硬化（MS）
 - 多囊卵巢综合征
 - 乳糜泻（麦胶敏感性肠病）
 - 缺铁性贫血
