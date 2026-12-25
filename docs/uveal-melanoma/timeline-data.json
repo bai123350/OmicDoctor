@@ -1,0 +1,219 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "三号染色体单体与预后",
+    "summary": "无转移时见到某种染色体型，可提示群体日后转移风险；不是当下已有肝转移。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8622452/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "保眼还是摘除：随机比较",
+    "summary": "COMS 中等大小脉络膜肿瘤研究：660 人分至摘除、657 人分至碘-125 敷贴；未见明确生存优势，不代表视力结局相同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11448319/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "两类基因表达模式",
+    "summary": "整体表达聚类将原发瘤分成与转移性死亡风险不同的两类，分类的发现与临床试验验证是不同阶段。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15492234/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "COMS 十二年观察",
+    "summary": "同一随机队列的更长观察没有显示处理方式造成明确的死亡差异，不是另一批独立随机患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17159027/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "GNAQ 与起始事件",
+    "summary": "测序支持 GNAQ 相关通路常在较早阶段出现改变，早期驱动不自动等于高转移危险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18719078/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "另一驱动基因 GNA11",
+    "summary": "测序将 GNA11 纳入常见驱动改变，确立不同于多数皮肤黑色素瘤的分子研究路线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21083380/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "BAP1 功能缺失",
+    "summary": "对高转移潜能肿瘤的测序将 BAP1 改变与进展联系起来；肿瘤体细胞发现与胚系易感性须分开。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21051595/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "15 基因预后分类前瞻验证",
+    "summary": "多中心前瞻队列检验按表达分类的预后价值；这不是随机分组治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22521086/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "PRAME 细分较低风险组",
+    "summary": "Class 1 内部仍有风险差异，PRAME RNA 提供额外信息；单个标志物不应独自决定复查频次。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26933176/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "SF3B1 与较晚转移",
+    "summary": "151 人病例系列提示部分突变类型关联更晚出现的转移；短随访会误判风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26923342/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "TCGA 的四种分子型",
+    "summary": "80 份原发肿瘤的多平台整合细分三号染色体单体与双体的分子亚群。研究分型不等同临床 TNM。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28810145/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "MEK 联合方案未达终点",
+    "summary": "SUMIT 随机研究中，联合方案 PFS 未显著优于对照；有驱动通路不保证对应药物有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29528792/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "从整体肿瘤到单个细胞",
+    "summary": "8 份原发、3 份转移标本中的 59,915 个细胞揭示恶性与免疫细胞状态差异，非药物干预证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31980621/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "六个原发瘤分解细胞状态",
+    "summary": "患者来源的多模态资料让研究者比较瘤内异质性；同一组标本横跨多个 GEO 子系列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33462406/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "HLA 限定的一线 OS 优势",
+    "summary": "378 人随机研究首次分析显示一年生存率 73% 对 59%；此人群为 HLA-A*02:01 阳性、未经转移期系统治疗者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34551229/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "国内诊疗专家共识",
+    "summary": "多学科专科组织提出中国眼内病灶的诊疗框架，不能用皮肤黑色素瘤指南代替。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34865447/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "美国批准 tebentafusp",
+    "summary": "限定 HLA-A*02:01 阳性成人不可切除或转移性疾病；现行标签保留细胞因子释放综合征黑框警告。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761228s007lbl.pdf"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "北京同仁的 1,166 人系列",
+    "summary": "回顾性专科病例描述中国患者临床与预后特征；存在转诊和治疗选择偏倚，不是总体发病率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35796126/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "随访影像更密的证据边界",
+    "summary": "87 名基线全身分期阴性的高危患者中，加强方案能发现较小肝灶，未证明改善总体生存。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37894391/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "美国肝局部递送获批",
+    "summary": "FOCUS 单臂 91 人，支持在限定肝受累与肝外病条件下使用 HEPZATO；ORR 不是 OS。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-melphalan-liver-directed-treatment-uveal-melanoma"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "tebentafusp 三年随访",
+    "summary": "对 2021 年随机队列延长随访，延续 OS 获益信号；不是独立复制队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37870955/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "15-GEP 与 PRAME 联合",
+    "summary": "COOG2.1 的 1,577 名后部肿瘤病例支持两种指标与临床因素联合分层。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39052972/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SCANDIUM 最终分析上线",
+    "summary": "单独外科隔离肝灌注的随机研究，87 人 ITT，24 月生存主要终点 P=0.12；不要与经皮 HEPZATO 相混。线上 2024，卷期 2025。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38420778/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "转移期结果走向辅助试验",
+    "summary": "ATOM 登记的是局部根治后高危患者，随机比较 tebentafusp 与观察；登记不是结果。",
+    "source": "https://clinicaltrials.gov/study/NCT06246149"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "从变异分数推断演化顺序",
+    "summary": "原发瘤的测序与表达数据用于推断 BAP1 改变和表达转换的顺序；横断面推断不是同人连续追踪。",
+    "source": "https://www.nature.com/articles/s41467-025-66428-x"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "三例原发瘤的空间线索",
+    "summary": "预印本将三个 Class 1 瘤的 Visium 与单细胞签名对照，PRAME 富集与部分免疫状态空间相关，未验证个体获益。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13648331/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "细胞病理与分子取样复查",
+    "summary": "COOG2 的细胞病理再分析分辨有确证依据与无/不确定结果的取材背景，不应当作独立队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42879143/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "五年随访仍为同一随机队列",
+    "summary": "tebentafusp 与对照五年估计生存率 16% 与 8%，HR 0.67（95% CI 0.54–0.85），不外推至术后。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42162665/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "HLA 阴性双药：随机 PFS",
+    "summary": "OptimUM-02 的 ASCO 会议结果，疗效分母 313，独立评审 PFS 6.9 对 3.1 月；III 期 OS 尚未由该报告证实。",
+    "source": "https://doi.org/10.1200/JCO.2026.44.17_suppl.LBA9503"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "受理申请还不是批准",
+    "summary": "申办方 11 月公布 FDA 已受理 darovasertib 联合 crizotinib 的申请并优先审评，目标日仍在 2027 年。",
+    "source": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "欧洲专科指南更新",
+    "summary": "风险分层的眼科随访、肝转移监测和生活质量评估，被放入同一个跨学科路径。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13131131/"
+  }
+]
