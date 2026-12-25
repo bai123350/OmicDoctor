@@ -20,3 +20,23 @@
 - **PubMed 41420004**：PubMed 41420004：16 人 scRNA（8 AC，6 SCC，2 ASC）留 150,798 细胞；22 人 FFPE-Xenium（9/10/3），430 靶向基因及 1,963,636 细胞，不能按 38 位独立样本直接求和；图 1h 未见 AC vs SCC 主要大类细胞比例显著差，不能把 scRNA 大类比例显著声称为跨平台复制。[原文图1及结果](https://pmc.ncbi.nlm.nih.gov/articles/PMC12789533/) [原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12789533/)
 - **六份鳞癌、两份正常宫颈空间组学**：六份鳞癌、两份正常宫颈空间组学，并配 scRNA n=20 及独立 Stereo-seq n=15 验证；边缘 EMT/脂肪酸降解富集，多种模型干预支持机制。空间分层/预后关联不是获批治疗，药物不可用于此试验假设自我治疗；不同平台样本不要相加当患者数。[PMID 42048995](https://pubmed.ncbi.nlm.nih.gov/42048995/)；[全文](https://pmc.ncbi.nlm.nih.gov/articles/pmid/42048995/) [原始来源](https://pubmed.ncbi.nlm.nih.gov/42048995/)
 - **Zhou**：Zhou，表1列三名鳞癌患者；图1高质量 31,812 细胞，表2四类样本条目为正常/高级别 CIN/原位/浸润，不能写成四个独立纵向患者队列。CLDN1/ISG15/PTGDS 是候选面板；公共数据免疫疗效关联尚无独立鳞癌前瞻验证。[PMID 42265073](https://pubmed.ncbi.nlm.nih.gov/42265073/)；[正文及表](https://pmc.ncbi.nlm.nih.gov/articles/PMC13469616/) [原始来源](https://pubmed.ncbi.nlm.nih.gov/42265073/)
+
+## 可用数据集
+
+核查于 2026-12-25。表中列的是公开记录或原作者数据声明，不代表已下载、重跑或取得受控文件授权。
+
+| 数据与原始研究 | 患者、标本与比较 | 文件、访问状态及限制 |
+| --- | --- | --- |
+| [GSE208653](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208653)；[Guo 等](https://pubmed.ncbi.nlm.nih.gov/36967539/) | 9 份人宫颈组织：HPV 阴性正常 2、阳性正常 2、阳性高级别鳞状上皮内病变 2、阳性浸润癌 3。属不同标本的横断比较，不是 9 人的四次随访。 | GEO 公开 613.9 MB RAW.tar（MTX/TSV），原始序列另列 SRA。GSM6360680–688 的疾病阶段与 HPV 阳性标签分别保留；再分析同一个 accession 不是独立队列。 |
+| [GSE208654](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208654)；[GSM6360689](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6360689)；[空间研究](https://pubmed.ncbi.nlm.nih.gov/36967539/) | 同研究的空间系列，4 个标本记录（正常、高级别病变、鳞癌、腺癌各 1）。不能把这 4 项加到前述 9 项就声称有 13 个独立患者。 | 比如正常标本 GSM6360689 明列压缩的 barcode、feature、MTX 和组织 JPG。图像不是 spot 坐标；须再核坐标、尺度及组织映射才做距离分析。该页面公开 ≠ 已取得全部可配准文件。 |
+| [TCGA-CESC](https://portal.gdc.cancer.gov/projects/TCGA-CESC)；[TCGA 原始研究](https://pubmed.ncbi.nlm.nih.gov/28112728/) | 原论文 228 例原发浸润癌；具体技术交集按患者映射；不是把门户今天的全部病例都纳入这 228。 | GDC 的汇总表达及受控测序文件分别筛 access 层级。整块组织转录或拷贝数不能定位到具体细胞，也不等于 PD-L1 蛋白检测。 |
+
+## 当前研究空白
+
+### 四阶段表达差异能否预测谁将进展？
+
+不同人的横断差异可由组织型、取样深度或治疗背景解释。验证应在独立的高级别病变随访队列，在观察开始时固定候选分数，比较相同 HPV 型别/临床因素下的进展风险，处理治疗干预和删失；四个空间档不能估分型患病率。[原始论文](https://pubmed.ncbi.nlm.nih.gov/36967539/)。
+
+### 空间邻域是否独立于组织构成？
+
+先在每个病人内比较病理划定的肿瘤内、边缘与邻近区，匹配细胞/spot 密度；再按患者和组织型复验，用蛋白共染确认。每种状态一张片无法估计同组人际差异。若将候选状态用于疗效分层，还需治疗前取样以及有比较治疗的预设交互分析。[原始论文](https://pubmed.ncbi.nlm.nih.gov/36967539/)；[鳞癌原始研究](https://pubmed.ncbi.nlm.nih.gov/37985817/)。

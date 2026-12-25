@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
-> 核对 2026-12-13。本版限成人非 APL 的诊断、治疗和研究；疑 APL 属特殊紧急路径。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
+> 时间线增量核对 2026-12-25；既有节点核对 2026-12-13。本版限成人非 APL 的诊断、治疗和研究；疑 APL 属特殊紧急路径。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
 
 上方是机制、标志物及多组学，下方是临床试验、预防、指南和监管。各图内同年共用刻度，未列年份不表示没有研究，格距不是实际时长。图上编号对应下方原始来源。
 
@@ -159,3 +159,15 @@
 **轴下：临床／指南。** 2026-05-13，Inqovi 联合维奈克拉，101 人单臂支持；治疗范围限符合年龄或不宜强化的初治成人。
 
 [原始来源](https://www.fda.gov/drugs/cancer-approvals/fda-approves-oral-combination-decitabine-and-cedazuridine-tablets-venetoclax-newly-diagnosed-acute) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%E6%80%A5%E6%80%A7%E9%AB%93%E7%B3%BB%E7%99%BD%E8%A1%80%E7%97%85%EF%BC%88%E9%9D%9E%20APL%EF%BC%89%20FDA%20%E5%8F%A3%E6%9C%8D%E8%81%94%E5%90%88)
+
+### 24 · 2026｜ATLAS 配对全基因组
+
+**轴上：发现／组学。** 12 月 4 日发表；18 个美国中心 255 人，比较初诊与首次异基因移植前缓解血样。不是普通新诊断人群的队列，也不是以 WGS 阳性率替代高敏 MRD。
+
+[原始来源](https://www.nature.com/articles/s41467-026-79144-x)
+
+### 25 · 2026｜ELN 2027 成人 AML 建议
+
+**轴下：临床／指南。** 12 月 11 日在线发布，版本名为 2027；区分强化和非强化治疗背景的遗传风险，修订反应评估并整合 MRD。国际专业建议不是中国药品核准标签。
+
+[原始来源](https://doi.org/10.1182/blood.2026036780)

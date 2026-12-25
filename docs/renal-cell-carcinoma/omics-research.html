@@ -34,7 +34,7 @@
 <td>同时有 TKI 或不同取样器官，非随机纵向疗效证明；公开再分析不能称独立队列。</td>
 </tr>
 <tr class="odd">
-<td><a href="https://pubmed.ncbi.nlm.nih.gov/33861994/">Krishna Cancer Cell</a> Figure 1/后续免疫/TCR、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171306">GSE171306</a>；<a href="https://www.ncbi.nlm.nih.gov/bioproject/705464">PRJNA705464</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/33861994/">Krishna Cancer Cell</a> Figure 1/后续免疫/TCR、<a href="https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?analysis=SRZ190804">作者 Seurat 对象 SRZ190804</a>；<a href="https://www.ncbi.nlm.nih.gov/bioproject/705464">PRJNA705464</a></td>
 <td>6 人，2 ICB-naïve + 4 ICB-treated；167,283 细胞；不同肿瘤区域、淋巴结、正常肾、血，scRNA 与 TCR；应答者案例组织驻留 CD8 富集、抵抗者案例 TAM 丰富</td>
 <td>细胞/区域不是患者，病例关联不能变成用药规则。数据来自同一研究的不同入口不算复现。</td>
 </tr>
@@ -66,4 +66,5 @@
 </tbody>
 </table></div>
 <p>重分析：登记 donor、therapy、region、section、组织及平台层级；看细胞比例/模块时先人内汇总，再跨人验证；分离原发/转移及破坏性处理；邻域用真实空间界面/切片尺寸、匹配面积/丰度的对照，组织核心/边缘不可混；同一细胞无法延伸成独立患者置信区间。外部队列检查复用、明确访问限制、图许可。推荐原创 SVG：正常近端肾小管→3p/VHL→HIF-2α→血管/代谢；另做 CT→分型病理→风险/分期→手术/分层/复查；勿把通路图当个体用药图。</p>
+<h2 id="可用数据集">可用数据集</h2><p>核查于 2026-12-25。表中列的是公开记录或原作者数据声明，不代表已下载、重跑或取得受控文件授权。</p><div style="overflow-x:auto" tabindex="0" aria-label="可滚动的数据集对照表"><table><thead><tr><th>数据与原始研究</th><th>患者、标本与比较</th><th>文件、访问状态及限制</th></tr></thead><tbody><tr><td><a href="https://www.ncbi.nlm.nih.gov/bioproject/705464">PRJNA705464 原始记录</a>；<a href="https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?analysis=SRZ190804">SRZ190804 作者处理对象</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/33861994/">Krishna 等</a></td><td>6 名透明细胞肾癌患者（2 名未接受免疫检查点阻断，4 名已接受）；肿瘤不同部位和部分血、邻肾、淋巴结；167,283 个单细胞。</td><td>BioProject 登记 58 个 SRA 实验，不是 58 名患者。论文指向含表达计数、校正后降维、细胞元数据与 TCR 克隆型的 Seurat 对象；有无 TCR 应按实际条形码连接，未测不作阴性。</td></tr><tr><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175540">GSE175540</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/35231421/">Meylan 等</a></td><td>人肾透明细胞癌组织的空间测量，24 个 GSM；不是 24 名独立应答者。</td><td>公开 TAR 含 H5、CSV、JPG、PNG 和 JSON；另有批次校正 bulk TPM 表。GEO 明示因隐私未提交原始 reads。可先匹配每张切片的坐标、缩放和表达；bulk TPM 不可当空间计数。</td></tr><tr><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171306">GSE171306</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/34168986/">Yu 等双侧肾癌研究</a></td><td>两个 GSM 分别标为右侧和左侧，论文报告左/右分别为 3,575/3,568 个细胞。仓储 overall design 提及 3 名患者；不能据此把两个 GSM 拆作三个可配对重复。</td><td>75.9 MB TAR 内是 MTX、TSV；SRA 指向 PRJNA719082。与 Krishna 的 PRJNA705464 不是同一研究，此处纠正先前的 accession 对应错误。</td></tr></tbody></table></div><h2 id="当前研究空白">当前研究空白</h2><h3>同一免疫细胞状态是否能跨取材位置预测应答？</h3><p>Krishna 的成千上万细胞只来自 6 人；先在人内比较部位，再在未参与发现的治疗前患者中固定阈值，按线次、风险及组织部位检查增益。仅有治疗后应答者和耐药者差异不能构成基线预测。<a href="https://pubmed.ncbi.nlm.nih.gov/33861994/">原始论文</a>。</p><h3>三级淋巴结构（TLS）的信号来自位置，还是只是 B 细胞较多？</h3><p>可在组织形态可辨的切片内对照 TLS 内、边界、远端的匹配面积和细胞密度，按患者汇总，再用独立、盲法病理标注以及不同批次的蛋白染色复核。复用 GSE175540 不能算外部验证，邻近亦不等于抗体杀伤或疗效。<a href="https://pubmed.ncbi.nlm.nih.gov/35231421/">原始论文</a>。</p>
 </main></body></html>

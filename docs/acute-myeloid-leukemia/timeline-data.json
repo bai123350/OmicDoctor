@@ -159,5 +159,19 @@
     "title": "FDA 口服联合",
     "summary": "2026-05-13，Inqovi 联合维奈克拉，101 人单臂支持；治疗范围限符合年龄或不宜强化的初治成人。",
     "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-oral-combination-decitabine-and-cedazuridine-tablets-venetoclax-newly-diagnosed-acute"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "ATLAS 配对全基因组",
+    "summary": "12 月 4 日发表；18 个美国中心 255 人，比较初诊与首次异基因移植前缓解血样。不是普通新诊断人群的队列，也不是以 WGS 阳性率替代高敏 MRD。",
+    "source": "https://www.nature.com/articles/s41467-026-79144-x"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ELN 2027 成人 AML 建议",
+    "summary": "12 月 11 日在线发布，版本名为 2027；区分强化和非强化治疗背景的遗传风险，修订反应评估并整合 MRD。国际专业建议不是中国药品核准标签。",
+    "source": "https://doi.org/10.1182/blood.2026036780"
   }
 ]

@@ -26,3 +26,22 @@
 - Elyada [GEO GSE129455](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129455) 与 [PRJNA531464](https://www.ncbi.nlm.nih.gov/bioproject/531464) 为小鼠部分，不能理解成包含全部人体队列；人样本作证据摘要时以作者原文为限。
 - Kalfakakou [作者数据可得性](https://www.nature.com/articles/s41588-026-02779-5)：开放 processed scRNA [Zenodo 20329097](https://doi.org/10.5281/zenodo.20329097)，开放 processed ST [Zenodo 14907947](https://doi.org/10.5281/zenodo.14907947)，原始 scRNA/ST [dbGaP phs004079.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004079.v1.p1) 受控，勿写成可直接开放下载，不把这两个同源处理数据集当两套独立队列。此节覆盖原 2026 克隆异质节点的未核验说明。
 - Wu 等 2025 [iScience DOI 10.1016/j.isci.2025.112681](https://pubmed.ncbi.nlm.nih.gov/40538442/) 整合单细胞、空间转录和空间代谢；空间代谢图实测离子分布与转录状态/解卷积、scMetabolism 的推断应分别标出；使用公开 Peng, Moncada 数据不能当独立复制。
+
+## 可用数据集
+
+核查于 2026-12-25。表中列的是公开记录或原作者数据声明，不代表已下载、重跑或取得受控文件授权。
+
+| 数据与原始研究 | 患者、标本与比较 | 文件、访问状态及限制 |
+| --- | --- | --- |
+| [GSE202051](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202051)；[Hwang 等](https://pubmed.ncbi.nlm.nih.gov/35902743/) | 人原发 PDAC 切除组织，43 份肿瘤（18 未治疗、25 新辅助治疗），另有 2 份非恶性标本。74 个 GSM 中有重复文库；论文的空间分析为数字空间区室测量，不是 74 个空间切片。 | GEO 系列列出总组织处理对象 GSE202051_totaldata-final-toshare.h5ad.gz；另列的 010nuc、010orgCRT 对象是患者来源类器官，不应并入 43 份组织。按同一标本合并技术重复；本次核文件清单，未下载大矩阵。 |
+| [单细胞处理数据](https://zenodo.org/records/20329097)、[空间处理数据](https://zenodo.org/records/14907947)；[Kalfakakou 等](https://pubmed.ncbi.nlm.nih.gov/42869988/) | 人原发 PDAC 62 个肿瘤、443,451 个细胞；其中 11 个有匹配的空间转录组（53,236 spots），另有 6 个肿瘤的化疗前后标本。各子集重叠，不相加作患者数。 | Zenodo 两个开放处理档对应同一研究；空间对象按标本提供 Seurat RDS，存在同前缀 T/LN 标本。单细胞与空间转录组原始测序数据依论文说明通过 [dbGaP](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004079.v1.p1) 申请，不在此转存。 |
+
+## 当前研究空白
+
+### 治疗使细胞转变，还是原有耐受细胞被选中？
+
+Hwang 的主要比较是不同治疗暴露的切除标本；不是同一个人用药前后的连续影像。可先以同一肿瘤贡献一次配对差值，检查 Kalfakakou 的配对子集，再按方案和取材部位在独立前瞻人群复核。治疗后相对比例增加，不能独自区分诱导、选择与细胞损失。[原始论文](https://pubmed.ncbi.nlm.nih.gov/35902743/)、[原始论文](https://pubmed.ncbi.nlm.nih.gov/42869988/)。
+
+### 克隆相关的空间信号能否预测而非描述？
+
+同一病例的细胞、spots、免疫荧光图像是互补证据。预先锁定基因集与阳性邻域判定，以切片内同区室且细胞密度相近的位置作参照；在未用于选基因的整组患者中比较它相对于分期、治疗史的预测增益，再讨论是否改变治疗。[原始论文](https://pubmed.ncbi.nlm.nih.gov/42869988/)。
