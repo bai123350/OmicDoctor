@@ -131,5 +131,12 @@
     "title": "公用单细胞和空间再整合",
     "source": "https://pubmed.ncbi.nlm.nih.gov/42876554/",
     "summary": "25 样本 66,846 细胞；下游限制 19 吸疱标本，GSE197023 是复用。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "TenK10K：外周血 CD14 单核细胞的 TAPBPL 候选",
+    "source": "https://www.nature.com/articles/s41588-026-02876-5",
+    "summary": "将外周血单细胞 eQTL 与湿疹 GWAS 对齐后，MR 与两种共定位模型共同优先指向 TAPBPL；是基因优先排序，不是皮肤活检、诊断或药物干预。"
   }
 ]

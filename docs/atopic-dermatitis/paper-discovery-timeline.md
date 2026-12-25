@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-15。成人主线，儿童另列指南；不等同所有湿疹，也不以过敏检测确诊。 本专题用于健康教育，不替代面诊、处方或急诊评估。
+> 证据草稿 · 基础稿 2026-12-15；时间线增核 2026-12-25。成人主线，儿童另列指南；不等同所有湿疹，也不以过敏检测确诊。 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
 上方为机制、标志物或组学，下方为临床研究、预防、指南或监管。**同一年共用刻度，仅列有记录的年份，格距不代表实际时长。**
 
@@ -27,3 +27,4 @@
 - **17 · 2026｜中国儿童防治和管理实践**（临床／预防）：儿童全程管理，不照搬成人剂量和系统药。 [原始来源](https://cs.medjournals.cn/article/en/doi/full/10.35541/cjd.20250462) · [学术扩展检索](https://scholar.google.com/scholar?q=%E7%89%B9%E5%BA%94%E6%80%A7%E7%9A%AE%E7%82%8E%20%E4%B8%AD%E5%9B%BD%E5%84%BF%E7%AB%A5%E9%98%B2%E6%B2%BB%E5%92%8C%E7%AE%A1%E7%90%86%E5%AE%9E%E8%B7%B5)
 - **18 · 2026｜ARCADIA 48 周维持期**（临床／预防）：是原试验应答者再随机结果，不是独立初治试验。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42272192/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E7%89%B9%E5%BA%94%E6%80%A7%E7%9A%AE%E7%82%8E%20ARCADIA%2048%20%E5%91%A8%E7%BB%B4%E6%8C%81%E6%9C%9F)
 - **19 · 2026｜公用单细胞和空间再整合**（发现／组学）：25 样本 66,846 细胞；下游限制 19 吸疱标本，GSE197023 是复用。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42876554/) · [学术扩展检索](https://scholar.google.com/scholar?q=%E7%89%B9%E5%BA%94%E6%80%A7%E7%9A%AE%E7%82%8E%20%E5%85%AC%E7%94%A8%E5%8D%95%E7%BB%86%E8%83%9E%E5%92%8C%E7%A9%BA%E9%97%B4%E5%86%8D%E6%95%B4%E5%90%88)
+- **20 · 2026｜TenK10K：外周血 CD14 单核细胞的 TAPBPL 候选**（发现／组学）：将外周血单细胞 eQTL 与湿疹 GWAS 对齐后，MR 与两种共定位模型共同优先指向 TAPBPL；是基因优先排序，不是皮肤活检、诊断或药物干预。 [原始来源](https://www.nature.com/articles/s41588-026-02876-5#Fig3)
