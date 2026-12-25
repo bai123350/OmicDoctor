@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-24",
+  "review_date": "2026-12-25",
   "status": "evidence-draft",
   "topics": [
     {
@@ -520,7 +520,7 @@
       "slug": "atopic-dermatitis",
       "title": "特应性皮炎",
       "path": "docs/atopic-dermatitis/README.md",
-      "milestones": 19,
+      "milestones": 20,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/atopic-dermatitis/index.html",
       "aliases": [
@@ -765,6 +765,35 @@
         "NPDR",
         "PDR",
         "DME"
+      ]
+    },
+    {
+      "slug": "knee-osteoarthritis",
+      "title": "成人膝骨关节炎",
+      "path": "docs/knee-osteoarthritis/README.md",
+      "milestones": 23,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/knee-osteoarthritis/index.html",
+      "aliases": [
+        "膝骨关节炎",
+        "KOA",
+        "knee osteoarthritis",
+        "膝关节骨关节炎"
+      ]
+    },
+    {
+      "slug": "chronic-hepatitis-b",
+      "title": "成人慢性乙型肝炎",
+      "path": "docs/chronic-hepatitis-b/README.md",
+      "milestones": 24,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-hepatitis-b/index.html",
+      "aliases": [
+        "慢性乙型肝炎",
+        "CHB",
+        "HBV",
+        "慢乙肝",
+        "chronic hepatitis B"
       ]
     }
   ]

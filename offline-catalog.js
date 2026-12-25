@@ -620,6 +620,29 @@ const offlineDiseaseTopics = [
       "DME"
     ],
     "topicPath": "docs/diabetic-retinopathy/index.html"
+  },
+  {
+    "id": "knee-osteoarthritis",
+    "name": "成人膝骨关节炎",
+    "aliases": [
+      "膝骨关节炎",
+      "KOA",
+      "knee osteoarthritis",
+      "膝关节骨关节炎"
+    ],
+    "topicPath": "docs/knee-osteoarthritis/index.html"
+  },
+  {
+    "id": "chronic-hepatitis-b",
+    "name": "成人慢性乙型肝炎",
+    "aliases": [
+      "慢性乙型肝炎",
+      "CHB",
+      "HBV",
+      "慢乙肝",
+      "chronic hepatitis B"
+    ],
+    "topicPath": "docs/chronic-hepatitis-b/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

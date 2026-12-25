@@ -6,6 +6,11 @@
 
 ## 疾病专题
 
+### 12 月 25 日新增专题
+
+- [成人膝骨关节炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/knee-osteoarthritis/README.md)
+- [成人慢性乙型肝炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-hepatitis-b/README.md)
+
 ### 12 月 24 日新增专题
 
 - [特发性肺纤维化（IPF）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/idiopathic-pulmonary-fibrosis/README.md)
