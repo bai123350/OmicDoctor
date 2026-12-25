@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "出生队列与儿童肝癌",
+    "summary": "基于台湾肿瘤登记，疫苗计划前后 6–14 岁儿童肝癌年发病率从每十万人 0.70 降至 0.36。是人群预防证据，不是给已有慢性感染者接种可治疗肝炎。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9197213/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "晚期肝病试验观察临床事件",
+    "summary": "651 人按 2:1 分组接受拉米夫定或安慰剂，观察失代偿、肝癌等复合结局。证实抗病毒的价值不只在化验单；并不意味着老药是当今首选。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15470215/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "病毒载量与肝癌风险梯度",
+    "summary": "REVEAL-HBV 纳入 3,653 位 30–65 岁 HBsAg 阳性且抗 HCV 阴性成人，平均随访 11.4 年观察 164 例新发肝癌。较高基线 DNA 与较高风险相关，原文单位是 copies/mL，不能照搬为 IU/mL 治疗线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16391218/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "恩替卡韦与拉米夫定",
+    "summary": "715 位 HBeAg 阳性、既往未经核苷类似物治疗者随机入组，比较病毒抑制与组织学改善。在固定时点评判，不是无期限的无癌结论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16525137/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "替诺福韦与阿德福韦",
+    "summary": "两项 III 期随机双盲研究分别纳入 HBeAg 阳性或阴性人群；48 周的病毒抑制与组织学结局支持 TDF。不能把一年比较直接写成五年延寿。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19052126/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "五年配对活检",
+    "summary": "2008 年试验延伸随访，2012 年在线发表、2013 年卷期。641 位起始参与者中 348 人有基线和第 240 周双活检，176/348 纤维化分期改善；并非在全部 641 人中证明该比例，也不是独立试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23234725/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "PAGE-B 的适用人群",
+    "summary": "欧洲九中心接受恩替卡韦或替诺福韦的白人成人 1,815 人，8 个中心 1,325 人建模，另一个中心 490 人验证。年龄、性别、血小板用于估计未来五年风险；非肝癌诊断。2015 在线、2016 卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26678008/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "高载量妊娠与母婴预防",
+    "summary": "中国研究将 200 位 HBeAg 阳性且 DNA >200,000 IU/mL 的孕妇随机分组，新生儿均按方案接受免疫预防。意向治疗分析 5/97 对 18/100：母体预防是婴儿免疫的补充。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27305192/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "按活检等级读宿主表达",
+    "summary": "124 位慢乙肝患者肝活检的芯片表达与炎症和纤维化分级作对照。跨阶段横断面差异不是同一人从早期走到肝硬化的轨迹。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28262670/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "围产试验的背景风险",
+    "summary": "泰国安慰剂对照试验在新生儿及时接受疫苗和免疫球蛋白的条件下，传播事件少，两组差异未达显著。背景预防、纳入条件和分析集不同，不能据此取消产科评估。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29514030/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "配对肝与血单细胞",
+    "summary": "23 人跨五种状态，报告 46 份肝/血标本、约 24.3 万细胞。区分活动期、缓解和健康组；样本内相关性不等于能用一管血取代肝活检。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35361683/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国扩大治疗评估",
+    "summary": "2022 版指南推荐对 HBV DNA 可检出、且年龄大于 30 岁等特定情况者不以 ALT 升高为必要条件。HBV 相关肝硬化另走独立治疗路径。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "B-Clear 探索有限疗程",
+    "summary": "IIb 期意向治疗共 457 人，分有无基础 NA 治疗；终点要求两种标志物持续变化。各组背景治疗及对照安排不完全相同，不宜和后续 III 期百分比直接比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36346079/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "美国成人三联筛查",
+    "summary": "CDC 推荐美国 ≥18 岁成人一生至少接受一次 HBsAg、抗-HBs、总抗-HBc 三联筛查；孕期另有要求。这是筛查政策，不是中国治疗门槛。",
+    "source": "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "空间队列发布",
+    "summary": "GEO 于 2023 年公开 18 人肝活检空间资料，9 个 GSM 各列两位参与者；论文分析 13,059 个组织点。观察分布不等同于纵向干预。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243367"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "WHO 简化治疗资格",
+    "summary": "WHO 汇总按肝损伤、病毒载量与 ALT、特殊风险及缺乏 DNA 检测时的替代路径，以改善可及性；各路径是并列而非必须全部满足。",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK614987/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "欧洲更新个体化管理",
+    "summary": "EASL 将 DNA、炎症、纤维化和个体风险一起考虑；正式用药适应证不能仅由一次可测 DNA 推得。",
+    "source": "https://www.journal-of-hepatology.eu/article/S0168-8278%2825%2900174-6/fulltext"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "美国聚焦灰区与停药",
+    "summary": "AASLD/IDSA 的重点更新以六个临床问题审查证据，覆盖妊娠、肝癌监测、免疫耐受/不确定期及停药等；2025 年在线，2026 年卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41186418/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国临床治愈专家共识",
+    "summary": "关注清除表面抗原后的巩固、复发与长期管理；共识不是 2026 新药的监管说明书。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41167769/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "亚太区域指南更新",
+    "summary": "APASL 2026 版从筛查、疫苗到治疗和肝癌监测整合 13 个领域。区域共识不取代中国药品适应证或支付标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42365189/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "两项 B-Well 随机试验",
+    "summary": "非肝硬化成人基础 NA 治疗上加用贝普若韦生或安慰剂。第 72 周终点分别为 127/650 对 0/328、106/570 对 0/286；这是停用全部治疗后持续 24 周的联合标志物终点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42206582/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国标签与安全限制",
+    "summary": "FDA 批准限定成人基础 NA 联用，定量 HBsAg ≤3,000 IU/mL；对治疗期肝炎发作及血小板减少设黑框警告。不能理解为药物适合所有乙肝患者。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国批准限定联合治疗",
+    "summary": "国家药监部门批准贝普若韦生钠联合 NA，用于已接受 NA 至少 6 个月、HBV DNA <90 IU/mL、HBsAg ≤3,000 IU/mL 的无肝硬化成人；未核医保，不等于免费。",
+    "source": "https://pharm.ncmi.cn/xwzx/202612/t20261203_431572.html"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "抗原清除后的持续性",
+    "summary": "12 月公布的随访在已接受 NA 并已清除 HBsAg 后停药者中纳入 172 人，停药后中位观察约 106 周，6 人表面抗原复阳。它不回答一般初治人群能有多少先清除抗原。",
+    "source": "https://doi.org/10.3389/fcimb.2026.1897350"
+  }
+]
