@@ -1,0 +1,170 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "p53 与分化表型",
+    "summary": "在人未分化癌细胞模型重新表达 p53 后观察到增殖和分化表型改变。该实验问的是机制，不是患者补充 p53 的治疗试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9038381/"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "紫杉醇的早期信号",
+    "summary": "早期Ⅱ期研究入组 20 人，19 人可评价，按允许缓解仅维持两周的改良标准报告 53% 缓解；其中一次部分缓解发生在方案之外。不能把这个百分比与当代 RECIST 直接排序。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10958311/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "临床危险特征",
+    "summary": "回顾性队列中的 47 人剔除 3 例偶然发现的微小未分化成分后分析预后；阈值受入组方式与当时治疗条件影响。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11369989/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "跨中心观察病程",
+    "summary": "日本 ATC 协作组登记 677 人，按病变范围、表现和治疗记录考察结局。真实世界选择治疗与病情相关，不能凭接受手术组的生存比较推出因果。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22311136/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "低分化与未分化分开测序",
+    "summary": "在 117 份低分化或未分化肿瘤中测 341 个基因，对其中 37 份加测转录组；ATC 富集 TP53、TERT 启动子和染色质调节异常。不是 117 份 ATC。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26878173/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "分期区分局部与远处",
+    "summary": "AJCC 第八版的变更说明把腺内、区域受侵和远处转移区分开来：ATC 都属于 IV 期，但并非都已经转移。",
+    "source": "https://doi.org/10.3322/caac.21439"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "美国批准 BRAF/MEK 双靶",
+    "summary": "美国批准达拉非尼联合曲美替尼用于 BRAF V600E 阳性的局部晚期或转移性 ATC 且无满意的局部区域治疗选择；不是所有 BRAF 变异或所有甲状腺癌。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2018/202806Orig1s010ltr.pdf"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "缩瘤后重评切除窗口",
+    "summary": "最初不能切除的 BRAF V600E 病例系列显示联合靶向治疗后有机会切除；只证明在筛选病例中可行，并不估计所有初诊患者的成功率。",
+    "source": "https://doi.org/10.1089/thy.2019.0133"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "形态与免疫表型谱",
+    "summary": "360 例病理队列表明，同一病名可见梭形、巨细胞或鳞样形态。PAX8 等需要结合染色部位及强度解释，不能靠单一抗体定性。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583343/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "PD-1 阻断早期队列",
+    "summary": "42 名晚期患者接受 spartalizumab，3 人完全缓解、5 人部分缓解；单臂设计不能证明 PD-L1 阳性就是用药获益者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32364844/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "国际多中心单药阴性信号",
+    "summary": "仑伐替尼单药研究 34 人中只有 1 人部分缓解（2.9%），因未达预设疗效门槛而提前停止；不能用分化型甲状腺癌的试验替代。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33961488/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "急诊评估纳入 ATC 专病指南",
+    "summary": "美国甲状腺协会把气道、快速病理及 BRAF 检查、照护目标放在并行的诊疗路径；不少建议依赖低质量证据。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349723/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ROAR 成熟随访",
+    "summary": "36 位 BRAF V600E 晚期 ATC，研究者评估 ORR 56%，中位 PFS 6.7 个月、OS 14.5 个月；与早报为同一研究更新，并非另一次独立验证。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9338780/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国诊疗指南区分病理类型",
+    "summary": "国家卫健委发布甲状腺癌诊疗指南，把 ATC 与乳头状、滤泡、髓样、低分化癌分别讨论。不要照搬分化癌核医学随访路径。",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/c19a52f5afca4b4a84d92f140fece9c7.pdf"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "单细胞推断演变路径",
+    "summary": "单细胞表达和遗传改变支持炎性与间质样肿瘤状态；用横断面材料推断演变顺序，不是对每名患者连续取材并直接观察转化。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37053016/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "放化疗加药的随机对照",
+    "summary": "NRG/RTOG 0912 中 71 名合格患者分入帕唑帕尼 36 人、安慰剂 35 人，两组均有紫杉醇和调强放疗，整体未见显著 OS 改善。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36681089/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "同一病灶有共同祖先和分支",
+    "summary": "329 个取材区域不是 329 名患者。9 人的多区域全基因组测序比较共存分化与未分化成分，为共同起源及分支演化提供了证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38412093/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "线粒体一碳代谢",
+    "summary": "单细胞、组织表达与代谢组把 SHMT2、MTHFD2 和低分化表型联系起来；不同技术的标本数不可相加为独立患者数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38331894/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "按基因分配联合治疗",
+    "summary": "单中心非随机研究将免疫治疗与不同靶向药联用，43 人进入靶向队列，42 人纳入主要分析；不同基因亚组及历史对照不能当成头对头证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39446377/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "把肿瘤状态放回组织切片",
+    "summary": "12 人手术队列贡献 16 份空间标本，四类组织各 4 份。ATC 空间数据不等于这项研究新测了相同 ATC 标本的单细胞。",
+    "source": "https://doi.org/10.1016/j.xcrm.2025.102043"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "组织与血浆基因检测比较",
+    "summary": "28 名 ATC 患者贡献 26 份组织和 15 份血液检测，交集 13 人；两种面板覆盖不同，基因一致率不是通用临床敏感度。",
+    "source": "https://www.nature.com/articles/s41698-025-00802-2"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ASCO 系统治疗指南",
+    "summary": "按病理类型和可靶向变异分别评估方案；推荐力度与证据质量须同时阅读，用药还需结合地区标签及局部紧迫程度。",
+    "source": "https://ascopubs.org/doi/10.1200/JCO-26-00235"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "转移性 BRAF 野生型研究",
+    "summary": "仑伐替尼联合帕博利珠单抗Ⅱ期纳入 25 人，均已有远处转移，9 人有靶病灶缓解，中位 OS 13 个月；无同期对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42673705/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "连续血样不是独立患者",
+    "summary": "前瞻性随访分析 86 份血样，基线组织已证实 BRAF V600E 的 15 人中血浆检出 13 人。不能用阴性血浆排除组织突变，也未证明按这个指标换药可延长生存。",
+    "source": "https://academic.oup.com/ejendo/article/195/6/908/9204728"
+  }
+]
