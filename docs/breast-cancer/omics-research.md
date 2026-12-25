@@ -35,6 +35,9 @@ TAILORx 衍生的空间 CD8 分析与原先化疗随机不是两次独立随机�
 | [Wu GSE176078](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078) · [原文](https://pubmed.ncbi.nlm.nih.gov/34493872/) | 人原发乳腺肿瘤；26 份 scRNA，24 份配有 bulk。GEO 先看标本表与 5.3 MB bulk 计数，再选约 532.9 MB 的处理版 scRNA 归档；[原始序列 EGA](https://ega-archive.org/studies/EGAS00001005173) 单独按规定申请。 | 双模态是同一研究匹配标本，不是新增 24 名独立对照；bulk 与单细胞的基因级变化不能直接等同。 |
 | [Wu Zenodo Visium](https://zenodo.org/records/4739739) | 六份原发肿瘤空间资料，含组织图、计数和斑点标注；先看约 217.5 kB 的元数据。 | 至少 CID4535、CID4465、CID44971 与 GEO 中标识相同；CID4290 与 CID4290A 是否同源待核。斑点包含多个细胞，切片不能当独立患者。 |
 | [TCGA-BRCA](https://portal.gdc.cancer.gov/projects/TCGA-BRCA) · [原文和各平台](https://gdc.cancer.gov/about-data/publications/brca_2012) | 分子分型和多模态参考；文件是否开放或受控看 GDC 项目筛选。 | 同队列多次发表不算重复验证；不是 abemaciclib 随机对照，也不是治疗前后配对。 |
+| [GSE196096](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196096) · [GSE194040 表达子系列](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194040) · [GSE196093 RPPA](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196093) | I-SPY2 十个治疗组，高危早期乳腺癌的治疗前 Agilent 44K 芯片；整体资源描述 987 名患者，芯片平台记录合计 988。表达文件为 ComBat 调整的基因水平强度（可先查 geneLevel_n988 文件）；RPPA 另有 736 人。 | 同一母队列，不将两个模态人数相加。先按 HR/HER2、治疗组、病理完全缓解（pCR）和病例键筛选；987 或 988 都不是 CTHRC1 原文的 TNBC 比较分母，本次未核原文子集或下载矩阵。 |
+| [GSE76250](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76250) | 人 TNBC Affymetrix HTA 2.0 表达芯片；165 肿瘤及其中 33 份配对癌旁标本（198 条记录）；GEO 有处理后 RMA 强度和 CEL 原始芯片文件。 | 仅 33 对可直接做配对比较，芯片强度不是测序 read counts；适用于表达比较，不是抗 PD-1 干预验证。 |
+| [Bassez BioKey 作者数据页](https://apps.lambrechtslab.sites.vib.be/en/single-cell#data-availability) · [EGAD00001006608](https://ega-archive.org/datasets/EGAD00001006608) | 原研究两类治疗队列（29 人抗 PD-1；11 人先化疗再抗 PD-1）；作者提供处理后单细胞计数及治疗前/中、患者、受体状态和 T 细胞扩增等元数据入口；EGA 的 scRNA/VDJ 84 样本另需受控申请。 | 仅用发布的元数据患者键作内部分组，其公开患者号与原论文附表不对应；不要直接跨表按编号拼接。T 细胞克隆扩增不等于 pCR。未核实际矩阵字节与 Feng 的 TNBC 子集分母，不视为临床药物预测验证。 |
 
 本轮核查原文、归档和标识复用，未重新下载或分析矩阵。
 
@@ -43,5 +46,6 @@ TAILORx 衍生的空间 CD8 分析与原先化疗随机不是两次独立随机�
 1. **能否用分子异常预测某种药物的额外收益？** [monarchE 生物标志物报告](https://www.nature.com/articles/s41591-026-04841-5) 的早期高危 HR 阳性、HER2 阴性亚组信号不能直接变成 RB1、MYC 的选药规则；与基因组结果联结的个体结局不随公开阅读页提供。复验需要未经模型训练的独立随机治疗队列，固定检测方法和门槛，报告治疗×标志物交互、事件数、不确定性、组织缺失和多重比较。[PaperExp 解读](https://www.omic.asia/#/paper/s41591-026-04841-5)
 2. **空间纤维细胞程序是细胞多了，还是同种细胞变了？** 同一切片内按肿瘤/间质区比较，患者为统计单位；用独立病例，结合蛋白定位与按患者汇总的表达检验，并分开评估细胞比例和同类型差异。Wu 的匹配标本适合跨模态核对，但不能两用作发现及外部验证。[原始研究](https://pubmed.ncbi.nlm.nih.gov/34493872/)
 3. **癌前状态能否预测未来进展？** 从确诊时的 DCIS 建立独立纵向队列，冻结病理区域与空间候选，对照年龄、分级、临床治疗和随访长度。横断面的正常/癌前/浸润比较不等于同一个体的自然病程。[Thennavan 原文](https://pubmed.ncbi.nlm.nih.gov/43019391/)
+4. **CTHRC1 的治疗关联能否独立复现？** [Feng 等原文方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13876563/pdf/#page=19)将 GSE76250、GSE196096 称作 bulk RNA-seq，并报告使用 DESeq2 比较 pCR；但 GEO 登记为 HTA 2.0 和 Agilent/RPPA 芯片。标准化连续强度不能直接当 [DESeq2 计数输入](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)，也不能四舍五入伪造计数。原文具体输入及亚组分母待核；若用适配芯片的模型重分析只能称独立敏感性分析。CTHRC1 在肿瘤与 CAF 均有表达，不能专以此基因界定 CAF；按人、类型、治疗组和时点独立验证，并区分治疗交互、TCR 扩增、pCR 与长期结局。细胞/动物干预不是人体药物疗效。
 
-核对：2026-12-20。集中复查人源单细胞/Visium、原发标本复用和治疗预测，非系统综述。
+核对：2026-12-20；I-SPY2、HTA 与 BioKey 资料补充核对 2026-12-26。集中复查人源单细胞/Visium、原发标本复用和治疗预测，非系统综述。
