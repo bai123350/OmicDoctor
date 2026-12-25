@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-24：14 个目录分组，120 个编辑单元。**47 个证据首版、1 个研究补充、72 个待写**。首版共有 979 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-25：14 个目录分组，120 个编辑单元。**50 个证据首版、1 个研究补充、69 个待写**。首版共有 1063 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [甲状腺未分化癌](../anaplastic-thyroid-carcinoma/README.md)：24 个证据节点。
+- [葡萄膜黑色素瘤](../uveal-melanoma/README.md)：31 个证据节点。
+- [慢性淋巴细胞白血病／小淋巴细胞淋巴瘤](../chronic-lymphocytic-leukemia/README.md)：27 个证据节点。
+
+### 上一轮（12 月 24 日）
 
 - [多发性骨髓瘤](../multiple-myeloma/README.md)：24 个证据节点。
 - [慢性髓性白血病](../chronic-myeloid-leukemia/README.md)：24 个证据节点。
@@ -199,7 +205,7 @@
 
 - [首版｜甲状腺髓样癌](../medullary-thyroid-carcinoma/README.md) · [临床指南与报告](../medullary-thyroid-carcinoma/complete-guide.md) · [标志物](../medullary-thyroid-carcinoma/biomarker-research.md) · [多组学与数据](../medullary-thyroid-carcinoma/omics-research.md) · [横向论文时间线](../medullary-thyroid-carcinoma/paper-discovery-timeline.md)
 
-- 待写｜甲状腺未分化癌
+- [首版｜甲状腺未分化癌](../anaplastic-thyroid-carcinoma/README.md) · [临床指南与报告](../anaplastic-thyroid-carcinoma/complete-guide.md) · [标志物](../anaplastic-thyroid-carcinoma/biomarker-research.md) · [多组学与数据](../anaplastic-thyroid-carcinoma/omics-research.md) · [横向论文时间线](../anaplastic-thyroid-carcinoma/paper-discovery-timeline.md)（24 个证据节点）
 
 - 待写｜甲状旁腺癌
 
@@ -227,7 +233,7 @@
 
 - 待写｜脑膜瘤的恶性／高级别路线
 
-- 待写｜葡萄膜黑色素瘤
+- [首版｜葡萄膜黑色素瘤](../uveal-melanoma/README.md) · [临床指南与报告](../uveal-melanoma/complete-guide.md) · [标志物](../uveal-melanoma/biomarker-research.md) · [多组学与数据](../uveal-melanoma/omics-research.md) · [横向论文时间线](../uveal-melanoma/paper-discovery-timeline.md)（31 个证据节点）
 
 ### 骨、软组织与间叶
 
@@ -275,7 +281,7 @@
 
 - [首版｜慢性髓性白血病](../chronic-myeloid-leukemia/README.md) · [临床指南与报告](../chronic-myeloid-leukemia/complete-guide.md) · [标志物](../chronic-myeloid-leukemia/biomarker-research.md) · [多组学与数据](../chronic-myeloid-leukemia/omics-research.md) · [时间线](../chronic-myeloid-leukemia/paper-discovery-timeline.md)（24 个证据节点）
 
-- 待写｜慢性淋巴细胞白血病／小淋巴细胞淋巴瘤
+- [首版｜慢性淋巴细胞白血病／小淋巴细胞淋巴瘤](../chronic-lymphocytic-leukemia/README.md) · [临床指南与报告](../chronic-lymphocytic-leukemia/complete-guide.md) · [标志物](../chronic-lymphocytic-leukemia/biomarker-research.md) · [多组学与数据](../chronic-lymphocytic-leukemia/omics-research.md) · [横向论文时间线](../chronic-lymphocytic-leukemia/paper-discovery-timeline.md)（27 个证据节点）
 
 - 待写｜毛细胞白血病
 

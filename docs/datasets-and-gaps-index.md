@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **39/48** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **47/51** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,15 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [甲状腺未分化癌](anaplastic-thyroid-carcinoma/omics-research.md)
+- [葡萄膜黑色素瘤](uveal-melanoma/omics-research.md)
+- [慢性淋巴细胞白血病／小淋巴细胞淋巴瘤](chronic-lymphocytic-leukemia/omics-research.md)
+- [胰腺导管腺癌](pancreatic-ductal-adenocarcinoma/omics-research.md)
+- [肾细胞癌（以透明细胞型为主）](renal-cell-carcinoma/omics-research.md)
+- [食管癌（鳞癌与腺癌）](esophageal-cancer/omics-research.md)
+- [成人急性髓系白血病（非 APL）](acute-myeloid-leukemia/omics-research.md)
+- [浸润性宫颈癌](cervical-cancer/omics-research.md)
 
 - [高级别浆液性癌](high-grade-serous-carcinoma/omics-research.md)
 - [膀胱尿路上皮癌](bladder-urothelial-carcinoma/omics-research.md)
@@ -59,11 +68,6 @@
 
 ## 待逐专题核查
 
-- 胰腺导管腺癌
-- 食管癌（鳞癌与腺癌）
-- 浸润性宫颈癌
-- 肾细胞癌（以透明细胞型为主）
-- 成人急性髓系白血病（非 APL）
 - 鼻咽癌
 - 肝内胆管癌
 - 肝外胆管癌

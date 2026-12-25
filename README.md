@@ -6,6 +6,12 @@
 
 ## 疾病专题
 
+### 12 月 25 日新增专题
+
+- [甲状腺未分化癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/anaplastic-thyroid-carcinoma/README.md)
+- [葡萄膜黑色素瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/uveal-melanoma/README.md)
+- [慢性淋巴细胞白血病／小淋巴细胞淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/chronic-lymphocytic-leukemia/README.md)
+
 ### 12 月 24 日新增专题
 
 - [多发性骨髓瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/multiple-myeloma/README.md)

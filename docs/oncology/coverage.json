@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-24",
+  "revision": "2026-12-25",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -43,11 +43,11 @@
     },
     {
       "name": "内分泌与神经内分泌",
-      "scope": "首版 2；研究补充 0；待写 6"
+      "scope": "首版 3；研究补充 0；待写 5"
     },
     {
       "name": "眼与中枢神经",
-      "scope": "首版 1；研究补充 0；待写 6"
+      "scope": "首版 2；研究补充 0；待写 5"
     },
     {
       "name": "骨、软组织与间叶",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 6；研究补充 0；待写 14"
+      "scope": "首版 7；研究补充 0；待写 13"
     },
     {
       "name": "儿童特有路径",
@@ -298,7 +298,7 @@
       "biomarkers": "docs/acute-myeloid-leukemia/biomarker-research.md",
       "omics": "docs/acute-myeloid-leukemia/omics-research.md",
       "timeline": "docs/acute-myeloid-leukemia/paper-discovery-timeline.md",
-      "milestones": 23,
+      "milestones": 25,
       "status": "evidence-draft",
       "aliases": [
         "AML",
@@ -898,6 +898,63 @@
         "gastrointestinal stromal tumor",
         "gastrointestinal stromal tumour"
       ]
+    },
+    {
+      "slug": "anaplastic-thyroid-carcinoma",
+      "title": "甲状腺未分化癌",
+      "language": "zh-CN",
+      "directory": "docs/anaplastic-thyroid-carcinoma/",
+      "guide": "docs/anaplastic-thyroid-carcinoma/complete-guide.md",
+      "biomarkers": "docs/anaplastic-thyroid-carcinoma/biomarker-research.md",
+      "omics": "docs/anaplastic-thyroid-carcinoma/omics-research.md",
+      "timeline": "docs/anaplastic-thyroid-carcinoma/paper-discovery-timeline.md",
+      "milestones": 24,
+      "status": "evidence-draft",
+      "aliases": [
+        "甲状腺未分化癌",
+        "ATC",
+        "间变性甲状腺癌",
+        "anaplastic thyroid carcinoma"
+      ]
+    },
+    {
+      "slug": "uveal-melanoma",
+      "title": "葡萄膜黑色素瘤",
+      "language": "zh-CN",
+      "directory": "docs/uveal-melanoma/",
+      "guide": "docs/uveal-melanoma/complete-guide.md",
+      "biomarkers": "docs/uveal-melanoma/biomarker-research.md",
+      "omics": "docs/uveal-melanoma/omics-research.md",
+      "timeline": "docs/uveal-melanoma/paper-discovery-timeline.md",
+      "milestones": 31,
+      "status": "evidence-draft",
+      "aliases": [
+        "葡萄膜黑色素瘤",
+        "UM",
+        "uveal melanoma",
+        "choroidal melanoma",
+        "脉络膜黑色素瘤"
+      ]
+    },
+    {
+      "slug": "chronic-lymphocytic-leukemia",
+      "title": "慢性淋巴细胞白血病／小淋巴细胞淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/chronic-lymphocytic-leukemia/",
+      "guide": "docs/chronic-lymphocytic-leukemia/complete-guide.md",
+      "biomarkers": "docs/chronic-lymphocytic-leukemia/biomarker-research.md",
+      "omics": "docs/chronic-lymphocytic-leukemia/omics-research.md",
+      "timeline": "docs/chronic-lymphocytic-leukemia/paper-discovery-timeline.md",
+      "milestones": 27,
+      "status": "evidence-draft",
+      "aliases": [
+        "慢性淋巴细胞白血病",
+        "小淋巴细胞淋巴瘤",
+        "CLL",
+        "SLL",
+        "chronic lymphocytic leukemia",
+        "small lymphocytic lymphoma"
+      ]
     }
   ],
   "research_supplements": [
@@ -958,11 +1015,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 47,
-    "evidence_milestones": 979,
+    "first_version_topics": 50,
+    "evidence_milestones": 1063,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 72
+    "planned_topics": 69
   },
   "topic_inventory": [
     {
@@ -1354,7 +1411,8 @@
         {
           "slug": "anaplastic-thyroid-carcinoma",
           "title": "甲状腺未分化癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/anaplastic-thyroid-carcinoma/README.md"
         },
         {
           "slug": "parathyroid-carcinoma",
@@ -1421,7 +1479,8 @@
         {
           "slug": "uveal-melanoma",
           "title": "葡萄膜黑色素瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/uveal-melanoma/README.md"
         }
       ]
     },
@@ -1540,7 +1599,8 @@
         {
           "slug": "chronic-lymphocytic-leukemia",
           "title": "慢性淋巴细胞白血病／小淋巴细胞淋巴瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/chronic-lymphocytic-leukemia/README.md"
         },
         {
           "slug": "hairy-cell-leukemia",
