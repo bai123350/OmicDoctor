@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 12 月 26 日新增专题
+
+- [低级别浆液性卵巢癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-low-grade-serous-carcinoma/README.md)
+- [急性早幼粒细胞白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/acute-promyelocytic-leukemia/README.md)
+- [皮肤基底细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/basal-cell-carcinoma/README.md)
+- [男性雄激素性脱发](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/male-androgenetic-alopecia/README.md)
+- [成人第1组肺动脉高压（PAH）](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/pulmonary-arterial-hypertension/README.md)
+
 ### 12 月 25 日新增专题
 
 - [甲状腺未分化癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/anaplastic-thyroid-carcinoma/README.md)
