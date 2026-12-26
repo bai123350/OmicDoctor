@@ -643,6 +643,37 @@ const offlineDiseaseTopics = [
       "chronic hepatitis B"
     ],
     "topicPath": "docs/chronic-hepatitis-b/index.html"
+  },
+  {
+    "id": "male-androgenetic-alopecia",
+    "name": "男性雄激素性脱发",
+    "aliases": [
+      "AGA",
+      "male androgenetic alopecia",
+      "男性型脱发",
+      "雄激素性秃发",
+      "男性雄激素性秃发",
+      "MPHL",
+      "MPB",
+      "男性模式性脱发",
+      "male pattern hair loss"
+    ],
+    "topicPath": "docs/male-androgenetic-alopecia/index.html"
+  },
+  {
+    "id": "pulmonary-arterial-hypertension",
+    "name": "成人第1组肺动脉高压（PAH）",
+    "aliases": [
+      "PAH",
+      "pulmonary arterial hypertension",
+      "肺动脉高压",
+      "特发性肺动脉高压",
+      "第1组肺高压",
+      "成人动脉性肺动脉高压",
+      "WHO第1组肺动脉高压",
+      "第1组肺动脉高压"
+    ],
+    "topicPath": "docs/pulmonary-arterial-hypertension/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

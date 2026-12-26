@@ -1,0 +1,64 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>男性雄激素性脱发｜数据集与研究空白直达 · OmicDoctor</title><style>body{color:#193c54;background:#edf3f7;font:16px/1.8 system-ui,sans-serif;margin:0}main{max-width:63rem;margin:auto;padding:1rem clamp(.85rem,4vw,3rem) 3rem;background:white}a{color:#134f7c;overflow-wrap:anywhere}h1,h2,h3{line-height:1.4}aside{border-left:.3rem solid #936a33;padding:.6rem;background:#fff4df}figure,.scroll{overflow:auto;max-width:100%;margin:1rem 0}img{display:block}table{border-collapse:collapse;min-width:45rem}td,th{border:1px solid #abc2d1;padding:.6rem;vertical-align:top}th{background:#dcebf4} h2{margin-top:1.8rem} blockquote{border-left:3px solid #64869b;margin:12px 0;padding:.4rem 1rem;background:#eef4f7} th{text-align:left} .scroll{overflow-x:auto} img{max-width:none} </style></head><body><main><h1 id="男性雄激素性脱发数据集与研究空白直达">男性雄激素性脱发｜数据集与研究空白直达</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="paper-discovery-timeline.html">横向研究时间线</a> · <a href="../diseases/index.html">分类总目录</a></p>
+<blockquote>
+<p>核对：2026-12-26。限成人男性雄激素性脱发；科普与科研证据草稿，不替代诊断或个人处方。</p>
+</blockquote>
+<p><a href="omics-research.html">返回组学正文，先读毛囊的解剖与证据层级</a>。下表与正文同版。</p>
+<h2 id="可用数据集与访问状态">可用数据集与访问状态</h2>
+<p>优先从下表的两个小型芯片系列比对设计：一个是同人两个部位，另一个是相同部位的不同人。两者不能通过“统一样本名”变成同一对照设计。原始序列、处理矩阵、研究登记、形态图和元数据各自列出；公开网页不等于患者级原始数据可下载或可商用。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>研究／入口</th>
+<th>物种、组织、人数与技术</th>
+<th>现在能获取什么；如何正确使用</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36169">GSE36169</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22440736/">Garza 等，2012</a></td>
+<td>人，5 位 AGA 患者，头皮有毛区与秃发区各 1 份，<strong>10 张 Affymetrix GPL96 芯片</strong>。不是 5 名患者加 5 名健康对照。</td>
+<td>已实际解压并核对 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE36nnn/GSE36169/matrix/GSE36169_series_matrix.txt.gz">GSE36169 series matrix</a>：12,785 探针行 × 10 列；元数据中每个受试者号出现两次。先按受试者配对、正确映射探针，然后估计部位差；是组织表达强度，不能直接用 DESeq2。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90594">GSE90594</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28403520/">Michel 等，2017</a></td>
+<td>人，单中心、年轻白人男性，头顶穿刺：14 例早发进展性 AGA 与 14 位无明显脱发对照；<strong>28 名不同人</strong>，病例在脱发边缘取材，非同人配对。Agilent GPL17077。</td>
+<td>已实际解压 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE90nnn/GSE90594/matrix/GSE90594_series_matrix.txt.gz">GSE90594 series matrix</a>：50,683 探针行 × 28 列；样本按 alopecia／healthy 各 14。有处理表达与原始补充档；本轮仅核处理矩阵。2026 血浆蛋白论文复用这一批<strong>芯片</strong>，其局部验证不是另一批新增供者，也不是 RNA-seq counts。<a href="https://pubmed.ncbi.nlm.nih.gov/41752186/">UKB 血浆蛋白研究</a></td>
+</tr>
+<tr class="odd">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005629">HRA005629（受控）</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13062005/">Li 单细胞／空间全文</a></td>
+<td>人生长期毛囊：4 位男性患者各取前额受累区和枕部非秃区（8 份）；另 4 位健康男性额部（4 份），共 <strong>12 个 scRNA 样本／76,368 个质控后细胞</strong>。</td>
+<td>单细胞数据由 GSA-Human 标为受控，须按 DAC 条件申请，未申请、未下载。患者内 B–NB 兼有额/枕的部位差；B–健康额部则是不同人比较。不能将 12 个样本当作 12 个独立患者。</td>
+</tr>
+<tr class="even">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA012638">HRA012638</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13062005/pdf/#page=16">Li 原文数据可用性（第 16 页）</a></td>
+<td>同一论文但不同模态：<strong>一位健康男性</strong>额部含生长期毛囊头皮的 Stereo-seq，并非 AGA 病灶空间队列。</td>
+<td>原文列出归档号；本轮未核文件清单、表达矩阵、坐标或开放许可，不声称已获原始文件。单细胞用于空间注释，不是独立患者重复。不能把这张切片做“患病与健康”的空间差异。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1252963">PRJNA1252963</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42584938/">Luo 等，2026</a> · <a href="https://github.com/KeFang2004/ScRNAseq-of-AGA">Luo 作者代码与样本表</a></td>
+<td>人，3 名 AGA 患者植发时的前额/枕区毛囊配对，6 份 10x 单细胞记录；“不秃部位”来自同一患者，不是健康供者。</td>
+<td>NCBI 登记 <strong>6 SRA experiments、6 BioSamples，约 0.22 TB 原始数据</strong>；<a href="https://github.com/KeFang2004/ScRNAseq-of-AGA/blob/main/Main_scRNA_analysis.R">作者主脚本</a>读取六份矩阵。有样本表和代码，不等于计数或现成 Seurat 注释对象已经公开核验；本轮不下载 reads。细胞内重复不是生物重复。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212447">GSE212447</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37500727/">Ober-Reynolds 等，2023</a> · <a href="https://github.com/GreenleafLab/scScalpChromatin">头皮染色质图谱代码</a></td>
+<td><strong>参考资料而非 AGA 病例</strong>：人头皮，RNA 子系列 10 GSM：4 活动性斑秃、3 健康穿刺、3 手术边缘对照。全研究还做 scATAC，不应将所有模态的设计人数搬进此 RNA 表。</td>
+<td>已读取 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212447/matrix/GSE212447_series_matrix.txt.gz">GSE212447 series matrix</a>，有 10 个样本列但表达表为 <strong>0 行</strong>；真正逐样本的 MTX、features、barcodes 在补充文件中，合计 TAR 标示约 510.2 MB。可先看 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6532924">GSM6532924 健康头皮穿刺 RNA</a>。同研究有新鲜/冻存差异及分选影响，不直接转移细胞比例。</td>
+</tr>
+<tr class="odd">
+<td>人群血浆／临床：<a href="https://pubmed.ncbi.nlm.nih.gov/41752186/">UKB 血浆蛋白研究</a>、<a href="https://www.ukbiobank.ac.uk/enable-your-research/apply-for-access/">UK Biobank 访问申请</a></td>
+<td>UKB 24,069 名成年男性，4 档自报脱发，2,911 蛋白；不是 24,069 份头皮活检或前额–枕部配对，外部转录比较采用上文 GSE90594。</td>
+<td>UKB 个体表型/蛋白数据按项目申请，不转存。本轮核对论文方法和结果，未获取个体数据、未独立重跑模型。表型是否可迁移到年轻男性、医生分级或治疗反应需另验。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>文件级复核（2026-12-26）。</strong> 两套芯片与斑秃子系列的压缩 series matrix 实收分别为 643,101、3,491,165、3,930 字节；在解压表头与表尾之间数探针记录，并检查 GEO 表型、平台和配对列。探针数不是独立基因数；行不是 UMI，不能取整冒充原始 counts。未重做差异表达、合并两套芯片或搬运患者级文件。<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE36nnn/GSE36169/matrix/GSE36169_series_matrix.txt.gz">GSE36169 series matrix</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE90nnn/GSE90594/matrix/GSE90594_series_matrix.txt.gz">GSE90594 series matrix</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212447/matrix/GSE212447_series_matrix.txt.gz">GSE212447 series matrix</a></p>
+<h2 id="当前研究空白可以怎样验证">当前研究空白：可以怎样验证</h2>
+<ol type="1">
+<li><strong>病变效应能否同正常解剖差异分开？</strong> 额部 B 与枕部 NB 的同人配对控制了人，但没控制解剖部位。独立招募分级明确的病例和匹配健康人，各自在额部与枕部取材，记录毛囊周期、药物和技术批次；以供者为独立单位，用部位×病种交互比较。现有健康额部参照只能部分解除混杂，不能补出健康枕部。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13062005/">Li 单细胞／空间全文</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13464553/">Luo 研究全文</a></li>
+<li><strong>“祖细胞减少”是状态改变、分离偏倚还是解剖缺失？</strong> 解离后的 RNA 簇比例随取材深度、毛囊周期、活细胞选择和总分母改变。应在独立患者同一毛囊相邻截面测定位蛋白，按毛囊长度/区带量化，并在有供者标识的单细胞数据上成对比较；切面和细胞不能当作独立患者。健康 Stereo-seq 单张不足以回答病区空间是否变形。<a href="https://pubmed.ncbi.nlm.nih.gov/21206086/">Garza 等，2011</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13062005/">Li 单细胞／空间全文</a></li>
+<li><strong>CTS–PIEZO1 与 WNT5A–ATF3–FOSB 是并行、上下游还是独立现象？</strong> 两篇分别从机械鞘、干细胞生态位切入。先在新供者中盲法定位候选状态，报告相同部位、周期和严重度下的复现方向；再把离体/动物的作用终点与人群随访分开。尚无据以选择个体治疗的前瞻性人群证据，不将两篇拼成同一条已证实因果链。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13062005/">Li 单细胞／空间全文</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13464553/">Luo 研究全文</a></li>
+<li><strong>血浆信号预示进展还是只是与年龄和基线严重度同行？</strong> 用医生分级、固定部位重复照片和时间明确的血浆复测，预注册主终点；以人而非蛋白为分母，按基线年龄、药物、祖源作外部校准并与仅用分级的模型比较。GSE90594 对部分 RNA 的方向支持不等于独立血浆样本验证或对治疗获益的预测。<a href="https://pubmed.ncbi.nlm.nih.gov/41752186/">UKB 血浆蛋白研究</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90594">GSE90594</a></li>
+<li><strong>短期靶区毛数是否转化为持续、患者重视的改善？</strong> 不同试验的面积、次要照片分析、等级和主观满意度并不相同。预设持续治疗/停药后的时间窗、患者感受及长期安全，分别报告所有随机者与完成者；不要把 24 周无差异的罕见风险推成无风险，也不要只报告应答者延伸期。<a href="https://pubmed.ncbi.nlm.nih.gov/34634163/">欧洲喷雾剂 III 期试验</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/40090937/">中国喷雾剂 III 期试验</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/38598226/">Penha 等，2024</a>、<a href="https://clinicaltrials.gov/study/NCT05914805">SCALP 2 登记 NCT05914805</a></li>
+</ol>
+</main></body></html>

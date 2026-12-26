@@ -13,7 +13,7 @@
 - [临床指南与报告读法](complete-guide.md)：病因、鉴别、报告示例、治疗和随诊。
 - [标志物专章](biomarker-research.md)：临床指标、应用场景和尚未验证的候选。
 - [多组学专章](omics-research.md)：研究设计、原始入口、样本单位和验证边界。
-- [横轴研究时间线](paper-discovery-timeline.md)：1996–2026 年、31 个已选编节点。
+- [横轴研究时间线](paper-discovery-timeline.md)：1996–2026 年、33 个已选编节点。
 
 相关专题：[慢性肾脏病](../chronic-kidney-disease/README.md) · [类风湿关节炎（RA）](../rheumatoid-arthritis/README.md) · [高血压](../hypertension/README.md)。
 

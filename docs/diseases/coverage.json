@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-25",
+  "review_date": "2026-12-26",
   "status": "evidence-draft",
   "topics": [
     {
@@ -274,7 +274,7 @@
       "slug": "crohns-disease",
       "title": "克罗恩病",
       "path": "docs/crohns-disease/README.md",
-      "milestones": 15,
+      "milestones": 18,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/crohns-disease/index.html",
       "aliases": [
@@ -422,7 +422,7 @@
       "slug": "systemic-lupus-erythematosus",
       "title": "系统性红斑狼疮（SLE）",
       "path": "docs/systemic-lupus-erythematosus/README.md",
-      "milestones": 31,
+      "milestones": 33,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/systemic-lupus-erythematosus/index.html",
       "aliases": [
@@ -794,6 +794,43 @@
         "HBV",
         "慢乙肝",
         "chronic hepatitis B"
+      ]
+    },
+    {
+      "slug": "male-androgenetic-alopecia",
+      "title": "男性雄激素性脱发",
+      "path": "docs/male-androgenetic-alopecia/README.md",
+      "milestones": 26,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/male-androgenetic-alopecia/index.html",
+      "aliases": [
+        "AGA",
+        "male androgenetic alopecia",
+        "男性型脱发",
+        "雄激素性秃发",
+        "男性雄激素性秃发",
+        "MPHL",
+        "MPB",
+        "男性模式性脱发",
+        "male pattern hair loss"
+      ]
+    },
+    {
+      "slug": "pulmonary-arterial-hypertension",
+      "title": "成人第1组肺动脉高压（PAH）",
+      "path": "docs/pulmonary-arterial-hypertension/README.md",
+      "milestones": 34,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/pulmonary-arterial-hypertension/index.html",
+      "aliases": [
+        "PAH",
+        "pulmonary arterial hypertension",
+        "肺动脉高压",
+        "特发性肺动脉高压",
+        "第1组肺高压",
+        "成人动脉性肺动脉高压",
+        "WHO第1组肺动脉高压",
+        "第1组肺动脉高压"
       ]
     }
   ]

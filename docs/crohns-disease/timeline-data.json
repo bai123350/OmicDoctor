@@ -77,6 +77,13 @@
     "summary": "抗 TNF 不充分或不耐受者，48 周内镜缓解与 24 周临床缓解分开"
   },
   {
+    "year": 2024,
+    "lane": "up",
+    "title": "TAURUS 抗 TNF 纵向图谱",
+    "source": "https://doi.org/10.1038/s41590-024-01994-8",
+    "summary": "41 人含 CD、UC 与对照，216 份活检；治疗前后组织细胞图谱关联缓解，不能据此决定个体治疗"
+  },
+  {
     "year": 2025,
     "lane": "down",
     "title": "ECCO 多模态诊断监测",
@@ -91,6 +98,13 @@
     "summary": "美国成人管理参考，不代表中国说明书"
   },
   {
+    "year": 2025,
+    "lane": "up",
+    "title": "回肠黏膜单细胞与空间",
+    "source": "https://doi.org/10.1172/jci.insight.171783",
+    "summary": "15 位活检、5 位空间；三张非炎症切片仅来自一人，不能按三人统计"
+  },
+  {
     "year": 2026,
     "lane": "up",
     "title": "回肠与升结肠 scATAC",
@@ -103,5 +117,12 @@
     "title": "中国外科指南 2025 版",
     "source": "https://www.sinomed.ac.cn/article.do?ui=2026243515",
     "summary": "中国围手术期及肛周并发症管理，按期刊发表年标注"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "抗 TNF 同源再分析",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43013487/",
+    "summary": "TAURUS 15人19配对活检；批次调整后无代谢转录基因显著，并非等效或无功能变化"
   }
 ]

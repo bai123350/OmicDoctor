@@ -1,0 +1,184 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "口服非那雄胺的美国批准",
+    "summary": "FDA 的药物警示回溯 Propecia 于 1997-12-19 获批。更早的前列腺增生产品虽含同一成分，但剂型标签和适应证不同。",
+    "source": "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-consumers-potential-risks-associated-compounded"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "按固定头顶区域计数",
+    "summary": "两项随机研究共 1,553 名男性；主要比较是固定靶区的毛数或外观，不是统计整头新生毛囊。随访盲法延长至第二年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9777765/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "五年随访与选择性留存",
+    "summary": "早期非那雄胺试验的延伸数据支持持续治疗可维持相对优势；1,215 名原受试者继续进入延长期，并非另招了这么多独立病例或所有人均完成五年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11809594/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "不同浓度的外用米诺地尔",
+    "summary": "393 名男性分到 5%、2% 与载体组，48 周 5% 的靶区非毳毛计数改善较大；制剂、部位和人群是解释条件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12196747/"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "早发脱发与 AR 区域",
+    "summary": "病例和家系遗传分析支持雄激素受体区域与部分早发男性 AGA 易感关联；其 X 染色体位置不代表疾病只由母系遗传。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15902657/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "移植外观也取决于原生毛",
+    "summary": "79 名男性随机接受非那雄胺或安慰剂，比较移植前后毛发生长；研究关注移植物周围原生毛，并非比较不同移植术式的生存率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16188178/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "BASP 把两个维度分开",
+    "summary": "将发际线基本类型与局部密度特征组合成分级；是描述外观分布的工具，不能由等级单独推断未来掉发时间。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17467851/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "不止 X 染色体",
+    "summary": "首阶段比较 296 病例、347 对照，独立样本支持 20p11 信号；位点关联不等于已确定单一功能基因。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18849994/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "中国六城市调查",
+    "summary": "刊于 2010 年的社区调查中 15,257 人完成问卷，男性患病率为 21.3%，随年龄组增加；是当时的横断面患病比例，不是当前年发病率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20105167/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "干细胞保留，祖细胞改变",
+    "summary": "AGA 同人有毛和秃发区域的流式与定位提示 KRT15 高的群体保留，而部分 CD200/ITGA6 或 CD34 富集祖细胞减少。鼠重建支持功能，不是人的纵向追踪。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21206086/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "前列腺素 D₂ 与毛周期",
+    "summary": "同人组织内 PTGDS 及 PGD₂ 的差异结合离体、动物研究，提出生长受抑的候选通路；未证明阻断后患者会获益。对应芯片 GSE36169。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22440736/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "Ⅱ型与双亚型抑制的比较",
+    "summary": "917 名男性随机至度他雄胺不同剂量、非那雄胺或安慰剂。24 周部分剂量的靶区毛数和粗细有优势，未回答所有地区许可和长期风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24411083/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "从同人比较换到头顶对照",
+    "summary": "14 位早发较重 AGA 与 14 位对照的头顶部位表达芯片揭示免疫与微环境差异。组织混合物不能单独定位到哪类细胞；GSE90594 可核。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28403520/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "71 个易感区域",
+    "summary": "在超过七万名男性的分析中确认相关位点。该论文标题的 38% 在次年被作者澄清，下方证据页按勘误解读，而非个人风险数值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29146897/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "遗传力计算的作者勘误",
+    "summary": "责任度尺度遗传力估计应为 0.62 而非 0.94；38% 指入选位点解释的遗传力比例，不是个体风险或外推准确率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29959320/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "喷雾剂的双模拟试验",
+    "summary": "欧洲 III 期：458 人随机、323 人完成，24 周喷雾 vs 载体的靶区平均变化为 20.2 vs 6.7 根；首次在线为 2021，卷期在 2022。不等于任意配制产品。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34634163/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "头皮 RNA 与染色质参考",
+    "summary": "健康头皮与斑秃的单细胞研究用于定位细胞类型和调控区域。GSE212447 可作参考，但它没有因此变成 AGA 病例队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37500727/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国诊疗路径修订",
+    "summary": "刊于 2024 年的中国皮肤科指南题名标作“2023”；覆盖诊断、鉴别、严重度、药物和长期管理，版本名称要与出版年份分开。",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2025126463"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "口服与外用米诺地尔比较",
+    "summary": "90 人随机、68 人完成；24 周时，主要额部和头顶终毛密度终点未证明口服优于外用。不能据此宣布等效或长期全身安全。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38598226/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 16 中心喷雾研究",
+    "summary": "270 人随机、251 人完成，以 0.903 cm² 靶区 24 周毛数变化为主要终点；早期 12 周同项未达显著，时间窗不能互换。论文 2025 年先行上线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40090937/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国特定制剂上市公告",
+    "summary": "企业向港交所披露 CU-40102 外用非那雄胺喷雾剂取得中国上市批准；公告不替代完整说明书，不推广到其他自制外用品。",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0630/2025063001528.pdf"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "欧盟片剂安全性重新评估",
+    "summary": "EMA 确认非那雄胺 1 和 5 mg 片剂的自杀意念风险频率未知，并更新风险沟通。不同剂型须分读；安全信号不等于可由自发报告计算发生率。",
+    "source": "https://www.ema.europa.eu/en/medicines/human/referrals/finasteride-dutasteride-containing-medicinal-products"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "人体毛囊中的机械生态位",
+    "summary": "4 位患者额枕配对加 4 位健康者额部，共 12 份 scRNA；空间数据取自一位健康男性。CTS 收缩、PIEZO1 及药理作用主要在离体和人源化鼠模型检验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41748637/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "人群蛋白与局部芯片相接",
+    "summary": "UKB 24,069 位男性自报四档表型与血浆蛋白关联；GSE90594 用于部分候选的头皮转录比较，不能成为新血浆复验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41752186/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "另一组配对毛囊的 WNT5A 轴",
+    "summary": "三名患者额枕区单细胞数据库加功能模型提出 WNT5A–ATF3–FOSB。病例不同部位差异并不自动排除解剖差异，模型作用不等于临床疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42584938/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "AR 局部阻断进入长期观察",
+    "summary": "SCALP 项目申办方披露前期应答者的延长观察；原试验登记、企业结果、正式全文与药品批准是四个层级。",
+    "source": "https://www.cosmohealthconfidence.com/news/98958067-clascoterone-12-month-safety-results-ende"
+  }
+]

@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **32/50** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **36/52** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,11 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [男性雄激素性脱发](male-androgenetic-alopecia/omics-research.md)
+- [成人第1组肺动脉高压（PAH）](pulmonary-arterial-hypertension/omics-research.md)
+- [克罗恩病](crohns-disease/omics-research.md)
+- [系统性红斑狼疮（SLE）](systemic-lupus-erythematosus/omics-research.md)
 
 - [成人膝骨关节炎](knee-osteoarthritis/omics-research.md)
 - [成人慢性乙型肝炎](chronic-hepatitis-b/omics-research.md)
@@ -63,11 +68,9 @@
 - 1 型糖尿病
 - 成人抑郁障碍
 - 原发性骨质疏松症
-- 克罗恩病
 - 成人痛风
 - 子宫内膜异位症
 - 癫痫
-- 系统性红斑狼疮（SLE）
 - 多囊卵巢综合征
 - 乳糜泻（麦胶敏感性肠病）
 - 缺铁性贫血

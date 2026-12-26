@@ -13,7 +13,7 @@
 - [临床指南与报告读法](complete-guide.md)：病因、鉴别、报告示例、治疗和随诊。
 - [标志物专章](biomarker-research.md)：临床指标、应用场景和尚未验证的候选。
 - [多组学专章](omics-research.md)：研究设计、原始入口、样本单位和验证边界。
-- [横轴研究时间线](paper-discovery-timeline.md)：1997–2026 年、15 个已选编节点。
+- [横轴研究时间线](paper-discovery-timeline.md)：1997–2026 年、18 个已选编节点。
 
 相关专题：[溃疡性结肠炎（UC）](../ulcerative-colitis/README.md)。
 

@@ -1,0 +1,240 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "持续静脉前列环素",
+    "summary": "81 名重症原发性肺高压患者的 12 周开放随机研究。依前列醇加常规治疗改善步行和血流动力学，8 例死亡均发生在仅常规治疗组。老年代重症队列，不是不同现代联合方案之间的比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8532025/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "BMPR2 家系连锁",
+    "summary": "家系分析找到 BMPR2 杂合胚系变异，把部分家族性肺高压与 BMP 信号连接起来。有变异不等于必然发病；也不是全部特发性 PAH 都能找到此变异。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10973254/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "BREATHE-1：内皮素",
+    "summary": "213 人随机试验，波生坦组在 16 周 6 分钟步行距离较安慰剂平均相差 44 米（95% CI 21–67）。这里首先验证运动功能而非长期死亡率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11907289/"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "长期钙拮抗剂响应者",
+    "summary": "557 例 IPAH 中按当年标准 70 人有急性肺血管反应，只有 38 人符合至少一年后仍从钙通道阻滞剂单药获益的定义。急性阳性不等于长期安全有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15939821/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "SUPER-1：PDE5 抑制",
+    "summary": "278 名症状性患者随机用西地那非不同剂量或安慰剂；12 周步行距离改善。研究未按死亡结局计算所需样本量，长期延伸阶段不能替代随机对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16291984/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "NOTCH3 与小动脉重塑",
+    "summary": "人体小肺动脉平滑肌中看到 NOTCH3 增强；模型中的干预及 HES5 线索支持机制研究。干预证据来自模型，不能直接作为给患者阻断该通路的依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19855400/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "中国登记：病因很重要",
+    "summary": "连续新诊断 276 人的回顾性研究比较特发性和结缔组织病相关 PAH。两类的弥散能力、心包积液和生存均不同；历史时代比较不等于治疗的随机效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21330386/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "DETECT 筛查",
+    "summary": "在 466 名高危系统性硬化症者中导管确诊 PAH 87 人。两步法以较多导管转诊换取较少漏诊；人群限于特定病程与 DLCO 的高危亚群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23687283/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "KCNK3 通道病",
+    "summary": "家系及散发病例研究把罕见 KCNK3 变异与 PAH 联系，通道电生理提供功能证据。不是把所有钾通道基因变化都认作致病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23883380/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "EIF2AK4 与 PVOD",
+    "summary": "在隐性家系及部分散发肺静脉闭塞病中发现双等位变异，帮助区分带静脉/毛细血管受累的特殊表型。单个杂合变异不能直接定病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24292273/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "SERAPHIN：事件终点",
+    "summary": "742 人随机；马昔腾坦高剂量组相对于安慰剂的首个发病/死亡复合事件 HR 0.55。长期事件驱动设计不同于短期步行终点，不可把 HR 直接当作死亡降低幅度。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23984728/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "PATENT-1：sGC",
+    "summary": "443 名症状性 PAH 患者接受随机分配。利奥西呱主分析剂量组与安慰剂的 12 周步行距离变化差为 36 米（95% CI 20–52）。这是 PAH 试验，不是 CTEPH 的手术适应证研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23883378/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "AMBITION：起始双联",
+    "summary": "主要分析 500 名既往未治、功能 II/III 级患者。安立生坦加他达拉非相对两种单药合并组，首次临床失败发生率约 18% 对 31%，HR 0.50。不可直接外推至所有合并症或 PH 组别。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26308684/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "GRIPHON：IP 受体",
+    "summary": "1,156 人随机比较司来帕格与安慰剂；死亡或 PAH 并发症复合终点 HR 0.60（99% CI 0.46–0.78），多为进展或住院，死亡差异未达显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26699168/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "全基因组扩展病因谱",
+    "summary": "1,038 名 PAH 指示病例与 6,385 名对照的全基因组研究提示 ATP13A3、AQP1、SOX17 等罕见变异信号，并支持 GDF2；群体基因负担不等于给每个受检变异定级。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29650961/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "全肺转录网络",
+    "summary": "按期刊卷期列 2019：58 份 PAH 与 25 份对照肺组织的芯片研究提示炎症、TGF 和细胞组成相关通路；组织混合信号不是单细胞或处理前后配对。公开 GSE117261。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30562042/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "DELPHI-2 携带者",
+    "summary": "按 2021 年卷期：55 名无症状 BMPR2 变异成人接受多模态筛查。基线两人导管发现轻症，其后又发现三人；支持高危群随访，不能推及全民有创筛查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33380512/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "中国 PH 指南",
+    "summary": "中国 2021 版系统整理分类、鉴别、导管和风险评估；通用 PH 定义保留当时 ≥25 mmHg 的静息 mPAP 阈值。读旧病历时不能套用成今天所有地区的界值。",
+    "source": "https://doi.org/10.3760/cma.j.cn112137-20201008-02778"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "PULSAR：生长信号",
+    "summary": "106 名接受背景治疗的成人随机入组。II 期将 24 周肺血管阻力变化设为主终点，用以评估索特西普的血流动力学信号；还不能独立证明降低死亡。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33789009/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "肺动脉单细胞图谱",
+    "summary": "人 3 位 PAH 与 3 位供肺者，并另有鼠资料。转录谱与组织学提出收缩、合成、成纤维样平滑肌状态和空间病理线索；细胞多不代表独立供体多，亦非真实谱系追踪。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36099047/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ESC/ERS 新定义",
+    "summary": "mPAP >20 mmHg、PAWP ≤15 mmHg、PVR >2 WU 描述静息前毛细血管性 PH；只有再经过临床分组才诊断第 1 组。较低阈值不自动扩展每种药物试验的入组人群。",
+    "source": "https://doi.org/10.1183/13993003.00879-2022"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "COMPERA 2.0 分层",
+    "summary": "按 2022 年卷期：注册研究把中危进一步分开，利用 WHO 功能分级、6 分钟步行、BNP 或 NT-proBNP 做四层风险评估。是预后分层，不是病因判别工具。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34737226/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "遗传检测与咨询",
+    "summary": "国际 PAH 遗传共识把家系评估、检测前后咨询及意义未明变异的处理连成路径；阴性不能排除疾病，阳性也不能替代临床/导管诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36302552/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "STELLAR：步行能力",
+    "summary": "323 名稳定背景用药的 FC II–III 级患者，24 周步行距离变化的组间估计差 40.8 米（95% CI 27.5–54.1）。非每人必得的改善值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36877098/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "病变空间表达与更正",
+    "summary": "11 名病例与 5 名对照，按结构选区后原文分析 211 ROI。GeoMx 比较病变与血管层；正式更正调正图 4B/5B 的左右标签，复算应按更正版。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11348978/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "第七届 WSPH 算法",
+    "summary": "从起始联合、3–4 个月复评到升级或移植评估，以风险控制而非一条压力值来组织治疗；考虑合并症及不同 PAH 亚型。共识不等同所在地药品说明书。",
+    "source": "https://publications.ersnet.org/content/erj/64/4/2401325.full"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "中国 IPAH 十年随访",
+    "summary": "605 名新诊断成人 IPAH，估计 5 年和 10 年生存率为 72.3% 和 53.4%。患者多较年轻，注册时期与选取标准明确，不是个体预后或全部 PAH 的生存表。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41299390/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ZENITH：高危患者",
+    "summary": "172 人随机，最大耐受背景治疗；全因死亡、肺移植或 PAH 恶化住院的首次复合事件 15/86 对 47/86，HR 0.24。因预设中期获益提前停止。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40167274/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "HYPERION：早期加用",
+    "summary": "320 名确诊一年内、中/高风险人群，背景双/三联；首次临床恶化 17/160 对 59/160，HR 0.24。全因死亡 7 对 6；因外部证据而提前结束，不能据复合终点声称死亡单项获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41025556/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "血浆 NOTCH3 与遗传",
+    "summary": "两个 cis-pQTL 分析对 PAH 的 OR 分别为 1.91、3.15；共定位 PP.H4=0.75。社区超声 PASP、UKB 新发 PH 和 PAH 遗传风险不是一个结局，不能由此建立个人用药截点。",
+    "source": "https://www.nature.com/articles/s41467-026-78432-w"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "相同空间队列再分析",
+    "summary": "研究报道用 217 个 GeoMx ROI；与 2024 原文使用相同 GSE256539（原文分析 211，GEO 归档 220）。增加分析条目并非新增独立患者。",
+    "source": "https://doi.org/10.1007/s10142-026-02125-2"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ERS：何时加索特西普",
+    "summary": "ERS 正式更新建议：已接受 PAH 背景治疗、随访仍中低/中高/高风险时加用；低风险者尚无推荐。在会改变治疗时考虑复查导管，而非对所有人固定重复有创检查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42705705/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ADVANCE OUTCOMES",
+    "summary": "ralinepag III 期随机给药 728 人，排除中国站点 41 人（监管和数据完整性因素）后分析 687 人；首次临床恶化 64/350 对 121/337，HR 0.45。停药耐受性亦需看；试验或受理不等于获批。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42520828/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "索特西普中国标签修订",
+    "summary": "中国说明书 9 月 8 日修订：适用于 WHO 第 1 组、FC II–IV 的成人，引入相应临床恶化风险表述。与美国 FDA 标签分列，不能从任一地区标签推断医保覆盖。",
+    "source": "https://www.msdchina.com.cn/2026/09/11/company_news_09-11/"
+  }
+]

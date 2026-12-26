@@ -23,3 +23,25 @@
 
 先确定独立样本是供体、活检还是视野，记录同一人重复取样、病理级别、活动与慢性指数、既往免疫抑制和肾功能。不同参照（移植前组织、供肾、同病种非肾受累）回答不同问题。表达差异按供体和细胞类型作 pseudobulk 或分层模型，比例用供体级分母；固定哪些范围叫肾小球、间质或血管周围，再统计空间邻近。先纳入零邻居并区分未观测的组织边界，目标分子原位验证、不同组织外验证和前瞻性关联分开。尚未核对所有原始空间矩阵可下载性，不宣称同一队列中已验证诊断阈值或临床获益。
 相关专题：[慢性肾脏病](../chronic-kidney-disease/README.md) · [类风湿关节炎（RA）](../rheumatoid-arthritis/README.md) · [高血压](../hypertension/README.md)。
+
+## 本轮更新：可用数据集与访问状态
+
+核对 2026-12-26；检索 PubMed、原刊、GEO、BioProject、dbGaP、Zenodo。下列为登记与原始论文核验；未下载矩阵或复算论文。
+
+| 数据入口与原始研究 | 组织、技术、样本与分母 | 访问与复用注意事项 |
+|---|---|---|
+| [GSE174188](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174188)；[Perez 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297655/) | 人 PBMC 多重 scRNA 联合基因型、162 SLE/99 对照，超过120万细胞；GEO 和 dbGaP 同研究。 | GEO 无补充附件，原始和处理文件按照 [phs002812.v2.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002812.v2.p1) 受控访问；不是公开矩阵。按正式文献和部署版本核供体。 |
+| [GSE135779](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135779)；[Nehar-Belaid 2020](https://doi.org/10.1038/s41590-020-0743-0) | 33 儿童 SLE/11 儿童对照，独立8成人 SLE/6成人对照；正式论文约27.6万儿童、8.2万成人 PBMC（GEO 摘要称成人约13.2万；保留差异，不混算）。GEO 56 GSM 与论文58位不是直接等价。 | GEO 处理后 MTX/TSV（[GSM4029949](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4029949) 矩阵34.2 MB级），FASTQ 及个体级资料 [phs002048.v2.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002048.v2.p1) 受控；代码 [作者仓库](https://github.com/dnehar/SingleCells_SLE_paper)。从样本表核对年龄和质控。 |
+| [GSE254176](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254176)；[Paek 2025](https://doi.org/10.1038/s12276-025-01504-2) | 6名 SLE 患者的19次 PBMC 采样（4名至少一次发作/缓解周期）、32名 AIDA 健康供体对照；单细胞 RNA/TCR/BCR。57 GEO GSM 为19次各三类模态记录，外部健康样本不加到本归档病例数。 | 公开 TAR 731.5 MB级 CSV/MTX/TSV，SRA 原始；[GSM8035466](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8035466) 首位患者第1时点 scRNA。作者外部验证纳入 Perez 的162/99，不是新入组样本。先对时间点、细胞条码、TCR/BCR 模态。 |
+| [SDY997](https://www.immport.org/shared/study/SDY997)；[Arazi 2019](https://doi.org/10.1038/s41590-019-0398-x) | 人 LN 肾、部分尿/血；24 LN 与10 活体供肾参照。肾样本与尿样子集不等同。 | ImmPort 入口与 [phs001457.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001457.v1.p1) 同研究，公开门户不代表个体资料免申请；核对 AMP 许可和样本配对。 |
+| [syn71763793](https://www.synapse.org/Synapse:syn71763793)；[Sugiarto 2026](https://pubmed.ncbi.nlm.nih.gov/42616839/) | 155 LN 患者、30移植前对照活检；538,194 肾单细胞、142,881肾单核、327,326血单细胞。 | Synapse 原文数据入口，只核署名及论文宣告，逐文件权限尚未验证。与 [Raparia 2026](https://pubmed.ncbi.nlm.nih.gov/42595656/) 同一 AMP 项目，不可将相似样本数相加。 |
+
+Paek 2025 研究显示发作期间部分 CD8 TCR 克隆和细胞毒、IFN 转录信号改变；病例规模小，样本来自稳定期与发作期，不是试验随机给药。该论文外部分析复用了本专题前述 Perez 队列，因此重复使用其数据不应再称独立人群来源。Nehar-Belaid 的 GEO 摘要与正式论文成人细胞数口径不同，本库明确保留；未复算细胞数。
+
+## 当前研究空白与可检验问题
+
+1. 临床纵向预警：[Paek 2025](https://pubmed.ncbi.nlm.nih.gov/40744996/) 中 CD8 效应克隆扩增、IFN模块与发作时间关联；6人不能校准普适阈值。独立前瞻性同人连续采血，预先定义发作并加入治疗改变、尿蛋白、补体/抗dsDNA，检验留供体验证及相对既有指标增益。不要将同期相关说成预测。
+2. 跨年龄与祖源：[Nehar-Belaid](https://doi.org/10.1038/s41590-020-0743-0) 显示儿科与成人高活动群有共性；小成人验证不足以推广所有人群。固定 ISG 分数，按年龄/祖源和当前激素/免疫抑制分层，供体级 pseudobulk 与比例模型，临床鉴别对照包含其他炎症病。
+3. 肾局部与外周的可替代性：[Arazi 2019](https://doi.org/10.1038/s41590-019-0398-x)、[Sugiarto 2026](https://pubmed.ncbi.nlm.nih.gov/42616839/) 的肾、血、尿部分交叉，仍需同一病人特定时点肾病理与尿/血配对，独立验证病理活动和慢性损伤，不能凭尿分子分型替代必要的肾穿刺。
+4. 空间机制与临床药物：[Raparia](https://pmc.ncbi.nlm.nih.gov/articles/PMC13730152/) 的纤维细胞与髓系邻域需不同供体、固定肾区室及细胞边界、检测盲法分析。再以体外扰动及动物模型区分直接相互作用；不能把空间邻近当人体药物疗效。
+5. 遗传对表达的因果：[Perez](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297655/) 的eQTL与遗传变异需独立祖源匹配复制并保持细胞类型，不以共定位即因果；C4拷贝变异不可用血清 C4 同义替代。
