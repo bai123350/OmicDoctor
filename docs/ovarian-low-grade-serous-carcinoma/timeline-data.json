@@ -1,0 +1,205 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "微乳头形态被单列",
+    "summary": "历史病理研究描述微乳头状浆液性肿瘤，提出其与传统交界性肿瘤并不完全相同。旧命名不能直接等同今日诊断；判断侵袭性仍看组织浸润。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8898836/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "低高级别的通路线索",
+    "summary": "在精选形态的肿瘤中，定点分析发现 15/22 个浸润性微乳头肿瘤有特定 KRAS/BRAF 变异；高级别对照未见这些所测变异。支持不同生物学路线，而非所有低级别的普查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12644542/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "建立两级形态分法",
+    "summary": "用低级别和高级别各 50 例比较分级，以核异型为主、核分裂作辅助。由此可把浆液性癌的形态等级与 FIGO 解剖分期分开记录。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15087669/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "晚期临床过程单列",
+    "summary": "单中心回顾 112 例 II–IV 期患者，揭示这个少见组织型有独特病程；不同分母的化疗反应与二探手术，不宜概括为一个有效率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16880307/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "病理分级能否复现",
+    "summary": "病理医师对相同标本重复判读，评估两级系统的观察者间及观察者内一致性，使临床试验按组织型入组有更可核查的基础。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17667538/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "复发化疗缓解较少",
+    "summary": "58 位患者的 108 次化疗方案只有 4 次客观缓解；这里分母是方案而非 108 位患者。复发场景的低反应不能直接否定初治化疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19361839/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "内分泌治疗的早期信号",
+    "summary": "64 位复发患者、89 次可评估的内分泌方案中有 8 次客观缓解；长期稳定也需考虑疾病本身进展较慢、无随机对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22406638/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "司美替尼概念验证",
+    "summary": "单臂二期 52 人中 8 人客观缓解，为测试 MEK 通路干预提供动力。2012 年线上发表、2013 年卷期；不能把单臂结果写成优于标准治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23261356/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "术后残余与预后",
+    "summary": "GOG 182 的 3,686 人里以旧 grade 1 代指低级别的子集仅 189 人。术后残余与生存相关；不是随机分配手术残余的因果试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23969788/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "同瘤交界和浸润配对",
+    "summary": "从共存交界与浸润区域取材，分子特征区分 RAS 与 TP53 路线。配对表达芯片为 7 位患者；不能把邻近部位当成多年后的同一病灶。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25316818/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "激素维持的真实世界线索",
+    "summary": "203 位 II–IV 期患者中，70 位接受激素维持、133 位观察；中位 PFS 64.9 对 26.4 个月。分组不随机，不证明每个人都会延长这么久。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28221866/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "初代单细胞分部位观察",
+    "summary": "混合队列 9 人、14 份样本；LGSOC 明确为 LG1、LG2 两人，只有 LG2 提供低级别原发与转移配对。细胞数不是独立患者数。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211742/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "腹水肿瘤的部位差异",
+    "summary": "研究配套数据含 3 位低级别患者的 9 份富集上皮样本，可分析原发、腹水和转移之间差别；论文的高级别机制不应直接迁移。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30710055/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "MILO 未达主要终点",
+    "summary": "比美替尼随机三期中期评估的独立审评中位 PFS 为 9.1 对 10.6 个月，未显示预设优势。靶点相同，不代表每种 MEK 药都能复制疗效。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7655017/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "建立多组学模型基线",
+    "summary": "14 个 LGSOC 细胞系的多组学比较使研究者能区分培养模型与患者组织，并为药物敏感性实验选择材料；它不是临床疗效数据。",
+    "source": "https://aacrjournals.org/cancerres/article/81/7/1681/670557/Multiomics-Characterization-of-Low-Grade-Serous"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "曲美替尼随机证据",
+    "summary": "GOG 281/LOGS 的复发或持续病变人群随机各 130 人，中位 PFS 13.0 对 7.2 个月，HR 0.48。对照是医师预选的标准方案，不是同类新药。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8819271/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "MAPK 的预后关联",
+    "summary": "215 位临床测序患者中，MAPK 改变与较长生存关联。是回顾性预后证据，不等于每位携带者必定对靶向药反应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35606067/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "受体与拷贝数相联系",
+    "summary": "55 位 III/IV 期患者的受体染色与拷贝数分析揭示组间异质性；没有随机分配抗内分泌治疗，不能用来定用药阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35768582/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "经典突变之外的分型",
+    "summary": "63 个肿瘤的外显子研究将经典变异、其他 MAPK 相关改变和未见相应改变区别开；作者分层适合研究，不是每组已有配套药物。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37207500/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "大规模体外药筛",
+    "summary": "12 个患者来源的 LGSOC 模型和 1 个对照接受 3,436 种化合物筛查。这给出候选药物方向，并没有让 12 位患者实际接受数千种药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39300112/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国共识发布",
+    "summary": "我国专家共识标注 2024 年版，期刊刊发于 2025 年；给出病理、诊断和分层治疗框架。发表年份与建议本身的证据强度应分别记录。",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2025203451"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "美国加速批准组合",
+    "summary": "FDA 根据 57 位既往系统治疗过的成人 KRAS 突变复发患者的独立审评缓解率给予加速批准，并非按总生存或所有 RAS 改变的批准。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-combination-avutometinib-and-defactinib-kras-mutated-recurrent-low"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "空间蛋白与 RNA 对照",
+    "summary": "4 位交界、4 位微乳头型交界和 3 位配对原发/网膜转移低级别癌患者构成发现集；上皮与基质的空间变化不等于纵向转化或临床药效。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12233949/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "RAMP 201 完整试验",
+    "summary": "推荐联用方案治疗 115 人，109 人基线有中心审评可测病灶。总体确认 ORR 31%，与 FDA 的 KRAS 突变 57 人口径不同。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393057/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "试验嵌套 pERK 分析",
+    "summary": "原 GOG281 的 260 人中有组织的 170 人进入转化研究；pERK 高提示更大 PFS 差异，须独立验证。2025 年 12 月在线，2026 年卷期。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13056244/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "CDK4/6 联合内分泌",
+    "summary": "GOG 3026 中 51 人入组、49 人用药、15 人确认缓解；研究无随机对照。2025 年在线、2026 年卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41385758/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "一线减化并非等效",
+    "summary": "NRG-GY019 的中期非劣设计未能证实来曲唑单药不劣于化疗后接来曲唑；HR 1.30，95% CI 0.90–1.89。不能把未证非劣写成 OS 优势。",
+    "source": "https://doi.org/10.1016/j.ygyno.2026.02.023"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "无经典驱动的药敏机制",
+    "summary": "药筛、EGFR 表达与甲基化以及部分培养模型组合实验指向 NSMP 亚群的候选路线；缺人群验证，不据此推荐患者使用筛出的药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42138099/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "国际管理共识更新",
+    "summary": "专家组综合罕见组织型的诊断、手术、系统治疗和研究缺口。共识帮助梳理决策顺序，但不能替代随机比较，也不具有监管批准效力。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42913278/"
+  }
+]

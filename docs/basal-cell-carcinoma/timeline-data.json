@@ -1,0 +1,240 @@
+[
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "家族性 PTCH 线索",
+    "summary": "在人基底细胞痣综合征家系发现 patched 同源基因致病改变，提示发育信号失控；不说明所有 BCC 均为遗传。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8681379/"
+  },
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "散发病灶的 PTCH",
+    "summary": "散发 BCC 组织也出现 patched 改变，使家系发现与常见的散发瘤产生联系；肿瘤发现不等于胚系携带。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8782823/"
+  },
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "面部手术对照放疗",
+    "summary": "347 名小于 4 cm 的面部原发病例随机比较，四年失败率手术 0.7%、放疗 7.5%；应考虑治疗年代与技术。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9218740/"
+  },
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "SMO 的激活性变异",
+    "summary": "在散发 BCC 中发现激活性 Smoothened 改变：除失去 PTCH1 抑制之外，还可能由下游开关直接维持信号。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9422511/"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "防晒试验拆分癌种",
+    "summary": "社区随机试验分别观察 BCC 和鳞癌。四年半内每日防晒组未见首次新发 BCC 的明显下降；不要将其他癌种终点或更长暴露期移植过来。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10475183/"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "皮肤镜识别色素型",
+    "summary": "在选定色素性皮损中开发并评估皮肤镜分类，建立形态词汇；专科图像集的准确度不是普通人群自诊准确率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10926737/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "BerEP4 的鉴别用途",
+    "summary": "小样本比较浅表 BCC、日光性角化及原位鳞状病变的免疫染色，用于解决特定形态难题，而非所有基底样瘤通用金标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10816226/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "切除方式进入随机比较",
+    "summary": "荷兰试验分别纳入面部原发及复发病灶，开始比较常规切除与显微描记手术；早期事件少，需长随访。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15541449/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "Mohs 大队列五年观察",
+    "summary": "澳大利亚前瞻性队列中 3,370 名完成五年随访者以头颈部病灶为主；既往复发瘤更易再发，不能以单组观察代替随机对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16112352/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "面部复发瘤五年控制",
+    "summary": "同一荷兰随机队列五年更新：复发组 Mohs 与常规切除复发 2.4% 对 12.1%；初发组差异未达显著，注意失访。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19010733/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "SMO 抑制首次临床信号",
+    "summary": "一期研究 33 名局部晚期或转移性患者中 18 名发生客观缓解；提示可靶向，但小样本单臂不足以估计生存优势。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19726763/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "ERIVANCE 独立评审",
+    "summary": "Vismodegib 主要独立评审中，转移性组 33 人缓解率 30%，局部晚期可评估的 63 人为 43%；两组不是随机比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22670903/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "Gorlin 新病灶减少",
+    "summary": "综合征随机试验中可手术新瘤的出现率在用药期间降低，但治疗组超过半数因不良事件停药。不可外推为一般人群预防。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22670904/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "面部两种手术十年",
+    "summary": "2004/2008 队列更新，不是第三批独立样本。复发组十年累积复发率 Mohs 3.9%、常规切除 13.5%，原发高风险组差异未达显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25262378/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "耐药 SMO 的两条线索",
+    "summary": "44 个耐药病灶中 22 个有 SMO 变异，其中包括影响结合或维持信号活化的改变；功能结果不能替代临床换药试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25759020/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "BOLT 比较两种剂量",
+    "summary": "230 人随机分到两个 sonidegib 剂量组，关注应答与耐受；并未比较 sonidegib 和 vismodegib。研究人群亦不等于标签人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25981810/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "293 个肿瘤的驱动谱",
+    "summary": "队列中 85% 有 Hedgehog 通路基因改变；另有 TP53、MYCN、Hippo 相关改变。变异共现≠每一个都是常规用药靶点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26950094/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "低风险 SINS 五年",
+    "summary": "线上 2016、期刊卷期 2017：五年可评估者中咪喹莫特成功 170/206、手术 173/177；只针对纳入的低风险部位和亚型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27932240/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "ERIVANCE 长期随访",
+    "summary": "同一试验的研究者评估和更长随访进一步考察反应持续性；不能与早期独立审评数字直接比较后宣布疗效“提高”。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28511673/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "三种浅表瘤局部方案",
+    "summary": "601 人随机试验五年结果线上发表（卷期 2018）；咪喹莫特、5-FU 与 MAL 光动力无瘤概率不同，没有外科治疗组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29045820/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "STEVIE 扩大安全资料",
+    "summary": "开放研究在 1,215 名晚期患者中评估 vismodegib，以安全性为主要目标；真实治疗负担不能只看首次缩小肿瘤的人数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29073584/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "治疗后的慢周期细胞",
+    "summary": "研究将小鼠谱系与干预证据、患者残余组织联系起来，提出慢增殖 LGR5 细胞参与复发；不是获批联合治疗策略。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30297799/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "TCR 揭示克隆替换",
+    "summary": "治疗前后匹配取样，部分扩增 T 细胞克隆原先未检出；BCC 11 人、53,030 个细胞，另有 cSCC。未检出不等于原本不存在。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31359002/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "术前 HHI 与手术范围",
+    "summary": "VISMONEO 55 名面部局部晚期患者中 44 名的拟手术范围降级；这一终点不是长期免复发，更不是省略手术的随机证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33997740/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "局部晚期的 PD-1",
+    "summary": "单臂Ⅱ期在 HHI 后的局部晚期 BCC，独立评审 26/84 人缓解。应答率不是治愈率，也不是 HHI 与 PD-1 的头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34000246/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "看见浸润前沿的间质",
+    "summary": "整合 5 个浸润性 BCC 的 scRNA 与 12 个 BCC 的 95 个 GeoMx 区域，发现肿瘤–基质边界的迁移与 Activin A 响应线索。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35986012/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "免疫排斥与 Activin A",
+    "summary": "空间与单细胞资料将成纤维细胞、巨噬细胞及 CD8 排斥联系起来；部分图谱复用既有数据，并非独立的用药预测验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37327314/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "欧洲多学科更新",
+    "summary": "将诊断风险、完整局部控制、难治 BCC 和全身治疗放在同一路径；指南是证据整合，不是新发现一种药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37604067/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "转移性 PD-1 队列",
+    "summary": "线上 2023、卷期 2024：HHI 后的 54 名转移性患者中 12 名缓解，含 2 名完全缓解；不同于 2021 局部晚期队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38072158/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "多尺度皮肤参照图谱",
+    "summary": "正常面部、身体皮肤与 BCC 多尺度对照，观察 POSTN 成纤维细胞及 RGS5 周细胞扩展；人类细胞起源仍为间接推断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38165934/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国指南正式刊发",
+    "summary": "2023 版中国指南于 2024 年刊发，明确解剖位置、直径、亚型、复发和神经侵犯等对决策的影响，强调分风险随访。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38326052/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "结节型局部方案五年",
+    "summary": "SCIN 随机试验二次分析：145 人随机分组，浅刮加咪喹莫特五年无治疗失败概率 77.8%，切除 98.2%；未证实非劣。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39878970/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "DUNCAN 瘤内免疫疗法",
+    "summary": "11 月线上。瘤内 daromun 扩展组接受治疗 57 人，33 人确认缓解；局部与中央评出完全病理缓解 30 与 22，应等待长随访和比较试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43112535/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "同一肿瘤的伤口对照",
+    "summary": "12 月线上。11 人 scRNA 汇总获七类程序；同瘤一周受伤／未受伤对比提示 INHBA–Activin A 回路与状态改变。不能推导长期复发或不应活检。",
+    "source": "https://www.nature.com/articles/s43856-026-02049-9"
+  }
+]

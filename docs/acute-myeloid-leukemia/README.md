@@ -13,7 +13,7 @@
 - [临床路径与报告读法](complete-guide.md)：先界定病种和风险，再沿检查、分型、分期／分层、治疗、随访与照护读模拟报告。
 - [标志物专章](biomarker-research.md)：把确诊、预后、选药及研究性标志物分开。
 - [多组学专章](omics-research.md)：从群体测序读到单细胞与空间数据，核对病例、样本和验证边界。
-- [横向论文时间线](paper-discovery-timeline.md)：1997–2026，25 个已选编节点。节点含试验、监管与指南，不是独立论文数。
+- [横向论文时间线](paper-discovery-timeline.md)：1997–2026，26 个已选编节点。节点含试验、监管与指南，不是独立论文数。
 - [MRD 与 MEASURE 队列](mrd-measure-evidence.md)
 
 ## 范围与检索

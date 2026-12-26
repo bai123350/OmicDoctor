@@ -173,5 +173,12 @@
     "title": "ELN 2027 成人 AML 建议",
     "summary": "12 月 11 日在线发布，版本名为 2027；区分强化和非强化治疗背景的遗传风险，修订反应评估并整合 MRD。国际专业建议不是中国药品核准标签。",
     "source": "https://doi.org/10.1182/blood.2026036780"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "HOXA9 三维染色质边界",
+    "summary": "细胞系 HOXA9 扰动与一例原发 KMT2A::MLLT3 AML 的 Hi-C 接触比较；不是患者内重复干预或临床疗效。",
+    "source": "https://doi.org/10.1126/sciadv.aeh2302"
   }
 ]

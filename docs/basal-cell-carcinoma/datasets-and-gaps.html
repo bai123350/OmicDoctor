@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>皮肤基底细胞癌｜选择可用数据集与研究空白 | OmicDoctor</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#1b3149;font:17px/1.8 system-ui,'Microsoft YaHei','PingFang SC',sans-serif}main{max-width:1080px;margin:20px auto 60px;padding:clamp(16px,4vw,52px);background:white;border:1px solid #dce5ee;border-radius:15px}h1{font-size:clamp(25px,4vw,38px);line-height:1.3;color:#113a5a}h2{margin-top:2rem;font-size:1.48em;border-bottom:1px solid #d8e5ee;padding-bottom:.32em}h3{font-size:1.15em}a{color:#075288;text-underline-offset:3px;overflow-wrap:anywhere}:focus-visible{outline:3px solid #c77d23}table{border-collapse:collapse;width:100%;min-width:550px;font-size:15px}td,th{padding:8px 12px;border:1px solid #d6e2eb;vertical-align:top;text-align:left}th{background:#e7f1f5;color:#183f5b}tr:nth-child(even){background:#f6f9fb}.scroller{overflow-x:auto}figure{margin:15px 0}figure img,main p img{max-width:100%;height:auto}figure.timeline img{max-width:none;height:auto;display:block}figcaption{font-size:13px;color:#516478}.brand{font-size:12px;color:#48657b;letter-spacing:.15em}code{word-break:break-all}@media(max-width:650px){main{margin:0;border:0;border-radius:0}body{font-size:16px}li{margin:.3em 0}}</style></head><body><main><div class="brand">OMICDOCTOR　/　皮肤肿瘤</div><h1 id="皮肤基底细胞癌选择可用数据集与研究空白">皮肤基底细胞癌｜选择可用数据集与研究空白</h1>
+<p><a href="index.html">首页</a> · <a href="complete-guide.html">临床与读报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="datasets-and-gaps.html">数据集与空白</a> · <a href="paper-discovery-timeline.html">横轴时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<p><a href="omics-research.html#available-datasets">跳至组学数据表</a> · <a href="omics-research.html#research-gaps">跳至研究空白与终点</a></p>
+<p>如果只想马上选一套数据，先定问题；<strong>独立单位通常是人或病灶，而不是细胞、空间点或取材次数</strong>。</p>
+<div class="scroller"><table>
+<thead>
+<tr class="header">
+<th>想问什么</th>
+<th>优先入口</th>
+<th>选择与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>治疗前后的 T 细胞是否属于同一个克隆？</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123813">GSE123813 · GEO</a>，<a href="https://pubmed.ncbi.nlm.nih.gov/31359002/">原始研究 PMID 31359002</a></td>
+<td>用 BCC 专属 TCR、计数和临床元数据关联；先排除 cSCC，不补造未检出的克隆。</td>
+</tr>
+<tr class="even">
+<td>侵袭边缘的上皮／间质有什么区别？</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181907">GSE181907 · GEO</a> + <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210648">GSE210648 · GEO</a></td>
+<td>前者 5 个 BCC 的 scRNA；后者是 12 个 BCC、95 个区域的 GeoMx。不能把区域当细胞。</td>
+</tr>
+<tr class="odd">
+<td>面部肿瘤周边有哪些正常细胞状态可参照？</td>
+<td><a href="https://explore.data.humancellatlas.org/projects/e49e556a-da5a-442a-b45c-8691b457623e">Human Cell Atlas：成人皮肤及 BCC 多尺度图谱</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/38165934/">原始研究 PMID 38165934</a></td>
+<td>按正常面部、身体、病灶分别对照，scRNA 与 Visium 登录号及论文来源见<a href="omics-research.html">多组学正文</a>。</td>
+</tr>
+<tr class="even">
+<td>短期伤口反应如何随距离和取材时间变化？</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266665">GSE266665 · GEO</a> + <a href="https://zenodo.org/records/14330691">Zenodo：CosMx 数据 v1.0 与样本键</a>；<a href="https://www.nature.com/articles/s43856-026-02049-9">Yerly 等，2026 年伤口与 BCC 细胞状态研究</a></td>
+<td>选择纵向患者和同瘤对照；公开空间对象 4 人，只有 2 人有三条件。另有 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337786">GSE337786 · GEO</a> 的两个补充 scRNA 样本；不能全部混作纵向患者。</td>
+</tr>
+<tr class="odd">
+<td>HH 通路变异可能解释什么？</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/26950094/">原始研究 PMID 26950094</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/25759020/">原始研究 PMID 25759020</a></td>
+<td>293 个肿瘤大型测序研究与已耐药病灶队列基线不同，勿用合并比例推断所有人耐药风险。</td>
+</tr>
+</tbody>
+</table></div>
+<p>**优先验证的问题：**治疗前空间或免疫读数在临床已知部位/亚型/既往治疗之外，是否还能预测治疗差异获益；早期伤口程序能否对接数年真实复发；少见肤色、部位、免疫背景能否独立重复。具体比较设计、患者分母、文件抽查及不支持的外推见<a href="omics-research.html">多组学</a>和<a href="biomarker-research.html">标志物</a>。目前不提供个人预测分或临床检测阈值。</p>
+</main></body></html>

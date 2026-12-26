@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **47/51** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **54/54** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,14 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [低级别浆液性卵巢癌](ovarian-low-grade-serous-carcinoma/omics-research.md)
+- [急性早幼粒细胞白血病](acute-promyelocytic-leukemia/omics-research.md)
+- [皮肤基底细胞癌](basal-cell-carcinoma/omics-research.md)
+- [鼻咽癌](nasopharyngeal-carcinoma/omics-research.md)
+- [肝内胆管癌](intrahepatic-cholangiocarcinoma/omics-research.md)
+- [肝外胆管癌](extrahepatic-cholangiocarcinoma/omics-research.md)
+- [神经母细胞瘤](neuroblastoma/README.md)
 
 - [甲状腺未分化癌](anaplastic-thyroid-carcinoma/omics-research.md)
 - [葡萄膜黑色素瘤](uveal-melanoma/omics-research.md)
@@ -68,7 +76,4 @@
 
 ## 待逐专题核查
 
-- 鼻咽癌
-- 肝内胆管癌
-- 肝外胆管癌
-- 神经母细胞瘤
+当前已收录专题均已补两个模块；继续核查新证据，待写专题不计入。

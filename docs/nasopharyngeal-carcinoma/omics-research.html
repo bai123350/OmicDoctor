@@ -11,4 +11,39 @@
 <li><a href="https://doi.org/10.1038/s43018-026-01149-8">2026 诱导化疗反应多组学 DOI</a>，PMID 41986499：新原发肿瘤多组学与外部再分析分开；空间 GSE206245 和单细胞 CNP0001341/1503 明确复用，不是新空间验证；新原始 HRA006718 走申请路径，不承诺可直接下载。原发与复发图谱 DOI 10.1038/s41588-025-02253-8 是另一个问题。先列研究队列、区块、测量单位及证据等级，再陈述机制。</li>
 </ul>
 <p>建议复核时分层登记肿瘤及血液/对照、治疗前后、组织块、患者和切片。Stereo-seq bin 与 Visium spot 不是独立细胞；反卷积和配受体只能生成空间定位假设，需验证细胞来源和组织区室。临床组织 EBER 的证据层级也不同于单细胞低捕获率下未检测到的病毒转录本。</p>
+<h2 id="可用数据集">可用数据集</h2>
+<p><strong>2026-12-26 按原始论文、GEO 系列与样本记录复核。</strong> 组织里一个区域是否有三级淋巴结构（TLS），与一个患者是否对治疗获益，是两个不同问题。</p>
+<div class="table-wrap" tabindex="0" aria-label="数据集资料表"><table>
+<thead>
+<tr class="header">
+<th>入口与人群</th>
+<th>可取的数据和比较</th>
+<th>使用前核查</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150430">Chen 等，GSE150430</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/32686767/">原始论文</a></td>
+<td>15 位原发鼻咽癌患者和 1 位慢性鼻咽炎患者的非肿瘤组织；新鲜组织 10x 3′ 单细胞。论文统计 7,581 个恶性细胞和 40,285 个免疫细胞。</td>
+<td>GEO 分列人基因组 hg19 与 EBV 处理后 TXT 矩阵；原始读段另指 CNP0000428，本次未取原始读段。整合前分别检查细胞条形码和特征名；那个对照不是健康人群参考分布。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206245">Liu 等，GSE206245</a>；<a href="https://doi.org/10.1038/s41467-024-52153-4">原始论文</a></td>
+<td>重点看 15 个 NPC 空间肿瘤，区分 FFPE Visium 和冷冻 Stereo-seq。可从 Visium 样本 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6248646">GSM6248646 / NPC_ST5</a> 的 MTX、features、barcodes、组织位置 CSV、比例尺 JSON 与图像开始。</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6248645">GSM6248645</a> 是 20 份样本的 BCR 汇总 CSV，不是单张切片；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8361991">GSM8361991</a> 是另一空间记录 NPC_ST3。不要把池化 BCR 当作每个 spot 的 BCR，或把两个胃癌空间参照算入 NPC。系列声明受隐私限制未提供原始数据；以下使用处理文件。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.1038/s43018-026-01149-8">2026 诱导化疗研究</a>；<a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006718">HRA006718</a></td>
+<td>研究的新采组织和作者复用的外部单细胞/空间资料要分栏。HRA 原始数据按库内访问要求申请，未申请或复跑；GSE206245 与前行是同一系列。</td>
+<td>若研究治疗反应，应按论文补充表匹配实际有<strong>治疗前组织和结局</strong>的人；没有两个字段的样本不能添作预测验证。只在旧空间板上找到相同图形不是独立的新病例验证。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>最小文件实测：</strong> 读取 NPC_ST5 的 barcodes 和 tissue_positions_list 两个公开小文件；4,992 个坐标中有 2,021 个标为组织内，条形码集合与 2,021 个矩阵配套条码完全相同。这个检查只证实文件能按位置拼接，不是重现表达量或 TLS 注释。</p>
+<h2 id="当前研究空白">当前研究空白</h2>
+<ol type="1">
+<li><strong>TLS 是患者级标志物，还是切片选区的结果？</strong> <a href="https://doi.org/10.1038/s41467-024-52153-4">空间原文</a>显示结构组成与疗效相关。下一步可先在盲法病理标注的 TLS、邻近肿瘤和同切片远端区域比较，患者内汇总；对切片中可评估面积、坏死与平台做敏感性分析。再在未参与阈值选择的患者中检验预设阈值。不能把成千个 spot 当作独立治疗者。</li>
+<li><strong>病毒信号来自哪里？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/32686767/">Chen 等</a>分别发布人和病毒矩阵。只有经过条码对应、测序深度检查，并用配套病理或 EBER 原位结果对照，才能判断某区域的“少检出”是生物学差异还是捕获不足。一个炎症对照不足以估计人群诊断性能。</li>
+<li><strong>反应关联能支持选疗吗？</strong> <a href="https://doi.org/10.1038/s43018-026-01149-8">诱导化疗研究</a>不能把来源重叠的转录图谱算两次。先在独立治疗前队列固定模型和取样部位，按预定临床终点评估相对基线分期及血浆 EBV DNA 的增益；若要证明改变治疗能改善结局，还需比较相应治疗策略，而不是把治疗后信号倒作基线预测。</li>
+</ol>
 </main></body></html>
