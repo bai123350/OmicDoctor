@@ -1,0 +1,275 @@
+[
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "低负荷可以观察吗",
+    "summary": "GELF 将 193 名初诊低负荷 FL 患者分三组，比较延迟治疗与两种旧药策略；未见推迟治疗损害五年生存。结论受入组条件和当年治疗背景限制，不适用于器官受压者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9060552/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "单抗瞄准 CD20",
+    "summary": "166 名复发低级别或滤泡性淋巴瘤患者接受利妥昔单抗，意向治疗缓解率 48%。是混合人群的单臂活性信号，不能当作疗效排名。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9704735/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "FLIPI 分层",
+    "summary": "从 4,167 人的历史队列识别年龄、分期、血红蛋白、LDH、结区数五项风险。给出群体预后，不能据此单独决定是否马上治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15126323/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "旁观免疫细胞也携带信息",
+    "summary": "191 份未治 FL 组织表达谱的验证显示，肿瘤浸润免疫细胞的表达特征与生存相关。来源是既往治疗年代的组织，不能把预后相关解读为免疫治疗选择。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15548776/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "R-CVP 对比 CVP",
+    "summary": "初治进展期 FL 随机研究比较含与不含抗 CD20 的 CVP 方案；从抗体单药活性转为检验加入标准化疗的增量作用。2004 年在线，2005 年卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15494430/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "R-CVP 延长随访",
+    "summary": "延长追踪前述随机对照，进一步检验疾病控制和生存；并非另一批互相独立的新患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18662969/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "无易位也可以是 FL",
+    "summary": "184 人组织表达队列中有 17 名 t(14;18) 阴性；比较转录、拷贝数与另组免疫组化。阴性组并非简单等于“非 FL”。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19471018/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "FLIPI2 改用 PFS",
+    "summary": "前瞻登记 1,093 名新诊患者，选择其中 942 名接受抗淋巴瘤治疗者研究；纳入骨髓与 β₂ 微球蛋白等信息，不是对未治疗者的起治算法。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19652063/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "PRIMA：只随机应答者",
+    "summary": "诱导免疫化疗有缓解后比较两年抗体维持与观察，三年 PFS 74.9% 对 57.6%。初治无缓解者不属于这一随机人群；初报 2010 年在线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21176949/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "染色质调控改变",
+    "summary": "淋巴瘤测序研究发现多种组蛋白调控基因反复改变，为研究生发中心 B 细胞状态提供路径；突变出现不等于已有有效靶向治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21796119/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "转化的遗传分支",
+    "summary": "配对 FL 与转化后样本的遗传分析支持不同阶段可来自共同祖先克隆；即使是同一个人，也不宜预设所有转化都来自原标本的优势细胞群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24388756/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "Lugano 统一评估语言",
+    "summary": "把 FDG-PET 与五分尺度纳入适用淋巴瘤的分期/缓解标准，使残余体积与残余代谢可分别描述；不是给转化下组织诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25113753/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "低负荷：抗体或观察",
+    "summary": "无症状、非大包块患者被随机分配；早期利妥昔单抗可延后下一次治疗。不能把开始治疗时间与总生存混作同一结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24602760/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "FoRT 比较放疗强度",
+    "summary": "分配的是 614 个病灶而非 614 位独立患者，包含 FL 和边缘区淋巴瘤。4 Gy 在局部控制上未能证实非劣于 24 Gy；短疗程与根治意图须区分。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24572077/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "两年内进展识别高危",
+    "summary": "登记队列 588 人中 110 人在诊断后两年内进展，5 年生存低于参照组；另以 147 人验证。是在治疗后观察事件，不是基线已知属性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26124482/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "m7-FLIPI",
+    "summary": "151 例受 R-CHOP 者训练、107 例 R-CVP 者独立验证；将七个基因突变、FLIPI 和体能状态整合。不能用基因表达量替代基因型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26256760/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "GALLIUM 一线抗体策略",
+    "summary": "1,202 名既往未治 FL 随机比较两种抗体搭配化疗及后续维持，3 年 PFS 80.0% 对 73.3%；严重不良反应也需要比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28976863/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "23 基因表达预后评分",
+    "summary": "PRIMA 有 160 份组织被选作训练来源，149 份 RNA 达标，134 位随机患者用于筛选；另用 488 份 FFPE 验证。技术重复与独立验证是不同步骤。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29475724/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "PET 代谢反应",
+    "summary": "在 GALLIUM 有适用影像者中，完成诱导后的代谢反应与后续结局相关。不是又一个独立随机队列，也没有随机检验依据 PET 加药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30309758/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "RELEVANCE 一线 R²",
+    "summary": "1,030 人随机；R² 与抗体化疗在预设终点未显示优效。无显著差异不等于预先设计的非劣效或等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30184451/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "六个 FL 的细胞图谱",
+    "summary": "同 6 个原发肿瘤中共测量 34,188 个细胞，区分恶性亚群与浸润免疫细胞；在同批组织里用流式佐证。细胞数不是患者数，2018 年在线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30591526/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "AUGMENT 复发 R²",
+    "summary": "358 位 FL 或边缘区淋巴瘤患者随机，独立评审 PFS HR 0.46；在混合人群中对比的是 R² 和利妥昔单抗加安慰剂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30897038/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "PRIMA 长期结局",
+    "summary": "同一试验随访，中位 PFS 10.5 年对 4.1 年，两组十年 OS 均约 80%。时间更长并没有把 PFS 优势自动转化为 OS 优势。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31339826/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "EZH2 抑制早期活性",
+    "summary": "他泽司他单臂二期，突变组 31/45、野生型 19/54 缓解。两组非随机，既不能据此测出交互效应，也不能忽略 2026 年安全性撤市。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33035457/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "同人双结区不同克隆",
+    "summary": "10 人同步取两个结区，用 scRNA、BCR、TCR 和流式追踪。不同部位可有不同优势克隆；不是时间序列实验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33728464/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "局部控制持久性",
+    "summary": "FoRT 延长随访再次检验同一随机试验的靶区局部控制。较低放疗强度不等价，并不否定低剂量在合适姑息场景的价值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33539729/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "双抗招募 T 细胞",
+    "summary": "莫妥珠单抗在既往至少两线后 90 人单臂研究中 54 人完全缓解；需同时考虑 CRS。不能用单臂结果断言优于 CAR-T。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35803286/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "Treg 不只是一个簇",
+    "summary": "联合 CD4 单细胞、TCR、蛋白和功能检测，识别活化等状态。组织与扁桃体对照不同，bulk 预测亚群与临床预后相关不等于治疗靶点已被证明。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37695745/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "BTK 与 CD20 联合",
+    "summary": "ROSEWOOD 在至少两线后的 217 人中以 2:1 比较泽布替尼加奥妥珠单抗和奥妥珠单抗；美国加速批准依缓解及持续时间，不是单药标签。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zanubrutinib-relapsed-or-refractory-follicular-lymphoma"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "长期等待下次治疗",
+    "summary": "早期抗体/主动观察试验成熟分析，455 人、中位随访 14.7 年。15 年尚未开始新治疗比例：维持组 65%、诱导组 48%、观察组 34%。不是“15 年均无需任何治疗”。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40306831/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "FLIPI24 预测近期事件",
+    "summary": "用 10 个观察队列的 4,485 人建模，并在新队列及随机试验中外部验证。试验富集风险与证明治疗效应是不同问题。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41329901/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "inMIND 加抗 CD19",
+    "summary": "双盲研究 548 人随机，tafasitamab 加 R² 对安慰剂加 R²，研究者评估 PFS HR 0.43。美国组合标签不代表各地均获批。2025 年在线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41360064/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "EPCORE FL-1 加双抗",
+    "summary": "开放随机试验检查在 R² 上增加 epcoritamab 的增量疗效。FDA 审评的 488 人、PFS HR 0.21 与论文均指同一试验而不是独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41371238/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "基线血浆的预测极限",
+    "summary": "416 份 GALLIUM 基线血浆，MMPM 区分 POD24 的 AUC 为 0.69；非独立于试验主文，没有验证按阈值调整治疗可提高获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42021704/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "PET 影像组学",
+    "summary": "五中心 309 人中 55 例早进展。联合模型验证 AUC 0.797，低于训练 0.882；回顾性分层无法证明用于门诊决策能改善结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41870550/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "确认试验改变药物结论",
+    "summary": "美国联邦公报因确认性试验继发恶性肿瘤风险等原因，自 6 月 22 日撤销他泽司他批准。此为安全性和监管节点，不是另一次阳性试验。",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-06-22/html/2026-12367.htm"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "转化中的巨噬细胞和基质",
+    "summary": "正式多模态研究纳入 95 份 FL/转化 FL 标本；空间部分 5 份混合活检显示区域性差异，不能以此替代复活检。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42550967/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "欧洲新专病指南",
+    "summary": "EHA 10 月发布成人 FL 诊断、分期、负荷分层和复发管理建议，明确 PET 可辅助选取样点但不能取代组织学；与中国指导及地区标签分别使用。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13680546/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CELESTIMO 换抗体",
+    "summary": "12 月 15 日正式在线，404 位既往治疗者随机，莫妥珠单抗加来那度胺对 R² 的主要 PFS HR 0.70；安全性分析分母 203 与 195，不能把两个分母混用。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43192597/"
+  }
+]

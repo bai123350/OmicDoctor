@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **54/54** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **57/57** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,10 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [混合型肝细胞–胆管癌](combined-hepatocellular-cholangiocarcinoma/omics-research.md)
+- [滤泡性淋巴瘤](follicular-lymphoma/omics-research.md)
+- [胰腺神经内分泌肿瘤](pancreatic-neuroendocrine-tumors/omics-research.md)
 
 - [低级别浆液性卵巢癌](ovarian-low-grade-serous-carcinoma/omics-research.md)
 - [急性早幼粒细胞白血病](acute-promyelocytic-leukemia/omics-research.md)

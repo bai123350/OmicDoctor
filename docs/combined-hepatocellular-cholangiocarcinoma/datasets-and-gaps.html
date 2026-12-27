@@ -1,0 +1,83 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>混合型肝细胞–胆管癌｜可用数据集与研究空白</title><style>:root{color-scheme:light;font-family:system-ui,-apple-system,'Microsoft Yahei',sans-serif;background:#f2f5f9;color:#1b2e42}*{box-sizing:border-box}body{margin:0}main{max-width:1020px;margin:auto;background:white;padding:clamp(16px,4vw,50px);min-height:100vh;line-height:1.84;overflow-wrap:anywhere}h1,h2,h3{line-height:1.4;color:#163850}h1{font-size:clamp(1.7rem,3.3vw,2.6rem)}h2{margin-top:2.2rem;border-bottom:2px solid #dfe9f1;padding-bottom:.35rem}h3{margin-top:1.65rem}a{color:#165882;text-underline-offset:.17em}a:hover{color:#923e12}blockquote{border-left:4px solid #b67935;background:#fbf4e9;color:#52391f;margin:1rem 0;padding:.1rem 1rem}.scroller{display:block;width:100%;max-width:100%;overflow-x:auto}.scroller:focus{outline:2px solid #276495}.scroller img{max-width:none;height:auto;vertical-align:middle}table{border-collapse:collapse;min-width:620px;font-size:.95rem}td,th{border:1px solid #cad8e1;text-align:left;vertical-align:top;padding:.55rem .7rem}th{background:#e8f1f7}li{margin:.4rem 0}footer{margin-top:3em;border-top:1px solid #d3dce4;color:#42576b}figure{margin:1em 0}figcaption{font-size:.85em;color:#4d657b}img{max-width:100%;height:auto}.scroller>img{max-width:none}p img{vertical-align:middle}</style></head><body><main><h1 id="混合型肝细胞胆管癌可用数据集与研究空白">混合型肝细胞–胆管癌｜可用数据集与研究空白</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与读报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学与数据集</a> · <a href="datasets-and-gaps.html">数据集直达</a> · <a href="paper-discovery-timeline.html">发现时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<blockquote>
+<p>公开证据初版 · 2026-12-27 核查。用于理解论文和就诊沟通，未经临床个案评估，不是诊断或处方。</p>
+</blockquote>
+<h2 id="先定义问题再选择数据">先定义问题，再选择数据</h2>
+<p>“混合”可指同一结节两种形态，也可指过去论文中同一患者的两个独立结节。表达矩阵还有第三种“混合”：一个 bulk 标本甚至一个 Visium spot 中本就含多种细胞。<strong>组织混合、患者分组与测量混合不可互换。</strong> 先核病理定义，再核患者、病灶、区域、切片、文库和测量单元六级索引；只在独立患者层面验证泛化。<a href="https://pubmed.ncbi.nlm.nih.gov/29360137/">共识</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31130341/">2019 年组织与测序</a> · <a href="https://doi.org/10.1126/sciadv.abg3750">2021 年 Visium</a></p>
+<h2 id="可用数据集与实际访问层级">可用数据集与实际访问层级</h2>
+<div class="scroller" role="region" aria-label="可横向滚动的数据表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>入口及对应论文</th>
+<th>疾病、标本、平台与分母</th>
+<th>怎样用；限制在哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35306">GSE35306</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22696594/">PMID 22696594</a></td>
+<td>人切除肝肿瘤；GPL6244 表达芯片，20 混合癌、7 HCC、3 iCCA，30 个数组。三组都是肿瘤，不是 3 个正常肝。</td>
+<td>实读<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35306/matrix/GSE35306_series_matrix.txt.gz">处理矩阵</a>：33,297 个探针集行 × 30 列；样本记录说明为 RMA，第一行值含小数。CEL 原文件另列（未拉取）。适用芯片模型，不能当 UMI。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15765">GSE15765</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20395200/">PMID 20395200</a></td>
+<td>人、GPL571 芯片；70 HCC、13 胆管癌、7 混合型的组织表达；系列合计 90 份，独立供体和病灶配对需逐项查。</td>
+<td>实读<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15765/matrix/GSE15765_series_matrix.txt.gz">系列矩阵</a>：22,277 个探针集 × 90 份；如 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM395722">GSM395722</a> 标本来源为混合癌，其 description 使用较泛的 HCC 描述，分组不要只匹配这一列。不同平台先做探针注释，不可按行号合并。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290614">GSE290614</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40637792/">PMID 40637792</a></td>
+<td>人肝组织 bulk RNA；正常、HCC、iCCA 和三种 Notch 状态混合癌，6 组各 3 个记录；9 份混合癌测序不等于论文的全部 35 例。</td>
+<td>实读 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE290nnn/GSE290614/suppl/GSE290614_RAW.tar">TAR</a>：18 个压缩 TXT，去表头后每份 43,424 行、符号唯一、顺序一致，值均为非负整数。名叫 RAW.tar 但里面是处理过的 HTSeq 计数，不是 FASTQ；GENOME 为 GRCh38。Rep 和文件名不是供体 ID，生物学独立性与是否配对需核对。</td>
+</tr>
+<tr class="even">
+<td><a href="https://ega-archive.org/studies/EGAS00001003093">EGAS00001003093</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31130341/">Xue 2019</a></td>
+<td>人肝肿瘤/匹配非瘤；研究 133 位，历史分类纳入分离型。WGS <a href="https://ega-archive.org/datasets/EGAD00001005181">5181</a> 为 25 人 54 份；RNA <a href="https://ega-archive.org/datasets/EGAD00001005182">5182</a> 为 77 位混合癌的 97 份肿瘤另加 2 份 HCC；WES <a href="https://ega-archive.org/datasets/EGAD00001005183">5183</a> 为 121 人 291 份。</td>
+<td>EGA 受控，需申请；元数据与论文已核，不转存序列。模态分母可能重叠，严禁相加。拟做克隆比较须用同患者分区并以正常样本排除胚系，不用表达相似冒充克隆树。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000437">HRA000437</a> · <a href="https://doi.org/10.1126/sciadv.abg3750">2021 空间原文</a></td>
+<td>人，10x Visium 与同系列 WES；7 位原发肝癌（5 HCC、1 iCCA、1 混合癌），合计 21 张切片、84,823 spots。混合癌 cHC-1 有 N（非瘤区）、L（交界）、T（瘤内）三张。</td>
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/sampleDetail/HRS119120">HRS119120</a> 对应 cHC-1L 及个体 HRI077813；三张是同一人。原文给出 <a href="http://lifeome.net/software/stcancer">stCancer 工具</a>，作者<a href="http://lifeome.net/supp/livercancer-st/data.htm">处理数据入口</a>；本轮未验证全套坐标与矩阵下载，不称完成新分析。背景非瘤区非独立健康人；不要跨片连续拼接做邻居。</td>
+</tr>
+<tr class="even">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA002304">HRA002304</a>、<a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005348">HRA005348</a>、<a href="https://www.ebi.ac.uk/pride/archive/projects/PXD044778">PXD044778</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10661180/">Zhou 2023 全文</a></td>
+<td>同一研究的受控核酸数据及蛋白组入口。单细胞 P121–127 七位（3 iCCA、2 HCC、2 混合癌 P126/P127），肿瘤、癌旁及血液等；P126 另有转移淋巴结。27 份 scRNA/V(D)J 中，22 份围术期样本的 247,515 个细胞用于初始聚类；其中 96,770 个来自两位混合癌患者，非全是肿瘤细胞。</td>
+<td>新取的空间切片是另两位 P128（HCC）、P129（iCCA），共 5 份，<strong>不是混合癌空间样本</strong>。组织 bulk 多组学、蛋白组不是单细胞同细胞测量；补充数据 1 查标本映射，补充数据 2 查原图源数据。论文明确原始序列须申请、限非商业用途，本轮未下载；PRIDE 数据不能自动与细胞逐个配对。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>两个最小复核例子。</strong> GSE35306 的 HC1–HC20 是混合型标本，不应把前缀 HC 误作纯肝细胞癌；先按实际序列标题/来源重建三组再对照原文。GSE290614 的 GSM8818206 是 G2_3，G2 对应本研究的 Notch-responsive 状态。先以 GSM 对齐 sample table，用 count 文件第一列作为基因键；两个正常对照文件名含 N3_1/N3_2，不能凭名字猜是否同一供体。这里只核过文件与维度，未计算差异、未下载受控 FASTQ、未复现生存模型。<a href="https://pubmed.ncbi.nlm.nih.gov/22696594/">芯片原文</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40637792/">Notch 原文</a></p>
+<h2 id="当前研究空白缺失的证据是什么怎样验证">当前研究空白：缺失的证据是什么，怎样验证</h2>
+<div class="scroller" role="region" aria-label="可横向滚动的数据表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>现有观察及缺口</th>
+<th>可检验的问题、单位和对照</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>针芯会漏掉另一种成分；旧研究联合敏感度仍仅 60%。<a href="https://pubmed.ncbi.nlm.nih.gov/31544304/">诊断队列</a></td>
+<td>在接受切除且术前不确定的人群，用影像引导不同区域取材，与常规单区流程比较；切除病理作为参照，预先记录不足量、并发症和多少次改变治疗。按患者和中心留出，不能把同一肿瘤的针芯分到训练与测试。</td>
+</tr>
+<tr class="even">
+<td>混合癌直接 Visium 示例只有一位，而新图谱的空间环节来自别的组织型。<a href="https://doi.org/10.1126/sciadv.abg3750">空间</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37985711/">单细胞</a></td>
+<td>拟检验边缘细胞状态时，需多位现代定义混合癌，每人按同样病理规则标注两种成分、过渡区与邻近肝，保留切片内的空间结构并做患者层重复；纯 HCC、纯 iCCA 为单独比较。缺乏患者重复时仅描述个案。</td>
+</tr>
+<tr class="odd">
+<td>NOTCH 高表达、免疫高组与结局相关，未等同于该药有额外疗效。<a href="https://pubmed.ncbi.nlm.nih.gov/40637792/">Notch</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34785581/">免疫</a></td>
+<td>独立队列锁定表达阈值并盲读，分别比较预后与不同治疗的交互；按治疗前患者抽样，校正肝功能、分期、肝炎及血管侵犯。用相同基因划组后在原数据“验证”不足。</td>
+</tr>
+<tr class="even">
+<td>临床 panel 中“潜在可行动”不是接受治疗，更不是已获益；不同面板病例可能重叠。<a href="https://pubmed.ncbi.nlm.nih.gov/34476330/">2021 面板</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41564818/">2026 队列</a></td>
+<td>建立病理复核→DNA/RNA 确认→实际匹配用药→可评估患者→客观反应的分母链；与同线别可行标准方案对照。未核独立性之前不合并人次；报告未匹配原因、无可评价者与毒性。</td>
+</tr>
+<tr class="odd">
+<td>真实世界 GCD 研究按组织型比较同一治疗；EA2205 注册实际仅 4 人且无公开结果。<a href="https://pubmed.ncbi.nlm.nih.gov/42413329/">研究</a> · <a href="https://clinicaltrials.gov/study/NCT05211323">登记</a></td>
+<td>仍需以本病确诊患者为总体，比较治疗策略而非比较 HCC/CCA 名称；预设独立影像复评、PFS/OS、安全性与失访，分层考虑病理取材和肝功能。注册状态不能代替疗效。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>检索边界（2026-12-27）。</strong> 使用 cHCC-CCA、cHCC-ICC、combined hepatocellular cholangiocarcinoma、combined hepatocholangiocarcinoma、混合型肝细胞胆管癌等组合，回查 PubMed/Europe PMC 原文与文摘、期刊资料、国家指南、EASL、美国移植评审指导、ClinicalTrials.gov、GEO/EGA/GSA 与对应论文。不同年代的纳入条件已另标；不能到达受控原始文件的明确保留，未作系统综述或个体诊疗审查。</p>
+</main></body></html>

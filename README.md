@@ -6,6 +6,14 @@
 
 ## 疾病专题
 
+### 12 月 27 日新增专题
+
+- [混合型肝细胞–胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/combined-hepatocellular-cholangiocarcinoma/README.md)
+- [滤泡性淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/follicular-lymphoma/README.md)
+- [胰腺神经内分泌肿瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/pancreatic-neuroendocrine-tumors/README.md)
+- [成人慢性丙型肝炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-hepatitis-c/README.md)
+- [血脂异常](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/dyslipidemia/README.md)
+
 ### 12 月 26 日新增专题
 
 - [低级别浆液性卵巢癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-low-grade-serous-carcinoma/README.md)

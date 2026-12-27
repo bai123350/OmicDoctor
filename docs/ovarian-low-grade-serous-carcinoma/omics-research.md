@@ -37,6 +37,8 @@
 |[GSE314295：EM-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314295) · [示例 VOA-3723](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9392624)|12 个 LGSOC 来源细胞系＋2 个对照模型，14 个 GSM；公开启动子甲基化压缩 CSV，另有 SRA 入口。示例样本页可查建库描述，存放的启动子汇总值不等于每一条原始读段。|分析模型中启动子甲基化与表达的关系，结合[2026 实验原文](https://pubmed.ncbi.nlm.nih.gov/42138099/)中对部分模型的联合药物实验；体外选择性不是患者缓解率，不得把这组当独立临床验证。|
 |[2021 多组学模型原文](https://aacrjournals.org/cancerres/article/81/7/1681/670557/Multiomics-Characterization-of-Low-Grade-Serous)|14 个 LGSOC 模型的基因组、转录组和蛋白等分析，帮助追踪既有模型与检测条件。|可用于解释不同模型是否保留相应特征，不能以细胞系数替代患者数或直接预测个体用药。|
   
+补核 2026-12-27：GeoMx 连接键必须保留完整 DCC 文件名或 GSM。原发肿瘤上皮 GSM8782542 的文件为 GSM8782542_DSP-1001660011049-D-A12.dcc.gz（登记 69.4 KB）；转移组 GSM8782584 的文件为 GSM8782584_DSP-1001660011049-D-G06.dcc.gz（68.7 KB）。二者共用 DSP-1001660011049-D 技术前缀，不代表同一供体或确认配对。以完整名称和 GSM 建技术映射，再按原论文供体、标本、AOI 与区室表核配对。DCC 为带探针 RTS_ID 的计数，需 PKC；GSM 页面有 SRA 通用提示，与 Series 未提供原始数据的说明有张力，本轮未验证具体 SRR，不能称 FASTQ 可直接取得。新两张 DCC 仅核公开元数据，未下载、未重算差异。 [GSM8782542](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8782542) · [GSM8782584](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8782584)
+
 ## 当前研究空白：现有数据能看到什么，还看不到什么？
 
 1. **交界性肿瘤到底谁会进展？** 邻接取材支持部分病灶有共同来源，空间资料描画上皮和基质变化，但不能提供某位 SBT 患者未来的绝对风险。需要基线病理中央复核、长期随访，且同时纳入未进展者；不能只挑有配对癌灶的人来训练预后模型。[浸润/交界配对](https://pubmed.ncbi.nlm.nih.gov/25316818/) · [空间研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC12233949/)

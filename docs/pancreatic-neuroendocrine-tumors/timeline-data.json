@@ -1,0 +1,254 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "MEN1 家系定位",
+    "summary": "家系定位与测序在 15 个家系中的 14 位先证者找到变异；遗传性胰肠内分泌病从综合征走向分子检查，不能据此断言散发瘤都遗传。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9103196/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "前肠 TNM 提案",
+    "summary": "ENETS 提议以原发范围、淋巴结、远转和增殖指标记录前肠 NET，胰和胃/十二指肠均在其范围；这是当时待验证的分层提议。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16967267/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "回顾检验分期",
+    "summary": "单中心 202 个前肠 NET 中 131 个胰来源，TNM 与结局相关。不能将混合分母写成纯胰腺，也不移植旧版阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18506737/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "抗血管生成初筛",
+    "summary": "舒尼替尼二期 66 位接受治疗的胰源病例中 11 人客观缓解，与另 41 人类癌队列分列；缺少随机对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18612155/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "分期与增殖互补",
+    "summary": "274 位手术患者回顾性验证 TNM 与 Ki-67，各自有预后信息；历史分类含低分化病变，不用队列内探索的比例替换今日 WHO。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20305616/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "外显子发现路线",
+    "summary": "10 个发现样本再筛 58 个病例，MEN1、DAXX/ATRX 与部分 mTOR 通路改变提示与导管腺癌不同的遗传构成，未证明按突变选药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21252315/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "RADIANT-3",
+    "summary": "进展的低中级别晚期胰 NET 410 人，依维莫司比安慰剂延长 PFS（中位 11.0 vs 4.6 月）；设计允许交叉。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21306238/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "舒尼替尼三期",
+    "summary": "171 人随机，PFS 中位 11.4 vs 5.5 月；试验提前终止。不是与依维莫司头对头的比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21306237/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "端粒与染色体",
+    "summary": "双中心原发瘤以免疫染色与端粒检测关联 DAXX/ATRX 缺失、ALT 和不良结局，与先前测序研究分母、标志物和病例构成不同。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24148618/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "CLARINET 控瘤",
+    "summary": "204 位非功能性肠胰等原发 NET 随机；Ki-67 <10%、大多近期稳定，兰瑞肽延长 PFS。不能把混合总体当快进展胰 NET。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25014687/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "G3 不等于 NEC",
+    "summary": "33 个高等级困难病例中，单看形态会产生分类分歧；复核既往切片及辅助免疫表型可帮助区分分化良好 NET 进展与 NEC。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27259015/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "RADIANT-3 总生存",
+    "summary": "同一试验最终 OS 44.0 vs 37.7 月，P=.30；安慰剂组 85% 后续用开放依维莫司，不能从 PFS 直接推出 OS。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27621394/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "102 瘤全基因组",
+    "summary": "102 个原发瘤揭示染色质、DNA 修复、mTOR 与端粒维持等多条路线；胚系变异应区分于体细胞事件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28199314/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "ARX / PDX1 谱系",
+    "summary": "增强子与转录特征将部分非功能瘤联系到正常胰岛谱系；103 例结局分析中复发集中于特定表型，不同于验证选药标记。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31263286/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "SANET-p",
+    "summary": "中国 172 人随机，索凡替尼与安慰剂的研究者评估 PFS 为 10.9 vs 3.7 月，HR 0.49；试验中期提前停止。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32966810/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "一人五部位",
+    "summary": "同一位 G2 患者的多个原发部位、肝转移、正常肝和外周血，刻画细胞差异；另 30 例的临床组织验证不是 30 人发现图谱。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34671197/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "中国适应证公告",
+    "summary": "持有人 6 月 18 日公告中国药监部门完成晚期胰 NET 的注册批准、当时待发证；与 2020 年胰外适应证分开。公告不代替最新版中文说明书。",
+    "source": "https://www.sec.gov/Archives/edgar/data/1648257/000110465921083112/tm2119249d8_ex99-1.htm"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ASPEN 小瘤监测",
+    "summary": "前瞻观察 500 例无症状散发无功能小瘤，406 监测、94 手术；基线已不同，不是「观察等于手术」的随机证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35986682/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "E2211 化疗比较",
+    "summary": "144 人入组、主要分析 133 人；联合卡培他滨和替莫唑胺对替莫唑胺单药，中期 PFS 22.7 vs 14.4 月，最终 OS 差异未显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36260828/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "原发组织免疫信号",
+    "summary": "22 个原发瘤按有无转移比较 bulk 表达；另有组织及实验模型检验细胞募集，不是患者接受该实验组合的疗效证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36301668/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "功能综合征路径",
+    "summary": "ENETS 将症状与不适当的激素释放并列，分别讨论胰岛素瘤、胃泌素瘤等；免疫染色单独阳性不能作功能性诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37578384/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "无功能瘤路径",
+    "summary": "ENETS 将小瘤直径和主胰管扩张、切除范围、合并症放在同一决策路径。不是所有 1–2 cm 病变都应切或都应观察。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37877341/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "NETTER-2",
+    "summary": "新诊断较高 G2/G3 的 SSTR 阳性胃肠胰 NET 随机 226 人，镥 DOTATATE 联合长效奥曲肽 vs 高剂量奥曲肽，PFS 22.8 vs 8.5 月。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38851203/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "CABINET 双队列",
+    "summary": "既往治疗进展，两队列分列报告。论文胰腺 95 人中 PFS 13.8 vs 4.4 月，不混入 203 人的胰外队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39282913/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "无功能瘤细胞图谱",
+    "summary": "17 人、20 个标本的单细胞系列将细胞状态与分级、基因组不稳定分开描述。肝转移仅两份，不能用细胞数补足独立患者数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39310774/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 CACA 指南",
+    "summary": "2025 版更新包括胰腺在内的不同原发 NEN；先按分化、增殖与原发区分，再看具体部位推荐。",
+    "source": "https://doi.org/10.19401/j.cnki.1007-3639.2025.01.010"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "美国卡博替尼标签",
+    "summary": "FDA 公告胰队列 99 人，PFS 13.8 vs 3.3 月；批准适用于既往治疗的不可切除局晚或转移、分化良好、年龄 ≥12 岁者。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-cabozantinib-adults-and-pediatric-patients-12-years-age-and-older-pnet-and-epnet"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "SANET 合并随访",
+    "summary": "胰与胰外试验合并 OS 50.1 vs 46.8 月，HR 0.935，P=.6727；69% 安慰剂患者交叉或换药，不能用校正模型代替随机 OS。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40306120/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "ApoE 与血管尖端细胞",
+    "summary": "显微切割和单细胞资料连接肿瘤、内皮及间质，再做实验模型干预；GEO 同系列亦引 2024 研究，不是两套独立的单细胞队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40623046/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "SEQTOR 序贯比较",
+    "summary": "141 人随机比较两种顺序；主要终点经修改，首线 12 月无进展率未证差异，首线 STZ/5-FU 缩瘤率较高。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41337860/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "髓系谷氨酸与迁移",
+    "summary": "单核图谱联合转移模型和体外迁移，区分表达关联与实验功能；同一个案异时肝转移不能代表患者群体治疗响应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41849229/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "OCLURANDOM",
+    "summary": "既往治疗 SSTR 阳性转移胰 NET 的随机二期，12 月无进展率 33/41 vs 18/43；内部对照设计，晚期骨髓毒性仍值得关注。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42225102/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "COMPETE",
+    "summary": "309 位 SSTR 阳性进展 GEP-NET 患者随机，镥 edotreotide vs 依维莫司 PFS 23.9 vs 14.1 月；不是胰腺专属人群，不同于 DOTATATE。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42392118/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "分泌状态空间定位",
+    "summary": "38 个胰/小肠标本作多组学；19 份 Visium，4 份为同队列 Xenium 补测。分泌样状态与纤维血管区域相关，尚非细胞直接结合的证明。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42678737/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "空间可及性",
+    "summary": "15 名未治疗者，9 份单核、12 份空间 ATAC、6 份重叠；G3 仅 1 人，基序可及性不是药靶验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42926979/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "风险评分的验证边界",
+    "summary": "整合 Tuberin、免疫浸润、大小与 Ki-67 的研究发现预后关联；外部队列事件不足，未验证生存模型，不能更改临床分级。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43137868/"
+  }
+]

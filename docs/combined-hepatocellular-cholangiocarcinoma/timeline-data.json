@@ -1,0 +1,247 @@
+[
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "病理系列记录浸润",
+    "summary": "21 例跨年代病例描述双向分化、静脉侵犯及卫星灶。肝炎背景在这一地区较常见，但不能用这种入组条件估计总体发病风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9737569/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "从形态追问克隆",
+    "summary": "11 例显微切割比较中，8 例的两种区域有共享等位基因丢失，其余 3 例无相同丢失。旧广义定义含碰撞瘤，不能直接解释今天严格定义的所有混合癌。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11014564/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "切除与肝内复发",
+    "summary": "美国单中心 27 例，21 位切除；肝是常见复发部位，与东亚早期系列的慢性肝病构成不同。手术入选不是一般人群抽样。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11932907/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "原位与组织学对照",
+    "summary": "27 个肿瘤的形态、角蛋白和白蛋白 mRNA 原位检测比较；23 个可评估者中 22 个原位阳性。阳性支持肝源线索而不独立指定混合型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12170085/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "过渡区双标染色",
+    "summary": "12 例组织中观察到肝样和胆道相关蛋白的共表达，提示过渡表型。共表达是截面观察，不能据此回溯人肿瘤的祖细胞。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18184271/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "芯片比较胆管样程序",
+    "summary": "同平台比较 70 份 HCC、13 份胆管癌和 7 份混合型，识别 HCC 中的胆管样表达模式。表达相似不能把原有 HCC 病理改诊为 cHCC-CCA。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20395200/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "血供与介入反应",
+    "summary": "50 位不能切除者接受 TACE，富血供与乏血供瘤表现不同。作者“反应”包括部分稳定伴显著坏死者，不等同 RECIST 客观缓解。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20308463/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "Wnt/TGFβ 转录特征",
+    "summary": "20 份混合癌芯片同 7 份 HCC、3 份胆管癌比较，看到祖细胞与间质相关程序。不同细胞混合贡献无法由 bulk 定位。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22696594/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "癌旁反应也有信息",
+    "summary": "80 位历史病例含 70 位意向根治切除者；非癌肝导管反应中的增殖指标关联结局。背景肝病的贡献不等于肿瘤细胞的因果通路。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22684921/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "手术队列分层",
+    "summary": "113 例旧 Allen C 型中 103 位行切除，与同期手术 HCC/iCCA 比较。阶段和根治性与结局相关，非随机治疗对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22451237/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "肝炎背景下的表型",
+    "summary": "对 68 例乙肝相关病例重新评价过渡区；同样的祖细胞样外观可以来自细胞起源或去分化，研究没有直接区分两者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29270746/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "诊断回到同一肿块",
+    "summary": "国际病理共识要求以形态为本、免疫组化支持。独立双原发或仅免疫标志交叉表达不能纳入，旧系列需重审。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29360137/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "晚期化疗小队列",
+    "summary": "36 位不可切除者的一线分组不平衡，含铂方案组与索拉非尼组生存存在差异，但后者仅 5 人；不能当随机比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29856900/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "分区测序看共享改变",
+    "summary": "20 例中 9 例两种组织分别测序。共享的 TERT 改变与局部扩增提示树干/分支不同；小样本未发现某突变不代表本病罕见至零。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30690729/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "多组学厘清旧分类",
+    "summary": "133 例以 DNA、RNA 等追踪组织分类及克隆，combined/mixed 类支持同克隆，separate 类有不同来源。不可把两个结节的历史病例机械带入单结节队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31130341/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "影像联合活检",
+    "summary": "21 位切除证实混合癌中首次穿刺仅诊出 8 位；影像或活检其一提示时的敏感度 60%、特异度 82%。强调病灶内异质性而非自诊公式。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31544304/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "移植的选择效应",
+    "summary": "跨中心比较中，Milan 范围内接受移植的 67 位混合癌者总体生存接近 HCC 比较者，但五年复发更多；回顾性入组不等于一般适应证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33316425/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "面板分型不等于用药",
+    "summary": "73 位混合癌的临床面板中 24.6% 有潜在靶点；用分子特征分成 HCC 样、CCA 样等。没有证明据此分药能改善患者结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34476330/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "免疫高低两型",
+    "summary": "96 人组织研究联合免疫表达与染色得到免疫高/低两组。高组含免疫激活与免疫抑制特征；预后关联不是免疫药效预测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34785581/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "三张空间切片同一人",
+    "summary": "七位肝癌 21 张切片中只有一位 cHC，贡献 N/L/T 三处。位置可回答交界区长什么样，不足以估算混合癌人群中有多普遍。",
+    "source": "https://doi.org/10.1126/sciadv.abg3750"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "系统治疗组间未显著",
+    "summary": "韩国 99 位晚期患者按一线索拉非尼与细胞毒药物分组，生存差异未显著。小队列方向与其他系列不齐，不能当作等效试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33548073/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "炎症与来源的小鼠证据",
+    "summary": "谱系追踪结合 IL-6 干预，在特定慢性炎症模型中观察到祖细胞贡献。干预证据来自小鼠，而非已证实的人体治疗路线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35988690/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "两位混合癌的单细胞图谱",
+    "summary": "七位单细胞供体中 P126、P127 为混合癌；空间测量来自另外两位 HCC/iCCA 患者。此文不能作为同患者混合癌空间验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37985711/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "联合免疫抗血管治疗",
+    "summary": "七中心回顾研究 16 位，初治 9 人中 3 例部分缓解；全队列出现 2 例严重消化道出血。不同线别不可合并为一线获益率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38059651/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "欧洲罕见肝癌立场",
+    "summary": "EASL 将诊断、可切除与晚期治疗置于特定罕见原发肝癌框架；梳理证据缺口，未提供可以普遍替代 HCC 或 iCCA 试验的人群数据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39289102/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "NOTCH 反应状态",
+    "summary": "组织免疫研究与 RNA 子集区分三种状态，高 NOTCH1/HES5 组提示侵袭性。表达分型仍无前瞻治疗交互验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40637792/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "美国例外分评审",
+    "summary": "OPTN 指导文件列出小、孤立、不可切除且持续稳定的特定患者，可考虑提交 MELD 例外分；评审不是自动入列或跨国通用规则。",
+    "source": "https://optn.transplant.hrsa.gov/media/cv4boigu/nlrb-guidance-adult-transplant-oncology-feb-2025.pdf#page=7"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "基因面板扩大至150人",
+    "summary": "与 2,372 个 HCC 患者的标本比较，150 位混合癌中可见 IDH1/2、FGFR2 改变。潜在匹配率不是实际给药率，更不是缓解率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41564818/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "类器官模拟异质性",
+    "summary": "11 位原发肝癌供体的类器官中 3 位混合癌；药物作用于培养模型。未证实按此方法分配药物可改善患者生存。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41838232/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "线粒体与两种形态",
+    "summary": "模型中线粒体融合及氧化应激与肝样、胆管样分化方向相关；人标本有对应差异，因果干预不在人群中完成。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42048452/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "切片表型与预后",
+    "summary": "109 位手术者数字切片分析，留出测试集 C-index 0.720（临床模型 0.678）。这不是外部临床效用验证，更非小活检诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43071999/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "显微灶界定复发风险",
+    "summary": "310 位意向根治切除患者中，149 位检出显微肿瘤灶；结局与数量、分布及组织学相关，不能由此规定个人切缘。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42434253/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "同方案、不同组织型",
+    "summary": "台湾多中心正式论文 21 位混合癌对 154 位 CCA，都接受 GCD；匹配前后未见显著生存差。不是 GCD 对化疗的比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42413329/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "前瞻试验尚无结果",
+    "summary": "美国 EA2205 随机 II 期注册更新：实际入组 4，非招募，未发布结果。研究的是加贝伐珠单抗的边际效应，不是所有免疫治疗有效。",
+    "source": "https://clinicaltrials.gov/study/NCT05211323"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "重读术后独立风险",
+    "summary": "11 个旧切除队列、1,286 人重新汇总，优先调整后估计，淋巴结转移及血管侵犯与预后不佳关联；没有新增一批独立患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43050982/"
+  }
+]

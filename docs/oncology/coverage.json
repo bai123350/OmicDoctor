@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-26",
+  "revision": "2026-12-27",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -19,7 +19,7 @@
     },
     {
       "name": "肝胆胰与腹膜",
-      "scope": "首版 6；研究补充 0；待写 3"
+      "scope": "首版 7；研究补充 0；待写 2"
     },
     {
       "name": "消化道",
@@ -43,7 +43,7 @@
     },
     {
       "name": "内分泌与神经内分泌",
-      "scope": "首版 3；研究补充 0；待写 5"
+      "scope": "首版 4；研究补充 0；待写 4"
     },
     {
       "name": "眼与中枢神经",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 8；研究补充 0；待写 12"
+      "scope": "首版 9；研究补充 0；待写 11"
     },
     {
       "name": "儿童特有路径",
@@ -1015,6 +1015,61 @@
       "omics": "docs/basal-cell-carcinoma/omics-research.md",
       "timeline": "docs/basal-cell-carcinoma/paper-discovery-timeline.md",
       "status": "evidence-draft"
+    },
+    {
+      "slug": "combined-hepatocellular-cholangiocarcinoma",
+      "title": "混合型肝细胞–胆管癌",
+      "language": "zh-CN",
+      "directory": "docs/combined-hepatocellular-cholangiocarcinoma/",
+      "guide": "docs/combined-hepatocellular-cholangiocarcinoma/complete-guide.md",
+      "biomarkers": "docs/combined-hepatocellular-cholangiocarcinoma/biomarker-research.md",
+      "omics": "docs/combined-hepatocellular-cholangiocarcinoma/omics-research.md",
+      "timeline": "docs/combined-hepatocellular-cholangiocarcinoma/paper-discovery-timeline.md",
+      "milestones": 35,
+      "status": "evidence-draft",
+      "aliases": [
+        "cHCC-CCA",
+        "combined hepatocellular cholangiocarcinoma",
+        "混合型肝癌"
+      ],
+      "offline_path": "docs/combined-hepatocellular-cholangiocarcinoma/index.html"
+    },
+    {
+      "slug": "follicular-lymphoma",
+      "title": "滤泡性淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/follicular-lymphoma/",
+      "guide": "docs/follicular-lymphoma/complete-guide.md",
+      "biomarkers": "docs/follicular-lymphoma/biomarker-research.md",
+      "omics": "docs/follicular-lymphoma/omics-research.md",
+      "timeline": "docs/follicular-lymphoma/paper-discovery-timeline.md",
+      "milestones": 39,
+      "status": "evidence-draft",
+      "aliases": [
+        "FL",
+        "follicular lymphoma",
+        "滤泡淋巴瘤"
+      ],
+      "offline_path": "docs/follicular-lymphoma/index.html"
+    },
+    {
+      "slug": "pancreatic-neuroendocrine-tumors",
+      "title": "胰腺神经内分泌肿瘤",
+      "language": "zh-CN",
+      "directory": "docs/pancreatic-neuroendocrine-tumors/",
+      "guide": "docs/pancreatic-neuroendocrine-tumors/complete-guide.md",
+      "biomarkers": "docs/pancreatic-neuroendocrine-tumors/biomarker-research.md",
+      "omics": "docs/pancreatic-neuroendocrine-tumors/omics-research.md",
+      "timeline": "docs/pancreatic-neuroendocrine-tumors/paper-discovery-timeline.md",
+      "milestones": 36,
+      "status": "evidence-draft",
+      "aliases": [
+        "pNET",
+        "PanNET",
+        "pancreatic neuroendocrine tumor",
+        "胰腺NET"
+      ],
+      "offline_path": "docs/pancreatic-neuroendocrine-tumors/index.html"
     }
   ],
   "research_supplements": [
@@ -1075,11 +1130,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 53,
-    "evidence_milestones": 1154,
+    "first_version_topics": 56,
+    "evidence_milestones": 1264,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 66
+    "planned_topics": 63
   },
   "topic_inventory": [
     {
@@ -1184,7 +1239,8 @@
         {
           "slug": "combined-hepatocellular-cholangiocarcinoma",
           "title": "混合型肝细胞–胆管癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/combined-hepatocellular-cholangiocarcinoma/README.md"
         },
         {
           "slug": "ampullary-cancer",
@@ -1494,7 +1550,8 @@
         {
           "slug": "pancreatic-neuroendocrine-tumors",
           "title": "胰腺神经内分泌肿瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/pancreatic-neuroendocrine-tumors/README.md"
         },
         {
           "slug": "gastrointestinal-neuroendocrine-neoplasms",
@@ -1679,7 +1736,8 @@
         {
           "slug": "follicular-lymphoma",
           "title": "滤泡性淋巴瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/follicular-lymphoma/README.md"
         },
         {
           "slug": "mantle-cell-lymphoma",
