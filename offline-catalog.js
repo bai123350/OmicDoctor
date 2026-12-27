@@ -674,6 +674,29 @@ const offlineDiseaseTopics = [
       "第1组肺动脉高压"
     ],
     "topicPath": "docs/pulmonary-arterial-hypertension/index.html"
+  },
+  {
+    "id": "chronic-hepatitis-c",
+    "name": "成人慢性丙型肝炎",
+    "aliases": [
+      "HCV",
+      "慢性丙型肝炎",
+      "丙肝",
+      "chronic hepatitis C"
+    ],
+    "topicPath": "docs/chronic-hepatitis-c/index.html"
+  },
+  {
+    "id": "dyslipidemia",
+    "name": "血脂异常",
+    "aliases": [
+      "dyslipidemia",
+      "高脂血症",
+      "LDL-C",
+      "高胆固醇血症",
+      "高甘油三酯血症"
+    ],
+    "topicPath": "docs/dyslipidemia/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

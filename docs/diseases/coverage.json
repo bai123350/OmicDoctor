@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-26",
+  "review_date": "2026-12-27",
   "status": "evidence-draft",
   "topics": [
     {
@@ -68,7 +68,7 @@
       "slug": "ischemic-stroke",
       "title": "缺血性卒中（脑梗死）",
       "path": "docs/ischemic-stroke/README.md",
-      "milestones": 11,
+      "milestones": 12,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/ischemic-stroke/index.html",
       "aliases": [
@@ -135,7 +135,7 @@
       "slug": "obstructive-sleep-apnea",
       "title": "成人阻塞性睡眠呼吸暂停（OSA）",
       "path": "docs/obstructive-sleep-apnea/README.md",
-      "milestones": 18,
+      "milestones": 19,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/obstructive-sleep-apnea/index.html",
       "aliases": [
@@ -735,7 +735,7 @@
       "slug": "idiopathic-pulmonary-fibrosis",
       "title": "特发性肺纤维化（IPF）",
       "path": "docs/idiopathic-pulmonary-fibrosis/README.md",
-      "milestones": 24,
+      "milestones": 25,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/idiopathic-pulmonary-fibrosis/index.html",
       "aliases": [
@@ -831,6 +831,35 @@
         "成人动脉性肺动脉高压",
         "WHO第1组肺动脉高压",
         "第1组肺动脉高压"
+      ]
+    },
+    {
+      "slug": "chronic-hepatitis-c",
+      "title": "成人慢性丙型肝炎",
+      "path": "docs/chronic-hepatitis-c/README.md",
+      "milestones": 31,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-hepatitis-c/index.html",
+      "aliases": [
+        "HCV",
+        "慢性丙型肝炎",
+        "丙肝",
+        "chronic hepatitis C"
+      ]
+    },
+    {
+      "slug": "dyslipidemia",
+      "title": "血脂异常",
+      "path": "docs/dyslipidemia/README.md",
+      "milestones": 38,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/dyslipidemia/index.html",
+      "aliases": [
+        "dyslipidemia",
+        "高脂血症",
+        "LDL-C",
+        "高胆固醇血症",
+        "高甘油三酯血症"
       ]
     }
   ]

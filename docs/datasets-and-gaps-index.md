@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-本草稿分支多组学正文已补 **36/52** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+本草稿分支多组学正文已补 **42/54** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -8,6 +8,13 @@
 - 空白注明是哪一层待证实：独立重复、时间方向、原位定位、因果、临床增益；提供判别这些解释的队列、对照和统计单位。不能靠细胞数、公开协议或同队列二次分析冒充验证。
 
 ## 已补
+
+- [成人慢性丙型肝炎](chronic-hepatitis-c/omics-research.md)
+- [血脂异常](dyslipidemia/omics-research.md)
+- [慢性冠脉综合征（稳定期冠心病）](chronic-coronary-syndrome/omics-research.md)
+- [缺血性卒中（脑梗死）](ischemic-stroke/omics-research.md)
+- [心房颤动（房颤）](atrial-fibrillation/omics-research.md)
+- [成人阻塞性睡眠呼吸暂停（OSA）](obstructive-sleep-apnea/omics-research.md)
 
 - [男性雄激素性脱发](male-androgenetic-alopecia/omics-research.md)
 - [成人第1组肺动脉高压（PAH）](pulmonary-arterial-hypertension/omics-research.md)
@@ -58,10 +65,6 @@
 
 ## 待逐专题核查
 
-- 慢性冠脉综合征（稳定期冠心病）
-- 缺血性卒中（脑梗死）
-- 心房颤动（房颤）
-- 成人阻塞性睡眠呼吸暂停（OSA）
 - 心力衰竭（心衰）
 - 偏头痛
 - 成人肥胖症

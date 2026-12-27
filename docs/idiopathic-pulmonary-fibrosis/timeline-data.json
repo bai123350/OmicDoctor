@@ -166,5 +166,12 @@
     "title": "同是那米司特，生存与肺功能必须分别解读",
     "summary": "FIBRONEER 两项目的生存汇总分析含 IPF 与非 IPF 的 PPF，不能当独立 IPF 生存验证。IPF 全随访中关键复合终点未达显著，单独 IPF 的死亡风险比区间也跨 1。",
     "source": "https://pubmed.ncbi.nlm.nih.gov/42532543/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "PLPPR4：纤维化肺的上调信号可能是代偿性保护",
+    "summary": "Park 与 Joo 汇总 13 个既有整肺队列（病组含 IPF、UIP 或 ILD），探索性筛选后 PLPPR4 合并 log2FC 1.51（95% CI 1.20–1.82）；复用 GSE135893 等单细胞图谱定位间质状态。细胞系敲低加重促纤维化反应，HDAC1/SP1 为候选上游模型；未证明患者体内因果或治疗获益。",
+    "source": "https://www.nature.com/articles/s12276-026-01908-8"
   }
 ]

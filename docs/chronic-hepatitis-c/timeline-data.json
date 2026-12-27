@@ -1,0 +1,219 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "自然史与瘢痕",
+    "summary": "2,235 名患者的组织学分期与估计感染时间揭示纤维化进展不均一。混合来源队列的平均速度不是个体时钟。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9121257/"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "联合干扰素时代",
+    "summary": "两种疗程的干扰素加利巴韦林与 48 周干扰素单药相比：SVR24 分别为 119/277（联合48周）、97/277（联合24周）、53/278（单药）。当时的终点是停药后24周，不能直接与现代试验作头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9807989/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "长效干扰素",
+    "summary": "1,530 人试验，较高剂量聚乙二醇干扰素组合 274/511 达 SVR24；另两组为 244/514、235/505。历史获益不意味着今日应优先注射治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11583749/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "联合治疗的比较",
+    "summary": "1,121 位随机且至少接受一次给药的患者，三组 SVR24 为 56%、44%、29%，历史证据显示联合方案比单用聚乙二醇干扰素更有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12324553/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "APRI 与活检",
+    "summary": "192 人训练、78 人按时间顺序验证，用 AST 和血小板估计纤维化，验证集中肝硬化判别 AUROC 0.94；不能查出是否仍有 HCV。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12883497/"
+  },
+  {
+    "year": 2005,
+    "lane": "up",
+    "title": "弹性成像对照",
+    "summary": "183 人同日肝活检、瞬时弹性与血液评分比较，F4 的弹性 AUROC 0.95；不能将所有病因和设备套用原截值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15685546/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "FIB-4 的来源",
+    "summary": "832 位 HIV/HCV 合并感染者的回顾分析，以年龄、AST、ALT、血小板近似活检纤维化分层，并非从一般人群筛查推导。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16729309/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "宿主遗传与应答",
+    "summary": "IL28B 区域遗传标记与干扰素治疗的应答关联。关联依赖治疗背景；它不是今日用 DAA 的准入指标。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19684573/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "移植后的组织信号",
+    "summary": "57 名移植受者贡献 111 份纵向活检，组织表达与后续严重肝损伤有关；重复标本及混合参照不能充当新受试者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22278598/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "SVR 与长期生存",
+    "summary": "530 位进展期纤维化患者中位随访 8.4 年，干扰素后 SVR 与全因死亡较少相关（调整 HR 0.26）。这是观察性应答分层，不是随机分配治愈。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23268517/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "早期硬化的表达签名",
+    "summary": "意大利 216 位早期丙肝肝硬化患者中位随访 10 年；186 基因签名分层与肝癌及失代偿有关。尚非证实改变随访能获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23333348/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "外部人群的检验",
+    "summary": "在原意大利 216 人基础上组合表达、胆红素、血小板，美国 145 人独立检验。不能把重复训练队列另算一次验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25143343/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "ION-1 全口服",
+    "summary": "865 位初治基因1型患者随机接受四种方案；各组 SVR12 97%–99%。其他基因型不在试验范围。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24725239/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "ASTRAL-1",
+    "summary": "SOF/VEL 治疗组 618/624 达 SVR12，涉及基因 1/2/4/5/6 型；基因 5 型直接进活性组，未纳入基因 3 型或失代偿人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26571066/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "失代偿不能混算",
+    "summary": "ASTRAL-4 入组筛选 Child-Pugh B，267 名受治者，三组 SVR12 分别 83%、94%、86%。不是对所有晚期肝病保证治愈。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26569658/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "严重肾病亚组",
+    "summary": "EXPEDITION-4 单臂试验纳入 104 位 CKD 4–5 期、肝病代偿的患者，102 人达到 SVR12；未提供失代偿肝病中的同等证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29020583/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "SIMPLIFY 服务人群",
+    "summary": "近期有注射药物使用的 103 位受试者中，100 人完成疗程、97 人达到 SVR12，未见病毒学失败；再感染与复发、失访是不同结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29310928/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "肝外反应的终点",
+    "summary": "148 位有症状冷球蛋白血症性血管炎患者的多中心队列区分病毒学、血液学和器官临床反应；神经、皮肤、肾脏症状不能靠同一个 RNA 数值评分。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29857143/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "DAA 与临床结局",
+    "summary": "法国前瞻队列分析 9,895 人；调整后 DAA 暴露与较低全因死亡及新发 HCC 风险有关；随时间变化的治疗暴露和治疗选择需建模。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30765123/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "治愈后肝癌风险",
+    "summary": "VA 队列 48,135 名已获 SVR 者；治前肝硬化且接受 DAA 的 9,784 人中，较高 FIB-4 对应更高 HCC 年发生率。长达十年的结论不能当作所有 DAA 患者均已随访十年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31356807/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国可洛派韦获批",
+    "summary": "中国批准可洛派韦联用索磷布韦治疗指定基因型（1/2/3/6）成人慢性感染，初治或干扰素经治，可伴代偿性肝硬化；不是失代偿授权。",
+    "source": "https://yjj.sh.gov.cn/ypjgyw/20200214/3e05136462d4417aa32c211497269e14.html"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "CD8 免疫印记",
+    "summary": "单细胞分析在病毒清除后仍观察到部分记忆样特异性 T 细胞保留耗竭相关分子印记；GEO 纵向对照只来自 2 人，不能当作大人群预后检验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33398179/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "MINMON 简化监测",
+    "summary": "38 个地点纳入 400 人，399 人启动，379 人达 SVR；失访按失败处理。多国单臂试验支持部分患者简化管理，不意味着可跳过治愈确认或复杂人群安全评估。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35026142/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国指南更新",
+    "summary": "中国两学会更新泛基因型抗病毒策略、筛查与监测路径，并区分进展期纤维化、肝硬化的后续风险；学会指南不是对单个药物的监管说明书。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36891719/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "肝髓系单细胞图谱",
+    "summary": "非肝硬化的 23 人中有 18 人行 scRNA-seq，7 人另有 PBMC；治愈前后髓系亚群及表达改变，不能外推到所有硬化或肝癌患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36972796/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "组织甲基化",
+    "summary": "SVR 后 21 位无 HCC 与 28 位有 HCC 的比较指向 TMEM164；组织关联和模型验证不能替代在无癌人群中的前瞻性临床检验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37146715/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "远程照护的随机检验",
+    "summary": "纽约 12 个治疗点阶梯式簇随机试验 602 人，专科远程协同与异地转诊比较。意向性治愈率 90.3% 与 39.4%，受益来自服务路径而非新药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38568601/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "硬化疗后长期分层",
+    "summary": "欧洲 15 中心 2,335 名获治愈的代偿性进展期肝病患者，中位 6 年发生 84 次首次失代偿、183 例新发 HCC。2024 在线、2025 卷期，两终点分别建模。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39817915/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "急诊筛查随机试验",
+    "summary": "美国三个城市急诊的 DETECT Hep C 试验，非定向筛查与风险定向策略分别新发现 154、115 例；发现更多不等于接入治疗更多，两组确诊者实现 SVR12 的比例均不足一成。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40632510/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "西北真实世界",
+    "summary": "12 中心前瞻研究 209 人启动可洛派韦联合索磷布韦，170 人完成疗程；疗后可评估者 128/129 达 SVR12。剩余未测者不等于治愈或失败。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42159424/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "云南诊疗连续性",
+    "summary": "143,959 位 HIV 感染者的省级数据链接；RNA 阳性者中 85.0% 启动 DAA，完成疗后评估者中 99.1% 达 SVR。两项比例的分母不同，非普通成人患病率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42813846/"
+  }
+]

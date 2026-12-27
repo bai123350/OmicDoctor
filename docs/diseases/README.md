@@ -9,12 +9,12 @@
 - [2 型糖尿病](../type-2-diabetes/README.md)：成人非妊娠 2 型糖尿病；1 型、妊娠期、单基因和胰腺疾病相关糖尿病另列。（13 个时间线节点）
 - [慢性肾脏病](../chronic-kidney-disease/README.md)：成人 CKD 总览。病因特异的肾小球病、遗传病、儿童和移植另列。（13 个时间线节点）
 - [慢性冠脉综合征（稳定期冠心病）](../chronic-coronary-syndrome/README.md)：成人稳定期冠脉病、心绞痛与冠脉微血管或痉挛相关症状；不作急性胸痛分诊工具。（12 个时间线节点）
-- [缺血性卒中（脑梗死）](../ischemic-stroke/README.md)：成人缺血性卒中，覆盖急性识别、诊断、再灌注与二级预防；不涵盖脑出血治疗。（11 个时间线节点）
+- [缺血性卒中（脑梗死）](../ischemic-stroke/README.md)：成人缺血性卒中，覆盖急性识别、诊断、再灌注与二级预防；不涵盖脑出血治疗。（12 个时间线节点）
 - [慢性阻塞性肺疾病（慢阻肺）](../copd/README.md)：成人 COPD；区分肺功能确诊、加重风险与研究表型。（17 个时间线节点）
 - [哮喘](../asthma/README.md)：成人哮喘诊疗为主，明确与慢阻肺以及儿童阈值的边界。（18 个时间线节点）
 - [代谢相关脂肪性肝病（MASLD／MASH）](../masld-mash/README.md)：成人 MASLD 谱系；MASH 是其中的炎症亚型，不另计一病。（15 个时间线节点）
 - [心房颤动（房颤）](../atrial-fibrillation/README.md)：成人房颤；心电确认、卒中预防、症状管理与组学证据。（22 个时间线节点）
-- [成人阻塞性睡眠呼吸暂停（OSA）](../obstructive-sleep-apnea/README.md)：成人 OSA；区分家庭监测、睡眠中心确诊与血氧。（18 个时间线节点）
+- [成人阻塞性睡眠呼吸暂停（OSA）](../obstructive-sleep-apnea/README.md)：成人 OSA；区分家庭监测、睡眠中心确诊与血氧。（19 个时间线节点）
 
 
 
@@ -62,7 +62,7 @@
 
 - [下肢深静脉血栓形成](../deep-vein-thrombosis/README.md)：小腿肿痛、D-二聚体升高、静脉内有回声是三种不同的信息。沿着「症状与诱因 → 验前概率 → 是否需要成像 → 确认血栓位置 → 权衡复发和出血 → 观察长期静脉功能」阅读，再回看哪些血液和静脉壁分子发现仍属研究。（22 个时间线节点）
 
-- [特发性肺纤维化（IPF）](../idiopathic-pulmonary-fibrosis/README.md)：从走路气短和 UIP 影像，到抗纤维化治疗、肺泡空间生态与可复用人肺数据。（24 个时间线节点）
+- [特发性肺纤维化（IPF）](../idiopathic-pulmonary-fibrosis/README.md)：从走路气短和 UIP 影像，到抗纤维化治疗、肺泡空间生态与可复用人肺数据。（25 个时间线节点）
 
 - [糖尿病视网膜病变（DR）](../diabetic-retinopathy/README.md)：从眼底分级与黄斑水肿，到激光、注射、手术及人视网膜单细胞与多组学。（24 个时间线节点）
 
@@ -72,11 +72,19 @@
 - [男性雄激素性脱发](../male-androgenetic-alopecia/README.md)：以成年男性 AGA 为主，与斑秃、休止期脱发及瘢痕性脱发区分。（26 个时间线节点）
 - [成人第1组肺动脉高压（PAH）](../pulmonary-arterial-hypertension/README.md)：成人第1组 PAH，区别其他 PH 组及体循环高血压。（34 个时间线节点）
 
+- [成人慢性丙型肝炎](../chronic-hepatitis-c/README.md)：病毒 RNA 确认、肝纤维化、抗病毒与治愈后监测。（31 个时间线节点）
+- [血脂异常](../dyslipidemia/README.md)：脂质代谢、心血管风险分层、治疗与遗传组学。（38 个时间线节点）
+
 ## 更新规则
 
 新增主题与回查既有主题并行。增量检索至少记录数据库、检索日期、关键词与覆盖日期范围；按 DOI/PMID 或注册号去重。临床推荐以本地区官方指南或监管标签为先，研究数据优先链接 PubMed 原文、试验注册、GEO 等；预印本、观察性关联、动物实验、试验代理终点与临床应用分开标注。新证据放回原小节与时间线；更正与撤回保留变更说明。未核实的候选不占计数。知乎等二手页面仅用作检索线索，不作临床结论的唯一依据。
 
 ## 本轮新增
+
+- [成人慢性丙型肝炎](../chronic-hepatitis-c/README.md)：31 个证据节点。
+- [血脂异常](../dyslipidemia/README.md)：38 个证据节点。
+
+### 上一轮（12 月 26 日）
 
 - [男性雄激素性脱发](../male-androgenetic-alopecia/README.md)：26 个证据节点。
 - [成人第1组肺动脉高压（PAH）](../pulmonary-arterial-hypertension/README.md)：34 个证据节点。
@@ -88,7 +96,7 @@
 
 ### 上一轮（12 月 24 日）
 
-- [特发性肺纤维化（IPF）](../idiopathic-pulmonary-fibrosis/README.md)：24 个证据节点。
+- [特发性肺纤维化（IPF）](../idiopathic-pulmonary-fibrosis/README.md)：25 个证据节点。
 - [糖尿病视网膜病变（DR）](../diabetic-retinopathy/README.md)：24 个证据节点。
 
 ### 上一轮（12 月 23 日）

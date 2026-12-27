@@ -124,5 +124,12 @@
     "title": "中国成人 OSA 诊治指南（2025）",
     "summary": "2026-03-12 出版，年份与名称区分",
     "source": "https://pubmed.ncbi.nlm.nih.gov/41820035/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "卒中后单夜 APAP 判别",
+    "summary": "Sleep SMART 诊断子研究：17 个中心 264 人，以 HSAT 为参照，单夜 APAP 残余 AHI 或中位压力组合的 AUC 为 0.52（95% CI 0.44–0.60）；非治疗结局。",
+    "source": "https://doi.org/10.1093/sleepadvances/zpag144"
   }
 ]

@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向时间线](paper-discovery-timeline.md) · [分类总目录](../diseases/README.md)
 
-> 证据草稿，核对 2026-12-24。成人特发性肺纤维化；区分 UIP 形态、继发性纤维化型 ILD、非 IPF 的 PPF，以及 ILD 相关肺高压。 不替代面诊、诊断或处方。
+> 证据草稿，核对 2026-12-27。成人特发性肺纤维化；区分 UIP 形态、继发性纤维化型 ILD、非 IPF 的 PPF，以及 ILD 相关肺高压。 不替代面诊、诊断或处方。
 
 ## 横向时间线：机制及组学在上，临床及预防在下
 
@@ -167,3 +167,9 @@
 **上方 · 机制与组学**：FIBRONEER 两项目的生存汇总分析含 IPF 与非 IPF 的 PPF，不能当独立 IPF 生存验证。IPF 全随访中关键复合终点未达显著，单独 IPF 的死亡风险比区间也跨 1。
 
 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42532543/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E7%89%B9%E5%8F%91%E6%80%A7%E8%82%BA%E7%BA%A4%E7%BB%B4%E5%8C%96%EF%BC%88IPF%EF%BC%89%20%E5%90%8C%E6%98%AF%E9%82%A3%E7%B1%B3%E5%8F%B8%E7%89%B9%EF%BC%8C%E7%94%9F%E5%AD%98%E4%B8%8E%E8%82%BA%E5%8A%9F%E8%83%BD%E5%BF%85%E9%A1%BB%E5%88%86%E5%88%AB%E8%A7%A3%E8%AF%BB)
+
+#### 25. 2026｜PLPPR4：纤维化肺的上调信号可能是代偿性保护
+
+**上方 · 机制与组学**：Park 与 Joo 汇总 13 个既有整肺队列（病组含 IPF、UIP 或 ILD），探索性筛选后 PLPPR4 合并 log2FC 1.51（95% CI 1.20–1.82）；复用 GSE135893 等单细胞图谱定位间质状态。细胞系敲低加重促纤维化反应，HDAC1/SP1 为候选上游模型；未证明患者体内因果或治疗获益。
+
+[原始来源](https://www.nature.com/articles/s12276-026-01908-8) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=Multi-omics%20identification%20PLPPR4%20idiopathic%20pulmonary%20fibrosis%20Park%20Joo)

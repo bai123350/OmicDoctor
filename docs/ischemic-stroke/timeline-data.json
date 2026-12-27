@@ -65,8 +65,8 @@
   {
     "year": 2026,
     "lane": "up",
-    "title": "人颅骨骨髓单细胞",
-    "summary": "公共数据入口，未据标本异同推断迁移。",
+    "title": "人脑组织免疫细胞",
+    "summary": "GSE331114 仅索引 4+4 份脑组织，不据表达推断迁移。",
     "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331114"
   },
   {
@@ -75,5 +75,12 @@
     "title": "AHA/ASA 急性期指南",
     "summary": "对照指南所列入选条件与当地临床路径。",
     "source": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "卒中后单夜 APAP 判别",
+    "summary": "Sleep SMART 诊断子研究：17 个中心 264 人，以 HSAT 为参照，单夜 APAP 残余 AHI 或中位压力组合的 AUC 为 0.52（95% CI 0.44–0.60）；非治疗结局。",
+    "source": "https://doi.org/10.1093/sleepadvances/zpag144"
   }
 ]

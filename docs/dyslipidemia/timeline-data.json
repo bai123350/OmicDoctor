@@ -1,0 +1,268 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "4S：生存获益",
+    "summary": "4,444 名有冠心病和高胆固醇的患者接受辛伐他汀或安慰剂。中位 5.4 年，死亡 182 对 256；是已患病人群的生存结局，而非一般人群起始用药线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7968073/"
+  },
+  {
+    "year": 1995,
+    "lane": "down",
+    "title": "男性一级预防",
+    "summary": "既往无心梗的高胆固醇男性中，普伐他汀组明确冠脉事件 174 例，安慰剂组 248 例；研究性别、基线风险限制了外推。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7566020/"
+  },
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "心梗后平均血脂",
+    "summary": "既往心梗、胆固醇不一定特别高的患者，普伐他汀对安慰剂的主要冠脉终点 10.2% 对 13.2%。同一 LDL 水平不能脱离事件史解释。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8801446/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "HPS：广泛高危者",
+    "summary": "20,536 名高危者随机，辛伐他汀与安慰剂全因死亡 12.9% 对 14.7%，说明临床风险背景决定绝对获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12114036/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "家系找到 PCSK9",
+    "summary": "研究在常染色体显性高胆固醇家系中定位到 PCSK9，发现两个致病变异；不是所有高 LDL 患者带有此变异。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12730697/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "PCSK9 自然实验",
+    "summary": "队列中降低功能的序列变异与较低 LDL 和较少冠心病相关。反映的是终生暴露而非短期治疗效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16554528/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "JUPITER：炎症分层",
+    "summary": "17,802 人，LDL-C <130 mg/dL、hsCRP ≥2 mg/L；瑞舒伐他汀与安慰剂主要事件 0.77 对 1.36/100 人年。试验提前结束，并非 hsCRP 单独决定治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18997196/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "FH 单核细胞",
+    "summary": "分离患者单核细胞做芯片，并用候选 RNA/蛋白和摄取实验交叉检查。血中单核细胞有代谢变化，不表示肝脏或斑块均发生相同变化。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19040724/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "LPA 与冠脉风险",
+    "summary": "LPA 位点变异、apo(a) 同工型、Lp(a) 水平与冠心病发生联系；遗传关联未回答成人阶段降低该指标能否减少事件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20032323/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "强化降 LDL",
+    "summary": "26 项随机研究的个体资料荟萃显示，在研究覆盖范围内 LDL-C 每下降 1 mmol/L，主要血管事件率相对降低约五分之一。不是对每个人同样的绝对风险差。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21067804/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "HDL 的反例",
+    "summary": "遗传性升高 HDL-C 的 LIPG 变异未相应降低心梗风险（OR 0.99，95% CI 0.88–1.11）。观察性保护关联不等于直接升高 HDL-C 必有益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22607825/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "APOC3 罕见变异",
+    "summary": "冠心病关联分析比较 498 名罕见变异携带者与 110,472 名非携带者，OR 0.60。携带者的 TG 也较低；不是任何降 TG 药的结局试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24941081/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "IMPROVE-IT",
+    "summary": "18,144 名急性冠脉综合征后患者，依折麦布加入辛伐他汀使 7 年主要复合事件率下降约 2 个百分点；不是单药和空白对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26039521/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "重度 LDL≠基因阳性",
+    "summary": "非按 FH 家系挑选的队列里，1,386 名 LDL-C ≥190 mg/dL 者仅 24 名满足该研究 FH 变异标准；携带状态与更高风险相关。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27050191/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "FOURIER",
+    "summary": "在他汀基础上加入依洛尤单抗，27,564 名既有 ASCVD 者的主要复合事件 9.8% 对 11.3%；降幅应与人群和随访期同读。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28304224/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "ODYSSEY OUTCOMES",
+    "summary": "近期急性冠脉综合征后，阿利西尤单抗对安慰剂的主要复合终点 9.5% 对 11.1%；不等同于无症状低危者的绝对获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30403574/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "REDUCE-IT",
+    "summary": "8,179 名他汀治疗背景、TG 升高的入选者使用处方纯 EPA 或安慰剂，中位 4.9 年事件 17.2% 对 22.0%；不代表所有鱼油。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "欧洲风险目标",
+    "summary": "欧洲指南按低至极高风险提出不同 LDL-C 绝对目标，高危与极高危还要求相对降幅；在 2025 专项更新中结合新证据再读。",
+    "source": "https://doi.org/10.1093/eurheartj/ehz455"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "ORION-10/11",
+    "summary": "1,561 和 1,617 人分别随机，inclisiran 相对安慰剂在第 510 天降低 LDL-C 约一半。这两项研究主要回答 LDL-C，不是后来的 ORION-4。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32187462/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "HoFH 与 ANGPTL3",
+    "summary": "严重遗传性高胆固醇血症患者在背景治疗上加 evinacumab；24 周 LDL-C 百分比变化组间相差 −49.0 个百分点。稀有人群、短期替代终点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32813947/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "STRENGTH 阴性",
+    "summary": "13,078 名接受治疗的高风险者，EPA+DHA 制剂与玉米油主要事件为 12.0% 对 12.2%，HR 0.99；不是 REDUCE-IT 的重复人群或相同制剂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33190147/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "多祖源脂质 GWAS",
+    "summary": "GLGC 汇总 201 项研究的约 165 万人。祖源多样性有助于精细定位；评分能预测一部分血脂差异，不等于改善临床事件。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34887591/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "核心与邻区配对",
+    "summary": "3 名颈动脉内膜切除患者的 6 份组织经单细胞测序，区分钙化核心与近端邻区状态；邻区并非健康动脉。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36224302/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "PROMINENT 阴性",
+    "summary": "10,497 名糖尿病伴高 TG/较低 HDL-C 患者，培马贝特降低 TG，但主要心血管事件 572 对 560，HR 1.03；变化的生化指标不等于临床结局。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36342113/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国指南分层",
+    "summary": "指南将 LDL-C 作为首要治疗靶点，区分危险层级、继发原因、FH 诊断与管理；后续有基层版本。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10568545/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "CLEAR Outcomes",
+    "summary": "13,970 名不能耐受他汀的高风险患者随机；贝派地酸对安慰剂，复合终点 11.7% 对 13.3%，解释需考虑痛风等不良反应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36876740/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "BALANCE：FCS",
+    "summary": "66 名基因确认 FCS 患者在三组随机；6 个月 80 mg 组对安慰剂的 TG 百分比变化差 −43.5 个百分点；50 mg 差异未显著。勿向全部高 TG 人群直接外推。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38587247/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国基层路径",
+    "summary": "把 LDL-C 危险分层目标、生活方式、中等强度他汀起始及联合治疗和复查流程落到基层；普通实验室参考值不是个人目标。",
+    "source": "https://www.chinagp.net/CN/Y2024/V27/I20/2429"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "欧洲专项更新",
+    "summary": "补入新风险模型、Lp(a) 风险增强信息和新的降脂证据，与 2019 主指南合读，而非简单替换所有条目。",
+    "source": "https://eas-society.org/publications/guidelines/2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-management-of-dyslipidaemias/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "首发事件与 PCSK9",
+    "summary": "12,257 名粥样硬化或糖尿病、无既往梗死或卒中者，依洛尤单抗对安慰剂的 5 年三项复合事件估计 6.2% 对 8.0%。首次上线于 2025。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41211925/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "CORE / CORE2",
+    "summary": "严重高 TG 人群两项试验共 1,061 人（617+444），六个月 TG 下降；合并评估胰腺炎的发生率比 0.15。分开看主要生化终点与汇总临床终点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41211918/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "冠脉空间状态",
+    "summary": "冠脉空间与单细胞研究定位 FAP 阳性平滑肌相关状态；人体空间定位不是人类谱系追踪或临床疗效试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41610194/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国指南更新",
+    "summary": "美国指南更新风险估计、LDL-C 与非 HDL-C 目标、Lp(a) 和选择性 apoB 检测。与同一指南的不同杂志版不可算两份独立证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41824590/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国 sHTG 标签",
+    "summary": "6 月标签将成人严重高 TG 的降 TG 和降低急性胰腺炎风险列为适应证，成人 FCS 条款则表述降 TG；美国标签不能外推到中国。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218614s004lbl.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国口服 PCSK9",
+    "summary": "FDA 批准 enlicitide 辅助饮食运动、降低成人高胆固醇血症包括 HeFH 的 LDL-C；监管终点不是该药已证减少心血管事件。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220848Orig1s000Approv.pdf"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "Lp(a)HORIZON 阴性",
+    "summary": "8,350 人随机，8,322 人进入疗效分析；pelacarsen 下调 Lp(a)，中位 4.7 年临床复合终点 HR 1.02（0.90–1.15），未显优势。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ORION-4 顶线公告",
+    "summary": "11 月申办方称在已确立 ASCVD 人群中主要终点阳性。与药物降 LDL 的早期试验分列；此处未用完整原文核验 HR，不填数。",
+    "source": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国单药申请受理",
+    "summary": "12 月申办方称 CDE 已受理托莱西单抗针对非家族性高胆固醇血症或混合型血脂异常的一线单药申请。不是新用法获批。",
+    "source": "https://www.prnasia.com/story/561435-1.shtml"
+  }
+]
