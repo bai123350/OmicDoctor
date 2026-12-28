@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-27：14 个目录分组，120 个编辑单元。**56 个证据首版、1 个研究补充、63 个待写**。首版共有 1264 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-28：14 个目录分组，120 个编辑单元。**59 个证据首版、1 个研究补充、60 个待写**。首版共有 1399 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [睾丸生殖细胞肿瘤](../testicular-germ-cell-tumors/README.md)：47 个证据节点。
+- [套细胞淋巴瘤](../mantle-cell-lymphoma/README.md)：44 个证据节点。
+- [胰腺腺泡细胞癌](../pancreatic-acinar-cell-carcinoma/README.md)：43 个证据节点。
+
+### 上一轮（12 月 27 日）
 
 - [混合型肝细胞–胆管癌](../combined-hepatocellular-cholangiocarcinoma/README.md)：35 个证据节点。
 - [滤泡性淋巴瘤](../follicular-lymphoma/README.md)：39 个证据节点。
@@ -106,7 +112,7 @@
 
 - [首版｜壶腹癌](../ampullary-cancer/README.md) · [临床指南与报告](../ampullary-cancer/complete-guide.md) · [标志物](../ampullary-cancer/biomarker-research.md) · [多组学与数据](../ampullary-cancer/omics-research.md) · [横向论文时间线](../ampullary-cancer/paper-discovery-timeline.md)
 
-- 待写｜胰腺腺泡细胞癌
+- [首版｜胰腺腺泡细胞癌](../pancreatic-acinar-cell-carcinoma/README.md) · [临床指南与报告](../pancreatic-acinar-cell-carcinoma/complete-guide.md) · [标志物](../pancreatic-acinar-cell-carcinoma/biomarker-research.md) · [多组学与数据](../pancreatic-acinar-cell-carcinoma/omics-research.md) · [横向论文时间线](../pancreatic-acinar-cell-carcinoma/paper-discovery-timeline.md)
 
 - 待写｜腹膜间皮瘤
 
@@ -171,7 +177,7 @@
 
 - [首版｜前列腺癌](../prostate-cancer/README.md) · [临床指南与报告](../prostate-cancer/complete-guide.md) · [标志物](../prostate-cancer/biomarker-research.md) · [多组学与数据](../prostate-cancer/omics-research.md) · [横向论文时间线](../prostate-cancer/paper-discovery-timeline.md)
 
-- 待写｜睾丸生殖细胞肿瘤
+- [首版｜睾丸生殖细胞肿瘤](../testicular-germ-cell-tumors/README.md) · [临床指南与报告](../testicular-germ-cell-tumors/complete-guide.md) · [标志物](../testicular-germ-cell-tumors/biomarker-research.md) · [多组学与数据](../testicular-germ-cell-tumors/omics-research.md) · [横向论文时间线](../testicular-germ-cell-tumors/paper-discovery-timeline.md)
 
 - 待写｜阴茎癌
 
@@ -301,7 +307,7 @@
 
 - [首版｜滤泡性淋巴瘤](../follicular-lymphoma/README.md) · [临床指南与报告](../follicular-lymphoma/complete-guide.md) · [标志物](../follicular-lymphoma/biomarker-research.md) · [多组学与数据](../follicular-lymphoma/omics-research.md) · [横向时间线](../follicular-lymphoma/paper-discovery-timeline.md)（39 个证据节点）
 
-- 待写｜套细胞淋巴瘤
+- [首版｜套细胞淋巴瘤](../mantle-cell-lymphoma/README.md) · [临床指南与报告](../mantle-cell-lymphoma/complete-guide.md) · [标志物](../mantle-cell-lymphoma/biomarker-research.md) · [多组学与数据](../mantle-cell-lymphoma/omics-research.md) · [横向论文时间线](../mantle-cell-lymphoma/paper-discovery-timeline.md)
 
 - 待写｜边缘区淋巴瘤
 

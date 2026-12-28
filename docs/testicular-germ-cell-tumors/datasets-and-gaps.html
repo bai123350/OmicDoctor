@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>可用数据集与当前研究空白｜OmicDoctor</title><style>:root{color-scheme:light;font-family:system-ui,-apple-system,'Microsoft Yahei',sans-serif;background:#f2f5f9;color:#1b2e42}*{box-sizing:border-box}body{margin:0}main{max-width:1020px;margin:auto;background:white;padding:clamp(16px,4vw,50px);min-height:100vh;line-height:1.84;overflow-wrap:anywhere}h1,h2,h3{line-height:1.4;color:#163850}h1{font-size:clamp(1.7rem,3.3vw,2.6rem)}h2{margin-top:2.2rem;border-bottom:2px solid #dfe9f1;padding-bottom:.35rem}h3{margin-top:1.65rem}a{color:#165882;text-underline-offset:.17em}a:hover{color:#923e12}blockquote{border-left:4px solid #b67935;background:#fbf4e9;color:#52391f;margin:1rem 0;padding:.1rem 1rem}.scroller{display:block;width:100%;max-width:100%;overflow-x:auto}.scroller:focus{outline:2px solid #276495}.scroller img{max-width:none;height:auto;vertical-align:middle}table{border-collapse:collapse;min-width:620px;font-size:.95rem}td,th{border:1px solid #cad8e1;text-align:left;vertical-align:top;padding:.55rem .7rem}th{background:#e8f1f7}li{margin:.4rem 0}footer{margin-top:3em;border-top:1px solid #d3dce4;color:#42576b}figure{margin:1em 0}figcaption{font-size:.85em;color:#4d657b}.scroller img{max-width:none}.scroller.route img{width:min(840px,100%);max-width:100%}.scroller table{min-width:680px} h1{letter-spacing:.005em}.scroller.route img{min-width:745px;width:100%;max-width:none}.scroller{border-radius:10px}figure{max-width:100%} nav{border-bottom:1px solid #cddae3;padding-bottom:1em}</style></head><body><main><h1 id="可用数据集与当前研究空白">可用数据集与当前研究空白</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">诊疗全程</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="datasets-and-gaps.html">数据与空白</a> · <a href="paper-discovery-timeline.html">论文时间轴</a></p>
+<h2 id="可用数据集从哪一级材料开始能回答什么">可用数据集：从哪一级材料开始、能回答什么</h2>
+<div class="scroller" tabindex="0" aria-label="表格，可横向滚动"><table>
+<thead>
+<tr class="header">
+<th>数据/原文</th>
+<th>人群、组织与观测单位</th>
+<th>可以做什么／不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://portal.gdc.cancer.gov/projects/TCGA-TGCT">TCGA-TGCT（GDC）</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/29898407/">整合组学原文</a></td>
+<td>原文是 137 个原发肿瘤的整合分析，关联病理、突变、拷贝数、转录和甲基化等；各平台成功样本或网站后续文件数不等于这个统一分母。</td>
+<td>可对照纯精原、胚胎性癌等组分、纯度与甲基化状态。按 case 标识去重和分组，不把不同 aliquot 拆到训练/验证两侧；开放衍生数据和受控原始文件区别申请。不是专为顺铂耐药或复发预测设计。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8607">GSE8607</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/16158187/">原文</a></td>
+<td>Affymetrix 表达芯片：40 份纯精原细胞瘤，pT1/2/3 分别 22/14/4；另 3 份正常睾丸。</td>
+<td>可检查局部分期与群体表达趋势；正常睾丸细胞组成本就不同，不能把差异全归因于肿瘤内在表达。pT 不是按是否转移划分的临床分期。历史探针不是原始 RNA counts。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE228501">GSE228501</a>＋<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229823">GSE229823</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/38123589/">Lu 等</a></td>
+<td>同一篇精原细胞瘤研究；前者四个单细胞文库（GSM7122854–57），后者三个 Visium 切片 SampleC、J、Z（原文合计 6,403 个 spots）。</td>
+<td>可检查耗竭相关免疫细胞与肿瘤区域位置；两库是相关模态，非独立验证集。原文列 scRNA <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004404">HRA004404</a>、ATAC <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004502">HRA004502</a>、Visium <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004398">HRA004398</a>、CUT&amp;Tag <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006112">HRA006112</a> 及处理数据 <a href="https://ngdc.cncb.ac.cn/omix/release/OMIX004217">OMIX004217</a>。核对原表映射再做配对；未测试受控访问。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197778">GSE197778</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/35494058/">原文</a></td>
+<td>一位转移性精原患者：原发肿瘤、盆腔淋巴结、肾门淋巴结和外周血四处；作者保留 18,206 个细胞。论文确认盆腔结转移，不能据取材名称宣称两个结均为病理阳性。</td>
+<td>适合演示同一患者不同部位的细胞状态；不能将人群样本量写作四、把血当正常睾丸或用细胞数估算跨患者效应。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261811">GSE261811</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/38649788/">原文</a></td>
+<td>四名患者四个 scRNA 样本，GSM8152420 为胚胎性癌，2421 与 2423 为精原，2422 为混合瘤（均以 GSM815 为前缀）。</td>
+<td>可查免疫亚群及跨病例有无重现；不要把另行免疫组化和流式的样本加进 scRNA 分母。非精原亚组只有单例，不能给出可外推的人群效应量。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE256162">GSE256162</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/38861385/">原文</a></td>
+<td>含正常发育期、出生后生殖细胞及肿瘤，系列列有 50 个 GSM，跨 scRNA 与 multiome 等；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8086748">GSM8086748</a> 为 Se2 精原 scRNA，关联 SRX23677507。</td>
+<td>可用发育参照解释原始生殖细胞样状态与染色质程序。50 不是独立患者数；同一来源的模态不能拆成病例。Se2 的 GSM 页未列单样本附件，不等于系列没有矩阵；系列页列有 RAW.TAR 和 raw_counts.csv.gz。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="已实际下载的最小实例矩阵坐标条码而不是只看落地页">已实际下载的最小实例：矩阵、坐标、条码，而不是只看落地页</h3>
+<ul>
+<li><strong>空间：</strong> <a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7178nnn/GSM7178570/suppl/GSM7178570_SampleC_processData.tar.gz">GSM7178570 官方处理 TAR</a> 完整下载 <strong>63,149,603 B</strong>，SHA-256 为 <code>c6f3e4d649f42559218b65a2469e251cce95ffa87dfc1bf791e49a09ee9ad3e3</code>。GEO 标 SampleC，包内目录为 CXH。解压读取 MatrixMarket 维度：<strong>17,943 个特征 × 1,828 个 spots</strong>，文件头声明 15,317,008 个非零条目；条码唯一数 1,828。位置表共 4,992 行，其中 1,828 个组织内位置与矩阵的条码集合<strong>完全相同</strong>，其余 3,164 个不是表达矩阵中的组织内 spots。包中有缩放参数和组织图片。本核验确认这一张切片能按条码对齐；没有宣称重跑了作者反卷积或证明细胞接触。</li>
+<li><strong>芯片：</strong> <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE8nnn/GSE8607/matrix/GSE8607_series_matrix.txt.gz">GSE8607 官方 series matrix</a> 实际下载 <strong>2,019,555 B</strong>，SHA-256 为 <code>ba5a105199f2d33fb26535b182f5df2556a25185d1620432b75e48a524e01403</code>。解压所得表达表为 <strong>12,625 个唯一探针 ID × 43 个 GSM 列</strong>，不是 12,625 个经过重新注释的一对一基因。未重做差异分析。</li>
+<li><strong>核验层级：</strong> 其余条目核对的是原文、系列/样本记录或 GDC 项目入口，并非全部原始 reads 均已下载。需要人类遗传数据授权时按各库条款申请，不绕过审批；公开矩阵的可下载性也不代表临床结局、病理切片或完整随访可同时获得。</li>
+</ul>
+<h2 id="当前研究空白还缺哪种证据">当前研究空白：还缺哪种证据</h2>
+<ol type="1">
+<li><strong>微小复发的液体标志物。</strong> 初诊与监测的肿瘤负荷、阳性率和时间窗不同。S1823 中期仅选入部分病例及对照，M371 的监测灵敏度远低于其初诊研究表现。需要预注册检测阈值、定期盲读、包括标志物阴性及畸胎瘤的连续入组队列；终点应含晚期复发、额外检查和补救负担，而不是只比 AUC。<a href="https://pubmed.ncbi.nlm.nih.gov/30875280/">2019 前瞻性研究</a>；<a href="https://doi.org/10.1200/JCO.2026.44.17_suppl.LBA5003">S1823 中析</a>。</li>
+<li><strong>成熟畸胎瘤及残块：谁能真正免手术？</strong> 区分坏死、畸胎瘤和活癌是三分类问题。仅凭 AFP 正常、M371 阴性或影像缩小不能解决。需要连续手术队列、中央病理检查及多中心外验，同时留意只对手术病例有“金标准”会造成验证偏倚。<a href="https://pubmed.ncbi.nlm.nih.gov/38729824/">残块病理对照研究</a>。</li>
+<li><strong>从空间邻近到免疫机制。</strong> Lu 图谱支持组织空间关联，但一个 Visium spot 可能混合多种细胞，免疫细胞在肿瘤边缘富集不证明抑制或传播。需更多独立患者、多区域取材、蛋白/成像正交验证、区分精原与非精原，按患者而非每个 spot 计算不确定性。<a href="https://pubmed.ncbi.nlm.nih.gov/38123589/">Lu 图谱</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/38649788/">四病例免疫研究</a>。</li>
+<li><strong>顺铂耐药是原发还是演化？</strong> 单个未治疗原发肿瘤的 TCGA 或单细胞切片缺乏同人的治疗轨迹。需要同患者治疗前、初次进展和多线后样本，标注病理变化、剂量暴露及同时期临床结局；纵隔原发、睾丸原发、取材部位不能混为一个特征。<a href="https://pubmed.ncbi.nlm.nih.gov/27646943/">耐药队列</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/27905446/">克隆演化研究</a>。</li>
+<li><strong>I 期精原如何减少过度治疗，尤其在中国？</strong> 队列中预测模型的区分度提高不等于在给定阈值上净获益。转院、病理评估、依从性及复发治疗可及性都会改变应用价值。在中国临床人群需要独立前瞻校准，记录错过随访、挽救成本和生育结局，而不是直接搬用国外发生率。<a href="https://pubmed.ncbi.nlm.nih.gov/25921130/">国内多中心回顾</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/42438040/">2026 模型比较</a>。</li>
+<li><strong>治愈后的几十年。</strong> 仅以短期无复发为成功，可能漏掉心血管、听力、生育、性健康和第二癌的代价；旧放疗年代也不代表今天所有患者。需要含治疗剂量、日历年代、基线和长期对照的队列，分别估计绝对风险与可改变因素。<a href="https://pubmed.ncbi.nlm.nih.gov/27354478/">听力数据</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/29989856/">第二癌</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/41678227/">心血管研究</a>。</li>
+</ol>
+<footer>OmicDoctor ｜证据核对：2026-12-28。健康教育，不替代专科诊断。</footer></main></body></html>

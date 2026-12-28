@@ -1,0 +1,303 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "从 TP53 反推谱系",
+    "summary": "12 例人 PACC 在当时针对 TP53 外显子 5–8 的检测中未见突变；说明不能套用 PDAC 的常见模式，不等于全基因无异常。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9436856/"
+  },
+  {
+    "year": 2000,
+    "lane": "up",
+    "title": "染色体等位缺失",
+    "summary": "9 份 PACC、76 个微卫星标记，提示多条染色体臂存在等位缺失；后续全基因组工作需区分拷贝数和点突变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11072247/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "WNT 与 11p",
+    "summary": "21 例中能判定 11p 的 12 例有 6 例缺失；在能评价通路的 17 例中 4 例有 APC/β-catenin 改变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11891193/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "分期而非统称胰腺癌",
+    "summary": "既往 39 位病理证实的腺泡性肿瘤患者，初诊局限与远处转移组中位生存 38 vs 14 月；单中心、历史治疗非随机。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12488412/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "清楚边界并非良性",
+    "summary": "11 例纯型切除标本对照 CT/MRI，10 例边界较清、9 例向外生长，说明影像辨型必须结合病理。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15671372/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "日本早期登记",
+    "summary": "115 人登记扩展单中心经验；切除患者五年生存 43.9%，非所有初诊者的预后。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17575544/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "BCL10 染色线索",
+    "summary": "克隆 331.1 可识别腺泡相关蛋白；它反映分化，不是 BCL10 通路激活证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19066953/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "人群登记比较",
+    "summary": "672 例腺泡癌与大批胰腺腺癌登记作比较，组织学与分期改变对生存描述；注册编码不是中央阅片。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18656619/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "多机构手术史",
+    "summary": "17 人回顾中 13 人接受切除；文献对照不同于同期随机对照，不能把两组中位 OS 差归为手术独立效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19495891/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "62 例重估谱系",
+    "summary": "62 例最初归入腺泡癌，12 例依当时标准重分混合腺泡–神经内分泌型；1 例混合导管型另列。BCL10 与 trypsin 较可靠。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23026929/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "外显子测序",
+    "summary": "23 个切除的腺泡分化肿瘤（含混合、胰母细胞瘤），无单基因在超过 30% 样本突变，提示异质性；不得当作纯型 23 例。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24293293/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "复发性 RAF 重排",
+    "summary": "44 份病例的基因组分析提示 RAF 重排、DNA 修复基因失活；融合的模型药物反应需要独立临床验证。原研究另有勘误。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25266736/"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "MMR 缺陷",
+    "summary": "36 例含混合亚型中 5 例 MMR 蛋白缺失，其中 2 人已知 Lynch；蛋白缺失不等于已证实遗传性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25058881/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "BRCA2 第二击",
+    "summary": "11 例研究里有 7 例可评测序，3/7 有 BRCA2 截断并失去野生型等位基因；铂反应个案引出假设。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25743105/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "小样本二线化疗",
+    "summary": "15 例晚期患者中的二线 8 人，4 人 FOLFOX 对 4 人吉西他滨，观察差异但不能确立最佳方案。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27857025/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "基因组对照甲基组",
+    "summary": "整合 WES、甲基化、拷贝数与蛋白，发现修复缺陷相关签名及多个抑癌基因受影响；人群异质而非单一驱动。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29109526/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "中国病理系列",
+    "summary": "14 例仅 9 例纯型；trypsin 12/14、BCL10 11/14，提供国人病理实例而不是所有病例的固定灵敏度。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29690667/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "RET 与 BRAF 融合",
+    "summary": "40 个腺泡谱系肿瘤含 36 个纯型；3 个 RET、5 个 BRAF 重排均在纯型。FISH 属结构检测，不是疗效验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31558784/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国 45 例临床谱",
+    "summary": "45 例分为局限 24、局部进展 5、转移 16；比较切除与未切除会受到病情和选择偏倚影响。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33121259/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "日本跨线化疗",
+    "summary": "16 中心、58 位晚期患者；合并多线的铂类、伊立替康类别分别见 40%、29% 的缓解率，方案有交集。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33370026/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "腺泡谱系的甲基组",
+    "summary": "甲基化聚类显示纯型、混合及胰母细胞瘤在广域内重叠，不等于同一疾病。按在线发表年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34969956/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "CPA1 组织芯片",
+    "summary": "11/11 纯型及 1 例混合染色，449 个 PDAC 阴性；正常腺泡及邻近组织的酶扩散影响判读。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34889867/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "切除后的辅助治疗",
+    "summary": "NCDB 271 例历史 pI–IIB；IIB 组术后联用治疗相关中位 OS 34.9 vs 16.9 月，非随机亚组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34994405/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "儿童融合个案",
+    "summary": "6 岁儿童病例报告 AGAP3–BRAF；其 GEO 条目是单个 SNP 芯片，并非单细胞或融合 RNA 队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35949061/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "HS-1 患者来源模型",
+    "summary": "模型来自单一患者，形成可用于研究的纯腺泡表型资源；敏感性不是群体临床获益。按在线年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36382538/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "胚系和肿瘤配对",
+    "summary": "49 位临床受检者，纯型 31 人中 11 人有胚系 BRCA2 致病变异；WGS 子集 12 人，不是所有患者都完成全组学。",
+    "source": "https://doi.org/10.1200/JCO.23.00561"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "BRAF V600E 个案",
+    "summary": "51 名纯型分子队列与 4,205 例 PDAC 比较；另一临床系列中 1 例 V600E 对联合靶向持久完全缓解，不等于所有 RAF 融合。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37266563/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "人类 bulk 样本归档",
+    "summary": "GSE241226 把 3 例 PACC 与 4 例腺鳞癌 GSM 放在同一系列；三列 Normal 来自外部健康胰腺数据 GSE120795，不是同人的癌旁。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37802055/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "NBN 回复变异",
+    "summary": "一位合并 NBN 缺陷和 NTRK1 融合者，治疗后再活检出现恢复读框变异，随后 NTRK 抑制治疗未应答。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38561473/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "组织蛋白质谱",
+    "summary": "10 份 ACC、11 份胰母细胞瘤、11 份 PDAC、9 份良性组织做质谱；17 个 ACC 候选蛋白需验证，不是血检。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39363045/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "切除后复发的时间",
+    "summary": "3 个手术中心 61 人，中位无复发生存 22 月、总生存 73 月；测序仅 47 人，9 个寡转移切除者是高度选择亚群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39576455/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "基因组与转录组配对",
+    "summary": "3 位转移患者共 7 份肿瘤标本，检出 HRD 签名与新的融合；并非 7 人独立支持 PARP 治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39731868/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "Mayo 临床登记",
+    "summary": "2002–2023 年单机构汇集 65 人，按可切除性分列生存并整合测序。被转诊和能测序者不是无偏人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39772831/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "参照分类器",
+    "summary": "强制在三类参照中分类，49/62 腺泡样本最接近 KRAS 野生型 PDAC；结果未与生存显著关联，不能替代病理。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41444605/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国多中心会议摘要",
+    "summary": "8 中心 156 例报告围术期 FOLFIRINOX 相关结局；仍是会议级回顾性证据，不能冒充Ⅲ期。",
+    "source": "https://aacrjournals.org/cancerres/article/86/7_Supplement/1236/776872/Abstract-1236-FOLFIRINOX-represents-the-preferred"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "INSM1 与谱系重叠",
+    "summary": "58 例分为 36 纯型、21 双向分化、1 分开的混合型；INSM1 与传统标记重叠，不能单项定诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42373833/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "MRI 与 CT 三型",
+    "summary": "36 例：界清实性 19、导管内 8、浸润 9；仅 28 位根治性切除者进入复发分析，风险区间宽。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42470481/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "小鼠 m⁶A 微环境",
+    "summary": "METTL3 研究给出 PRSS1/IGF1 肿瘤–间质解释；GEO 单细胞两文库均来自小鼠，不是人体空间验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42562816/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "奥拉帕利注册结果",
+    "summary": "PACC 单臂试验：5 入组，4 可评，0 CR/PR、1 SD；中位 PFS 1.6 月，因入组慢和早期疗效不足终止。",
+    "source": "https://clinicaltrials.gov/study/NCT05286827?tab=results"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "双分泌样再分型",
+    "summary": "2,151 例经面板测序的胰腺病例中，研究 8 纯型、7 双分泌样、4 NET；纯型 7/8 见 HRD 相关改变，非实测药敏率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42697596/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "日本全国队列",
+    "summary": "85 中心 387 人，260 切除、127 未切除；中央复核 108 份病理，不应把两组存活差异视为随机治疗效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43033256/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "生存估计更换起点",
+    "summary": "SEER 580 条记录：确诊后 3 年 OS 为 34.2%，活至五年的 76 条记录再过三年为 73.0%，后者是条件生存。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43045616/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国整合指南",
+    "summary": "CACA 精简版明确纳入 PACC；可用其影像、病理、MDT 和支持治疗框架，但泛胰腺癌随机疗效不能代替专病证据。",
+    "source": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112139-20261103-00436"
+  }
+]

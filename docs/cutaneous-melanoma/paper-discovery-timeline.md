@@ -21,6 +21,7 @@
 - **2024 · 下方 · COMBI-AD 最终结果**：复发相关终点与总生存必须分别读。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/38899716/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=COMBI-AD%20%E6%9C%80%E7%BB%88%E7%BB%93%E6%9E%9C%20%E7%9A%AE%E8%82%A4%E9%BB%91%E8%89%B2%E7%B4%A0%E7%98%A4%2038899716)
 - **2024 · 下方 · CheckMate 067 长期结果**：晚期免疫试验十年结果，非术后辅助。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/39282897/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=CheckMate%20067%20%E9%95%BF%E6%9C%9F%E7%BB%93%E6%9E%9C%20%E7%9A%AE%E8%82%A4%E9%BB%91%E8%89%B2%E7%B4%A0%E7%98%A4%2039282897)
 - **2026 · 上方 · NF1 空间邻域**：组织芯与供体要分别计数。 [正式原文](https://doi.org/10.1186/s12943-026-02781-9) · [PubMed 检索](https://pubmed.ncbi.nlm.nih.gov/?term=10.1186%2Fs12943-026-02781-9) · [Google Scholar 检索](https://scholar.google.com/scholar?q=NF1%20%E7%A9%BA%E9%97%B4%E9%82%BB%E5%9F%9F%20%E7%9A%AE%E8%82%A4%E9%BB%91%E8%89%B2%E7%B4%A0%E7%98%A4%20https%3A%2F%2Fdoi.org%2F10.1186%2Fs12943-026-02781-9)
+- **2026 · 上方 · ITM 免疫–血管多组学**：26 人 / 54 活检总计，非同人 PRE/PROG 配对；CD8 通路关联，不是临床预测。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/43171486/) · [正式论文](https://doi.org/10.1126/sciadv.aee7254) · [PaperExp 图文](https://www.omic.asia/#/paper/sciadv-aee7254)
 - **2026 · 下方 · INMC 汇总长期分析**：病理应答和长期结局的关联，非取消手术证明。 [PubMed](https://pubmed.ncbi.nlm.nih.gov/42823486/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=INMC%20%E6%B1%87%E6%80%BB%E9%95%BF%E6%9C%9F%E5%88%86%E6%9E%90%20%E7%9A%AE%E8%82%A4%E9%BB%91%E8%89%B2%E7%B4%A0%E7%98%A4%2042823486)
 
 ## 2026｜既有时间轴的组学来源补充

@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-27",
+  "revision": "2026-12-28",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -19,7 +19,7 @@
     },
     {
       "name": "肝胆胰与腹膜",
-      "scope": "首版 7；研究补充 0；待写 2"
+      "scope": "首版 8；研究补充 0；待写 1"
     },
     {
       "name": "消化道",
@@ -31,7 +31,7 @@
     },
     {
       "name": "泌尿与男性生殖",
-      "scope": "首版 4；研究补充 0；待写 5"
+      "scope": "首版 5；研究补充 0；待写 4"
     },
     {
       "name": "头颈",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 9；研究补充 0；待写 11"
+      "scope": "首版 10；研究补充 0；待写 10"
     },
     {
       "name": "儿童特有路径",
@@ -124,7 +124,7 @@
       "biomarkers": "docs/cutaneous-melanoma/biomarker-research.md",
       "omics": "docs/cutaneous-melanoma/omics-research.md",
       "timeline": "docs/cutaneous-melanoma/paper-discovery-timeline.md",
-      "milestones": 12,
+      "milestones": 13,
       "status": "evidence-draft",
       "research_deep_dive": "docs/cutaneous-melanoma/melanoma-nf1-spatial-evidence.md"
     },
@@ -1070,6 +1070,62 @@
         "胰腺NET"
       ],
       "offline_path": "docs/pancreatic-neuroendocrine-tumors/index.html"
+    },
+    {
+      "slug": "testicular-germ-cell-tumors",
+      "title": "睾丸生殖细胞肿瘤",
+      "language": "zh-CN",
+      "directory": "docs/testicular-germ-cell-tumors/",
+      "guide": "docs/testicular-germ-cell-tumors/complete-guide.md",
+      "biomarkers": "docs/testicular-germ-cell-tumors/biomarker-research.md",
+      "omics": "docs/testicular-germ-cell-tumors/omics-research.md",
+      "timeline": "docs/testicular-germ-cell-tumors/paper-discovery-timeline.md",
+      "milestones": 47,
+      "status": "evidence-draft",
+      "aliases": [
+        "TGCT",
+        "testicular germ cell tumors",
+        "睾丸癌",
+        "精原细胞瘤",
+        "非精原生殖细胞肿瘤"
+      ]
+    },
+    {
+      "slug": "mantle-cell-lymphoma",
+      "title": "套细胞淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/mantle-cell-lymphoma/",
+      "guide": "docs/mantle-cell-lymphoma/complete-guide.md",
+      "biomarkers": "docs/mantle-cell-lymphoma/biomarker-research.md",
+      "omics": "docs/mantle-cell-lymphoma/omics-research.md",
+      "timeline": "docs/mantle-cell-lymphoma/paper-discovery-timeline.md",
+      "milestones": 44,
+      "status": "evidence-draft",
+      "aliases": [
+        "MCL",
+        "mantle cell lymphoma",
+        "套细胞淋巴瘤",
+        "CCND1",
+        "Cyclin D1"
+      ]
+    },
+    {
+      "slug": "pancreatic-acinar-cell-carcinoma",
+      "title": "胰腺腺泡细胞癌",
+      "language": "zh-CN",
+      "directory": "docs/pancreatic-acinar-cell-carcinoma/",
+      "guide": "docs/pancreatic-acinar-cell-carcinoma/complete-guide.md",
+      "biomarkers": "docs/pancreatic-acinar-cell-carcinoma/biomarker-research.md",
+      "omics": "docs/pancreatic-acinar-cell-carcinoma/omics-research.md",
+      "timeline": "docs/pancreatic-acinar-cell-carcinoma/paper-discovery-timeline.md",
+      "milestones": 43,
+      "status": "evidence-draft",
+      "aliases": [
+        "PACC",
+        "pancreatic acinar cell carcinoma",
+        "胰腺腺泡癌",
+        "腺泡细胞癌"
+      ]
     }
   ],
   "research_supplements": [
@@ -1130,11 +1186,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 56,
-    "evidence_milestones": 1264,
+    "first_version_topics": 59,
+    "evidence_milestones": 1399,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 63
+    "planned_topics": 60
   },
   "topic_inventory": [
     {
@@ -1251,7 +1307,8 @@
         {
           "slug": "pancreatic-acinar-cell-carcinoma",
           "title": "胰腺腺泡细胞癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/pancreatic-acinar-cell-carcinoma/README.md"
         },
         {
           "slug": "peritoneal-mesothelioma",
@@ -1419,7 +1476,8 @@
         {
           "slug": "testicular-germ-cell-tumors",
           "title": "睾丸生殖细胞肿瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/testicular-germ-cell-tumors/README.md"
         },
         {
           "slug": "penile-cancer",
@@ -1742,7 +1800,8 @@
         {
           "slug": "mantle-cell-lymphoma",
           "title": "套细胞淋巴瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/mantle-cell-lymphoma/README.md"
         },
         {
           "slug": "marginal-zone-lymphoma",
