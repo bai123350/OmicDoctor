@@ -697,6 +697,29 @@ const offlineDiseaseTopics = [
       "高甘油三酯血症"
     ],
     "topicPath": "docs/dyslipidemia/index.html"
+  },
+  {
+    "id": "allergic-rhinitis",
+    "name": "变应性鼻炎",
+    "aliases": [
+      "AR",
+      "allergic rhinitis",
+      "过敏性鼻炎",
+      "变应性鼻炎"
+    ],
+    "topicPath": "docs/allergic-rhinitis/index.html"
+  },
+  {
+    "id": "hereditary-hemochromatosis",
+    "name": "遗传性血色病",
+    "aliases": [
+      "HH",
+      "hereditary hemochromatosis",
+      "HFE",
+      "遗传性铁过载",
+      "遗传性血色病"
+    ],
+    "topicPath": "docs/hereditary-hemochromatosis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

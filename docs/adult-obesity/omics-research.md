@@ -1,6 +1,6 @@
 # 成人肥胖症｜多组学
 
-[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
+[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md) · [可用数据集与当前研究空白](datasets-and-gaps.md)
 
 > 证据草稿 · 核对 2026-12-10。成人肥胖症，区分体重筛查、中心性肥胖及器官损害。 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
@@ -20,3 +20,22 @@
 
 遗传原始来源：[LEP 1997](https://pubmed.ncbi.nlm.nih.gov/9202122/) · [FTO 2007](https://pubmed.ncbi.nlm.nih.gov/17434869/) · [脂肪细胞实验 2015](https://pubmed.ncbi.nlm.nih.gov/26287746/) · [稀有变异 2025](https://pubmed.ncbi.nlm.nih.gov/41168175/)。
 相关专题：[2 型糖尿病](../type-2-diabetes/README.md) · [代谢相关脂肪性肝病（MASLD／MASH）](../masld-mash/README.md) · [成人阻塞性睡眠呼吸暂停（OSA）](../obstructive-sleep-apnea/README.md) · [高血压](../hypertension/README.md)。
+
+## 可用数据集：先辨认脂肪部位、取样方式与同一供体
+
+| 公开入口与论文 | 来自谁、测了什么 | 能取到什么、怎么算分母 |
+|---|---|---|
+| [GSE176067：皮下脂肪 SVF](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176067) · [Emont 原文](https://pubmed.ncbi.nlm.nih.gov/35296864/) | 人成年女性整形手术余材。Drop-seq 取皮下脂肪基质血管组分；提交者排除了糖尿病等情况。不是成熟脂肪细胞普查，也不是同人减重前后。 | 样本名和合并元数据可串出 9 个供体标识、36 条文库记录；GSM 附件是处理后的 DGE 表，不能把 36 当 36 名女性，或把压缩包名 RAW 当原始读段。人原始序列的隐私访问条件另核。 |
+| [GSE176171：单核与整合元数据](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176171) · [数据目录](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176171/suppl/) · [Emont 图 1c](https://pmc.ncbi.nlm.nih.gov/articles/PMC9504827/) | 单个系列同时有人与鼠，不能全选。实测人 10x 核：13 个供体标识、24 个 biosample；GEO 人样本表为皮下 13、网膜 11。不是每位供体两部位都齐，也有同部位多份标本。 | 人计数、barcodes/features 和含供体/取材部位/细胞类型的注释均有公开入口。全物种 annotation 中同时含上行 GSE176067 的 Drop-seq 细胞；两入口及图 1 不是相互独立的两次验证。 |
+| [GSE295708：减重前后 snRNA](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295708) · [Miranda 原文](https://pubmed.ncbi.nlm.nih.gov/40634602/) | 腹部皮下脂肪；GEO 设计为 25 位肥胖者配对手术前后、另 26 位瘦对照，质控去除 2 份瘦对照样本。随访至少 5 个月。手术时切取，随访经针取，体重变化与取材方法并不完全可分。 | 样本表中是 **18 个混池**，肥胖/减重/瘦对照各 6；公开每池 MTX、条码和特征。需取得可核的解混供体表才能做患者层配对，不能把混池当人。作者其他分析纳入外部参考，不把该参考算本项目新病例。 |
+| [GSE295862：Xenium 空间](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295862) · [同篇原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367556/) | 此子集中 4 位肥胖者各有术前/减重后皮下脂肪，另 4 位瘦对照；样本标题据 Pair 和 Slide 构成 4/4/4 共 12 份记录，性别字段全为女性。不能用整研究的 70 人作此子集分母。 | 每个 GSM 列分割边界、细胞表、转录本坐标、形态影像和 H5 计数；实读 [GSM8959870](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8959870) 的 cells.parquet.gz 文件首部确认 PAR1，未解码全片或重做分割。跨模态的 donor 对应要核补表，不能算独立验证或默认同一细胞。 |
+
+**两个容易踩的文件问题。** ① 实读 Emont 的 cell_metadata：共 363,870 行；只取人得到 **166,149 个不同 cell_id**，其中 Drop-seq 28,465 行、10x 137,684 行；单独下载的人 Hs10X 条码也有 137,684 个不同值。论文图 1c 写 **166,129**。两处差 20，未核到逐细胞排除清单；报告时分别注明文件口径与图注口径，不擅自修改作者数字。② Miranda 的 [GSM8955403](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8955403) 首池 MTX 头实读为 36,601 × 6,794,880、17,956,747 个非零条目；独立读特征与条码文件的行数均吻合。这里是原始液滴条码空间，**不是 679 万个细胞**；必须先做细胞识别、环境 RNA 质控、供体解混。没有重跑这些步骤。
+
+## 当前研究空白：从组织图谱到减重后的长期结局
+
+1. **细胞群改变能否跨部位和技术重复？** SVF 消化排除了很多成熟脂肪细胞；核测序与整细胞检测范围不同，网膜样本又只在部分人中存在。先固定同一部位、平台、供体层统计，再在另一组供体测试；用同人确有的两部位标本估计部位效应，而不是把 VAT/SAT 当互相独立的人。[Emont](https://pubmed.ncbi.nlm.nih.gov/35296864/)
+2. **术后某种细胞状态保留，是否真的预示复胖？** 四对 Xenium 可以画邻域实例，不能检验长期风险。应在独立减重队列固定相同取材部位/方法、采样与体重随访间隔，预先指定状态和复胖结局，调整初始 BMI、减重幅度、后续用药；按人报告效应与不确定性。鼠再喂养模型不能替代这项人体纵向检验。[Miranda](https://pubmed.ncbi.nlm.nih.gov/40634602/) · [Hinte](https://doi.org/10.1038/s41586-024-08165-7)
+3. **空间上的巨噬细胞邻近来自真实互作，还是细胞体积/切面/分割？** 在原面板确认巨噬与脂肪细胞标志真的被测，按组织有效面积、细胞大小及切面校正，检查不同距离阈值与分割，先汇总每位供体的配对变化。另用独立供体蛋白染色核对；转录本邻近不是配体受体结合、不能证明某个药物有效。[空间数据](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295862)
+
+本次核对：2026-12-28，GEO、原刊、供体/条码元数据及首池文件结构。研究表型沿用各研究定义，不直接换算成中国人群的临床肥胖诊断。

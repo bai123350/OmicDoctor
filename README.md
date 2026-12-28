@@ -6,6 +6,14 @@
 
 ## 疾病专题
 
+### 12 月 28 日新增专题
+
+- [睾丸生殖细胞肿瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/testicular-germ-cell-tumors/README.md)
+- [套细胞淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/mantle-cell-lymphoma/README.md)
+- [胰腺腺泡细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/pancreatic-acinar-cell-carcinoma/README.md)
+- [变应性鼻炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/allergic-rhinitis/README.md)
+- [遗传性血色病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hereditary-hemochromatosis/README.md)
+
 ### 12 月 27 日新增专题
 
 - [混合型肝细胞–胆管癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/combined-hepatocellular-cholangiocarcinoma/README.md)

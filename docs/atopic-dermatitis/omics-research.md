@@ -43,3 +43,20 @@
 下一步验证：独立祖源和严格定义的特应性皮炎病例可检验关联能否复现，再用配对血液、病变与非病变皮肤定位转录和蛋白。血中遗传预测表达与宽泛湿疹表型的关联，不能替代皮肤局部机制、发作时间的纵向关系，或按该标志选择药物的干预证据。
 
 [正式论文 Fig. 3](https://www.nature.com/articles/s41588-026-02876-5#Fig3) · [TenK10K 队列分母](https://www.nature.com/articles/s41586-026-10721-2) · [作者汇总数据 Zenodo](https://zenodo.org/records/23406585)
+
+
+### 2026-12-28｜TAPBPL 五基因共定位：可核对的汇总级复核路线
+
+作者复现脚本锁定 `pheno_id=eczema`、`cell_type_id=CD14_Mono`，比较五个 Ensembl 基因 ID：
+
+| 基因 | Ensembl ID |
+| --- | --- |
+| TAPBPL | ENSG00000139192 |
+| CD27-AS1 | ENSG00000215039 |
+| VAMP1 | ENSG00000139190 |
+| MRPL51 | ENSG00000111639 |
+| NCAPD2 | ENSG00000010292 |
+
+作者性状元数据指向 Budu-Aggrey 等特应性皮炎 GWAS 的欧洲祖源发现部分（40 队列，60,653 病例/804,329 对照），不是将全部多祖源分析纳入此 MR。下载指定 [Zenodo v5](https://zenodo.org/records/23406585) 的 Parquet，先核仓库公布的 MD5 `17edcee59e9b7185d7835ce119a5498f`，按上述条件筛选五个基因各 1 行，确认唯一、保留 NA 而不补零；核对数据字典的 `p_msmr`、`lfdr_msmr_pheno`、`coloc_pp_h4`、`coloc_susie_pp_h4`；不要用 `top_instrument_p_smr` 替代多工具变量结果。论文 Fig. 3 的 TAPBPL 报告约 2e-5、0.02、0.95、0.97（四舍五入）；此轮仅核代码及字典，未下载该 878.5 MB 汇总矩阵、未实测五行数值。作者复现完整 LD 图需非公开 LD 输入，不能宣称开放汇总表能够独立重建 MR 或原图。
+
+[作者 Fig. 3 脚本](https://github.com/powellgenomicslab/tenk10k-effector-genes/blob/main/scripts/4-comparison/mr_example.R) · [性状元数据](https://github.com/powellgenomicslab/tenk10k-effector-genes/blob/main/metadata/trait.tsv) · [研究原文](https://www.nature.com/articles/s41588-026-02876-5#Fig3) · [欧洲祖源 GWAS 原文](https://doi.org/10.1038/s41467-023-41180-2) · [字段字典](https://zenodo.org/records/23406585/files/tenk10k_phase1_effector_genes.v5.md?download=1) · [受限 LD 输入说明](https://github.com/powellgenomicslab/tenk10k-effector-genes/blob/main/scripts/4-comparison/README.md#restricted-inputs)

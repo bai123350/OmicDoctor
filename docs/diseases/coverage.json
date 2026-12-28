@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-27",
+  "review_date": "2026-12-28",
   "status": "evidence-draft",
   "topics": [
     {
@@ -860,6 +860,35 @@
         "LDL-C",
         "高胆固醇血症",
         "高甘油三酯血症"
+      ]
+    },
+    {
+      "slug": "allergic-rhinitis",
+      "title": "变应性鼻炎",
+      "path": "docs/allergic-rhinitis/README.md",
+      "milestones": 36,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/allergic-rhinitis/index.html",
+      "aliases": [
+        "AR",
+        "allergic rhinitis",
+        "过敏性鼻炎",
+        "变应性鼻炎"
+      ]
+    },
+    {
+      "slug": "hereditary-hemochromatosis",
+      "title": "遗传性血色病",
+      "path": "docs/hereditary-hemochromatosis/README.md",
+      "milestones": 35,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/hereditary-hemochromatosis/index.html",
+      "aliases": [
+        "HH",
+        "hereditary hemochromatosis",
+        "HFE",
+        "遗传性铁过载",
+        "遗传性血色病"
       ]
     }
   ]
