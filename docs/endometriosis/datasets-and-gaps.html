@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>子宫内膜异位症｜可用数据集与研究空白｜OmicDoctor</title><style>body{margin:0;background:#f1f5f9;color:#142844;font:16px/1.75 system-ui,sans-serif}main{margin:auto;max-width:1040px;background:white;padding:clamp(1rem,4vw,2.4rem)}h1{line-height:1.3}h2,h3{margin-top:1.55rem;line-height:1.45}a{color:#195599;overflow-wrap:anywhere}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #7c50a8;outline-offset:2px}blockquote{padding:.5rem 1rem;margin-inline:0;border-left:4px solid #7457a6;background:#f4f0fa}blockquote p{margin:.2rem 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aebbd1;padding:.55rem}li{margin:.4rem 0}.scroll{overflow-x:auto;margin:1rem 0;border:1px solid #bdcce0;border-radius:.5rem}.scroll img{display:block;max-width:none}.route img{width:100%;min-width:820px}.axis img{width:auto}</style></head><body><main><h1 id="子宫内膜异位症可用数据集与研究空白">子宫内膜异位症｜可用数据集与研究空白</h1>
+<p><a href="index.html">专题首页</a> · <a href="omics-research.html">多组学正文</a> · <a href="paper-discovery-timeline.html">研究时间线</a></p>
+<h2 id="可用数据集在位内膜异位病灶与空间切片分开取数">可用数据集：在位内膜、异位病灶与空间切片分开取数</h2>
+<table>
+<thead>
+<tr class="header">
+<th>原始研究与入口</th>
+<th>可用材料、单位和分组</th>
+<th>能回答的问题与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36624343/">Fonseca 等原文</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213216">GSE213216</a></td>
+<td>实读<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213216/matrix/GSE213216_series_matrix.txt.gz">系列样本表</a>：51 个 GSM，不是 51 位患者。其中 49 条 RNA-Seq 记录有 patient ID，对应 21 个不同编号；另 2 条为空间切片，需分别解释。单细胞材料包括异位病灶、在位内膜、卵巢等，不是所有供者都有全部部位。</td>
+<td>单细胞可查不同部位的上皮、间质及免疫状态。两份 Visium 腹膜病灶的<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6690nnn/GSM6690475/suppl/">切片 346</a>和<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6690nnn/GSM6690476/suppl/">切片 355G</a>可直接取坐标、条码及组织图；每份坐标有 4,992 个点，其中标为组织内的分别为 1,388、1,960 个，与该切片的过滤条码集合完全相同。点位可能含多个细胞；不要把两份空间切片自动计为 21 人以外的新增供者。</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25243856/">Tamaresis 等原文</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51981">GSE51981</a></td>
+<td>148 名女性的在位内膜芯片；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51981/matrix/GSE51981_series_matrix.txt.gz">处理矩阵</a>实读 54,675 个探针集 × 148 列。77 例有内异症（28 例轻微／轻度、49 例中／重度）；71 例无内异症中 37 例有其他子宫或盆腔病变、34 例无该类病变。</td>
+<td>无内异症不等于无其他疾病。按周期字段，增殖期 64、分泌早期 30、中期 50、晚期 2，另 2 未知；晚期和未知不可默认为中期。芯片反映整块在位内膜，不能用单个表达值推断哪种病灶细胞、哪个空间区域改变。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="当前研究空白从组织图谱到能外推的证据">当前研究空白：从组织图谱到能外推的证据</h2>
+<ol type="1">
+<li><strong>病灶和取材部位的作用如何区分？</strong> 同一位患者可能贡献数个病灶，而卵巢和腹膜本来就有不同细胞。优先在相同解剖部位比较，标出病灶、邻近无病灶和无内异症对照，记录月经周期及激素暴露；同一患者多个样本应配对或按患者聚类。未检出病灶的组织不等同于一位健康人。</li>
+<li><strong>空间邻近是否意味着细胞交流？</strong> 即使两个文件的条码完全匹配，两个标志出现在同一个 Visium 点仍可能只是混合细胞。可先结合病理在每张切片标记腺体、间质和边缘，对照相同距离的区域；再在独立患者组织上做细胞级定位或蛋白验证。几千个点位不是几千个独立病例，不能由两张切片判断各类病灶普遍如此。</li>
+<li><strong>在位内膜的分类结果能否用于真实就诊人群？</strong> GSE51981 用于发现和验证组间表达模式，但周期构成及其他盆腔病变会改变表现。外部验证应连续纳入有相似症状者，预设取材窗口、盲法参考诊断及判定阈值，分开报告有无其他盆腔病变者和轻症患者的误判；预测复发或疼痛变化还需要同人的临床随访，不能由横断面分期推导。</li>
+</ol>
+<p>核验于 2026-12-29：核实表达矩阵、样本元数据，两张切片的坐标与条码逐项匹配；未申请受控的人类原始测序文件，未重训或验证临床分类器。</p>
+</main></body></html>

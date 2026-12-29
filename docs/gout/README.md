@@ -1,6 +1,6 @@
 # 成人痛风｜专题首页
 
-[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
+[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md) · [可用数据集与当前研究空白](datasets-and-gaps.md)
 
 > 证据草稿 · 核对 2026-12-13。成人尿酸单钠晶体性关节炎：急性发作、间歇期、痛风石与共病；单列无症状高尿酸血症鉴别 本专题用于健康教育，不替代面诊、处方或急诊评估。
 

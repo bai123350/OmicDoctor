@@ -1,0 +1,104 @@
+GSM	sample_title	source_name_ch1
+GSM4058752	PY 1	Nasal Polyp Tissue
+GSM4058753	PY 10	Nasal Polyp Tissue
+GSM4058754	PY 14	Nasal Polyp Tissue
+GSM4058755	PY 18	Nasal Polyp Tissue
+GSM4058756	PY 75	Nasal Polyp Tissue
+GSM4058757	PY 182	Nasal Polyp Tissue
+GSM4058758	PY 404	Nasal Polyp Tissue
+GSM4058759	PY 154	Nasal Polyp Tissue
+GSM4058760	PY 155	Nasal Polyp Tissue
+GSM4058761	PY 156	Nasal Polyp Tissue
+GSM4058762	SCP 1	Nasal Polyp Inferior Turbinate
+GSM4058763	SCP 10	Nasal Polyp Inferior Turbinate
+GSM4058764	SCP 14	Nasal Polyp Inferior Turbinate
+GSM4058765	SCP 75	Nasal Polyp Inferior Turbinate
+GSM4058766	SCP 182	Nasal Polyp Inferior Turbinate
+GSM4058767	SCP 404	Nasal Polyp Inferior Turbinate
+GSM4058768	SCP 154	Nasal Polyp Inferior Turbinate
+GSM4058769	SCP 155	Nasal Polyp Inferior Turbinate
+GSM4058770	SCP 156	Nasal Polyp Inferior Turbinate
+GSM4058771	SCP 157	Nasal Polyp Inferior Turbinate
+GSM4058772	CC 206	Control Inferior Turbinate
+GSM4058773	CC 207	Control Inferior Turbinate
+GSM4058774	CC 208	Control Inferior Turbinate
+GSM4058775	CC 209	Control Inferior Turbinate
+GSM4058776	CC 210	Control Inferior Turbinate
+GSM4058777	PY 157	Nasal Polyp Tissue
+GSM4058778	PY 202	Nasal Polyp Tissue
+GSM4058779	PY 203	Nasal Polyp Tissue
+GSM4058780	PY 204	Nasal Polyp Tissue
+GSM4058781	PY 205	Nasal Polyp Tissue
+GSM4058782	PY 206	Nasal Polyp Tissue
+GSM4058783	PY 207	Nasal Polyp Tissue
+GSM4058784	PY 208	Nasal Polyp Tissue
+GSM4058785	PY 209	Nasal Polyp Tissue
+GSM4058786	PY 210	Nasal Polyp Tissue
+GSM4058787	PY 211	Nasal Polyp Tissue
+GSM4058788	PY 212	Nasal Polyp Tissue
+GSM4058789	TT 18	Nasal Polyp Tissue
+GSM4058790	TT 19	Nasal Polyp Tissue
+GSM4058791	TT 20	Nasal Polyp Tissue
+GSM4058792	TT 21	Nasal Polyp Tissue
+GSM4058793	TT 22	Nasal Polyp Tissue
+GSM4058794	TT 23	Nasal Polyp Tissue
+GSM4058795	TT 28	Nasal Polyp Tissue
+GSM4058796	TT 29	Nasal Polyp Tissue
+GSM4058797	TT 30	Nasal Polyp Tissue
+GSM4058798	TT 31	Nasal Polyp Tissue
+GSM4058799	TT 32	Nasal Polyp Tissue
+GSM4058800	TT 33	Nasal Polyp Tissue
+GSM4058801	TT 35	Nasal Polyp Tissue
+GSM4058802	SCP 201	Nasal Polyp Inferior Turbinate
+GSM4058803	SCP 202	Nasal Polyp Inferior Turbinate
+GSM4058804	SCP 203	Nasal Polyp Inferior Turbinate
+GSM4058805	SCP 204	Nasal Polyp Inferior Turbinate
+GSM4058806	SCP 206	Nasal Polyp Inferior Turbinate
+GSM4058807	SCP 209	Nasal Polyp Inferior Turbinate
+GSM4058808	SCP 210	Nasal Polyp Inferior Turbinate
+GSM4058809	SCP 212	Nasal Polyp Inferior Turbinate
+GSM4058810	SCP 213	Nasal Polyp Inferior Turbinate
+GSM4058811	SCT 18	Nasal Polyp Inferior Turbinate
+GSM4058812	SCT 19	Nasal Polyp Inferior Turbinate
+GSM4058813	SCT 20	Nasal Polyp Inferior Turbinate
+GSM4058814	SCT 21	Nasal Polyp Inferior Turbinate
+GSM4058815	SCT 22	Nasal Polyp Inferior Turbinate
+GSM4058816	SCT 23	Nasal Polyp Inferior Turbinate
+GSM4058817	SCT 28	Nasal Polyp Inferior Turbinate
+GSM4058818	SCT 29	Nasal Polyp Inferior Turbinate
+GSM4058819	SCT 30	Nasal Polyp Inferior Turbinate
+GSM4058820	SCT 31	Nasal Polyp Inferior Turbinate
+GSM4058821	SCT 32	Nasal Polyp Inferior Turbinate
+GSM4058822	SCT 33	Nasal Polyp Inferior Turbinate
+GSM4058823	SCT 34	Nasal Polyp Inferior Turbinate
+GSM4058824	SCT 35	Nasal Polyp Inferior Turbinate
+GSM4058825	PY 21	Nasal Polyp Tissue
+GSM4058826	PY 127	Nasal Polyp Tissue
+GSM4058827	PY 130	Nasal Polyp Tissue
+GSM4058828	PY 256	Nasal Polyp Tissue
+GSM4058829	PY 301	Nasal Polyp Tissue
+GSM4058830	PY 302	Nasal Polyp Tissue
+GSM4058831	PY 304	Nasal Polyp Tissue
+GSM4058832	CC 101	Control Inferior Turbinate
+GSM4058833	CC 102	Control Inferior Turbinate
+GSM4058834	CC 103	Control Inferior Turbinate
+GSM4058835	CC 104	Control Inferior Turbinate
+GSM4058836	CC 105	Control Inferior Turbinate
+GSM4058837	CC 106	Control Inferior Turbinate
+GSM4058838	CC 107	Control Inferior Turbinate
+GSM4058839	CC 108	Control Inferior Turbinate
+GSM4058840	CC 109	Control Inferior Turbinate
+GSM4058841	CC 110	Control Inferior Turbinate
+GSM4058842	CC 111	Control Inferior Turbinate
+GSM4058843	CC 202	Control Inferior Turbinate
+GSM4058844	CC 203	Control Inferior Turbinate
+GSM4058845	CC 205	Control Inferior Turbinate
+GSM4058846	CC 211	Control Inferior Turbinate
+GSM4058847	CC 212	Control Inferior Turbinate
+GSM4058848	CC 213	Control Inferior Turbinate
+GSM4058849	CCS 132	Control Inferior Turbinate
+GSM4058850	CCS 133	Control Inferior Turbinate
+GSM4058851	CCS 135	Control Inferior Turbinate
+GSM4058852	CCY 1	Control Inferior Turbinate
+GSM4058853	CCY 20	Control Inferior Turbinate
+GSM4058854	CCY 27	Control Inferior Turbinate

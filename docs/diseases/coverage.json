@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-28",
+  "review_date": "2026-12-29",
   "status": "evidence-draft",
   "topics": [
     {
@@ -889,6 +889,36 @@
         "HFE",
         "遗传性铁过载",
         "遗传性血色病"
+      ]
+    },
+    {
+      "slug": "chronic-rhinosinusitis",
+      "title": "成人慢性鼻窦炎",
+      "path": "docs/chronic-rhinosinusitis/README.md",
+      "milestones": 31,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/chronic-rhinosinusitis/index.html",
+      "aliases": [
+        "CRS",
+        "CRSwNP",
+        "CRSsNP",
+        "chronic rhinosinusitis",
+        "慢性鼻窦炎",
+        "鼻息肉"
+      ]
+    },
+    {
+      "slug": "psoriatic-arthritis",
+      "title": "银屑病关节炎",
+      "path": "docs/psoriatic-arthritis/README.md",
+      "milestones": 39,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/psoriatic-arthritis/index.html",
+      "aliases": [
+        "PsA",
+        "psoriatic arthritis",
+        "银屑病关节炎",
+        "关节病型银屑病"
       ]
     }
   ]

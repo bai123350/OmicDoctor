@@ -1,0 +1,219 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "把影像变成可比较的分数",
+    "summary": "Lund 与 Kennedy 讨论统一分期，目的在于记录解剖负担、让手术前后和不同中心可比较。CT 的阴影与患者的感觉本就不是同一个维度。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9334786/"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "无鼻部检查指征也会有阴影",
+    "summary": "因其他部位检查而拍 CT 的人中，91 份片可完整计分，平均 Lund 分数 4.26；这个样本说明偶发异常常见，不是说低于某一分就一定无病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11700446/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "病例定义先于疗效比较",
+    "summary": "共识将鼻窦炎分类并区分研究纳入与临床诊断。若省略有无息肉、持续时间和客观炎症，两个号称相同的试验可以招到截然不同的人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15577816/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "EPOS 联合症状和体征",
+    "summary": "鼻塞或鼻分泌物加其他持续症状，结合中鼻道或鼻窦的炎症证据。人群问卷和专科确诊的口径不同，患病率不能直接互换。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17844873/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "CT 与生活质量分道衡量",
+    "summary": "手术队列中 Lund–Mackay 与 SNOT-22 未见相关；没有固定影像分数能单独决定谁必须手术。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17903570/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "让患者自己报告负担",
+    "summary": "术前 2,803 人填 SNOT-22，术后 3 个月有 2,284 人回填。量表覆盖鼻部、睡眠等负担；随访缺失与手术队列选择仍需考虑。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19793277/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "EPOS 区分两大表型",
+    "summary": "把伴息肉与不伴息肉分开描述，还明确疾病控制和难治的概念；表型用于临床分流，不等于分子内型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22764607/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "中国七城市估计疾病负担",
+    "summary": "面对面调查 10,636 人，症状定义总体比例 8.0%，七个中心 4.8%–9.7%。横断面调查不是给全人群做内镜，不能当成当年全国确诊人数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25631304/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "组织嗜酸细胞与复发",
+    "summary": "中国手术队列用息肉组织内嗜酸细胞的比例或每高倍视野计数预测复发；切点由特定队列及终点产生，不宜照搬至所有病人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26219765/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "免疫指标反推内型",
+    "summary": "173 个 CRS 病例的组织指标聚成 10 簇；部分低 IL-5 簇与非息肉表型相近，但存在混合型。算法簇数不是十种固定疾病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26949058/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "不同地区并非一种炎症",
+    "summary": "欧亚大洋洲多中心研究观察到不同 T1/T2/T17 组合。北京与成都所采手术人群和欧洲中心有差异，地区均值不能代替个人检测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27544740/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "上皮祖细胞留下炎症记忆",
+    "summary": "人鼻窦组织单细胞与体外培养揭示基底细胞可保留 IL-4/IL-13 暴露相关状态；“记忆”指状态持续，不是遗传突变或永远无法逆转。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30135581/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "SINUS 试验",
+    "summary": "两项随机试验分别纳入 276、448 人；在鼻用激素之上，阻断 IL-4Rα 在 24 周改善息肉与鼻塞。对象是难控制的双侧息肉成人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31543428/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "EPOS 按病因和范围分流",
+    "summary": "除了有没有息肉，还要区分原发/继发、局限/弥漫；单侧上颌窦病变尤其不能简单套双侧息肉路径。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32077450/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "POLYP 试验",
+    "summary": "两项研究 138、127 人；奥马珠单抗加鼻用激素在 24 周改善内镜与鼻塞。量表分数不是息肉体积减少的百分比。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32524991/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "SYNAPSE 抗 IL-5",
+    "summary": "414 人随机，407 人纳入 ITT；52 周美泊利珠单抗相对安慰剂的 NPS 中位数调整差 −0.73。不是 407 个新诊断的轻症患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33872587/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "簇状细胞与黏液纤毛运输",
+    "summary": "鼻刷单细胞结合小鼠和离体研究把 IL-13、簇状细胞和 PGE₂ 联系起来；功能证据并非直接来自每位接受刷检的患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35608904/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "手术加药物与继续药物",
+    "summary": "随机比较息肉成人接受内镜手术加药物或单用药物，12 个月分析生活质量，而不是把术后切掉息肉等同病人长期获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35012708/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "T/B 受体与细胞表面蛋白",
+    "summary": "重度未控制息肉人群的单细胞转录、表面蛋白和 TCR/BCR 显示免疫细胞构成与克隆偏移；不意味着已经鉴出致病抗原。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37769787/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "美国扩展局部递药适应证",
+    "summary": "FDA 将特定呼气递送氟替卡松制剂扩至成人无息肉 CRS；这是一个具体制剂适应证，不是把生物制剂同时批准给两型。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/209022Orig1s019ltr.pdf"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国 2024 版指南发表于 2025",
+    "summary": "中国新版指南把表型与内型、手术和靶向治疗纳入同一路径。版本名是 2024，中文原文发表于 2025，不倒填文章年份。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40147886/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "CROWNS-2 中国试验",
+    "summary": "180 人随机、179 人实际给药；24 周司普奇拜单抗的 NPS 组间差 −2.3。两组随后都用活性药，不能继续当作盲法安慰剂比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40824573/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "MACRO 对照手术和大环内酯",
+    "summary": "514 人含 410 伴息肉与 104 不伴息肉；6 个月手术组 SNOT-22 优于两对照组，克拉霉素组未显著优于安慰剂。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40885584/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "WAYPOINT 阻断 TSLP",
+    "summary": "203 对 205 人，52 周 NPS 组间差 −2.07；达到手术指征者减少不等于试验随访内实际完成手术的人数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40106374/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ANCHOR 两次/年方案",
+    "summary": "两项研究共 540 人随机、528 人进入全分析集。分别报告 NPS 和鼻塞；用药间隔长不代表已证实可长期停药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40037388/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "EVEREST 生物制剂直接比较",
+    "summary": "伴哮喘且符合入组条件的严重息肉患者 360 人随机，24 周度普利尤单抗相对奥马珠单抗改善 NPS 和嗅觉。不可外推成所有药物或患者的排名。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41033334/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "单细胞与原位定位互证",
+    "summary": "解离组织观察到基底祖细胞与免疫状态，空间资料定位上皮与基质。拟时序不能证明同一个人的正常组织日后长成息肉。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40945518/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ORION：无息肉的边界",
+    "summary": "71 人随机。血嗜酸细胞较高亚组的 CT 有信号，但若干症状量表比较区间跨零；不应把伴息肉标签扩张到所有无息肉患者。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42467018/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "激素反应与宿主-微生物组合",
+    "summary": "中国 20 家医院、132 人的整合分析分出四个内型；治疗反应率在簇间不同，不能据簇名开抗生素或换激素。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42854989/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "鼻分泌物多组学的过拟合风险",
+    "summary": "组织学分型配合分泌物蛋白组及代谢组，同中心复测集仅 9 人；联合模型在 9 份通过质控的匹配标本中表观 AUC 0.95，不是独立验证性能。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42899174/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "短程激素后的组织标志物",
+    "summary": "28 人依次接受系统和局部治疗；组织蛋白与 12 周控制相关。单臂、小样本、同队列挑选指标，不能作为成熟用药检测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43191314/"
+  }
+]

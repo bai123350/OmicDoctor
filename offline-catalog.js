@@ -720,6 +720,30 @@ const offlineDiseaseTopics = [
       "遗传性血色病"
     ],
     "topicPath": "docs/hereditary-hemochromatosis/index.html"
+  },
+  {
+    "id": "chronic-rhinosinusitis",
+    "name": "成人慢性鼻窦炎",
+    "aliases": [
+      "CRS",
+      "CRSwNP",
+      "CRSsNP",
+      "chronic rhinosinusitis",
+      "慢性鼻窦炎",
+      "鼻息肉"
+    ],
+    "topicPath": "docs/chronic-rhinosinusitis/index.html"
+  },
+  {
+    "id": "psoriatic-arthritis",
+    "name": "银屑病关节炎",
+    "aliases": [
+      "PsA",
+      "psoriatic arthritis",
+      "银屑病关节炎",
+      "关节病型银屑病"
+    ],
+    "topicPath": "docs/psoriatic-arthritis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

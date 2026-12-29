@@ -1,6 +1,6 @@
 # 成人痛风｜多组学
 
-[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
+[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md) · [可用数据集与当前研究空白](datasets-and-gaps.md)
 
 > 证据草稿 · 核对 2026-12-13。成人尿酸单钠晶体性关节炎：急性发作、间歇期、痛风石与共病；单列无症状高尿酸血症鉴别 本专题用于健康教育，不替代面诊、处方或急诊评估。
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | [急性期血液与滑液，PMID 36550178](https://pubmed.ncbi.nlm.nih.gov/36550178/)；[PRJNA861849](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA861849) | 血液为 5 名健康者与 7 名急性患者，另分析 3 份急性患者滑液；局部检测到富集的 Th1/Th17、巨噬细胞等 | 病人级配对关系应以元数据核对；血与滑液的差别并非痛风特异性证据，缺少感染与 CPPD 滑液对照 |
 | [间歇及进展期缓解，PMID 37756161](https://pubmed.ncbi.nlm.nih.gov/37756161/)；[GSE217561](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217561) | GEO 列 9 份 PBMC 样本，三个组各 3 份；论文结合流式与 LC–MS/MS，报告 HLA-DQA1 高表达经典单核细胞及花生四烯酸相关变化 | 用 donor 而非细胞做统计单位；不要把花生四烯酸水平或体外结果当成个体治疗指标 |
-| [发作—缓解，PMID 38329132](https://pubmed.ncbi.nlm.nih.gov/38329132/)；[GSE211783](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211783) | PBMC 单细胞，报告 HLA-DQA1 阳性的非经典单核细胞及 Treg 状态变化 | 与 GSE217561 的经典单核细胞并不是同一个亚型/对照，不能直接宣称独立复制 |
+| [发作—缓解，PMID 38063198](https://pubmed.ncbi.nlm.nih.gov/38063198/)；[GSE211783](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211783) | PBMC 单细胞，报告 HLA-DQA1 阳性的非经典单核细胞及 Treg 状态变化 | 与 GSE217561 的经典单核细胞并不是同一个亚型/对照，不能直接宣称独立复制 |
 | [circMAN1A2，PMID 42273075](https://pubmed.ncbi.nlm.nih.gov/42273075/)；[GSE178825](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178825) | 用 PBMC 芯片作发现，再比较各 30 人的急性发作、无症状高尿酸、健康对照 | 小规模样本，没有证明真实门诊对感染性关节炎、CPPD 等的鉴别效能 |
 
 复用路线：核对招募批次、治疗前后、患者编号与是否重复入组 → 分开 PBMC、全血、滑液和痛风石组织 → 按供体和细胞类型做 pseudobulk，组成差异在患者层面评价 → 加入发作时点、药物、肾功能、性别、祖源等混杂因素 → 独立队列用流式/蛋白或组织定位验证。PBMC 制备不能代表关节全部免疫生态；通讯分析预测不是直接实验验证，细胞丰度变化也不等于单个细胞表达上调。人体痛风石的空间论文可用于追溯，但尚未验到该研究可直接重跑的空间矩阵；不能用血液或滑液数据代替。
@@ -24,3 +24,18 @@
 [Xu 等原始研究](https://doi.org/10.1016/j.ard.2025.09.003)（2025-10-17 在线）在间歇期无痛风石组及痛风石组各收集 5 人滑膜，每组选活性最高的 3 份样本测 scRNA，共 44,221 个细胞，不是 44,221 名患者。再结合空间转录组和组织验证解析痛风石。在靠近沉积的冠层出现 SPP1⁺ 巨噬细胞及 MMP9、CHI3L1 相关信号，支持局部基质重塑的研究线索；组织部位和发作阶段不同不能直接外推，也没有验证这些标志能指导患者选药。公开 [PRJNA861849](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA861849)是既有急性滑液等资料，不是 Xu 痛风石空间矩阵。原文说明数据可按合理请求获取，不应标为公开可直接下载。另有[通讯](https://pubmed.ncbi.nlm.nih.gov/41276454/)与[作者回复](https://pubmed.ncbi.nlm.nih.gov/41314908/)，不是独立复制。复用其单细胞的后续化学成像研究不计作新空间转录组供体。
 
 相关专题：[慢性肾脏病](../chronic-kidney-disease/README.md) · [高血压](../hypertension/README.md) · [2 型糖尿病](../type-2-diabetes/README.md) · [成人肥胖症](../adult-obesity/README.md)。
+
+## 可用数据集：同一个人的发作前后，还是不同人的缓解阶段？
+
+| 数据与原始研究 | 研究单位、材料和文件 | 复用时如何对照 |
+|---|---|---|
+| [GSE211783](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211783) · [Yu 等原文](https://pubmed.ncbi.nlm.nih.gov/38063198/) · [补充材料勘误](https://pubmed.ncbi.nlm.nih.gov/38329132/) | 同 3 名男性患者在发作期、缓解期各提供一份 PBMC；[元数据](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211783/matrix/GSE211783_series_matrix.txt.gz)实际为 A1–A3、B1–B3 六库，各阶段 3 份。10x 单细胞；论文质控后 34,736 个细胞。[可下载样本包](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211783/suppl/)并非新增患者。 | 差异应在同人两时点内估计，统计单位为人；流式及代谢验证的分母另查原表。原论文说明发作期采血前用过 COX-2 抑制剂，故不能解释为完全未经治疗的自然病程。2024 年的勘误补充了两个附表的匿名受试者编号，不是新的队列。 |
+| [GSE217561](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217561) · [Gu 等原文](https://pubmed.ncbi.nlm.nih.gov/37756161/) | 外周血 PBMC 横断面 10x 单细胞。归档 9 库：健康 3、间歇期缓解 3、进展期缓解 3。可按样本下载条码、特征、稀疏计数：[健康样本 Con1 文件](https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6721nnn/GSM6721769/suppl/)。实读计数矩阵表头为 33,538 个特征 × 21,657 个条码，与独立的特征和条码文件行数相符。 | 这 21,657 是一库的条码，不是论文全体质控细胞，更不是患者数。两组缓解阶段不等于同人从早期走向晚期；研究重点为经典单核细胞，与 Yu 等发作研究中的非经典单核细胞要分开。 |
+
+## 当前研究空白：如何区分发作、药物效应和组织位置？
+
+1. **发作信号是诱因还是结果？** 同人配对可减少固定的人际差异，却不能消除发作后用药、饮食和采血时间变化。需要预先收集稳定期基线及首次症状、治疗和后续缓解的时间，尽可能捕获治疗前样本；按患者建立重复测量模型，以发作事件而非细胞数验证预测能力。
+2. **血液里的 HLA-DQA1 信号是否对应关节局部反应？** 两个 PBMC 数据集都不是关节局部空间数据；细胞通讯评分也不是细胞真实接触。需同人同期的血与滑液或痛风石组织，对照其他炎性关节病及无临床发作的高尿酸人群；按供体检验细胞亚群，再用组织定位与蛋白测定复核。
+3. **横断面的“进展期”能预告以后有无复发或痛风石吗？** GSE217561 的三个分组不能直接给出风险。须记录基线晶体负荷、肾功能、降尿酸与抗炎药暴露，再前瞻跟踪发作次数或痛风石变化，以患者和观察人时作分母。不同论文出现同名分子不构成对同一临床终点的外部验证。
+
+核验于 2026-12-29：逐列读取两份 GEO 分组表，读取 Con1 计数文件及两张索引表，并区分原始论文与勘误；未重算群体差异。

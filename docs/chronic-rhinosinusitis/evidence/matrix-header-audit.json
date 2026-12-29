@@ -1,0 +1,7 @@
+{
+  "URL": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE136nnn/GSE136825/suppl/GSE136825_genecounts_20190903.txt.gz",
+  "header_fields": 109,
+  "first_data_fields": 109,
+  "first_gene": "\"ENSG00000223972.5\"",
+  "method": "Downloaded compressed stream until header and first two rows decoded; not a complete matrix scan."
+}

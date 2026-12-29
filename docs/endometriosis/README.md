@@ -1,6 +1,6 @@
 # 子宫内膜异位症｜专题首页
 
-[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
+[专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md) · [可用数据集与当前研究空白](datasets-and-gaps.md)
 
 > 证据草稿 · 核对 2026-12-12。盆腔浅表、卵巢囊肿及深部内异症；腺肌病是需鉴别的并存病，不混作同一诊断 本专题用于健康教育，不替代面诊、处方或急诊评估。
 

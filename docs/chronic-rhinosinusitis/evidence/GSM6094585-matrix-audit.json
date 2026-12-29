@@ -1,0 +1,10 @@
+{
+  "barcodes.tsv": 8095,
+  "features.tsv": 33694,
+  "matrix.mtx": [
+    "%%MatrixMarket matrix coordinate integer general",
+    "%metadata_json: {\"format_version\": 2, \"software_version\": \"3.0.2\"}",
+    "33694 8095 18379960"
+  ],
+  "source_prefix": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6094nnn/GSM6094585/suppl/GSM6094585_Polyp1_"
+}
