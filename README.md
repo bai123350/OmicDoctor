@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 12 月 29 日新增专题
+
+- [非透明细胞肾癌（乳头状、嫌色等独立路线）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/non-clear-cell-renal-cell-carcinoma/README.md)
+- [Burkitt 淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/burkitt-lymphoma/README.md)
+- [滑膜肉瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/synovial-sarcoma/README.md)
+- [成人慢性鼻窦炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/chronic-rhinosinusitis/README.md)
+- [银屑病关节炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/psoriatic-arthritis/README.md)
+
 ### 12 月 28 日新增专题
 
 - [睾丸生殖细胞肿瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/testicular-germ-cell-tumors/README.md)
