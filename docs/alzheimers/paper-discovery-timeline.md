@@ -1,6 +1,6 @@
 # 阿尔茨海默病重大论文时间线
 
-从 1907 年病例发表到 2026 年的新研究，首版选录 38 个研究节点。每个节点写明研究设计、发现及证据边界。近 30 年研究可继续查逐年索引。本页不是系统综述，不声称收全。年份按正式论文年份或历史事件标注，部分网络先刊另注；同年排列不代表因果。核对日期：2026-12-03。
+从 1907 年病例发表到 2026 年的新研究，现选录 39 个研究节点。每个节点写明研究设计、发现及证据边界。近 30 年研究可继续查逐年索引。本页不是系统综述，不声称收全。年份按正式论文年份或历史事件标注，部分网络先刊另注；同年排列不代表因果。核对日期：2026-12-29。
 
 [完整疾病正文](complete-guide.md) · [1997–2026 逐年证据索引](research-map-1997-2026.md) · [标志物论文专章](biomarker-research.md) · [多组学论文专章](omics-research.md)
 
@@ -503,6 +503,18 @@
 **证据边界：** 1,358 不是每层可用人数；模型得分是统计模式，不是已验证的生物标志物。
 
 [PubMed · PMID 41950003](https://pubmed.ncbi.nlm.nih.gov/41950003/) · [PMC 正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13244359/) · [Google Scholar 检索](https://scholar.google.com/scholar?q=%22Integration%20of%20aged%20brain%20multi-omics%20reveals%20cross-system%20mechanisms%20underlying%20Alzheimer's%20disease%20heterogeneity%22)
+
+<a name="paper-43124189"></a>
+
+### 2026｜CXCL14–CXCR4：斑块周围胶质通信
+
+遗传与多组学 · Pathoulas 等
+
+**研究与发现：** 复用人脑 NC 7、AD 11 供体；鼠四基因型各3只海马 snRNA。CXCL14 过表达增强 DAM 状态内清除程序、减轻早期斑块，受体阻断和条件删除支持功能依赖。
+
+**证据边界：** 人脑死后观察与小鼠、培养扰动不同；尚无人体干预疗效，既有 GSE220442 不能作为新独立队列。
+
+[PubMed · PMID 43124189](https://pubmed.ncbi.nlm.nih.gov/43124189/) · [PMC 正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) · [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352519) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1126%2Fsciadv.aeg6821)
 
 ## 论文数据库
 

@@ -70,6 +70,14 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 
 **看图与复现边界。** 作者的 R 示例仅比较一张对照和一张晚期切片；PKM 的 ESV 为 0.8416 和 0.0594，模型输入是 SCTransform 后的表达，而示例表达图画的是原始计数，两张图分别自动映射颜色并隐藏图例。因此不能根据同一种颜色判断跨片表达量一致。若要比较颜色表示的数值，应先明确两图使用的量、可比的预处理和共用色标；如果各自缩放，就显示两边图例并说明。皮层切法、组织构成和捕获率仍可能影响横断面比较。这里核查的是论文和作者示例代码，没有重跑 R、访问受限供体数据或验证临床诊断用途。[作者 R 示例](https://hanbyul-lee.github.io/spacelink/articles/AD_data_analysis.html) · [发布论文 DOI](https://doi.org/10.1038/s41467-026-79696-y) · [PubMed：早期预印本记录](https://pubmed.ncbi.nlm.nih.gov/41040309/)
 
+### Pathoulas 等 2026：CXCL14–CXCR4 与斑块微环境
+
+2026-12-02 正式研究把星形胶质细胞 CXCL14 与小胶质细胞斑块反应分开。人脑前额叶单核复用 Lau 2020（[GSE157827](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157827)），导入 NC 9、AD 12 后排除低质 NC 2、AD 1；图 1B 实际供体 NC 7、AD 11。图 1C 蛋白免疫印迹为 6 对照、5 AD，不默认与单核样本同人。MTG 斑块邻域空间证据引用 Chen 2022（[GSE220442](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220442)，同一来源已列），不是新增独立人空间队列。整体 CXCL14 下降与斑块旁阳性亚群保留并不矛盾。
+
+5xFAD 小鼠星形胶质 CXCL14 过表达在 P80 斑块总体下降约 37.7%（图2B 每基因型12同窝对照）。四组雌鼠各3只海马单核，DAM 占比有下降趋势但状态内清除程序增强（Lyz2、Cst7 等）；不能描述为 DAM 数量必然增加。培养小胶质 CXCR4 中和/拮抗与小鼠条件删除支持功能依赖，但不等于直接结合证明。短时 CXCL14 还可诱导 IFN 基因，须区分暴露时间。此为人死后关联与动物、培养扰动，不是人体治疗或已验证血液标志物。
+
+[原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) · [PaperExp 精读](https://www.omic.asia/#/paper/sciadv-aeg6821)
+
 ## 四、蛋白质组、代谢组和整合：信号过了几层证据
 
 ### Johnson 2020：从尸检脑蛋白模块找到可在脑脊液追踪的线索
@@ -88,7 +96,7 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 
 以「斑块周围的胶质反应」为例。首先在供体×脑区×细胞类型层面复现表达变化，区分**细胞比例**和**同类细胞内部表达**。空间层面，把邻近与远离斑块的同一区域细胞或 spot 作比较，控制脑层、病理负荷和供体；55 μm Visium spot 是混合测量，用细胞比例估计与 Xenium 定位检验不同假说。蛋白层面看候选分子是否真实富集并有合适的定位。之后才进入配对 CSF 或血浆，在有清楚病理参照的独立样本验证测定性能。以上属于可追溯的**研究路线**，不是已证实存在某条从微胶质 HLA 表达到血浆 p-tau217 的直接因果链。[空间 RNA 原文](https://doi.org/10.1038/s41591-026-04393-8) · [空间蛋白原文](https://doi.org/10.1038/s41593-026-02267-3) · [血检临床验证专章](biomarker-research.md)
 
-对复现，公开入口包括 [SEA-AD/Allen](https://portal.brain-map.org/explore/seattle-alzheimers-disease)、[ROSMAP 研究项目](https://www.radc.rush.edu/) 和 [AD Knowledge Portal](https://adknowledgeportal.synapse.org/)。项目目录可浏览不等于供体级数据可直接下载；空间微胶质论文在 Data availability 区分了受限原始序列和其他可用产物。最低限度应记录供体 ID、脑区、组织块、实验批次、技术、病理和认知结局定义，先按供体去重再谈验证。本文核对文献、图表说明和资源入口，没有下载受控数据或重跑作者结果。核对日期：2026-12-03。
+对复现，公开入口包括 [SEA-AD/Allen](https://portal.brain-map.org/explore/seattle-alzheimers-disease)、[ROSMAP 研究项目](https://www.radc.rush.edu/) 和 [AD Knowledge Portal](https://adknowledgeportal.synapse.org/)。项目目录可浏览不等于供体级数据可直接下载；空间微胶质论文在 Data availability 区分了受限原始序列和其他可用产物。最低限度应记录供体 ID、脑区、组织块、实验批次、技术、病理和认知结局定义，先按供体去重再谈验证。本文核对文献、图表说明和资源入口，没有下载受控数据或重跑作者结果。核对日期：2026-12-29。
 
 ## 可用数据集与访问状态
 
@@ -99,6 +107,7 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 | [SEA-AD](https://portal.brain-map.org/atlases-and-data/rnaseq/human-mtg-10x_sea-ad) · [原文](https://www.nature.com/articles/s41593-024-01774-5) | 颞中回 84 名死后供体（33 男、51 女），公开处理 snRNA，其他测量按[释放版本](https://sea-ad-single-cell-profiling.s3.amazonaws.com/MTG/RNAseq/Changelog.html)查 | MTG/DFC/MEC 有同一组 84 供体，其他区域有 43 人子集，不是独立样本；伪病程不等于纵向 |
 | [GSE138852](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138852) · [原文](https://www.nature.com/articles/s41593-019-0539-4) | 内嗅皮层 6 例 AD、6 对照，13,214 个质控核；用作不同脑区的候选复核，注册文件未逐件下载 | 小供体数与脑区差异不能用核数弥补 |
 | [GSE220442](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220442) | 人颞中回 Visium 6 份组织；公开列计数与图像包（451.4 MB）和元数据（487.4 kB）；未实测整包 | 用于定位皮层层次；点不是细胞或独立供体 |
+| [GSE352519](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352519) · [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) | P80 雌鼠 WT、WT-CXCL14、AD、AD-CXCL14 各3只海马 snRNA（12）；BV2 与原代小胶质分别处理/对照各3重复，共12 bulk 文库。GEO 24 GSM 为两类实验总和。实下载 GSM10167118 BV2 对照：55,414 唯一 ENSMUSG ID，2列无表头含零计数；194,961 B，SHA-256 d741e300be0673c0a5105c59bdbc5d0cce575cd44b9b975173af152c5233b99c。 [实测文件](https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM10167nnn/GSM10167118/suppl/GSM10167118_Con-1.counts.txt.gz) | 分开两种实验，以动物、培养生物重复为单位；未重跑作者结果。不把转基因小鼠比对作人体药效。 |
 
 **未来资源（非当前可下载）**：UKB-PRISM（计划／分阶段访问，2026-12-27 核对）：NULISA Neuro 将测量 221 种蛋白，约 8 万份血样而非 8 万人；7.5 万基线样本包括随机、后续 MRI、罕见变异及帕金森病／痴呆富集分层，另有约 5 千份同人约五年重复血样。约 3,400 例随访新发痴呆是该资源总量，非 AD 特异病例或有效腕部活动数据交集。影像多在血液采集后数年，不能当同步检测。当前只核实项目规划与 Data Discovery Award 早期访问途径，尚未核实普遍开放日期、具体测定蛋白清单或下载权限。可研究中年蛋白与随后影像、认知或 AD 发生的关联，但应先核实按参与者 ID 的模态交集、病例定义、采样时序及选择概率；与既有 UKB 项目存在同队列重叠，不当外部独立验证。 [队列设计](https://www.alzheimersresearchuk.org/wp-content/uploads/2026/12/UKB-PRISM-cohort-overview.pdf) · [访问公告](https://www.alzheimersresearchuk.org/grants/data-discovery-award/)
 
@@ -107,3 +116,4 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 1. **细胞变化与 Tau 的先后未解。** SEA-AD 的 SST 神经元变化来自不同死后个体排序；先用独立原位标记和同层病理核实，再与预先设定的纵向影像/体液轨迹对照，不把空间邻近当因果。[SEA-AD](https://www.nature.com/articles/s41593-024-01774-5)
 2. **血检/影像的外部校准。** 用 ADNI 固定访视窗口、参照和纳排后，应到独立社区与专科队列按平台、共病、肾功能和前验风险评估阈值、预测值与校准。队列内分类不证明大众筛查或单项确诊。[专科指南](https://pubmed.ncbi.nlm.nih.gov/40729527/)
 3. **病理特异性。** 在 ROSMAP 核血管共病、混合退行病理与脑区；同时设置非 AD 病理对照，按供体汇总。同一人多脑区能做配对，不是独立验证。[ROSMAP](https://www.synapse.org/Synapse:syn3219045)
+4. **CXCL14 作用能否在人脑不同病理阶段复现？** 独立人供体中控制脑区、脑层、病理与斑块距离，分开阳性比例与阳性细胞内部表达；供体为独立单位，spot/细胞为嵌套。Lau GSE157827 与 Chen GSE220442 不当新队列。GSE352519 用鼠层 pseudobulk 验证基因型×转基因交互，培养按来源分组；人源模型验证 CXCR4 依赖与 CXCL12 关系，尚未证明人体安全、药效和临床效用。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/)

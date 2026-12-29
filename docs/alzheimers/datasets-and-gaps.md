@@ -2,7 +2,7 @@
 
 [专题 Markdown 首页](README.md) · [专题离线入口](../../index.html) · [多组学专章](omics-research.md)
 
-> 核对日期：2026-12-16。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。
+> 核对日期：2026-12-29。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。
 
 ## 可用数据集与访问状态
 
@@ -13,6 +13,7 @@
 | [SEA-AD](https://portal.brain-map.org/atlases-and-data/rnaseq/human-mtg-10x_sea-ad) · [原文](https://www.nature.com/articles/s41593-024-01774-5) | 颞中回 84 名死后供体（33 男、51 女），公开处理 snRNA，其他测量按[释放版本](https://sea-ad-single-cell-profiling.s3.amazonaws.com/MTG/RNAseq/Changelog.html)查 | MTG/DFC/MEC 有同一组 84 供体，其他区域有 43 人子集，不是独立样本；伪病程不等于纵向 |
 | [GSE138852](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138852) · [原文](https://www.nature.com/articles/s41593-019-0539-4) | 内嗅皮层 6 例 AD、6 对照，13,214 个质控核；用作不同脑区的候选复核，注册文件未逐件下载 | 小供体数与脑区差异不能用核数弥补 |
 | [GSE220442](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220442) | 人颞中回 Visium 6 份组织；公开列计数与图像包（451.4 MB）和元数据（487.4 kB）；未实测整包 | 用于定位皮层层次；点不是细胞或独立供体 |
+| [GSE352519](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352519) · [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) | P80 雌鼠 WT、WT-CXCL14、AD、AD-CXCL14 各3只海马 snRNA（12）；BV2 与原代小胶质分别处理/对照各3重复，共12 bulk 文库。GEO 24 GSM 为两类实验总和。实下载 GSM10167118 BV2 对照：55,414 唯一 ENSMUSG ID，2列无表头含零计数；194,961 B，SHA-256 d741e300be0673c0a5105c59bdbc5d0cce575cd44b9b975173af152c5233b99c。 [实测文件](https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM10167nnn/GSM10167118/suppl/GSM10167118_Con-1.counts.txt.gz) | 分开两种实验，以动物、培养生物重复为单位；未重跑作者结果。不把转基因小鼠比对作人体药效。 |
 
 **未来资源（非当前可下载）**：UKB-PRISM（计划／分阶段访问，2026-12-27 核对）：NULISA Neuro 将测量 221 种蛋白，约 8 万份血样而非 8 万人；7.5 万基线样本包括随机、后续 MRI、罕见变异及帕金森病／痴呆富集分层，另有约 5 千份同人约五年重复血样。约 3,400 例随访新发痴呆是该资源总量，非 AD 特异病例或有效腕部活动数据交集。影像多在血液采集后数年，不能当同步检测。当前只核实项目规划与 Data Discovery Award 早期访问途径，尚未核实普遍开放日期、具体测定蛋白清单或下载权限。可研究中年蛋白与随后影像、认知或 AD 发生的关联，但应先核实按参与者 ID 的模态交集、病例定义、采样时序及选择概率；与既有 UKB 项目存在同队列重叠，不当外部独立验证。 [队列设计](https://www.alzheimersresearchuk.org/wp-content/uploads/2026/12/UKB-PRISM-cohort-overview.pdf) · [访问公告](https://www.alzheimersresearchuk.org/grants/data-discovery-award/)
 
@@ -21,3 +22,4 @@
 1. **细胞变化与 Tau 的先后未解。** SEA-AD 的 SST 神经元变化来自不同死后个体排序；先用独立原位标记和同层病理核实，再与预先设定的纵向影像/体液轨迹对照，不把空间邻近当因果。[SEA-AD](https://www.nature.com/articles/s41593-024-01774-5)
 2. **血检/影像的外部校准。** 用 ADNI 固定访视窗口、参照和纳排后，应到独立社区与专科队列按平台、共病、肾功能和前验风险评估阈值、预测值与校准。队列内分类不证明大众筛查或单项确诊。[专科指南](https://pubmed.ncbi.nlm.nih.gov/40729527/)
 3. **病理特异性。** 在 ROSMAP 核血管共病、混合退行病理与脑区；同时设置非 AD 病理对照，按供体汇总。同一人多脑区能做配对，不是独立验证。[ROSMAP](https://www.synapse.org/Synapse:syn3219045)
+4. **CXCL14 作用能否在人脑不同病理阶段复现？** 独立人供体中控制脑区、脑层、病理与斑块距离，分开阳性比例与阳性细胞内部表达；供体为独立单位，spot/细胞为嵌套。Lau GSE157827 与 Chen GSE220442 不当新队列。GSE352519 用鼠层 pseudobulk 验证基因型×转基因交互，培养按来源分组；人源模型验证 CXCR4 依赖与 CXCL12 关系，尚未证明人体安全、药效和临床效用。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/)
