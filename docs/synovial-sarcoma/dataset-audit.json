@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-29",
+  "checks": {
+    "GSM3770931_counts": {
+      "feature_rows": 23686,
+      "unique_cell_columns": 7109,
+      "annotation_titles": 6951,
+      "matched_titles": 6951,
+      "unmatched_matrix_columns": 158
+    },
+    "GSE271517_Patient_Counts": {
+      "feature_rows": 63677,
+      "columns": 55
+    },
+    "GSE271517_Sample_Counts": {
+      "feature_rows": 63677,
+      "columns": 91
+    },
+    "E-MTAB-15748_S6": {
+      "features": 18082,
+      "barcodes": 3136,
+      "stored_entries": 5988955,
+      "format": "MatrixMarket coordinate integer general",
+      "feature_and_barcode_lines_match": true
+    }
+  },
+  "files": [
+    {
+      "file": "GSM3770931_SyS.tumors_counts.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3770nnn/GSM3770931/suppl/GSM3770931_SyS.tumors_counts.csv.gz",
+      "bytes": 52896955,
+      "sha256": "cef6226da13c0eebfe7468f7b4c0a1503551c627130a037bf8a2c10e1dc0b50e"
+    },
+    {
+      "file": "GSM3770931_SyS.tumors_cell.annotations.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3770nnn/GSM3770931/suppl/GSM3770931_SyS.tumors_cell.annotations.csv.gz",
+      "bytes": 49098,
+      "sha256": "320f4bc551c29c4a49af5a2fee9405acb4ec21fa59d52eebf85c1cf43a066b33"
+    },
+    {
+      "file": "GSE271517_Sample_Counts.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271517/suppl/GSE271517_Sample_Counts.csv.gz",
+      "bytes": 3449884,
+      "sha256": "3ee7075ef91e0a31788176958614c8e8d6ff0b29921670cdf16c9f66e0cf8fdb"
+    },
+    {
+      "file": "GSE271517_Patient_Counts.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271517/suppl/GSE271517_Patient_Counts.csv.gz",
+      "bytes": 2190551,
+      "sha256": "7d063db8dc662143aeb631aa14dad889d5fb6d73c4b345b6dd49d19b80f02d6d"
+    },
+    {
+      "file": "S6_matrix.mtx.gz",
+      "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_matrix.mtx.gz",
+      "bytes": 21027035,
+      "sha256": "bab0bfb2cc7600776197b5102969e05999260f9076e5ce70aab3dbb530d37c83"
+    },
+    {
+      "file": "S6_features.tsv.gz",
+      "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_features.tsv.gz",
+      "bytes": 156411,
+      "sha256": "6d1162159ae24a83c37df262aee979a15486b2dcd3d2cbb9c7386635f87e555f"
+    },
+    {
+      "file": "S6_barcodes.tsv.gz",
+      "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_barcodes.tsv.gz",
+      "bytes": 18322,
+      "sha256": "689d2c637613c9715aa22d479c4ec7b8bbf52717e003b7655446841ce5cc736f"
+    },
+    {
+      "file": "E-MTAB-15748.sdrf.txt",
+      "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/E-MTAB-15748.sdrf.txt",
+      "bytes": 27779,
+      "sha256": "fc50d94fefaea6954bd0c506599ecc26624140d49c02acc50ff057c1f76cc7c3"
+    }
+  ]
+}

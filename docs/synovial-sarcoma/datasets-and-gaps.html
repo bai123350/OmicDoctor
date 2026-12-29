@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>滑膜肉瘤｜可用数据集、下载验证与研究空白｜OmicDoctor</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f8fa;color:#193047;font:17px/1.85 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}main{max-width:960px;margin:auto;background:white;padding:clamp(1rem,4vw,3rem)}h1{font-size:clamp(1.7rem,4vw,2.35rem);line-height:1.35;color:#163d58}h2{margin-top:2em;font-size:1.4rem;border-bottom:1px solid #d8e4eb;padding-bottom:.4rem}a{color:#175d88;text-underline-offset:.2em;overflow-wrap:anywhere}li{margin:.65em 0}code{white-space:normal}.flow,.tbl{overflow-x:auto;max-width:100%}.flow img{width:100%;min-width:800px}.tbl table{min-width:650px;border-collapse:collapse}th,td{padding:.7em;border:1px solid #d0dee7;text-align:left;vertical-align:top}th{background:#e7f0f5}figure{margin:1rem 0}.tip{color:#526675;font-size:.92em}caption,figcaption{font-size:.9rem;color:#526675}</style></head><body><main><h1 id="滑膜肉瘤可用数据集下载验证与研究空白">滑膜肉瘤｜可用数据集、下载验证与研究空白</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与读报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="datasets-and-gaps.html">数据集与研究空白</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="../oncology/index.html">肿瘤目录</a></p>
+<h2 id="可用数据集从研究问题选文件">可用数据集：从研究问题选文件</h2>
+<div class="tbl" tabindex="0" aria-label="可横向阅读的表格"><table>
+<thead>
+<tr class="header">
+<th>入口、层级与适用的问题</th>
+<th>真实分母、可获得的文件</th>
+<th>使用前必须处理的限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131309">GSE131309</a>；SMART-seq2 与液滴单细胞；识别肿瘤/间质/免疫状态</td>
+<td>原始论文 12 份人体肿瘤、16,872 个细胞；GEO 四个 GSM 分别打包肿瘤全长、肿瘤液滴、培养物干预、细胞系干预。人体全长见 <a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3770nnn/GSM3770931/suppl/GSM3770931_SyS.tumors_counts.csv.gz">SMART-seq2 counts CSV.gz</a> 和 <a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3770nnn/GSM3770931/suppl/GSM3770931_SyS.tumors_cell.annotations.csv.gz">单细胞注释 CSV.gz</a>。</td>
+<td>四 GSM ≠ 四名供者；两种平台并非两个独立队列，培养物不能并入人体临床对照。GEO 的 RAW.tar 是处理后 CSV 归档；原始序列在记录中说明受控，不能称开放 FASTQ。<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131309/suppl/GSE131309_README.txt">提交者处理说明 README</a> · <a href="https://www.nature.com/articles/s41591-020-01212-6">Nature Medicine 原文及补充表/图</a></td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15748">BioStudies / ArrayExpress E-MTAB-15748</a>，固定组织单细胞；独立验证恶性细胞状态</td>
+<td>16 名患者（13 单相、3 双相，初发/复发及是否既往新辅助混合）。公开清单中 16 组矩阵/条码/特征，另有 IDF、<a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/E-MTAB-15748.sdrf.txt">E-MTAB-15748.sdrf.txt</a>。例：<a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_matrix.mtx.gz">S6_matrix.mtx.gz</a>、<a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_features.tsv.gz">S6_features.tsv.gz</a>、<a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_barcodes.tsv.gz">S6_barcodes.tsv.gz</a>。</td>
+<td>探针对预定基因组集合计数，不是全长融合转录本；GSE271517 55 人 bulk 是此论文的外部参照，不是本项目另测的患者。<a href="https://doi.org/10.1038/s41540-026-00711-5">2026 年 16 人单细胞原文</a></td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE271517">GSE271517</a>；bulk、融合、分型</td>
+<td>91 份标本来自 55 人；分别用 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271517/suppl/GSE271517_Sample_Counts.csv.gz">标本级矩阵 CSV.gz</a> 或 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271517/suppl/GSE271517_Patient_Counts.csv.gz">患者级矩阵 CSV.gz</a>。文章还列蛋白质组 <a href="https://www.ebi.ac.uk/pride/archive/projects/PXD053789">PRIDE PXD053789 蛋白质组</a> 与靶向 DNA 序列项目 <a href="https://ega-archive.org/studies/EGAS50000000522">EGA EGAS50000000522（访问审批）</a>。</td>
+<td>跨模态不能把材料数相加；EGA 受控、此处未调取个体数据。GSE131309、GSE40021 等是本研究重分析的既有数据，不是新队列。<a href="https://pubmed.ncbi.nlm.nih.gov/39257029/">2024 年 55 人多组学原始研究</a></td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40021">GSE40021</a>，历史芯片转录/拷贝数研究</td>
+<td>可用于复核细胞周期与转移相关信号；按该研究系列、子系列、平台核对标本，保留技术批次。</td>
+<td>既与上述论文验证重叠，同家族系列不能再计独立样本；探针信号不能与 RNA-seq 整数 count 直接拼接训练。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114487">GSE114487</a> 的 ATAC；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205954">GSE205954</a> 的染色质定位</td>
+<td>前者为细胞系，后者含不同融合或对照条件的染色质定位样本。如看融合相关可及性与 H2AK119ub1 位置，应先按抗体、模型、重复分层。</td>
+<td>ATAC 是开放性而不是直接表达。GSE114487 部分处理轨道合并生物重复，rep1 附件不等于很少独立实验；细胞系结果不代表治疗前患者。<a href="https://pubmed.ncbi.nlm.nih.gov/29861296/">2018 年 BAF 定位研究</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32747783/">2020 年核小体识别研究</a></td>
+</tr>
+<tr class="even">
+<td>空间/治疗纵向：<a href="https://www.nature.com/articles/s41591-020-01212-6">Nature Medicine 原文及补充表/图</a>、<a href="https://ega-archive.org/studies/phs002762">dbGaP/EGA phs002762 空间研究出处</a>；另见 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202978">GSE202978</a></td>
+<td>前者论文图 4 及补充材料为 GeoMx 分区，9 份肿瘤、1,412 转录本；phs002762 关联 1 名 NY-ESO-1 治疗患者 3 次取材及空间 RNA/蛋白研究。单独的 GSE202978 是免疫面板 23 份治疗前或后标本。</td>
+<td>GeoMx 分区/AOI 不是 10x Visium 或独立患者，GSE131309 也不是空间坐标下载包；phs002762 不代表空间矩阵可无审批自由下载。面板 23 份也不是 23 对匹配样本。<a href="https://pubmed.ncbi.nlm.nih.gov/35264439/">NY-ESO-1 治疗前后空间研究</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="文件实测资源页面存在与矩阵能读分开记录">文件实测：资源页面“存在”与矩阵“能读”分开记录</h2>
+<p>检查仅限公共去标识处理文件，未索取或下载受控原始读段。以下均为本次完整下载、解压并读取，压缩文件 SHA-256 及尺寸在 <a href="dataset-audit.json">数据核查清单</a>；未做差异检验、模型训练或临床验证。</p>
+<ul>
+<li><strong>全长单细胞：</strong> <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3770931">GSM3770931</a> 的 <a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3770nnn/GSM3770931/suppl/GSM3770931_SyS.tumors_counts.csv.gz">SMART-seq2 counts CSV.gz</a> 读取到 <strong>23,686 行 × 7,109 个唯一细胞列名</strong>，首行基因标识为 C9orf152；<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3770nnn/GSM3770931/suppl/GSM3770931_SyS.tumors_cell.annotations.csv.gz">单细胞注释 CSV.gz</a> 只有 <strong>6,951 个唯一 title</strong>，全部能匹配但 <strong>158 个矩阵列名无这张表的注释</strong>。先按显式 ID 内连接，保留未匹配清单；不按顺序硬贴标签，不替作者猜测 158 列被排除的原因。注释中 12 个不同 sample 字段也不是 12 个可假定独立的患者。TPM、作者变换 E=log2(TPM/10+1) 与 count 不能混作原始 UMI；全长法没有液滴法的 UMI 语义。<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131309/suppl/GSE131309_README.txt">提交者处理说明 README</a></li>
+<li><strong>bulk 的双分母：</strong> 两个压缩矩阵的首列均为 ID，第一行基因是 ENSG00000000003；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271517/suppl/GSE271517_Sample_Counts.csv.gz">标本级矩阵 CSV.gz</a> 实读 <strong>63,677×91</strong>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE271nnn/GSE271517/suppl/GSE271517_Patient_Counts.csv.gz">患者级矩阵 CSV.gz</a> 实读 <strong>63,677×55</strong>。同一项研究的两种组织方式，不是 146 名患者。按研究的病人映射确认原发/复发/转移的取样时点，再做配对或按患者分组验证，不把 91 列随机分进训练测试。<a href="https://pubmed.ncbi.nlm.nih.gov/39257029/">2024 年 55 人多组学原始研究</a></li>
+<li><strong>2026 年独立单细胞复查：</strong> S6 的 Matrix Market 文件为整数坐标稀疏矩阵：<strong>18,082 个特征 × 3,136 个条码，5,988,955 个存储项</strong>；feature 与 barcode 文件行数分别与两个维度一致。首个特征为 ENSG00000187634 / SAMD11。仅核实了 S6 三件套完整性，不能把这 3,136 个条码当成 3,136 名患者或所有 16 份标本的细胞总数。<a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_matrix.mtx.gz">S6_matrix.mtx.gz</a> · <a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_features.tsv.gz">S6_features.tsv.gz</a> · <a href="https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/748/E-MTAB-15748/Files/S6_barcodes.tsv.gz">S6_barcodes.tsv.gz</a></li>
+</ul>
+<h2 id="当前研究空白已有资料能回答到哪里">当前研究空白：已有资料能回答到哪里</h2>
+<ol type="1">
+<li><strong>三类还是四类？</strong> 55 人 bulk 分群强调标本整体和组织学，16 人单细胞分群按优势恶性细胞群命名，还可能混入基质。同一病例可含多个状态。应用同一套融合确认、病理复核、患者级留出和外部验证，检验这些标签在已有分级之上能否改善校准，而不是用细胞数放大显著性。<a href="https://pubmed.ncbi.nlm.nih.gov/39257029/">2024 年 55 人多组学原始研究</a> · <a href="https://doi.org/10.1038/s41540-026-00711-5">2026 年 16 人单细胞原文</a></li>
+<li><strong>核心程序是免疫排斥的原因还是结果？</strong> 9 份肿瘤的空间结果是局部共变，1 名 NY-ESO-1 治疗者的纵向资料是个案。需要成对的治疗前后、匹配原发/转移部位、区分抗原丢失/HLA 呈递与细胞邻近；先在患者内聚合区域，再跨患者检验。不应把一个病例的 CTNNB1 关联外推到所有 afami-cel 耐药。<a href="https://pubmed.ncbi.nlm.nih.gov/33495604/">Jerby-Arnon 等，单细胞与空间图谱</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35264439/">NY-ESO-1 治疗前后空间研究</a></li>
+<li><strong>HLA 与抗原筛选之后还剩多大可及性偏差？</strong> FDA 研究 137 名回输者中 93% 为 HLA-A*02:01P，6 名儿科受试者不足以分别估计罕见 HLA 组疗效。真实世界需从筛查、单采到回输完整计数，记录等待期进展、脱落、治疗后生活质量；要区分无法匹配、未能回输、回输后未响应。说明书第 14 节的单采、未回输和回输人数存在一人的算术差异（详见<a href="complete-guide.html">临床页</a>），暂不能自行用正文脱落数修正表 4。<a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab24631f-3364-46e1-8074-7244863bcbab">现行说明书 HTML／表 4</a></li>
+<li><strong>为什么药物击中 BRD9 而肿瘤不缩？</strong> 一期混合瘤种研究见靶蛋白下降，但应答罕见；下一步需把实际药效标志、基因组复杂度、毒性和临床终点分层检验。体外“必需”不等于人体有足够治疗窗，不能据模型发表即开药。<a href="https://pubmed.ncbi.nlm.nih.gov/39660994/">FHD-609 一期研究</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43199478/">CFT8634 一期研究</a> · <a href="https://doi.org/10.1158/0008-5472.CAN-25-5405">2026 年 BRD9 降解与 GBAF 活性研究</a></li>
+<li><strong>怎样预测真正晚复发？</strong> 旧队列随访够长却治疗年代早，现代多组学样本少、转移灶和重复取材比例不一。应先锁定初诊局限队列、相同起算点和无转移终点，预设复发部位及竞争死亡，再寻求独立、长期随访的校准数据。<a href="https://pubmed.ncbi.nlm.nih.gov/20716627/">62 人长期随访</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30786036/">191 例局限期长期随访</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39257029/">2024 年 55 人多组学原始研究</a></li>
+</ol>
+<p>最近核查：2026-12-29。本文用于理解研究与报告，不替代肉瘤专科面诊。</p>
+</main></body></html>

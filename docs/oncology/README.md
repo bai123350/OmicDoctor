@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-28：14 个目录分组，120 个编辑单元。**59 个证据首版、1 个研究补充、60 个待写**。首版共有 1399 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-29：14 个目录分组，120 个编辑单元。**62 个证据首版、1 个研究补充、57 个待写**。首版共有 1494 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [非透明细胞肾癌（乳头状、嫌色等独立路线）](../non-clear-cell-renal-cell-carcinoma/README.md)：38 个证据节点。
+- [Burkitt 淋巴瘤](../burkitt-lymphoma/README.md)：31 个证据节点。
+- [滑膜肉瘤](../synovial-sarcoma/README.md)：25 个证据节点。
+
+### 上一轮（12 月 28 日）
 
 - [睾丸生殖细胞肿瘤](../testicular-germ-cell-tumors/README.md)：47 个证据节点。
 - [套细胞淋巴瘤](../mantle-cell-lymphoma/README.md)：44 个证据节点。
@@ -167,7 +173,7 @@
 
 - [首版｜肾细胞癌（透明细胞为主，单列非透明细胞范围）](../renal-cell-carcinoma/README.md) · [临床指南与报告](../renal-cell-carcinoma/complete-guide.md) · [标志物](../renal-cell-carcinoma/biomarker-research.md) · [多组学与数据](../renal-cell-carcinoma/omics-research.md) · [横向论文时间线](../renal-cell-carcinoma/paper-discovery-timeline.md)
 
-- 待写｜非透明细胞肾癌（乳头状、嫌色等独立路线）
+- [首版｜非透明细胞肾癌（乳头状、嫌色等独立路线）](../non-clear-cell-renal-cell-carcinoma/README.md) · [临床指南与报告](../non-clear-cell-renal-cell-carcinoma/complete-guide.md) · [标志物](../non-clear-cell-renal-cell-carcinoma/biomarker-research.md) · [多组学与数据](../non-clear-cell-renal-cell-carcinoma/omics-research.md) · [横向时间线](../non-clear-cell-renal-cell-carcinoma/paper-discovery-timeline.md)（38 个证据节点）
 
 - [首版｜膀胱尿路上皮癌](../bladder-urothelial-carcinoma/README.md) · [临床指南与报告](../bladder-urothelial-carcinoma/complete-guide.md) · [标志物](../bladder-urothelial-carcinoma/biomarker-research.md) · [多组学与数据](../bladder-urothelial-carcinoma/omics-research.md) · [横向论文时间线](../bladder-urothelial-carcinoma/paper-discovery-timeline.md)
 
@@ -275,7 +281,7 @@
 
 - 待写｜子宫内膜间质肉瘤
 
-- 待写｜滑膜肉瘤
+- [首版｜滑膜肉瘤](../synovial-sarcoma/README.md) · [临床指南与报告](../synovial-sarcoma/complete-guide.md) · [标志物](../synovial-sarcoma/biomarker-research.md) · [多组学与数据](../synovial-sarcoma/omics-research.md) · [横向时间线](../synovial-sarcoma/paper-discovery-timeline.md)（25 个证据节点）
 
 - 待写｜横纹肌肉瘤
 
@@ -311,7 +317,7 @@
 
 - 待写｜边缘区淋巴瘤
 
-- 待写｜Burkitt 淋巴瘤
+- [首版｜Burkitt 淋巴瘤](../burkitt-lymphoma/README.md) · [临床指南与报告](../burkitt-lymphoma/complete-guide.md) · [标志物](../burkitt-lymphoma/biomarker-research.md) · [多组学与数据](../burkitt-lymphoma/omics-research.md) · [横向时间线](../burkitt-lymphoma/paper-discovery-timeline.md)（31 个证据节点）
 
 - [首版｜经典型霍奇金淋巴瘤](../hodgkin-lymphoma/README.md) · [临床指南与报告](../hodgkin-lymphoma/complete-guide.md) · [标志物](../hodgkin-lymphoma/biomarker-research.md) · [多组学与数据](../hodgkin-lymphoma/omics-research.md) · [横向论文时间线](../hodgkin-lymphoma/paper-discovery-timeline.md)
 

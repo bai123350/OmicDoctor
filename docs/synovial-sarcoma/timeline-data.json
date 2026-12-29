@@ -1,0 +1,177 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "融合与形态",
+    "summary": "45 人中双相的 12 例均属 SYT–SSX1；这是研究样本里的关系，不是单相型只可能有 SSX2。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9428816/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "243 人复核",
+    "summary": "多中心回顾中，初诊是否转移、肿瘤大小和资料完整性影响预后分析；融合伙伴的关联依赖分析子集。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11782370/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "预后结论冲突",
+    "summary": "另 165 人中分级、坏死及尺寸等与风险相关，未支持只凭融合伙伴划分预后。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15364967/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "谱系与融合",
+    "summary": "条件性小鼠模型显示特定细胞背景可容许融合相关肿瘤形成，不等于找到所有人类病例的唯一起源。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17418413/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "十年后仍有复发",
+    "summary": "62 人多中心回顾（2010 在线、2011 卷期），观察到远期局部或远处事件，为长期随访提出依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20716627/"
+  },
+  {
+    "year": 2011,
+    "lane": "down",
+    "title": "NY-ESO-1 概念验证",
+    "summary": "6 名经筛选的转移性滑膜肉瘤患者有 4 人客观缓解，提示肽–HLA 可被识别；靶标不同于后来的 MAGE-A4。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21282551/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "随机比较延缓进展",
+    "summary": "PALETTE 中既往经治疗的非脂肪源性晚期软组织肉瘤总体 PFS 4.6 vs 1.6 月；不是滑膜肉瘤特异 OS 数据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22595799/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "BAF 复合体改变",
+    "summary": "在细胞模型里，融合会竞争进入 BAF，改变 BAF47 组装与靶基因表达，连接染色体重排与细胞程序。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23540691/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "MRI 描述与病理不同",
+    "summary": "肢体病例 78 人，仅 31 人有原发灶基线 MRI；其中 27 例边界清楚。2014 在线，2015 卷期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25431890/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "一线化疗参照",
+    "summary": "15 项试验汇集 313 名晚期滑膜肉瘤患者，应答率 27.8%；不能用跨年代非随机比较宣称优于新疗法。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26968015/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "低风险可减少治疗",
+    "summary": "欧美儿科方案中 60 名符合严格条件的年轻患者仅行手术，三年无事件生存约 90%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28391003/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "重定位到染色质",
+    "summary": "融合使 BAF 重新定位至 Polycomb 区并影响双价基因，支持异常定位而非泛化的“全基因开启”。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29861296/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "局限期的长期分母",
+    "summary": "191 人局限期队列按时间描述转移；五年无转移后的条件风险与全体诊断时风险不是同一个数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30786036/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "识别核小体标记",
+    "summary": "结构和生化研究连接核小体酸性区域、H2AK119Ub 和异常 BAF 招募，对细胞机制而非临床疗效提供证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32747783/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "融合特异性抗体",
+    "summary": "在 100 例分子确诊和 300 个模拟病例中，95/100 阳性、0/300 模拟病变阳性；保留不一致时的复核路径。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32141887/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "细胞状态放回空间",
+    "summary": "16,872 个细胞来自 12 份肿瘤，9 份另作 GeoMx：核心恶性程序与局部免疫稀少相关。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33495604/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "一人三标本看耐药",
+    "summary": "NY-ESO-1 T 细胞治疗前后探索发现 β-catenin 高表达与部分空间区域 T 细胞排斥相伴；不是预测模型验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35264439/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "RNA、DNA 与蛋白",
+    "summary": "55 人 91 份肿瘤的资料提出三个分子亚型，并复用已发表队列；不能把各模态重复计数为独立人群。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39257029/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SPEARHEAD-1 首队列",
+    "summary": "论文是跨两种瘤型的单臂研究；52 名回输者中 44 名滑膜肉瘤，另外 8 名为黏液样圆细胞脂肪肉瘤。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38554725/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "美国成人加速批准",
+    "summary": "经化疗、特定 HLA 与 MAGE-A4 阳性的人群获批。2024 早期分母不可替代 2026 三队列数据。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-afamitresgene-autoleucel-unresectable-or-metastatic-synovial-sarcoma"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "区分 GBAF 与 CBAF",
+    "summary": "进一步追踪亚复合体在不同染色质区域的占位及作用，提出 Polycomb 靶区激活与增强子丢失并存。",
+    "source": "https://doi.org/10.1038/s41467-025-67841-y"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "BRD9 与临床缩瘤",
+    "summary": "FHD-609 一期正式卷期 2025：混合病种 55 名给药参与者中仅 1 名部分缓解，靶标下降不足以预言缩瘤。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39660994/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "16 人固定探针单细胞",
+    "summary": "按优势恶性细胞群提出 NKD2、HOXD11、DCN、EPCAM 四类，待独立验证；不是新的临床分期。",
+    "source": "https://doi.org/10.1038/s41540-026-00711-5"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "年龄扩至 ≥12 岁",
+    "summary": "6 月 17 日美国传统批准及扩龄；表 4 为 60/137 回输者或 60/171 已单采者应答，不是两批应答者。",
+    "source": "https://www.fda.gov/media/193220/download"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "另一 BRD9 试验中止",
+    "summary": "CFT8634 混合瘤种一期虽见药效学证据，却因疗效不足终止；不把研究药写作获批治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43199478/"
+  }
+]

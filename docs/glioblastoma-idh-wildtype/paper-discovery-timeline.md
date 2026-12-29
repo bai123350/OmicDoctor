@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床路径与报告读法](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向论文时间线](paper-discovery-timeline.md) · [肿瘤目录](../oncology/README.md)
 
-> 核对 2026-12-15。采用成人型整合病理；不把 IDH 突变型 4 级星形细胞瘤或弥漫中线胶质瘤写入同一路径。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
+> 核对 2026-12-29。采用成人型整合病理；不把 IDH 突变型 4 级星形细胞瘤或弥漫中线胶质瘤写入同一路径。 本专题是可持续校对的教育用证据草稿，不能代替专科评估。
 
 上方是机制、标志物及多组学，下方是临床试验、预防、指南和监管。各图内同年共用刻度，未列年份不表示没有研究，格距不是实际时长。图上编号对应下方原始来源。
 
@@ -189,3 +189,9 @@
 **轴下：临床／指南。** 981 人 ITT 早启 17.7 vs 维护启 17.5 月；非等效，也非否定维持设备。
 
 [原始来源](https://www.sciencedirect.com/science/article/pii/S0360301626033067) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E6%88%90%E4%BA%BA%20IDH%20%E9%87%8E%E7%94%9F%E5%9E%8B%E8%83%B6%E8%B4%A8%E6%AF%8D%E7%BB%86%E8%83%9E%E7%98%A4%20TRIDENT%20%E6%9C%AA%E8%AF%81%E5%AE%9E%E6%8F%90%E5%89%8D%E8%AE%BE%E5%A4%87%E8%8E%B7%E7%9B%8A)
+
+### 29 · 2026｜瘤周 GABA-B 受体抑制性线路
+
+**轴上：发现／组学。** 2026-12-09：复用人单细胞和 CGGA 混合胶质瘤；GABA-B 受体扰动与 R-baclofen 仅培养／动物模型，不能推为人疗效。
+
+[原始来源](https://pubmed.ncbi.nlm.nih.gov/43159486/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=10.1126%2Fsciadv.aed9754)

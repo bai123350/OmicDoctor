@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-28",
+  "revision": "2026-12-29",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -31,7 +31,7 @@
     },
     {
       "name": "泌尿与男性生殖",
-      "scope": "首版 5；研究补充 0；待写 4"
+      "scope": "首版 6；研究补充 0；待写 3"
     },
     {
       "name": "头颈",
@@ -51,11 +51,11 @@
     },
     {
       "name": "骨、软组织与间叶",
-      "scope": "首版 5；研究补充 0；待写 10"
+      "scope": "首版 6；研究补充 0；待写 9"
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 10；研究补充 0；待写 10"
+      "scope": "首版 11；研究补充 0；待写 9"
     },
     {
       "name": "儿童特有路径",
@@ -425,7 +425,7 @@
       "biomarkers": "docs/glioblastoma-idh-wildtype/biomarker-research.md",
       "omics": "docs/glioblastoma-idh-wildtype/omics-research.md",
       "timeline": "docs/glioblastoma-idh-wildtype/paper-discovery-timeline.md",
-      "milestones": 28,
+      "milestones": 29,
       "status": "evidence-draft",
       "aliases": [
         "GBM",
@@ -1126,6 +1126,61 @@
         "胰腺腺泡癌",
         "腺泡细胞癌"
       ]
+    },
+    {
+      "slug": "non-clear-cell-renal-cell-carcinoma",
+      "title": "非透明细胞肾癌（乳头状、嫌色等独立路线）",
+      "language": "zh-CN",
+      "directory": "docs/non-clear-cell-renal-cell-carcinoma/",
+      "guide": "docs/non-clear-cell-renal-cell-carcinoma/complete-guide.md",
+      "biomarkers": "docs/non-clear-cell-renal-cell-carcinoma/biomarker-research.md",
+      "omics": "docs/non-clear-cell-renal-cell-carcinoma/omics-research.md",
+      "timeline": "docs/non-clear-cell-renal-cell-carcinoma/paper-discovery-timeline.md",
+      "milestones": 38,
+      "status": "evidence-draft",
+      "aliases": [
+        "nccRCC",
+        "non-clear-cell renal cell carcinoma",
+        "乳头状肾癌",
+        "嫌色肾癌",
+        "非透明细胞肾癌"
+      ]
+    },
+    {
+      "slug": "burkitt-lymphoma",
+      "title": "Burkitt 淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/burkitt-lymphoma/",
+      "guide": "docs/burkitt-lymphoma/complete-guide.md",
+      "biomarkers": "docs/burkitt-lymphoma/biomarker-research.md",
+      "omics": "docs/burkitt-lymphoma/omics-research.md",
+      "timeline": "docs/burkitt-lymphoma/paper-discovery-timeline.md",
+      "milestones": 31,
+      "status": "evidence-draft",
+      "aliases": [
+        "BL",
+        "Burkitt lymphoma",
+        "伯基特淋巴瘤",
+        "Burkitt 淋巴瘤"
+      ]
+    },
+    {
+      "slug": "synovial-sarcoma",
+      "title": "滑膜肉瘤",
+      "language": "zh-CN",
+      "directory": "docs/synovial-sarcoma/",
+      "guide": "docs/synovial-sarcoma/complete-guide.md",
+      "biomarkers": "docs/synovial-sarcoma/biomarker-research.md",
+      "omics": "docs/synovial-sarcoma/omics-research.md",
+      "timeline": "docs/synovial-sarcoma/paper-discovery-timeline.md",
+      "milestones": 25,
+      "status": "evidence-draft",
+      "aliases": [
+        "SS",
+        "synovial sarcoma",
+        "SS18::SSX",
+        "滑膜肉瘤"
+      ]
     }
   ],
   "research_supplements": [
@@ -1186,11 +1241,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 59,
-    "evidence_milestones": 1399,
+    "first_version_topics": 62,
+    "evidence_milestones": 1494,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 60
+    "planned_topics": 57
   },
   "topic_inventory": [
     {
@@ -1448,7 +1503,8 @@
         {
           "slug": "non-clear-cell-renal-cell-carcinoma",
           "title": "非透明细胞肾癌（乳头状、嫌色等独立路线）",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/non-clear-cell-renal-cell-carcinoma/README.md"
         },
         {
           "slug": "bladder-urothelial-carcinoma",
@@ -1718,7 +1774,8 @@
         {
           "slug": "synovial-sarcoma",
           "title": "滑膜肉瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/synovial-sarcoma/README.md"
         },
         {
           "slug": "rhabdomyosarcoma",
@@ -1811,7 +1868,8 @@
         {
           "slug": "burkitt-lymphoma",
           "title": "Burkitt 淋巴瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/burkitt-lymphoma/README.md"
         },
         {
           "slug": "hodgkin-lymphoma",

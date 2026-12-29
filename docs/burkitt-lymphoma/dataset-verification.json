@@ -1,0 +1,74 @@
+{
+  "review_date_beijing": "2026-12-29",
+  "evidence": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE240nnn/GSE240252/suppl/GSE240252_barcodes.tsv.gz",
+      "scope": "full-gzip",
+      "bytes_verified": 188381,
+      "sha256_verified_bytes": "78e8ed576b20be33bcad2333c69e68e5c3c0dd9997a08e851cddfb9f7e01d114",
+      "http": 200,
+      "header": [
+        "Barcode",
+        "Sample",
+        "Patient",
+        "Tumor"
+      ],
+      "unique_barcode": 36400,
+      "unique_patient": 11,
+      "unique_sample_label": 15,
+      "Tumor": 21649,
+      "Not_Tumor": 14751,
+      "study_biological_specimens": 12
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE240nnn/GSE240252/suppl/GSE240252_counts_tumor.tsv.gz",
+      "scope": "range 0-262143; header decoded; barcode set exactly matches Tumor annotation, no full-gzip claim",
+      "bytes_verified": 262144,
+      "sha256_verified_bytes": "44f3b10f6f5fbf85ed4265938c940a69dae4f3a84af0c3a68ac638017c7f7aec",
+      "http": 206,
+      "barcode_columns": 21649
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE240nnn/GSE240252/suppl/GSE240252_counts_not_tumor.tsv.gz",
+      "scope": "range 0-262143; header decoded; barcode set exactly matches Not Tumor annotation, no full-gzip claim",
+      "bytes_verified": 262144,
+      "sha256_verified_bytes": "e0f00348c535409e32c3e472f06d417cabd85fe13724cbb197b0b05e0c156532",
+      "http": 206,
+      "barcode_columns": 14751
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE4nnn/GSE4475/matrix/GSE4475_series_matrix.txt.gz",
+      "scope": "range 0-65000, matrix header and annotations; not full-gzip",
+      "bytes_verified": 65001,
+      "sha256_verified_bytes": "6ec99add4f291b7ed240d5ecdc22ae6eeab4838aa0ccbf62c7391c37fc672810",
+      "http": 206,
+      "array_columns": 221,
+      "mBL": 44,
+      "intermediate": 48,
+      "non_mBL": 129
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE26nnn/GSE26673/matrix/GSE26673_series_matrix.txt.gz",
+      "scope": "full-gzip, header/row counts and source labels",
+      "bytes_verified": 4436047,
+      "sha256_verified_bytes": "9463a77197697fba332a9ea5b1399c33b5cdfa7fc672e4fdc764db15d080e36f",
+      "http": 200,
+      "probes": 54675,
+      "arrays": 16,
+      "endemic": 13,
+      "immunodeficiency_associated": 2,
+      "sporadic": 1
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE4nnn/GSE4732/matrix/GSE4732_series_matrix.txt.gz",
+      "scope": "full-gzip, sample platform and matrix dimensions",
+      "bytes_verified": 1874789,
+      "sha256_verified_bytes": "1f91931a5de91b910253be93816add78f26606c60b7cc3f8b1fab28ebb7574e3",
+      "http": 200,
+      "platform": "GPL3706",
+      "probes": 2745,
+      "arrays": 303
+    }
+  ],
+  "controlled_files_downloaded": false
+}

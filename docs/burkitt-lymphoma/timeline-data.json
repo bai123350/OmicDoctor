@@ -1,0 +1,250 @@
+[
+  {
+    "year": 1996,
+    "lane": "down",
+    "title": "强化短程方案",
+    "summary": "历史系列先后 72 与 41 人，后期方案按风险应用 CODOX-M 或交替 IVAC；年代和分类均不同，绝非与今天免疫化疗的随机对照。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8622041/",
+    "source_key": "mag"
+  },
+  {
+    "year": 1999,
+    "lane": "down",
+    "title": "儿科按危险度治疗",
+    "summary": "NHL-BFM90 根据病变范围、LDH 等调整儿童成熟 B 细胞肿瘤治疗，改变了“同一病名同一强度”的思路。不能直接搬到成人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10552938/",
+    "source_key": "bfm"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "方案跨中心验证",
+    "summary": "LY06 登记 72 人，中央复核 52 人符合，分 12 个低危和 40 个高危；全组两年 EFS 64.6%。强调独立复核与治疗毒性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12181251/",
+    "source_key": "ly"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "形态与表达不总一致",
+    "summary": "220 例侵袭性成熟 B 细胞肿瘤中 44 例有分子 BL 签名，其中 11 例形似 DLBCL。表达标签和病理标签从来不是一列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16760442/",
+    "source_key": "hummel"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "另一队列表达分类",
+    "summary": "303 份混合肿瘤活检，表达分类器识别全部 25 例病理经典 BL；诊断边界进入转录组，但结果不等于通用诊断灵敏度。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16760443/",
+    "source_key": "dave"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "中危儿童选择性减疗",
+    "summary": "儿童中危成熟 B 细胞肿瘤早期反应者中 657 人随机、637 人分析；结果只支持符合方案条件者，不能对任一儿童自行减疗。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1852229/",
+    "source_key": "fab"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "环境与表达谱",
+    "summary": "不同临床背景的 BL 共享生发中心程序，同时存在细胞周期和信号相关差异；独立解释地区、年龄、感染仍需更好的采样设计。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21245480/",
+    "source_key": "pic"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "BCR 与细胞周期",
+    "summary": "基因组和功能研究把 TCF3、ID3、CCND3 等连接到生存及增殖通路；不能把细胞依赖关系当作已获批疗法。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22885699/",
+    "source_key": "sch"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "协同突变而非仅 MYC",
+    "summary": "除配对全基因组外，比较 59 个 BL 与 94 个 DLBCL 的外显子，识别多种反复突变的基因。不同队列频率不应直接平均。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23143597/",
+    "source_key": "love"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "成人 EPOCH 试点",
+    "summary": "单中心 30 名成人接受基于 EPOCH 与利妥昔单抗的方案，推动后续多中心检验；疾病和支持条件不能与历史对照盲比。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24224624/",
+    "source_key": "pilot"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "看似 BL 的 11q 肿瘤",
+    "summary": "分子表达似 BL、MYC 阴性的部分肿瘤有 11q 近端获得及远端缺失。后来相关实体单列，提示阴性结果也能重定诊断路线。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24398325/",
+    "source_key": "eleven"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "HIV 人群前瞻试验",
+    "summary": "AMC048 入组 34 名 HIV 相关 BL 患者，32 名高危；修改方案可实施，但严重毒性与未完成疗程仍不可忽略。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25957391/",
+    "source_key": "amc"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "成人随机：加入抗 CD20",
+    "summary": "260 名 HIV 阴性成人随机；含利妥昔单抗组与不含组的三年 EFS 为 75% 和 62%。改进特定骨架不等于证明所有骨架等价。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27080498/",
+    "source_key": "rib"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "复发难治证据缺口",
+    "summary": "单中心复发难治混合队列显示救援后的长期控制困难，揭示早期复发和未能进入救援者的重要性；并非当代所有 BL 的预后表。",
+    "source": "https://doi.org/10.1002/ajh.24720",
+    "source_key": "rel"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "拆开地区与 EBV 状态",
+    "summary": "儿童全基因组及转录组分析将肿瘤 EBV 状态与不同的突变图谱相联系，推动在地理标签之外直接测量肿瘤标志。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30617194/",
+    "source_key": "grande"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "马拉维前瞻队列",
+    "summary": "马拉维这项青少年和成人队列显示晚期就诊与不同治疗条件；观察性疗效不能与高收入地区率值硬比。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30796065/",
+    "source_key": "mw"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "成人多中心风险适配",
+    "summary": "22 中心单臂研究 113 人（98 人高危、28 人 HIV 阳性），总体四年 EFS 84.5%；CSF 阳性仍是难点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32453640/",
+    "source_key": "adult"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "儿童高危免疫化疗",
+    "summary": "328 名高危成熟 B 细胞肿瘤儿童随机，85.7% 为 BL；加抗 CD20 的三年 EFS 93.9% 对 82.3%，不是全 BL 亚组结论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32492302/",
+    "source_key": "kids"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "成人 BL-IPI",
+    "summary": "633 名成人推导、457 名外部验证，用年龄、体能、LDH 和 CNS 受累估计人群预后。该模型没有随机分配治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33502927/",
+    "source_key": "ipi"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "基线中枢受累单独看",
+    "summary": "美国 30 中心回顾 641 人，120 人起病时有 CNS 受累；全身中枢穿透和鞘内管理受关注，但比较受治疗选择偏倚影响。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33538152/",
+    "source_key": "cns"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "美国儿科标签",
+    "summary": "FDA 批准指定 Rituxan 静脉制剂与化疗用于≥6 个月的既往未治晚期 CD20 阳性儿童特定成熟 B 细胞恶性肿瘤，包含 BL。",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/103705Orig1s5465ltr.pdf",
+    "source_key": "fda"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "三类遗传分组",
+    "summary": "成人及儿童 WGS 汇出以 BL 为主的 DGG、IC、Q53 三组。正式论文 230 个 BL 与 295 个 DLBCL；分组未成常规选药标准。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36201743/",
+    "source_key": "thomas"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "两种骨架的直接比较",
+    "summary": "89 人随机、84 人纳入修正意向分析，起始 CNS 阳性者不适用。样本不足而提前关闭，未证实 DA-EPOCH-R 的优效或两者等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37922925/",
+    "source_key": "hovon"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "单细胞定位 TPM2",
+    "summary": "11 名儿童的 12 份标本提供 36,400 个单细胞；3 名非应答者组筛出 TPM2 等候选，另有蛋白验证，仍待前瞻决策验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39424708/",
+    "source_key": "sc"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "东非免疫化疗实践",
+    "summary": "≤25 岁 EBV 阳性病例的非随机研究中，12 个月 EFS 为 R-COM 67%、COM 43%；这不是另一地区儿童随机试验的重复样本。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39983056/",
+    "source_key": "east"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "欧洲成人专病指南",
+    "summary": "欧洲专家把成人首线危险度、TLS 预防和 CNS 治疗组织成专病路线；需区分证据与专家共识，不取代儿科方案。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39909657/",
+    "source_key": "eu"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "实际输注后的持久性",
+    "summary": "31 名实际输注 CAR-T 的成人复发难治 BL，1 月 CR 41.9%，6 月 CR 19.4%；短期缓解与持久控制不同，非治疗意向队列。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39938007/",
+    "source_key": "cart"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "液体活检外部验证",
+    "summary": "东非疑似淋巴瘤儿童／青年研究，建模 212、外部验证 56、头对头比较 58；外部 AUC 0.98，并非一般人群筛查准确率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41857199/",
+    "source_key": "liquid"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国专病共识",
+    "summary": "中华医学会血液学分会及 CSCO 分列散发性 BL 诊断、危险度、TLS 和已累及中枢的处理；共识不是批准文书。",
+    "source": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn121090-20260410-00186",
+    "source_key": "cn"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "单细胞 DNA 谱系",
+    "summary": "332 个单细胞基因组质控后留 250 个，整合 21 个 bulk WGS 标本；树上趋同变化是进化证据，不是治疗反应实测。",
+    "source": "https://doi.org/10.1038/s41467-026-74121-w",
+    "source_key": "wgs"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "CAR-T 后巩固的观察",
+    "summary": "ASH 摘要报告复发难治成人中不同后续巩固路径。受能成活、能达到巩固的选择影响，不可判作随机证据或新的批准。",
+    "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691251",
+    "source_key": "ash"
+  }
+]

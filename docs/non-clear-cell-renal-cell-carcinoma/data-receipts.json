@@ -1,0 +1,57 @@
+{
+  "checked": "2026-12-29",
+  "access": "公开数据；未申请受控访问",
+  "GSE2748": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2748/matrix/GSE2748_series_matrix.txt.gz",
+    "compressed_bytes": 10362744,
+    "sha256": "12b79e08bb6e0a5c542d87640fbccc08cccf2d9dd506df27f21b8918f7ecbb99",
+    "probe_rows": 54675,
+    "gsm_columns": 34
+  },
+  "GSM7585151": {
+    "count": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7585nnn/GSM7585151/suppl/GSM7585151_chRCC-1-L_raw_count.txt.gz",
+      "compressed_bytes": 9690231,
+      "sha256": "a68d04d1487794026b838be7d136bb298c0fec6eee1ac1e265aaf033f963275b",
+      "feature_rows": 53137,
+      "barcode_columns": 2499
+    },
+    "positions": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7585nnn/GSM7585151/suppl/GSM7585151_chRCC-1-L.bc.intissue.txt.gz",
+      "compressed_bytes": 14227,
+      "sha256": "6360ea28b41716e496b8d3acf5d27f9888d936f52413f9db7c01d451802f691c",
+      "position_barcodes": 2500,
+      "flag_one": 2246,
+      "flag_zero": 254
+    },
+    "intersection": 2499,
+    "matrix_flag_one": 2246,
+    "matrix_flag_zero": 253,
+    "unmatched_position_flag": 0
+  },
+  "PXD000672": {
+    "layer": "project JSON metadata only",
+    "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD000672",
+    "accompanying_pmid": 25730263
+  },
+  "NCT05043090": {
+    "last_update_posted": "2026-10-21",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "enrollment": {
+      "count": 148,
+      "type": "ACTUAL"
+    },
+    "hasResults": false,
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05043090"
+  },
+  "NCT05678673": {
+    "last_update_posted": "2026-07-29",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "enrollment": {
+      "count": 317,
+      "type": "ACTUAL"
+    },
+    "hasResults": false,
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05678673"
+  }
+}
