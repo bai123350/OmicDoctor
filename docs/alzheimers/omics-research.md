@@ -78,6 +78,16 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 
 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) · [PaperExp 精读](https://www.omic.asia/#/paper/sciadv-aeg6821)
 
+### Ng 等 2026：长链非编码 RNA 的空间定位与 OIP5-AS1 扰动
+
+这项 iScience 原始研究于 2026-11-28 网络发表，12-22 卷期收录。复用 ROSMAP 背外侧前额叶 Visium 21 位女性（13 AD、8 无认知受损且无 AD 病理）共78张切片；单核参考来自 Fujita 等 424 位 ROSMAP 参与者，bulk RNA 来自另一项 ROSMAP 1,049 位供体。三个数据层都来自该项目，供体交集未在本轮确认，不能把人数相加或者称为独立外部验证。空间测量检出 7,634 个 lncRNA，过滤后用 1,578 个 lncRNA 与 13,808 个 mRNA；八区域中 39.9% lncRNA 在全部区域检出，相比 mRNA 的 89.3%。图2示例中 LINC00507 偏 L2–3 与兴奋性神经元，LINC00844 偏白质与少突胶质，空间区域并不等于细胞类型。
+
+图3 以每切片每脑亚区 pseudobulk，校正年龄、死后间隔、RIN、批次，供体随机效应，跨基因与区域多重校正，得到275个 AD 相关 lncRNA；与 bulk 同检出基因 t 值相关 R=0.30，显著基因重合有限。OIP5-AS1 在皮层区域上调不是疾病致因的证明。图6 对同一诱导 iPSC 系的微胶质样细胞采用两个独立 ASO 与阴性/未扰动条件（每条件3个生物重复，24小时）。敲低 RNA-seq β=-4.09、p=1.69×10⁻¹⁰；促炎和先天免疫程序上调（如 IL6、NLRP3），细胞周期、染色质和 DNA 修复程序下调。细胞因子变化因 ASO 而异；Aβ 吞噬未见组间差异（图S2B）。与 AD 微胶质差异基因集合整体负富集（p=0.003），而部分炎症状态正富集，不能简单写作复制了 AD 微胶质。
+
+解读：这是女性死后横断面关联与单一细胞系短时体外扰动，不是病人 ASO 干预、临床诊断或治疗证据。Visium spot 不具单细胞分辨率；需要其他性别、同脑区供体和多细胞模型验证表达来源、因果方向与效应。
+
+[正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43151224/) · [Zenodo 扰动数据](https://doi.org/10.5281/zenodo.22967143)
+
 ## 四、蛋白质组、代谢组和整合：信号过了几层证据
 
 ### Johnson 2020：从尸检脑蛋白模块找到可在脑脊液追踪的线索
@@ -96,7 +106,7 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 
 以「斑块周围的胶质反应」为例。首先在供体×脑区×细胞类型层面复现表达变化，区分**细胞比例**和**同类细胞内部表达**。空间层面，把邻近与远离斑块的同一区域细胞或 spot 作比较，控制脑层、病理负荷和供体；55 μm Visium spot 是混合测量，用细胞比例估计与 Xenium 定位检验不同假说。蛋白层面看候选分子是否真实富集并有合适的定位。之后才进入配对 CSF 或血浆，在有清楚病理参照的独立样本验证测定性能。以上属于可追溯的**研究路线**，不是已证实存在某条从微胶质 HLA 表达到血浆 p-tau217 的直接因果链。[空间 RNA 原文](https://doi.org/10.1038/s41591-026-04393-8) · [空间蛋白原文](https://doi.org/10.1038/s41593-026-02267-3) · [血检临床验证专章](biomarker-research.md)
 
-对复现，公开入口包括 [SEA-AD/Allen](https://portal.brain-map.org/explore/seattle-alzheimers-disease)、[ROSMAP 研究项目](https://www.radc.rush.edu/) 和 [AD Knowledge Portal](https://adknowledgeportal.synapse.org/)。项目目录可浏览不等于供体级数据可直接下载；空间微胶质论文在 Data availability 区分了受限原始序列和其他可用产物。最低限度应记录供体 ID、脑区、组织块、实验批次、技术、病理和认知结局定义，先按供体去重再谈验证。本文核对文献、图表说明和资源入口，没有下载受控数据或重跑作者结果。核对日期：2026-12-29。
+对复现，公开入口包括 [SEA-AD/Allen](https://portal.brain-map.org/explore/seattle-alzheimers-disease)、[ROSMAP 研究项目](https://www.radc.rush.edu/) 和 [AD Knowledge Portal](https://adknowledgeportal.synapse.org/)。项目目录可浏览不等于供体级数据可直接下载；空间微胶质论文在 Data availability 区分了受限原始序列和其他可用产物。最低限度应记录供体 ID、脑区、组织块、实验批次、技术、病理和认知结局定义，先按供体去重再谈验证。本文核对文献、图表说明和资源入口，没有下载受控数据或重跑作者结果。核对日期：2026-12-30。
 
 ## 可用数据集与访问状态
 
@@ -108,6 +118,8 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 | [GSE138852](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138852) · [原文](https://www.nature.com/articles/s41593-019-0539-4) | 内嗅皮层 6 例 AD、6 对照，13,214 个质控核；用作不同脑区的候选复核，注册文件未逐件下载 | 小供体数与脑区差异不能用核数弥补 |
 | [GSE220442](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220442) | 人颞中回 Visium 6 份组织；公开列计数与图像包（451.4 MB）和元数据（487.4 kB）；未实测整包 | 用于定位皮层层次；点不是细胞或独立供体 |
 | [GSE352519](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352519) · [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) | P80 雌鼠 WT、WT-CXCL14、AD、AD-CXCL14 各3只海马 snRNA（12）；BV2 与原代小胶质分别处理/对照各3重复，共12 bulk 文库。GEO 24 GSM 为两类实验总和。实下载 GSM10167118 BV2 对照：55,414 唯一 ENSMUSG ID，2列无表头含零计数；194,961 B，SHA-256 d741e300be0673c0a5105c59bdbc5d0cce575cd44b9b975173af152c5233b99c。 [实测文件](https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM10167nnn/GSM10167118/suppl/GSM10167118_Con-1.counts.txt.gz) | 分开两种实验，以动物、培养生物重复为单位；未重跑作者结果。不把转基因小鼠比对作人体药效。 |
+| [ROSMAP 空间 syn53141470](https://www.synapse.org/Synapse:syn53141470) · [Ng 等原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/) | 21 女性、78 DLPFC 切片、13 AD/8 NCI；作者声明原始及归一矩阵依 Synapse 访问条件，未实下载受控文件。 | 与同文 424 人 snRNA、1,049 人 bulk 均为 ROSMAP 的不同既有数据，未核供体交集；脑区域 spot 不是独立患者。 |
+| [Zenodo 22967143](https://doi.org/10.5281/zenodo.22967143) | 公开 CC BY 4.0；实下载 iTF_Microglia_RNAseq_counts.txt 6,096,980 B，SHA-256 4fe8719b0da0aab0c19c5202d44a908ce4f504d0c5d2e04f52202ee560ca6e94；62,703 唯一带版本 ENSG 行×12 样本，另有 geneID/genename/length 3注释列。sampleInfo.csv 精确匹配12列，四条件均3重复。README 写 .csv，实际为 .txt（逗号分隔）。 | kallisto 估计计数有小数（243,658 个非整数），不可直接当 UMI 整数；同一 iPSC 细胞系的重复不等于12人，不是患者治疗组。未重跑作者统计。 |
 
 **未来资源（非当前可下载）**：UKB-PRISM（计划／分阶段访问，2026-12-27 核对）：NULISA Neuro 将测量 221 种蛋白，约 8 万份血样而非 8 万人；7.5 万基线样本包括随机、后续 MRI、罕见变异及帕金森病／痴呆富集分层，另有约 5 千份同人约五年重复血样。约 3,400 例随访新发痴呆是该资源总量，非 AD 特异病例或有效腕部活动数据交集。影像多在血液采集后数年，不能当同步检测。当前只核实项目规划与 Data Discovery Award 早期访问途径，尚未核实普遍开放日期、具体测定蛋白清单或下载权限。可研究中年蛋白与随后影像、认知或 AD 发生的关联，但应先核实按参与者 ID 的模态交集、病例定义、采样时序及选择概率；与既有 UKB 项目存在同队列重叠，不当外部独立验证。 [队列设计](https://www.alzheimersresearchuk.org/wp-content/uploads/2026/12/UKB-PRISM-cohort-overview.pdf) · [访问公告](https://www.alzheimersresearchuk.org/grants/data-discovery-award/)
 
@@ -117,3 +129,4 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 2. **血检/影像的外部校准。** 用 ADNI 固定访视窗口、参照和纳排后，应到独立社区与专科队列按平台、共病、肾功能和前验风险评估阈值、预测值与校准。队列内分类不证明大众筛查或单项确诊。[专科指南](https://pubmed.ncbi.nlm.nih.gov/40729527/)
 3. **病理特异性。** 在 ROSMAP 核血管共病、混合退行病理与脑区；同时设置非 AD 病理对照，按供体汇总。同一人多脑区能做配对，不是独立验证。[ROSMAP](https://www.synapse.org/Synapse:syn3219045)
 4. **CXCL14 作用能否在人脑不同病理阶段复现？** 独立人供体中控制脑区、脑层、病理与斑块距离，分开阳性比例与阳性细胞内部表达；供体为独立单位，spot/细胞为嵌套。Lau GSE157827 与 Chen GSE220442 不当新队列。GSE352519 用鼠层 pseudobulk 验证基因型×转基因交互，培养按来源分组；人源模型验证 CXCR4 依赖与 CXCL12 关系，尚未证明人体安全、药效和临床效用。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/)
+5. **OIP5-AS1 的脑区上调与微胶质炎症之间是否存在细胞特异性作用？** 先在独立男女死后供体的相同 DLPFC 区域比较表达和病理、再用定位原位 RNA 与细胞标记校验；Zenodo 12列须按三个生物重复阻断并区分转染对照/未转染，两个 ASO 分别验方向，不能增加供体数；多 iPSC 系与神经元、星形胶质共培养验证。Aβ 吞噬阴性及短时扰动不能推出治疗益处。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/)

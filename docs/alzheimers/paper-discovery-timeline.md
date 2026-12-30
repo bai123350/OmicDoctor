@@ -1,6 +1,6 @@
 # 阿尔茨海默病重大论文时间线
 
-从 1907 年病例发表到 2026 年的新研究，现选录 39 个研究节点。每个节点写明研究设计、发现及证据边界。近 30 年研究可继续查逐年索引。本页不是系统综述，不声称收全。年份按正式论文年份或历史事件标注，部分网络先刊另注；同年排列不代表因果。核对日期：2026-12-29。
+从 1907 年病例发表到 2026 年的新研究，现选录 40 个研究节点。每个节点写明研究设计、发现及证据边界。近 30 年研究可继续查逐年索引。本页不是系统综述，不声称收全。年份按正式论文年份或历史事件标注，部分网络先刊另注；同年排列不代表因果。核对日期：2026-12-30。
 
 [完整疾病正文](complete-guide.md) · [1997–2026 逐年证据索引](research-map-1997-2026.md) · [标志物论文专章](biomarker-research.md) · [多组学论文专章](omics-research.md)
 
@@ -515,6 +515,18 @@
 **证据边界：** 人脑死后观察与小鼠、培养扰动不同；尚无人体干预疗效，既有 GSE220442 不能作为新独立队列。
 
 [PubMed · PMID 43124189](https://pubmed.ncbi.nlm.nih.gov/43124189/) · [PMC 正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/) · [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352519) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1126%2Fsciadv.aeg6821)
+
+<a name="paper-43151224"></a>
+
+### 2026｜OIP5-AS1：空间 lncRNA 与微胶质炎症扰动
+
+遗传与多组学 · Ng 等
+
+**研究与发现：** ROSMAP 21 位女性、78 张 DLPFC 切片，275 个 AD 相关 lncRNA。复用单核424人、bulk 1,049人；同一 iPSC 细胞系两种 ASO 短时敲低，促炎程序上调。
+
+**证据边界：** 三种 ROSMAP 数据供体交集未核，Visium 不是单细胞；Aβ 吞噬未见差异，不是人体干预疗效。
+
+[PubMed · PMID 43151224](https://pubmed.ncbi.nlm.nih.gov/43151224/) · [PMC 正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/) · [Zenodo](https://doi.org/10.5281/zenodo.22967143) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1016%2Fj.isci.2026.118291) · [专章详解](omics-research.md)
 
 ## 论文数据库
 
