@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-29：14 个目录分组，120 个编辑单元。**62 个证据首版、1 个研究补充、57 个待写**。首版共有 1494 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-30：14 个目录分组，120 个编辑单元。**65 个证据首版、1 个研究补充、54 个待写**。首版共有 1591 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [成人急性淋巴细胞白血病](../adult-acute-lymphoblastic-leukemia/README.md)：29 个证据节点。
+- [Merkel 细胞癌](../merkel-cell-carcinoma/README.md)：32 个证据节点。
+- [卵巢子宫内膜样癌](../ovarian-endometrioid-carcinoma/README.md)：36 个证据节点。
+
+### 上一轮（12 月 29 日）
 
 - [非透明细胞肾癌（乳头状、嫌色等独立路线）](../non-clear-cell-renal-cell-carcinoma/README.md)：38 个证据节点。
 - [Burkitt 淋巴瘤](../burkitt-lymphoma/README.md)：31 个证据节点。
@@ -153,7 +159,7 @@
 
 - [首版｜卵巢透明细胞癌](../ovarian-clear-cell-carcinoma/README.md) · [临床指南与报告](../ovarian-clear-cell-carcinoma/complete-guide.md) · [标志物](../ovarian-clear-cell-carcinoma/biomarker-research.md) · [多组学与数据](../ovarian-clear-cell-carcinoma/omics-research.md) · [时间线](../ovarian-clear-cell-carcinoma/paper-discovery-timeline.md)（22 个证据节点）
 
-- 待写｜卵巢子宫内膜样癌
+- [首版｜卵巢子宫内膜样癌](../ovarian-endometrioid-carcinoma/README.md) · [临床指南与报告](../ovarian-endometrioid-carcinoma/complete-guide.md) · [标志物](../ovarian-endometrioid-carcinoma/biomarker-research.md) · [多组学与数据](../ovarian-endometrioid-carcinoma/omics-research.md) · [横向论文时间线](../ovarian-endometrioid-carcinoma/paper-discovery-timeline.md)（36 个证据节点）
 
 - 待写｜卵巢黏液性癌
 
@@ -217,7 +223,7 @@
 
 - [首版｜皮肤基底细胞癌](../basal-cell-carcinoma/README.md) · [临床指南与报告](../basal-cell-carcinoma/complete-guide.md) · [标志物](../basal-cell-carcinoma/biomarker-research.md) · [多组学与数据](../basal-cell-carcinoma/omics-research.md) · [横向论文时间线](../basal-cell-carcinoma/paper-discovery-timeline.md)（34 个证据节点）
 
-- 待写｜Merkel 细胞癌
+- [首版｜Merkel 细胞癌](../merkel-cell-carcinoma/README.md) · [临床指南与报告](../merkel-cell-carcinoma/complete-guide.md) · [标志物](../merkel-cell-carcinoma/biomarker-research.md) · [多组学与数据](../merkel-cell-carcinoma/omics-research.md) · [横向论文时间线](../merkel-cell-carcinoma/paper-discovery-timeline.md)（32 个证据节点）
 
 - 待写｜恶性皮肤附属器肿瘤
 
@@ -301,7 +307,7 @@
 
 - [首版｜急性早幼粒细胞白血病](../acute-promyelocytic-leukemia/README.md) · [临床指南与报告](../acute-promyelocytic-leukemia/complete-guide.md) · [标志物](../acute-promyelocytic-leukemia/biomarker-research.md) · [多组学与数据](../acute-promyelocytic-leukemia/omics-research.md) · [横向论文时间线](../acute-promyelocytic-leukemia/paper-discovery-timeline.md)（27 个证据节点）
 
-- 待写｜成人急性淋巴细胞白血病
+- [首版｜成人急性淋巴细胞白血病](../adult-acute-lymphoblastic-leukemia/README.md) · [临床指南与报告](../adult-acute-lymphoblastic-leukemia/complete-guide.md) · [标志物](../adult-acute-lymphoblastic-leukemia/biomarker-research.md) · [多组学与数据](../adult-acute-lymphoblastic-leukemia/omics-research.md) · [横向论文时间线](../adult-acute-lymphoblastic-leukemia/paper-discovery-timeline.md)（29 个证据节点）
 
 - [首版｜慢性髓性白血病](../chronic-myeloid-leukemia/README.md) · [临床指南与报告](../chronic-myeloid-leukemia/complete-guide.md) · [标志物](../chronic-myeloid-leukemia/biomarker-research.md) · [多组学与数据](../chronic-myeloid-leukemia/omics-research.md) · [时间线](../chronic-myeloid-leukemia/paper-discovery-timeline.md)（24 个证据节点）
 

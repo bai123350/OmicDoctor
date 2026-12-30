@@ -1,0 +1,25 @@
+[
+  {
+    "file": "GSE276392_NathalyPoveda_RawCounts.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE276nnn/GSE276392/suppl/GSE276392_NathalyPoveda_RawCounts.txt.gz",
+    "bytes": 395596,
+    "sha256": "ba1f8ebfb66527b5c18d57c6962842dc7b77731056e0e500b63a66227937926f",
+    "rows": 28250,
+    "columns_including_id": 7,
+    "rows_with_fractional_values": 10855
+  },
+  {
+    "file": "GSE153697_filtered_metadata_matrix.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE153nnn/GSE153697/suppl/GSE153697_filtered_metadata_matrix.tsv.gz",
+    "bytes": 17569,
+    "sha256": "947da49c93fc3977c390bd0247ebd6081eb047d6a5ac250e29998d9fe3ef997b",
+    "rows": 2919,
+    "columns_including_id": 3,
+    "hash_id_counts": {
+      "T1-CD19neg": 524,
+      "T1-CD19pos": 1189,
+      "T2-CD19neg": 764,
+      "T2-CD19pos": 442
+    }
+  }
+]

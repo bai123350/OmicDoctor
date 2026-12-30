@@ -1,0 +1,254 @@
+[
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "β-catenin 从膜走进核",
+    "summary": "早期混合组织型研究中，6个内膜样病变有5个出现胞质/核染色；3个检出 CTNNB1 变异，其中1个是交界性病变。不能把所有内膜样病变视为浸润癌。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9537226/"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "异常定位不等于单一突变",
+    "summary": "45个原发癌及2个细胞系分别检测。原发癌14个有 CTNNB1 错义变异；APC、AXIN 等不同环节也能打乱 Wnt 调控。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11719457/"
+  },
+  {
+    "year": 2002,
+    "lane": "up",
+    "title": "表达输出不是统一模板",
+    "summary": "44个原发肿瘤比较中，MMP7、CCND1 等与 β-catenin 调控异常相关，而 c-MYC 未表现同样关系。表达相关不等于每个都是直接靶标。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11943708/"
+  },
+  {
+    "year": 2003,
+    "lane": "up",
+    "title": "从突变到转录程序",
+    "summary": "比较11个 β-catenin 调节异常与17个调节完整肿瘤，表达谱提出81个候选下游基因；只对部分候选进一步验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12782598/"
+  },
+  {
+    "year": 2006,
+    "lane": "up",
+    "title": "FGF9 连到 Wnt 表型",
+    "summary": "肿瘤表达与细胞模型提示 Wnt 失调组 FGF9 增高；功能实验支持生物学作用，不证明患者抗 FGF 治疗有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16452189/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "小鼠检验两条通路协同",
+    "summary": "患者肿瘤中的共变线索与 Apc/Pten 改变的小鼠模型支持通路协同；动物肿瘤发生不能证明所有人类病灶都起源自该细胞。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17418409/"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "组织分级的分子差异",
+    "summary": "29例按 G1/G2/G3（10/11/8）检测；p53 过表达偏向高级别。旧系列应在现代形态及 WT1 等复核后再解释。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19542870/"
+  },
+  {
+    "year": 2010,
+    "lane": "up",
+    "title": "染色质重塑加入病因模型",
+    "summary": "ARID1A 变异见于10/33个内膜样癌、55/119个透明细胞癌。共享事件不能区分两种组织型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20942669/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "只有 CA125 回升要不要马上治",
+    "summary": "多组织型卵巢癌试验注册1442人、实际随机529人；按单一指标提前化疗未显示总生存获益。不能推成从此不用复诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20888993/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "内异症史与组织型风险",
+    "summary": "13项病例对照合并；1220名内膜样癌患者中169人自报内异症，调整 OR 2.04（1.67–2.48）。这不是囊肿两年内癌变百分比。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22361336/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "把“局限于卵巢”拆开",
+    "summary": "FIGO 卵巢分期2014版（原文2013年先在线）：手术溢出、术前破裂/表面累及、冲洗液阳性分别进入 IC1/2/3。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24219974/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "早期也有不同复发轨迹",
+    "summary": "加拿大回顾172例 I/II 期。报告分开了单纯破裂与表面或细胞学阳性；治疗跨多个年代，不能当作随机放化疗比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25188885/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "双器官同发不等于双原发",
+    "summary": "18例子宫与卵巢同时有癌者，17例测序支持克隆相关；符合传统双原发判据的11例中10例仍相关。分子来源和临床行为是不同问题。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26832771/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "MMR 染色筛出遗传评估线索",
+    "summary": "612份卵巢癌材料的组织型研究中，EnOC 内 dMMR 比例为13.8%；肿瘤染色缺失不能替代胚系确证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26799366/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "受体阳性回答的是预后",
+    "summary": "校正年龄、分期、分级及残留后，ER/PR 与肿瘤特异生存相关；未证明某位阳性患者省略辅助治疗是安全的。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28264438/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "把阳性比例与染色强度结合",
+    "summary": "107例 WT1 阴性 EnOC 按 PR、ER、AR 核染色评分分群；高 PR 与较好结局相关，未随机比较内分泌药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31495455/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "早期辅助化疗的选择偏倚",
+    "summary": "美国 NCDB 共4538例 I 期；不同分级和分期手术范围的关联不同，未设随机对照。上线2019，不按印刷卷期重算。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31839340/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "配对正常样本改变解读",
+    "summary": "26份肿瘤、15份匹配正常样本做外显子分析，揭示高突变及拷贝数异常等多种图谱。理论上可靶向不等于有药物获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32139151/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "四分组及其盲区",
+    "summary": "511例 EnOC 按 POLE、MMR、p53 划分，73.2%仍属无特定分子谱（NSMP）；分类有预后信息但没有给出减化疗的随机证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32737030/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "以复核病理做外显子图谱",
+    "summary": "112例经复核肿瘤。CTNNB1组以早期、完全切除居多；TP53组复杂度更高。分组结局同时受分期、残留影响。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33020491/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "肿瘤与胚系需分开检测",
+    "summary": "ASCO指南：上皮性卵巢癌应提供遗传易感基因检测；内膜样等组织型应提供肿瘤 dMMR 检测。阳性之后需要解释来源。",
+    "source": "https://doi.org/10.1200/JCO.19.02960"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "蛋白和 DNA 同人整合",
+    "summary": "90例同时有激素受体与外显子数据；PR高组富集 CTNNB1，PR低组富集 TP53。来自既有研究子集，不是独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34079052/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "真实世界组织型比较",
+    "summary": "法国多中心从数据库选出326例 EnOC 与2854例浆液癌；分期、分级和治疗暴露不均衡。不能将两组生存差归因为某药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34294414/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "低级别 I 期的证据限度",
+    "summary": "两中心131人，只有30人用辅助化疗；38.9%为G2。未检出化疗优势不等同于已证明两种策略等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34969829/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国国家版早期治疗分支",
+    "summary": "中国国家卫健委2022版把完整分期后的 IA/IB 期 G1 与 G2 分开，不能以“低级别”三个字替代所有条件。",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/0feefc11d98840898b136ac3d9a4ee20.pdf"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "维持内分泌进入随机试验",
+    "summary": "MATAO 设计为来曲唑与安慰剂对照，含浆液性或内膜样，不是 EnOC 专属。登记人数目标不等于观察到的疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35524184/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "同步病灶的分期例外",
+    "summary": "FIGO 子宫内膜癌分期新增符合严格条件的 IA3；并未在卵巢癌分期表中新增 IA3。",
+    "source": "https://doi.org/10.1002/ijgo.14923"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "欧洲指南把组织型写入分支",
+    "summary": "ESMO 对充分分期的 IA 期低级别 EnOC 不推荐辅助化疗。强调先确认分期手术，而非只看影像大小。",
+    "source": "https://www.annalsofoncology.org/article/S0923-7534(23)00797-4/fulltext"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "同源假说分为两种细胞状态",
+    "summary": "RNA、甲基化结果支持内膜样癌偏增殖期、透明细胞癌偏分泌期表达模式。在线2023、卷期2024；是起源假说而非人体谱系示踪。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37874327/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "ER 在 NSMP 中继续分层",
+    "summary": "167例多中心回顾队列中80.8%为 NSMP，ER 阴性提示预后较差；仅有相关性，尚不能据此挑选受益药物。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40209442/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "复发后内分泌联合研究",
+    "summary": "LACOG 1018为单臂、混合高级别组织型；41例合格者12周无进展率63.4%，总体缓解率7.7%，不可当成 EnOC 独立疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40505182/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "泛亚洲指南校准适用场景",
+    "summary": "泛亚洲专家在欧洲指南基础上区分组织型、分期及不同地区可及性；共识不是中国药品批准清单。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S2059702925009949"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "LEOPARD 核查早期淋巴结风险",
+    "summary": "22中心721例经中央病理确认。临床推测早期且行淋巴结手术的350人检出9人转移；局限盆腔G1中0/171不代表真实风险为零。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42090883/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "从一次活检走向多区室",
+    "summary": "日本39例 EnOC 中含8例子宫同发；筛选出13例作空间热点检测。分辨率是显微切割区域而非单细胞或全转录组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42847569/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "剪接相关蛋白成为候选",
+    "summary": "20名良性内异症与54名伴内异症的 EnOC 患者，术后材料比较；7个候选蛋白中5个在外部转录数据方向一致。不能视为早筛试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42885752/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国铂耐药联合治疗更新",
+    "summary": "FDA 将帕博利珠单抗与紫杉醇、可加贝伐珠单抗用于符合标签的 PD-L1 阳性铂耐药上皮性人群；非内膜样癌专属效应。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+  }
+]

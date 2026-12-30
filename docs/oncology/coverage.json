@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-29",
+  "revision": "2026-12-30",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -27,7 +27,7 @@
     },
     {
       "name": "妇科",
-      "scope": "首版 5；研究补充 0；待写 7"
+      "scope": "首版 6；研究补充 0；待写 6"
     },
     {
       "name": "泌尿与男性生殖",
@@ -39,7 +39,7 @@
     },
     {
       "name": "皮肤",
-      "scope": "首版 3；研究补充 0；待写 2"
+      "scope": "首版 4；研究补充 0；待写 1"
     },
     {
       "name": "内分泌与神经内分泌",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 11；研究补充 0；待写 9"
+      "scope": "首版 12；研究补充 0；待写 8"
     },
     {
       "name": "儿童特有路径",
@@ -1181,6 +1181,57 @@
         "SS18::SSX",
         "滑膜肉瘤"
       ]
+    },
+    {
+      "slug": "adult-acute-lymphoblastic-leukemia",
+      "title": "成人急性淋巴细胞白血病",
+      "language": "zh-CN",
+      "directory": "docs/adult-acute-lymphoblastic-leukemia/",
+      "guide": "docs/adult-acute-lymphoblastic-leukemia/complete-guide.md",
+      "biomarkers": "docs/adult-acute-lymphoblastic-leukemia/biomarker-research.md",
+      "omics": "docs/adult-acute-lymphoblastic-leukemia/omics-research.md",
+      "timeline": "docs/adult-acute-lymphoblastic-leukemia/paper-discovery-timeline.md",
+      "milestones": 29,
+      "status": "evidence-draft",
+      "aliases": [
+        "ALL",
+        "adult acute lymphoblastic leukemia",
+        "成人急性淋巴细胞白血病"
+      ]
+    },
+    {
+      "slug": "merkel-cell-carcinoma",
+      "title": "Merkel 细胞癌",
+      "language": "zh-CN",
+      "directory": "docs/merkel-cell-carcinoma/",
+      "guide": "docs/merkel-cell-carcinoma/complete-guide.md",
+      "biomarkers": "docs/merkel-cell-carcinoma/biomarker-research.md",
+      "omics": "docs/merkel-cell-carcinoma/omics-research.md",
+      "timeline": "docs/merkel-cell-carcinoma/paper-discovery-timeline.md",
+      "milestones": 32,
+      "status": "evidence-draft",
+      "aliases": [
+        "MCC",
+        "Merkel cell carcinoma",
+        "默克尔细胞癌"
+      ]
+    },
+    {
+      "slug": "ovarian-endometrioid-carcinoma",
+      "title": "卵巢子宫内膜样癌",
+      "language": "zh-CN",
+      "directory": "docs/ovarian-endometrioid-carcinoma/",
+      "guide": "docs/ovarian-endometrioid-carcinoma/complete-guide.md",
+      "biomarkers": "docs/ovarian-endometrioid-carcinoma/biomarker-research.md",
+      "omics": "docs/ovarian-endometrioid-carcinoma/omics-research.md",
+      "timeline": "docs/ovarian-endometrioid-carcinoma/paper-discovery-timeline.md",
+      "milestones": 36,
+      "status": "evidence-draft",
+      "aliases": [
+        "EnOC",
+        "ovarian endometrioid carcinoma",
+        "卵巢子宫内膜样癌"
+      ]
     }
   ],
   "research_supplements": [
@@ -1241,11 +1292,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 62,
-    "evidence_milestones": 1494,
+    "first_version_topics": 65,
+    "evidence_milestones": 1591,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 57
+    "planned_topics": 54
   },
   "topic_inventory": [
     {
@@ -1456,7 +1507,8 @@
         {
           "slug": "ovarian-endometrioid-carcinoma",
           "title": "卵巢子宫内膜样癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/ovarian-endometrioid-carcinoma/README.md"
         },
         {
           "slug": "ovarian-mucinous-carcinoma",
@@ -1615,7 +1667,8 @@
         {
           "slug": "merkel-cell-carcinoma",
           "title": "Merkel 细胞癌",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/merkel-cell-carcinoma/README.md"
         },
         {
           "slug": "cutaneous-adnexal-carcinoma",
@@ -1823,7 +1876,8 @@
         {
           "slug": "adult-acute-lymphoblastic-leukemia",
           "title": "成人急性淋巴细胞白血病",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/adult-acute-lymphoblastic-leukemia/README.md"
         },
         {
           "slug": "chronic-myeloid-leukemia",

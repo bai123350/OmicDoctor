@@ -1,0 +1,45 @@
+{
+  "checked": "2026-12-30",
+  "scope": "compressed public processed files, not sequencing reads or individual records",
+  "files": {
+    "barcodes.tsv.gz": {
+      "bytes": 19154,
+      "sha256": "eb97e8b7aba48fd028bd32c31a84c5c64dd3ffbda4e38cfaa57b56977bfbee72",
+      "rows": 3537,
+      "unique_ids": 3537,
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7074nnn/GSM7074877/suppl/GSM7074877_T112B_barcodes.tsv.gz"
+    },
+    "counts.gz": {
+      "bytes": 4007181,
+      "sha256": "4eb35dd065514557c6561070dbafa89ac75df997ac0b26067ccf6f5fec2076e5",
+      "rows": 60325,
+      "unique_labels": 60325,
+      "expression_columns": 146,
+      "unique_columns": 146,
+      "malformed_rows": 0,
+      "prefixes": {
+        "T1": 72,
+        "T2": 74
+      },
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281260/suppl/GSE281260_raw_counts.csv.gz"
+    },
+    "features.tsv.gz": {
+      "bytes": 333437,
+      "sha256": "c16b594f9940a49163f71a41673d7b22de69871539d7eab1437983e79602594d",
+      "rows": 36601,
+      "unique_ids": 36601,
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7074nnn/GSM7074877/suppl/GSM7074877_T112B_features.tsv.gz"
+    },
+    "matrix.mtx.gz": {
+      "bytes": 41054997,
+      "sha256": "e0f4ca91241420e9de0f0eaedb9c2b561cc335698a6925f534230bfad09ee7c8",
+      "dimensions": [
+        36601,
+        3537,
+        10950043
+      ],
+      "stored_entries": 10950043,
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7074nnn/GSM7074877/suppl/GSM7074877_T112B_matrix.mtx.gz"
+    }
+  }
+}
