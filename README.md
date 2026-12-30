@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 12 月 30 日新增专题
+
+- [成人急性淋巴细胞白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/adult-acute-lymphoblastic-leukemia/README.md)
+- [Merkel 细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/merkel-cell-carcinoma/README.md)
+- [卵巢子宫内膜样癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-endometrioid-carcinoma/README.md)
+- [自身免疫性肝炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-foundation/docs/autoimmune-hepatitis/README.md)
+- [成人消化性溃疡](https://github.com/bai123350/OmicDoctor/blob/evidence/common-foundation/docs/peptic-ulcer-disease/README.md)
+
 ### 12 月 29 日新增专题
 
 - [非透明细胞肾癌（乳头状、嫌色等独立路线）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/non-clear-cell-renal-cell-carcinoma/README.md)
