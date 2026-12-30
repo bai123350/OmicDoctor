@@ -20,3 +20,5 @@
 ## 核对范围与缺口
 
 检索缺铁性贫血／iron deficiency anaemia／IDA，WHO Hb 与 ferritin、AGA、BSG、中国血液及老年、KDIGO、羁绊因素与 TMPRSS6/iron GWAS。 本版不是系统综述，时间线只列能追溯的关键证据；特定合并症、特殊人群及所有试验并未穷尽。正文的中国使用条件与其他地区分别看。
+
+[可用数据集与当前研究空白](datasets-and-gaps.md)：2026-12-30 核对研究人群、文件内容和证据边界。

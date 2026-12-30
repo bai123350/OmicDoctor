@@ -20,3 +20,5 @@
 ## 核对范围与缺口
 
 截至 2026-12-13，核对乳糜泻／麦胶敏感性肠病、celiac／coeliac disease、tTG、EMA、IgA deficiency、no biopsy、gluten-free diet、ZED1227、single-cell／TCR、Visium；查阅中华医学会消化病学分会、中华检验医学杂志、ESPGHAN、ESsCD、ACG、BSG、PubMed／PMC、ClinicalTrials.gov、NCBI GEO 和 ProteomeXchange。未获得可以替代专科判断的中国统一成人免活检规范，未穷尽合并症、药品地区审批或所有异质性数据。 本版不是系统综述，时间线只列能追溯的关键证据；特定合并症、特殊人群及所有试验并未穷尽。正文的中国使用条件与其他地区分别看。
+
+[可用数据集与当前研究空白](datasets-and-gaps.md)：2026-12-30 核对研究人群、文件内容和证据边界。

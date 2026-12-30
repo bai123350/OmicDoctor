@@ -20,3 +20,5 @@
 ## 核对范围与缺口
 
 截至 2026-12-13，用癫痫、成人局灶性癫痫、初始单药、持续状态、epilepsy、unprovoked first seizure、drug-resistant epilepsy、EEG、HARNESS-MRI、TLE、FCDII、GWAS、single nucleus、spatial transcriptomics 查中华医学期刊、国家医保局、CAAE、ILAE、NICE、PubMed、ClinicalTrials.gov、期刊原文、GEO 和 EGA，选编 1995–2026 年里程碑。PubMed 收录的预印本保留其证据身份；中国未核实的产品说明书与地区支付、原始数据队列不推断。 本版不是系统综述，时间线只列能追溯的关键证据；特定合并症、特殊人群及所有试验并未穷尽。正文的中国使用条件与其他地区分别看。
+
+[可用数据集与当前研究空白](datasets-and-gaps.md)：2026-12-30 核对研究人群、文件内容和证据边界。

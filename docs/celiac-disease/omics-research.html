@@ -18,4 +18,39 @@
 <p>Dotsenko 2024 在 ZED1227 激发试验相关十二指肠活检中用转录组追踪组织学、炎症、上皮分化与吸收相关信号，属于试验转化分析，不等于重新随机。2026 年 BMC Medicine 后续探索从同一基础试验特定人群取样，ZED1227 组 28 人、安慰剂 19 人，前后配对为 94 份血浆样本；DNA 甲基化子集分别 20、16 人。作者报告两组激发后差异脂质图谱不同，显著数目并不是每个脂质都证实存在治疗组间差异。蛋白质组公开项目 <a href="https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD069597">PXD069597</a>；不能按 94 独立受试者估计不确定性，也不能把多篇衍生文章都计入独立临床验证。<a href="https://doi.org/10.1038/s41590-024-01867-0">组织转录组</a>；<a href="https://doi.org/10.1186/s12916-026-04892-y">血浆多组学</a>。</p>
 <p>复读此类资料时优先整理供体/组织部位/疾病状态/是否已忌口/实验批次；同一人的组织、血液和多时间点不可拆分进训练集与验证集，空间切片和 spots 需按受试者汇总。临床转化还需独立地区和人群，控制活检位置、试剂、用药与饮食暴露，报告预先指定的终点与替代指标。以上条目均保留原始链接，不复载图像或患者记录。</p>
 <p>相关专题：<a href="../type-1-diabetes/index.html">1 型糖尿病</a> · <a href="../crohns-disease/index.html">克罗恩病</a> · <a href="../primary-osteoporosis/index.html">原发性骨质疏松症</a>。</p>
+<h2 id="可用数据集饮食激发空间切片和随机药物试验不是一回事">可用数据集：饮食激发、空间切片和随机药物试验不是一回事</h2>
+<div role="region" aria-label="数据集对照表，可横向滚动" tabindex="0" style="overflow-x:auto"><table>
+<thead>
+<tr class="header">
+<th>资源与直接依据</th>
+<th>取材、实验与可复核文件</th>
+<th>能做什么、不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145358">GSE145358</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7593586/">Dotsenko 2020 原文</a></td>
+<td>15 名确诊成人在无麸质饮食时及研究性激发后各取一份十二指肠活检，另有 6 名非乳糜泻对照各一次。实读 <a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE145nnn/GSE145358/suppl/GSE145358_umi_counts.txt.gz">UMI 表</a>：11,488 行，3 列注释＋36 列样本。列名与 GEO 标题集合完全相同（顺序不同）；相同前缀的 BL/EOS 构成 15 对，NORM 为 6 名参照。</td>
+<td>这是 bulk 组织的配对变化，不是 36 人、单细胞数据或药物试验。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4315371">GEO 处理说明</a>称此表为归一化 UMI，实读可见非整数；不可四舍五入后冒充原始计数交给 DESeq2。若要从读段复算，另走 <a href="https://www.ncbi.nlm.nih.gov/sra/?term=SRP249620">SRP249620</a>。研究设计不构成自行摄入麸质的建议。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252545">GSE252545</a> · <a href="https://doi.org/10.1038/s41590-025-02146-2">FitzPatrick 原文 Fig. 6–7</a> · <a href="https://doi.org/10.5281/zenodo.15069144">作者 Zenodo v1，含临床补表</a></td>
+<td>人十二指肠空间转录组。作者补表 1 的空间 dataset 4、5 分别列 6、14 位参与者。GEO 是 4 张玻片 × 4 个捕获区＝16 GSM；以 subject_id 去重实际 8 个编号（活动性 4、已治疗 1、对照 3），各出现两次。8 个编号中 6 个匹配补表 dataset 4，另 2 个不在空间条目的 20 个编号中；不能将 16 个区解作 16 人或宣称覆盖全部 20 人。</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8002nnn/GSM8002999/suppl/">GSM8002999 文件</a>实读稀疏矩阵 36,601 特征 × 4,992 个条码、1,844,577 个非零条目；条码、特征文件长度相符。有组织图像与缩放因子，5 项清单中<strong>没有逐 spot 坐标表</strong>。4,992 不是有效组织内细胞数。Zenodo 列有空间 RDS，本轮未解码其坐标；用作空间邻近分析前须匹配 barcode、坐标和切片图像，而不只是成功读取表达。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.1038/s41590-024-01867-0">ZED1227 组织转录组原文</a> · <a href="https://www.ega-archive.org/datasets/EGAD50000000491">EGAD50000000491</a> · <a href="https://www.ega-archive.org/datasets/EGAD50000000492">EGAD50000000492</a></td>
+<td>前者来自 6 周、双盲、随机、安慰剂对照试验，EGA 记录 116 份十二指肠活检；后者为肠类器官的 11 个样本记录，源自 3 位因非乳糜泻原因接受取材者。均是<strong>需审批</strong>的数据集，仅核公开描述。</td>
+<td>申请后先确认病人、组别、时间点和缺失配对，按受试者比较随机组间变化。类器官不是多出来的患者；GSE145358 激发数据也不是 ZED1227 的安慰剂组。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="当前研究空白空间留下的痕迹是否代表同一患者正在恢复">当前研究空白：空间留下的痕迹是否代表同一患者正在恢复？</h2>
+<ol type="1">
+<li><strong>绒毛细胞变少，还是同一类细胞的表达变了？</strong> GSE145358 的配对 bulk 能估计饮食暴露后的总体变化，但组织比例会改变。空间图谱可定位信号，横断面并不能证明同人恢复。需要同一供体、匹配活检部位和时间窗的组织学、血清与空间读数；先比绒毛/隐窝比例，再在同一区室检验状态。重复切片不能作为外部验证者。</li>
+<li><strong>能否预测持续黏膜损伤，而不只是解释当下活检？</strong> 将疾病活动、已治疗时长、饮食依从性和基础组织损伤预先记录，按患者从多中心独立留出随访；以组织学恢复等预设终点与现有评估比较。组织上皮位置或转录差异不能替代组织学，更不能据此推定药物获益。药物问题应回到有随机组和对应时间点的试验；饮食激发和体外类器官只能提供不同层次的支持。</li>
+</ol>
+<p>复核于 2026-12-30：按 celiac/coeliac、duodenum、gluten challenge、Visium、ZED1227 检查期刊原文、GEO、Zenodo v1 和 EGA；对开放表格、样本和一个空间捕获区做文件核对，未做差异重分析，未接触受控文件。</p>
+<p><a href="datasets-and-gaps.html">可用数据集与当前研究空白</a></p>
+
 </main></body></html>

@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-2026-12-29 核对：本草稿分支多组学正文已补 **54/58** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+2026-12-30 核对：本草稿分支多组学正文已补 **60/60** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -64,9 +64,13 @@
 - [成人慢性鼻窦炎](chronic-rhinosinusitis/omics-research.md)
 - [银屑病关节炎](psoriatic-arthritis/omics-research.md)
 
+- [自身免疫性肝炎](autoimmune-hepatitis/omics-research.md)
+- [成人消化性溃疡](peptic-ulcer-disease/omics-research.md)
+- [癫痫](epilepsy/omics-research.md)
+- [多囊卵巢综合征](polycystic-ovary-syndrome/omics-research.md)
+- [乳糜泻（麦胶敏感性肠病）](celiac-disease/omics-research.md)
+- [缺铁性贫血](iron-deficiency-anemia/omics-research.md)
+
 ## 待逐专题核查
 
-- 癫痫
-- 多囊卵巢综合征
-- 乳糜泻（麦胶敏感性肠病）
-- 缺铁性贫血
+当前已收录专题均已补两个模块；继续核查新证据，待写专题不计入。

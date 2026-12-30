@@ -744,6 +744,28 @@ const offlineDiseaseTopics = [
       "关节病型银屑病"
     ],
     "topicPath": "docs/psoriatic-arthritis/index.html"
+  },
+  {
+    "id": "autoimmune-hepatitis",
+    "name": "自身免疫性肝炎",
+    "aliases": [
+      "AIH",
+      "autoimmune hepatitis",
+      "自身免疫性肝炎"
+    ],
+    "topicPath": "docs/autoimmune-hepatitis/index.html"
+  },
+  {
+    "id": "peptic-ulcer-disease",
+    "name": "成人消化性溃疡",
+    "aliases": [
+      "PUD",
+      "peptic ulcer disease",
+      "消化性溃疡",
+      "胃溃疡",
+      "十二指肠溃疡"
+    ],
+    "topicPath": "docs/peptic-ulcer-disease/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

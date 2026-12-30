@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-29",
+  "review_date": "2026-12-30",
   "status": "evidence-draft",
   "topics": [
     {
@@ -919,6 +919,34 @@
         "psoriatic arthritis",
         "银屑病关节炎",
         "关节病型银屑病"
+      ]
+    },
+    {
+      "slug": "autoimmune-hepatitis",
+      "title": "自身免疫性肝炎",
+      "path": "docs/autoimmune-hepatitis/README.md",
+      "milestones": 34,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/autoimmune-hepatitis/index.html",
+      "aliases": [
+        "AIH",
+        "autoimmune hepatitis",
+        "自身免疫性肝炎"
+      ]
+    },
+    {
+      "slug": "peptic-ulcer-disease",
+      "title": "成人消化性溃疡",
+      "path": "docs/peptic-ulcer-disease/README.md",
+      "milestones": 32,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/peptic-ulcer-disease/index.html",
+      "aliases": [
+        "PUD",
+        "peptic ulcer disease",
+        "消化性溃疡",
+        "胃溃疡",
+        "十二指肠溃疡"
       ]
     }
   ]

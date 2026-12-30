@@ -20,3 +20,5 @@
 ## 核对范围与缺口
 
 截至 2026-12-13，使用多囊卵巢综合征、PCOS、PMOS 与 adolescent、anovulatory infertility、GWAS、endometrium、Stereo-seq、follicular fluid、CITE-seq 检索中华医学会、Monash/ASRM、PubMed、出版商全文及 GEO/EGA。记录网络首发与卷期、原始实验和二次复用、组织与供者的区别；中国药品具体标签和医保、全部罕见亚型及当地检查可及性未穷尽。 本版不是系统综述，时间线只列能追溯的关键证据；特定合并症、特殊人群及所有试验并未穷尽。正文的中国使用条件与其他地区分别看。
+
+[可用数据集与当前研究空白](datasets-and-gaps.md)：2026-12-30 核对研究人群、文件内容和证据边界。
