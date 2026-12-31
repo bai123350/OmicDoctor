@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>桥本甲状腺炎：可复查的数据与未解决的问题</title><style>*{box-sizing:border-box}body{margin:0;color:#21384b;background:#f7f8f5;font:17px/1.8 system-ui,sans-serif}main{margin:auto;max-width:960px;padding:clamp(16px,5vw,56px);background:white}a{color:#15517b;overflow-wrap:anywhere}code{overflow-wrap:anywhere}h1{line-height:1.3;font-size:clamp(27px,5vw,39px)}h2{margin-top:2em;color:#284c61}table{border-collapse:collapse;min-width:700px}th,td{border:1px solid #c5d2d7;padding:10px;text-align:left;vertical-align:top}th{background:#e6f0f3}.scroll{overflow-x:auto;max-width:100%}figure{margin:0}figure img{max-width:none;display:block;height:auto}figcaption{font-size:14px}img{max-width:100%}</style></head><body><main><h1 id="桥本甲状腺炎可复查的数据与未解决的问题">桥本甲状腺炎：可复查的数据与未解决的问题</h1>
+<p>核查日期：2026-12-31。本页与组学正文使用同一份核验记录；公开处理数据不等于原始数据无限制使用。</p>
+<h2 id="可用数据集先确认一个样本是什么">可用数据集：先确认“一个样本”是什么</h2>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>数据与原始研究</th>
+<th>人群、组织及比较</th>
+<th>实际拿到了什么；适用边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248205">GSE248205</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39003267/">空间原文</a></td>
+<td>人手术甲状腺；40份冷冻组织（HT 11、Graves 8、其他病变旁组织21）中选8份RIN&gt;7做Visium。实际8个GSM是HT 3、Graves 3、对照2，不是40张空间切片</td>
+<td>实读SOFT逐条核组别并核处理归档目录。系列有约159 MiB处理包；本轮未逐片核矩阵。组织学正常对照来自手术而非无病社区样本。按供体/切片而非spot检验；2026年多个重分析仍是这批切片</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230424">GSE230424</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39178310/">肿瘤背景原文</a></td>
+<td>四个人甲状腺空间样本P1–P4；P1/P2为乳头状癌伴HT，P3/P4为HT，不是HT对健康的四组验证</td>
+<td>公开样本级矩阵、坐标、图像等；本轮实读P3（GSM7221917）四个压缩数据文件，未对其他切片重算。适于定位/对齐工程验证，不宜估计自然人群中癌变率</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192580">GSE192580</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192580">原始系列条目与实验设计</a></td>
+<td>人甲状腺细针穿刺分选CD45阳性；3个HT与3个ICI相关文库，无健康甲状腺。h9混样不能反推出每个供体的细胞效应</td>
+<td>直接解析处理后元数据，共6,512行：HT 3,292、ICI 3,220。归档有约11 MiB压缩count CSV；未验证全矩阵。不能从免疫细胞富集样本估计全腺体滤泡细胞的缺失率</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218743">GSE218743</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37196065/">ICI对照研究</a></td>
+<td>人甲状腺穿刺；设计注明13人、10个单细胞转录组；样本表还将部分GEX和VDJ分开登记。Normal资料合并为USCpooled，不是每细胞一名对照</td>
+<td>下载的处理元数据14,841行，HT 7,570、IRAE 4,706、Normal 2,565；10个sample标签。测序层与前一系列有重用，不把两个GSE当作独立病例队列</td>
+</tr>
+<tr class="odd">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA001684">HRA001684</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35140214/">原始研究</a></td>
+<td>中国因甲状腺肿瘤接受手术者的非肿瘤组织，16份HT和50份非HT的bulk比较。不可替代普通社区HT对健康组织</td>
+<td>人类数据受归档访问条件约束；此处核论文及二次分析的分母，不宣称已获批、下载原始序列或重现结论。2026年14基因研究再次用该66份材料，不能算新的HT验证队列</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE192nnn/GSE192580/suppl/GSE192580_irae_HT_integrated_metadata.csv.gz">早期穿刺系列元数据文件</a>（SHA-256：<code>367926df4c55382ea4854361e910c438977bf87bf20f3433c9c60602321d1f52</code>）及<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE218nnn/GSE218743/suppl/GSE218743_irae_ht_integrated_metadata.csv.gz">扩展系列元数据文件</a>（<code>93d0757b652a35ee171b471cc820d5ee84d22bb5e562a2c9b104e93d929d49b6</code>）均为本轮实际解析的压缩版本。</p>
+<h3 id="实测示例一张切片能不能真正开始分析">实测示例：一张切片能不能真正开始分析？</h3>
+<p>GSM7221917的Matrix Market头为<strong>36,601行特征 × 4,062列spot，4,737,757个存储条目</strong>。features文件36,601行，barcodes文件4,062个不重复条码；位置文件无标题、4,992个不同坐标条码，其中in_tissue=1的4,062个条码与矩阵条码集合完全相同。其余930个位置是该切片位置表的组织外格点，不是930个表达全零细胞。匹配时先保留条码后缀、按条码连接，再按矩阵列重排；像素坐标不是微米。本次检查证明一个文件组轴向一致，没有复现原论文空间聚类、预后模型或细胞通信。</p>
+<p>原始输入：<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7221nnn/GSM7221917/suppl/GSM7221917_P3_matrix.mtx.gz">整矩阵</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7221nnn/GSM7221917/suppl/GSM7221917_P3_barcodes.tsv.gz">条码</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7221nnn/GSM7221917/suppl/GSM7221917_P3_tissue_positions_list.csv.gz">空间位置</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7221nnn/GSM7221917/suppl/GSM7221917_P3_features.tsv.gz">特征</a>。矩阵压缩文件17,813,081字节，SHA-256：<code>55e371a73ff4c39816398006677cc40942b19de1d79ffd22f8d0ebd0e7812b3f</code>。</p>
+<p><strong>避免跨库重数和错标供体。</strong> 两份GEO穿刺系列均见h3、h4、h5等来源名称；不能用不同GSM/SRX号就认定为新的人。GSE192580处理元数据中的HT标签是h5/h7/h8，而SOFT的HT样本标题为h5/h6/h7；因此未经作者映射表不能按名称猜测个体。元数据CSV首行字段比数据行少一列（未命名条码），应补回首列名再统计condition，而不是让样本、条件和细胞周期整列错位。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192580">早期系列</a>与<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218743">扩展系列</a>均有公开处理计数和元数据，复用时需区分原始分选、处理后保留及有无VDJ，重新按人或独立文库定义统计单位。</p>
+<h2 id="当前研究空白什么证据还缺一环">当前研究空白：什么证据还缺一环？</h2>
+<ol type="1">
+<li><strong>能否从抗体阳性预测有临床意义的功能衰退？</strong> 已有TSH及抗体的队列关联，但组织手术样本偏向特定阶段。应前瞻纳入甲功正常、不同年龄和碘环境的人，区分基线有无治疗；用多次TSH/FT4定义持续显性甲减，而非一次抗体升高。按人外部验证校准、漏检、不同随访强度带来的偏差，并与仅含基本临床变量的模型比较。<a href="https://pubmed.ncbi.nlm.nih.gov/7641412/">20年随访</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/16807415/">碘地区队列</a>。</li>
+<li><strong>空间信号是细胞多了，还是每个细胞的表达变了？</strong> 在40份筛至8份的Visium队列，炎症热点可同时有大量淋巴细胞与受损滤泡。建议独立病人收集多个区室，盲法标注组织学、加蛋白或原位共定位，并对每名供体汇总病变/邻近区域差值；敏感性分析排除肿瘤邻近组织。增加spot不等于增加独立人。<a href="https://pubmed.ncbi.nlm.nih.gov/39003267/">空间原文</a>。</li>
+<li><strong>血的14基因评分能代替甲状腺局部反应吗？</strong> 现有来源是T1D外周血导出的评分移植至HT组织。3张HT对2张对照只有10种标签分配；单侧精确置换P=0.10，不能据bulk关联宣称B细胞特异空间定位。应冻结系数、归一化及阈值，在新的同人配对HT血/甲状腺样本测量，按患者留出、校正细胞组成，在HT血样本中直接检验而非用T1D血替代。该文也明确现有代码未端到端再现其所有下游结果。<a href="https://doi.org/10.3390/ijms27219698">研究与限制</a>。</li>
+<li><strong>有没有比抗体下降更重要的疗效？</strong> 筛选干预时区分病因、已用激素与未用、显性与亚临床；用经验证生活质量、持续甲功恶化与不良事件作终点，以足够随访、安慰剂和独立评估控制预期效应。单纯选择治疗后抗体下降者、或将手术特殊亚群推广到全人群，都不能替代随机证据。<a href="https://pubmed.ncbi.nlm.nih.gov/38215286/">补硒随机研究</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/30856652/">手术试验</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/42843400/">2026综述</a>。</li>
+</ol>
+<hr />
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="datasets-and-gaps.html">数据与空白</a> · <a href="paper-discovery-timeline.html">论文时间线</a></p>
+</main></body></html>

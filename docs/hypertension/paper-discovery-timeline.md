@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
-> 证据草稿 · 更新日期 2026-12-09。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
+> 证据草稿 · 更新日期 2026-12-31。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
 
 上方：机制、标志物及组学。下方：临床、治疗、预防与指南。时间从左到右，按有节点的年份等距排布，刻度间距不代表经过时长。节点采用确认的研究首发年、指南发布年或数据收录年；特别标明线上首发与卷期不一致的节点。图后列出每条的直接来源。
 
@@ -28,6 +28,7 @@
 - **2025｜中国基层指南**（临床）：区分诊室、家庭和动态的诊断值与治疗目标。 [原始来源](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112148-20250401-00234) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20%E4%B8%AD%E5%9B%BD%E5%9F%BA%E5%B1%82%E6%8C%87%E5%8D%97)
 - **2025｜内分泌学会原醛指南**（发现）：醛固酮、肾素及比值的筛查，结合检测和就诊背景。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/40658480/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20%E5%86%85%E5%88%86%E6%B3%8C%E5%AD%A6%E4%BC%9A%E5%8E%9F%E9%86%9B%E6%8C%87%E5%8D%97)
 - **2026｜Science 三模型图谱**（发现）：多器官单核 RNA/ATAC，动物层证据不等于临床标志物。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42594205/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20Science%20%E4%B8%89%E6%A8%A1%E5%9E%8B%E5%9B%BE%E8%B0%B1)
+- **2026｜人升主动脉单细胞图谱**（发现）：9 位供体；巨噬细胞 SPP1 偏高，但基质基因集合偏低。不是因果或用药证据。 [原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809694/) · [作者补表](https://pmc-oa-opendata.s3.amazonaws.com/PMC13809694.1/JCMM-30-e71466-s001.pdf)
 - **2026｜FDA baxdrostat**（临床）：美国加用标签；勿把降压终点当长期心血管益处。 [原始来源](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219878Orig1s000lbl.pdf) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20FDA%20baxdrostat)
 - **2026｜CRHCP 七年随访**（临床）：同一试验的长期追踪，非外部复制。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42666029/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20CRHCP%20%E4%B8%83%E5%B9%B4%E9%9A%8F%E8%AE%BF)
 - **2026｜ISH 全球实践指南**（临床）：国际专业指南新版，实施按资源和地区区别。 [原始来源](https://doi.org/10.1097/hjh.0000000000004451) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20ISH%20%E5%85%A8%E7%90%83%E5%AE%9E%E8%B7%B5%E6%8C%87%E5%8D%97)

@@ -1,12 +1,12 @@
 {
-  "review_date": "2026-12-30",
+  "review_date": "2026-12-31",
   "status": "evidence-draft",
   "topics": [
     {
       "slug": "hypertension",
       "title": "高血压",
       "path": "docs/hypertension/README.md",
-      "milestones": 24,
+      "milestones": 25,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/hypertension/index.html",
       "aliases": [
@@ -947,6 +947,33 @@
         "消化性溃疡",
         "胃溃疡",
         "十二指肠溃疡"
+      ]
+    },
+    {
+      "slug": "ankylosing-spondylitis",
+      "title": "强直性脊柱炎",
+      "path": "docs/ankylosing-spondylitis/README.md",
+      "milestones": 39,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/ankylosing-spondylitis/index.html",
+      "aliases": [
+        "AS",
+        "ankylosing spondylitis",
+        "axSpA",
+        "强直性脊柱炎"
+      ]
+    },
+    {
+      "slug": "hashimoto-thyroiditis",
+      "title": "桥本甲状腺炎",
+      "path": "docs/hashimoto-thyroiditis/README.md",
+      "milestones": 26,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/hashimoto-thyroiditis/index.html",
+      "aliases": [
+        "Hashimoto thyroiditis",
+        "autoimmune thyroiditis",
+        "桥本甲状腺炎"
       ]
     }
   ]

@@ -1,0 +1,275 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "症状可以重复测量",
+    "summary": "154人完成BASDAI；疲劳、疼痛和晨僵等由患者评分，重测相关0.93。衡量症状负担，不是疾病诊断量表。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7699630/"
+  },
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "双生子研究拆解遗传易感",
+    "summary": "研究比较同卵、异卵双生子中AS的一致性及HLA背景，提示除HLA外还有其他遗传贡献。家族聚集不意味着同胞一定发病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9336417/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "抑制TNF的早期随机证据",
+    "summary": "活动性AS中，12周活动度至少改善一半者为英夫利西单抗18/34、安慰剂3/35；观察到严重感染等风险。研究没有检验长期骨桥形成。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11955536/"
+  },
+  {
+    "year": 2002,
+    "lane": "down",
+    "title": "另一种TNF阻断策略",
+    "summary": "依那西普试验在4个月观察到预定义应答80%对30%；与英夫利西单抗试验的终点定义不同，不能按百分比直接给药物排序。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11986408/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "X线结构变化的纵向评分",
+    "summary": "扩展脊柱X线评分以序列片评价结构变化，着重椎体前缘病变；单次分数与同期疼痛、骶髂MRI活动度不是同一个量。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15051621/"
+  },
+  {
+    "year": 2006,
+    "lane": "down",
+    "title": "ATLAS：ASAS20应答",
+    "summary": "阿达木单抗组12周121/208、安慰剂22/107达到ASAS20；这是改善阈值，不是无疼痛或影像学治愈。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16802350/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "HLA以外的易感信号",
+    "summary": "非同义变异扫描发现ARTS1（ERAP1）和IL23R关联，并在北美样本复核；关联的是患病风险，而不是用药反应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17952073/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "ASDAS连接客观与主观指标",
+    "summary": "用ISSAS的708名患者开发综合活动评分，在OASIS数据交叉验证。它测活动，不用于识别未诊断人群。网络首发在2008年。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18625618/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "从AS到axSpA研究分类",
+    "summary": "研究以影像臂、临床臂组织慢性背痛队列，整套敏感度82.9%、特异度84.4%。是研究分类而非个人诊断；原文另有2019年更正。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19297344/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "全血表达的二次验证",
+    "summary": "47个候选进入定向检测，13个在第二队列得到支持；发现队列18+18起始，归档矩阵实际16+16。不是获准临床诊断面板。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21470430/"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "ERAP1与HLA-B27条件关联",
+    "summary": "ERAP1变异对风险的关联集中于HLA-B27阳性者，支持抗原肽修剪与呈递机制；不说明已经找到了每位患者的致病抗原。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21743469/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "免疫位点精细分型",
+    "summary": "10,619例AS和15,145名对照，识别13个新的风险位点；一个关联区可有多个变异与候选基因，不等于13项可用药靶点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23749187/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "性别分层的Th17线索（首次在线）",
+    "summary": "血液研究观察到男性和女性AS的免疫差异；GSE73754里病例27男25女，对照10男10女。横断面差异不支持按性别直接选择药物。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26473967/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "MEASURE：阻断IL-17A",
+    "summary": "两项随机试验分别检验司库奇尤单抗，150 mg组16周ASAS20均为61%，各自安慰剂为29%、28%。不能由应答推定阻止两年骨改变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26699169/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "影像承担不同任务",
+    "summary": "EULAR影像建议区分诊断、炎症监测和结构损伤评估；后续MRI序列共识与2026年会议更新须按各自证据阶段阅读。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25837448/"
+  },
+  {
+    "year": 2018,
+    "lane": "up",
+    "title": "MRI阳性也见于非AS",
+    "summary": "按研究所用影像定义，健康者11/47、跑者3/24、产后伴背痛者4/7呈阳性；小样本和选入条件限制外推，单个高信号不等于诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29513924/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "IL-23抑制试验未成功",
+    "summary": "159名未用过生物制剂的活动性AS患者，12周ASAS40主比较180 mg组相对安慰剂差−2.5个百分点（95%CI −21.8至17.0）。不能把IL23R遗传关联当作这款药有效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29945918/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "SELECT-AXIS 1：JAK抑制",
+    "summary": "既往未用生物制剂的成人活动性AS；14周ASAS40：乌帕替尼48/93，安慰剂24/94。试验纳入与各地处方标签不是同一规则。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31732180/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "遗传评分有祖源边界",
+    "summary": "以15,585例AS及20,452名对照开发验证；欧洲祖源AUC 0.924，东亚人群对应评分0.948。病例对照区分度不等于低先验就诊者的阳性预测值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34161253/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "国内队列记录关节外表现",
+    "summary": "中国影像队列1,414人，基线23.1%曾有关节外表现；起初没有者1,087人中98人在随访出现。分母随问题而变，不能当作人群发病率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33709320/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "混合疾病的单细胞归档",
+    "summary": "GSE194315汇总免疫细胞RNA与表面蛋白；分组包含10名AS与29名健康者及其他疾病。论文以银屑病关节炎为主，不能借用其准确率诊断AS。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194315"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "中国AS诊疗规范",
+    "summary": "按AS而非整个axSpA谱系，连接诊断、活动度评估、非药物措施与治疗选择。其他国家的监管标签不随指南自动适用于中国。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35922213/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "ASAS–EULAR管理更新",
+    "summary": "15项建议把症状、客观炎症、并存眼/肠/皮肤表现、既往治疗反应和安全性一起纳入决策。网络首发为2022，卷期为2023。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36270658/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "BE MOBILE：分开两种人群",
+    "summary": "在nr-axSpA的254人、r-axSpA的332人分别随机，16周ASAS40为47.7%对21.4%、44.8%对22.5%。两试验不是两个亚型的随机头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36649967/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "骶髂MRI采集需要两个平面",
+    "summary": "国际共识提出至少四个序列、两个平面，兼看炎症和骨软骨交界的结构改变。是成像质量标准，不是四个序列都亮就确诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39107080/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "SURPASS：结构结局不等于应答",
+    "summary": "859名高进展风险、既往无生物制剂治疗的r-axSpA患者，104周脊柱评分未进展比例66.1%、66.9%、65.6%，两种司库奇尤单抗剂量均未显著优于阿达木单抗生物类似药。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38556921/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "滑液中的检查点阳性T细胞",
+    "summary": "流式与转录组/TCR提示部分克隆扩增的CD8细胞虽带抑制受体仍保留效应特征；分选的滑液群体不是骶髂关节的全细胞图谱。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40687839/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "中国nr-axSpA专门指南",
+    "summary": "2024版于2025年发表，围绕37个临床问题形成3条总体原则、12条推荐；着重避免把未达X线标准笼统当作无病或早期必进展。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40123389/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "英国靶向治疗指南",
+    "summary": "BSR将专科核实诊断及炎症活动作为启动治疗前提；病人报告高分还可能反映共病。地区推荐与中国医保范围分别查。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12107049/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "骨髓、附着点与基质的关联",
+    "summary": "手术研究报告24例活动性AS、12名对照，共108,752个细胞；RNA和开放染色质分析支持免疫与基质联系。通信分数与MRI的相关不证明配体引起骨化。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41537924/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "机械负荷和细胞状态",
+    "summary": "SKG小鼠跟腱附着点单细胞与人来源细胞的表观组实验各有用途。研究提出SDC1阳性成纤维细胞、CXCL5与中性粒细胞轴；不是人体治疗试验证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41637585/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "关联到候选效应基因",
+    "summary": "MVP、FinnGen及UKB共7,551例和1,258,581对照；7个基因同时获cTWAS和共定位支持。细胞系支持仅覆盖部分候选，不是患者干预验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42305533/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "自动识别MRI病灶",
+    "summary": "MEASURE 1训练132人；PREVENT 555人、SURPASS 414人独立于训练集作验证。单位是特定病灶和影像区域，不是社区人群的AS确诊率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42701084/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中国nr-axSpA进展队列",
+    "summary": "572名nr-axSpA患者中位随访5年，随访结束时40.2%达到影像学类别；影像臂与临床臂56.1%对17.4%。部分人随访不足5年，模型仍需独立外部验证；不能直接预测个人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42087224/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "研究分类的更新仍非确诊规则",
+    "summary": "CLASSIC开发/验证结果在EULAR会议报告；其任务是为研究选择具有可比特征的病人，而非给未达分者排除临床诊断。",
+    "source": "https://scientific.sparx-ip.net/archiveeular/index.cfm?c=a&item=2026OP0236&searchfor=OP0236"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国成人与儿童路线区分",
+    "summary": "ACR在6月公布推荐摘要：成人通常先骶髂X线，儿童青少年优先无对比剂MRI；不能把两个年龄组的首检混在一起。",
+    "source": "https://rheumatology.org/axial-spondyloarthritis-guideline"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "韩国治疗建议更新",
+    "summary": "韩国风湿病学会更新2023版，包括活动度、运动、治疗次序及共病；两刊并行记录按一份建议处理，不算两项临床研究。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42815559/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "随访有日常与扩展两层",
+    "summary": "ASAS临床核心集：常规覆盖活动度、疼痛、外周表现、肌骨外表现、治疗相关事项；扩展评估新增结构、总体功能健康、共病和活动范围。不是剂量或换药指南。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42888164/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "外部登记检验新分类",
+    "summary": "瑞士登记在符合旧分类并首次用TNFi者中比较新分类满足组863人与不满足组332人；停药HR 0.79（0.68–0.93）。留药分析中41%至少缺一项协变量，作者多重插补；观察关联不能排除未满足者获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42988549/"
+  }
+]

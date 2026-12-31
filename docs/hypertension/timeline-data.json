@@ -141,6 +141,13 @@
   },
   {
     "year": 2026,
+    "lane": "up",
+    "title": "人升主动脉单细胞图谱",
+    "summary": "9 位供体；巨噬细胞 SPP1 偏高，但基质基因集合偏低。不是因果或用药证据。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809694/"
+  },
+  {
+    "year": 2026,
     "lane": "down",
     "title": "FDA baxdrostat",
     "summary": "美国加用标签；勿把降压终点当长期心血管益处。",

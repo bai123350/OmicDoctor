@@ -766,6 +766,27 @@ const offlineDiseaseTopics = [
       "十二指肠溃疡"
     ],
     "topicPath": "docs/peptic-ulcer-disease/index.html"
+  },
+  {
+    "id": "ankylosing-spondylitis",
+    "name": "强直性脊柱炎",
+    "aliases": [
+      "AS",
+      "ankylosing spondylitis",
+      "axSpA",
+      "强直性脊柱炎"
+    ],
+    "topicPath": "docs/ankylosing-spondylitis/index.html"
+  },
+  {
+    "id": "hashimoto-thyroiditis",
+    "name": "桥本甲状腺炎",
+    "aliases": [
+      "Hashimoto thyroiditis",
+      "autoimmune thyroiditis",
+      "桥本甲状腺炎"
+    ],
+    "topicPath": "docs/hashimoto-thyroiditis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

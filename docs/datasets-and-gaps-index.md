@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-2026-12-30 核对：本草稿分支多组学正文已补 **60/60** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+2026-12-31 核对：本草稿分支多组学正文已补 **62/62** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -70,6 +70,9 @@
 - [多囊卵巢综合征](polycystic-ovary-syndrome/omics-research.md)
 - [乳糜泻（麦胶敏感性肠病）](celiac-disease/omics-research.md)
 - [缺铁性贫血](iron-deficiency-anemia/omics-research.md)
+
+- [强直性脊柱炎](ankylosing-spondylitis/omics-research.md)
+- [桥本甲状腺炎](hashimoto-thyroiditis/omics-research.md)
 
 ## 待逐专题核查
 
