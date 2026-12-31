@@ -4,13 +4,21 @@
 
 ## 疾病专题
 
+### 12 月 31 日新增专题
+
+- [卵巢黏液性癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-mucinous-carcinoma/README.md)
+- [毛细胞白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/hairy-cell-leukemia/README.md)
+- [原发中枢神经系统淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/primary-cns-lymphoma/README.md)
+- [强直性脊柱炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/ankylosing-spondylitis/README.md)
+- [桥本甲状腺炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/hashimoto-thyroiditis/README.md)
+
 ### 12 月 30 日新增专题
 
 - [成人急性淋巴细胞白血病](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/adult-acute-lymphoblastic-leukemia/README.md)
 - [Merkel 细胞癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/merkel-cell-carcinoma/README.md)
 - [卵巢子宫内膜样癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-endometrioid-carcinoma/README.md)
-- [自身免疫性肝炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-foundation/docs/autoimmune-hepatitis/README.md)
-- [成人消化性溃疡](https://github.com/bai123350/OmicDoctor/blob/evidence/common-foundation/docs/peptic-ulcer-disease/README.md)
+- [自身免疫性肝炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/autoimmune-hepatitis/README.md)
+- [成人消化性溃疡](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/peptic-ulcer-disease/README.md)
 
 ### 12 月 29 日新增专题
 
