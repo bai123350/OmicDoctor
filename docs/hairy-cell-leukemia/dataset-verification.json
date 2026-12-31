@@ -1,0 +1,53 @@
+{
+  "verified": "2026-12-31",
+  "public_files": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63790/matrix/GSE63790_series_matrix.txt.gz",
+      "sha256": "0baa87ab34208595f3002250242a7c5cc1100151cae57dc8303e0fa507432a21",
+      "bytes": 2610080,
+      "rows": 54675,
+      "samples": 24
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE161nnn/GSE161279/matrix/GSE161279_series_matrix.txt.gz",
+      "sha256": "1a70469d5ebca8ebf9ef29a73289ce4ecdea1fc123e957e44835b1972aa114da",
+      "bytes": 16230,
+      "rows": 298,
+      "samples": 24
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311935/matrix/GSE311935_series_matrix.txt.gz",
+      "sha256": "d1afb25b970994251aede72317733aa6224085fefaedef64a4efcf80ce4b7a9b",
+      "bytes": 3189,
+      "rows": 0,
+      "samples": 2
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311935/suppl/GSE311935_RAW.tar",
+      "bytes": 3184640,
+      "sha256": "b8cb8a298a0007706f586b634212e57beaeca8453b2d30d485d9f5dbedaa5d1b",
+      "members": [
+        {
+          "name": "GSM9334762_RG05.count_matrix.tsv.gz",
+          "lines": 26486,
+          "header_fields": 49,
+          "row_fields": 49
+        },
+        {
+          "name": "GSM9334763_C435.count_matrix.tsv.gz",
+          "lines": 26486,
+          "header_fields": 321,
+          "row_fields": 321
+        }
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/records/10262913/files/20_scrnaseq_qc.zip/content",
+      "name": "20_scrnaseq_qc.zip",
+      "bytes": 10917,
+      "sha256": "c56dbf2e4095a5324854b286f2ba423f017c4f8dc1fde58b2a70dd4f37020c59",
+      "md5": "983d3f1a3670bee87475a6fa77d40b4b"
+    }
+  ],
+  "notes": "复核公开处理数据结构；未重新分析临床结局。series matrix 行数不含行标题。TAR member 的 lines、header_fields 含标题行、首列。"
+}

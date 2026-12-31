@@ -1,0 +1,219 @@
+[
+  {
+    "year": 1992,
+    "lane": "down",
+    "title": "从单纯放疗走向联合治疗",
+    "summary": "非随机：31人完成联合治疗，另16人单纯照射。中位复发时间41对10个月；总生存差异不显著，不能照搬为今日方案。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1548527/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "IELSG 建立临床风险坐标",
+    "summary": "23个中心378人用于探索；105人五项资料齐全，可用于完整风险组分析。风险组均值不是个人生存倒计时。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12525518/"
+  },
+  {
+    "year": 2005,
+    "lane": "down",
+    "title": "缓解不只看增强灶",
+    "summary": "国际工作组将增强MRI、激素、眼科和脑脊液状态纳入评估，减少各中心把不同状态都称为完全缓解的问题。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15955902/"
+  },
+  {
+    "year": 2008,
+    "lane": "up",
+    "title": "脑内与脑外淋巴瘤表达比较",
+    "summary": "13份脑内原发、19份脑外结外及11份结内DLBCL芯片比较，发现基质黏附及SPP1线索，不能由表达差异证明入脑因果。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18184868/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "阿糖胞苷加入诱导",
+    "summary": "随机Ⅱ期：联合组完全缓解18/39，单药7/40；3–4级血液毒性分别92%与15%。疗效提高要与毒性一同解读。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19767089/"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "省略全脑放疗的问题",
+    "summary": "551人随机，318人按方案分析；未观察到显著总生存差异，但预设非劣效未证实，不能写成省略放疗等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20970380/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "基因表达预后评分",
+    "summary": "原论文32例表达发现、另43例免疫组化验证；GEO矩阵有34列，验证不是另外43列芯片。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22908096/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "趋化因子进入脑脊液检测",
+    "summary": "对中枢淋巴瘤及鉴别疾病的脑脊液检测提示 CXCL13 与 IL-10 的组合有鉴别价值；炎症对照、疾病谱和检测阈值决定可迁移性。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23570798/"
+  },
+  {
+    "year": 2013,
+    "lane": "down",
+    "title": "不以放疗作为唯一巩固",
+    "summary": "CALGB 50202 以前瞻性Ⅱ期检验诱导后依托泊苷加阿糖胞苷巩固的可行性；不是与移植直接随机比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23569323/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "MATRix 四药诱导",
+    "summary": "IELSG32 首次随机比较，219例可评估；从两药、三药到四药，完全缓解率23%、30%、49%。这是组合方案，不是靶点验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27132696/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "同一试验的第二次随机",
+    "summary": "IELSG32 在符合条件的人群中再随机118人，各59人比较全脑放疗和自体移植。不能把118人与诱导219人相加。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29054815/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "加入利妥昔单抗不必然获益",
+    "summary": "HOVON105：MBVP 对 R-MBVP 一年无事件生存49%与52%，HR 1.00；不同诱导骨架不能合并成利妥昔单抗的单一答案。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30630772/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "年轻患者的巩固策略",
+    "summary": "法国PRECIS在18–60岁人群中研究巩固放疗或自体移植，年龄和移植适应度限制外推。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30785830/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "脑脊液突变与蛋白互补",
+    "summary": "36例新诊断、27例复发及162例对照；联合 MYD88 L265P 和 IL-10 报告敏感度94%、特异度98%，不是无症状人群筛查。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33620087/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "为何外周血阴性不排除",
+    "summary": "42例连续初诊病例的血浆研究，41例可测中11例检出突变。解剖隔室和测序灵敏度会改变检测率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34325497/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "影像随访须标准化",
+    "summary": "IPCG 提出1.5T和3T的基础及理想采集方案；比较复查前后要看协议、增强时相与激素使用，而不只是并排看两张截图。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33560416/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "活检液与空间位置相互补充",
+    "summary": "73,896个单细胞转录组来自2人5份样本，4人的Visium包括这2人；扩增B细胞克隆与耗竭样T细胞的局部共现不是药物获益证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36153593/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "超敏液体活检跨隔室",
+    "summary": "136位脑肿瘤患者中92位中枢淋巴瘤，共306份肿瘤、血浆及脑脊液标本；不同疾病及检测平台限制与常规检测直接比灵敏度。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36542815/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "MATRix 长期随访",
+    "summary": "同一 IELSG32 的7年总生存按初次分组为21%、37%、56%；完成四药加巩固者的70%是选择后亚组。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35562406/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "晚期认知与疾病控制",
+    "summary": "PRECIS 长期随访，实际巩固放疗53人、移植44人；从随机起算8年无事件生存移植67%对放疗39%，并关注认知及平衡。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35834762/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国专家共识整合病理和分区评估",
+    "summary": "神经影像、病理、脑脊液及眼部检查回答不同问题；原发与继发中枢受累的治疗路径不可混用。",
+    "source": "https://www.sinomed.ac.cn/article.do?ui=2024296723"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "欧洲建立诊断至随访路径",
+    "summary": "EHA–ESMO 给出对新发神经表现、组织取样、系统分期、诱导、巩固、复发及幸存者管理的建议。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11148853/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "随机起点改变巩固结论",
+    "summary": "Alliance 51101：113人随机、108人可评；两年PFS 73%对51%，但自开始巩固起算的次要分析86%对71%，差异不显著。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38598710/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "中国基因组分为三组",
+    "summary": "五中心共176例，58发现、82验证，另36例既有外部中国队列重新分析；BMI、E3、UC 与结局相关，不是三个用药指征。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41298346/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "较低剂量放疗的随机证据",
+    "summary": "NRG/RTOG1114随机91人，放化疗44与化疗46纳入分析；两年PFS 78.7%与54%，不是对移植或常规剂量放疗的头对头试验。",
+    "source": "https://doi.org/10.1093/neuonc/noaf221"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "跨部位单细胞比较",
+    "summary": "31人包括PCNSL与系统性DLBCL，共171,322个细胞；五种恶性B细胞状态中有CNS富集状态。不是31人都患PCNSL。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42023148/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "基因组与免疫区室联合分层",
+    "summary": "68位未治疗患者的全基因组与多重免疫荧光研究分为C1–C4；内部验证不等于跨中心验证，不能与BMI/E3/UC按编号对应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42252624/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "IELSG43发表Ⅲ期正式结果",
+    "summary": "368例入组，346例开始诱导，230例随机，229例分析；HCT-ASCT 对 R-DeVIC 三年PFS 78%对51%，HR 0.43。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42486133/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "复发治疗的单臂证据",
+    "summary": "PROSPECT论文的48人客观缓解67%，中位缓解持续9.3个月；无随机对照，不能换算延寿。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42821736/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "美国加速批准有适应证边界",
+    "summary": "12月3日FDA对既往至少一线且含大剂量甲氨蝶呤方案的成人PCNSL加速批准替拉鲁替尼。47例疗效人群ORR 68%，不是另一队列。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "英国指南更新诊断例外情形",
+    "summary": "12月25日BSH指南仍以组织学为首选；仅在活检风险不可接受或未诊断等情况下，由专科整合脑脊液与多参数MRI证据。",
+    "source": "https://doi.org/10.1111/bjh.71031"
+  }
+]

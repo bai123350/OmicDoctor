@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-2026-12-30 核对：本草稿分支多组学正文已补 **66/66** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+2026-12-31 核对：本草稿分支多组学正文已补 **69/69** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -76,6 +76,10 @@
 - [成人急性淋巴细胞白血病](adult-acute-lymphoblastic-leukemia/omics-research.md)
 - [Merkel 细胞癌](merkel-cell-carcinoma/omics-research.md)
 - [卵巢子宫内膜样癌](ovarian-endometrioid-carcinoma/omics-research.md)
+
+- [卵巢黏液性癌](ovarian-mucinous-carcinoma/omics-research.md)
+- [毛细胞白血病](hairy-cell-leukemia/omics-research.md)
+- [原发中枢神经系统淋巴瘤](primary-cns-lymphoma/omics-research.md)
 
 ## 待逐专题核查
 

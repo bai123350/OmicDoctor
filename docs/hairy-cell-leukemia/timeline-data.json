@@ -1,0 +1,266 @@
+[
+  {
+    "year": 1995,
+    "lane": "down",
+    "title": "嘌呤类似物对照试验",
+    "source_key": "7707126",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7707126/",
+    "summary": "313人符合入组分析条件；确认完全缓解为喷司他丁117/154、干扰素17/159。未反应者允许交叉，因此早期缓解不能直接推为生存差。"
+  },
+  {
+    "year": 1998,
+    "lane": "down",
+    "title": "缓解之后仍可复发",
+    "source_key": "9731048",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9731048/",
+    "summary": "358人接受克拉屈滨，349人可评估，319人完全缓解；有长期缓解，也有需要再次治疗者。注意治疗人数与评估人数不同。"
+  },
+  {
+    "year": 2000,
+    "lane": "down",
+    "title": "十年随访",
+    "source_key": "11049974",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11049974/",
+    "summary": "追踪早先随机研究中实际接受喷司他丁的241人，含87名交叉者；173名确认完全缓解者十年无复发估计67%。不是另一项独立随机试验。"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "表达谱接近记忆B细胞",
+    "source_key": "14707115",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14707115/",
+    "summary": "比较不同正常B细胞阶段及其他B细胞肿瘤，HCL表达更接近记忆B细胞，黏附及趋化相关表达有别；相似性不能证明谱系起源。"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "给药间隔与感染",
+    "source_key": "17209059",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17209059/",
+    "summary": "132名未治疗患者随机；每周与连续方案的严重感染率没有显示显著差异。拉长间隔并未证实更安全。"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "IGHV状态与耐药",
+    "source_key": "19667403",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19667403/",
+    "summary": "58人中6人IGHV未突变，5次治疗失败均在这个小亚组；相关性强，但历史分类及小分母限制个体预测。"
+  },
+  {
+    "year": 2010,
+    "lane": "down",
+    "title": "长期缓解不等于无残留",
+    "source_key": "20056789",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20056789/",
+    "summary": "从先前358人队列选出19名持续血液学缓解者，9人未检出残留，7人有微量残留，3人有形态学残留；不是所有初治者的分布。"
+  },
+  {
+    "year": 2011,
+    "lane": "up",
+    "title": "BRAF V600E被定位",
+    "source_key": "21663470",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21663470/",
+    "summary": "1例配对外显子发现后复核另外47例HCL，48例均阳性，而195例其他B细胞肿瘤未检出。后续不能据此把灵敏度永久写成100%。"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "定量分子检测",
+    "source_key": "22331186",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22331186/",
+    "summary": "117例HCL中115例超过研究自定的定量PCR界值。论文比值是突变相对野生型的特定检测指标，不能与每家实验室的变异频率互换。"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "MAP2K1与非典型队列",
+    "source_key": "24241536",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24241536/",
+    "summary": "研究刻意富集HCL变异型及IGHV4-34病例，发现与验证合并15/31有MAP2K1突变；不是普通经典HCL中的流行率。"
+  },
+  {
+    "year": 2014,
+    "lane": "up",
+    "title": "阻断通路后毛状形态可变",
+    "source_key": "25480661",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25480661/",
+    "summary": "阻断BRAF或MEK后，原代细胞的pERK、部分标志及突起发生变化；基质共培养减弱部分药效。机制实验不是临床试验的缓解终点。"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "CDKN1B协同改变",
+    "source_key": "26065650",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26065650/",
+    "summary": "扩展队列81人中13人有破坏性CDKN1B改变；在这批患者中未见其带来确定的临床结局差异。"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "抑制BRAF进入临床",
+    "source_key": "26352686",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26352686/",
+    "summary": "意大利和美国的复发难治队列观察到维莫非尼单药响应；缺乏随机对照，深度及停药后的持续性仍需随访。"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "统一疗效术语",
+    "source_key": "27903528",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27903528/",
+    "summary": "国际共识统一诊断、疗效评估和复发定义；2016年在线，2017年卷期，2026年已有更新。"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "抗CD22治疗的早期队列",
+    "source_key": "29487070",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29487070/",
+    "summary": "扩展组与同剂量既有病例合并33人，完全缓解64%；不与原试验重复计数。药物上市后的可及性要另外查。"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "何时加抗CD20抗体",
+    "source_key": "32109194",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32109194/",
+    "summary": "68人随机，同步对延迟策略：6个月无MRD完全缓解97%比24%；并非总生存终点，早期重度血小板减少更多。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "复发者短程靶向联合",
+    "source_key": "33979489",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33979489/",
+    "summary": "30名多线患者中26名完全缓解，其中17名MRD清除。两个分母分别是所有治疗者和完全缓解者，没有随机对照。"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "BTK抑制的时间效应",
+    "source_key": "33754642",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33754642/",
+    "summary": "37名经典或变异型受试者，32周ORR 24%，最佳ORR 54%；主终点目标未达到，不能选择性引用最佳值。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "靶向表达面板",
+    "source_key": "35476232",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35476232/",
+    "summary": "NanoString研究得到17基因特征并提示部分样本非经典NF-κB通路活化；对照细胞组成与样本量限制临床可迁移性。"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "停药后的单药随访",
+    "source_key": "35930750",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35930750/",
+    "summary": "原美国试验扩充和随访至36人；31名应答者中21人复发，中位无复发生存19个月。初期有效不表示固定疗程后持久控制。"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "脾B细胞实体重新命名",
+    "source_key": "WHO",
+    "source": "https://www.nature.com/articles/s41375-022-01620-2",
+    "summary": "WHO第五版用SBLPN容纳原HCL变异型及部分原B细胞幼淋巴细胞白血病。旧研究须保留其入组定义。"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "全基因组推断克隆演化",
+    "source_key": "36709352",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36709352/",
+    "summary": "10例历史脾切除配对肿瘤与正常T细胞测序，BRAF V600E是10例共有的克隆变异；克隆树是推断，并非连续取样。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "持续双靶向",
+    "source_key": "36108341",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36108341/",
+    "summary": "55名V600E阳性复发难治者，研究者评估ORR 89.0%、CR 65.5%。持续治疗下的结局不能与短程停药率横比。"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "中国指南细化观察与治疗",
+    "source_key": "38503518",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38503518/",
+    "summary": "结合症状、脾大及骨髓造血，而不是诊断当天一律用药；同时区分复发、再治疗指征和MRD检测。"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "V600E阴性不止一种解释",
+    "source_key": "39220131",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39220131/",
+    "summary": "汇总非典型BRAF变异及重排；对临床病理吻合但热点阴性的病例，要考虑技术原因及其他实体。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "两名供体的单细胞分辨率",
+    "source_key": "41637528",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41637528/",
+    "summary": "公开两位IGHV4-34未突变患者的分选血细胞；分属经典和变异型。该数据集不是两种疾病之间可推广的统计检验。"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "残留细胞状态",
+    "source_key": "42200459",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42200459/",
+    "summary": "6名发现患者和5名验证患者的17份分选骨髓；跨病例观察到DUSP1、FOS、JUND高表达状态。模型中改变存活不等于患者药效。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "复发小样本的短程双靶向",
+    "source_key": "42427815",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42427815/",
+    "summary": "19人入组，17人可评估、13人完全缓解；这13人中仅1人骨髓PCR未检出MRD。不能把13/17写成总入组的比率。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "两种救援方案的比较边界",
+    "source_key": "41060318",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41060318/",
+    "summary": "56人混合HCL/HCLv研究设定两组各自对历史基准；基线不均衡，不能用数值差证明方案优越。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "分型与国际共识更新",
+    "source_key": "41980020",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41980020/",
+    "summary": "更新既有共识，明确经典型与HCLv在分子驱动、嘌呤类似物反应及治疗路径上的差别。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "真实世界一线用药",
+    "source_key": "42281276",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42281276/",
+    "summary": "110例经典HCL回顾性研究，选择BRAF方案者往往年长且贫血更重；表面相似的响应并不证明与标准方案等效。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "初治与复发不可混算",
+    "source_key": "42308249",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42308249/",
+    "summary": "低剂量维莫非尼联合利妥昔单抗观察15人，7人初治、8人复发难治；11人完全缓解，8人在6个月MRD阴性，尚无随机优效比较。"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "登记人群的生存边界",
+    "source_key": "42999862",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42999862/",
+    "summary": "SEER覆盖1978–2020年的5669人，缺少具体疗法、线次和复发数据；可描述群体生存，不适合估算某药增益。"
+  }
+]

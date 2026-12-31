@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-30：14 个目录分组，120 个编辑单元。**65 个证据首版、1 个研究补充、54 个待写**。首版共有 1591 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2026-12-31：14 个目录分组，120 个编辑单元。**68 个证据首版、1 个研究补充、51 个待写**。首版共有 1684 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [卵巢黏液性癌](../ovarian-mucinous-carcinoma/README.md)：29 个证据节点。
+- [毛细胞白血病](../hairy-cell-leukemia/README.md)：33 个证据节点。
+- [原发中枢神经系统淋巴瘤](../primary-cns-lymphoma/README.md)：31 个证据节点。
+
+### 上一轮（12 月 30 日）
 
 - [成人急性淋巴细胞白血病](../adult-acute-lymphoblastic-leukemia/README.md)：29 个证据节点。
 - [Merkel 细胞癌](../merkel-cell-carcinoma/README.md)：32 个证据节点。
@@ -161,7 +167,7 @@
 
 - [首版｜卵巢子宫内膜样癌](../ovarian-endometrioid-carcinoma/README.md) · [临床指南与报告](../ovarian-endometrioid-carcinoma/complete-guide.md) · [标志物](../ovarian-endometrioid-carcinoma/biomarker-research.md) · [多组学与数据](../ovarian-endometrioid-carcinoma/omics-research.md) · [横向论文时间线](../ovarian-endometrioid-carcinoma/paper-discovery-timeline.md)（36 个证据节点）
 
-- 待写｜卵巢黏液性癌
+- [首版｜卵巢黏液性癌](../ovarian-mucinous-carcinoma/README.md) · [临床指南与报告](../ovarian-mucinous-carcinoma/complete-guide.md) · [标志物](../ovarian-mucinous-carcinoma/biomarker-research.md) · [多组学与数据](../ovarian-mucinous-carcinoma/omics-research.md) · [横向论文时间线](../ovarian-mucinous-carcinoma/paper-discovery-timeline.md)（29 个证据节点）
 
 - 待写｜卵巢恶性生殖细胞肿瘤
 
@@ -313,7 +319,7 @@
 
 - [首版｜慢性淋巴细胞白血病／小淋巴细胞淋巴瘤](../chronic-lymphocytic-leukemia/README.md) · [临床指南与报告](../chronic-lymphocytic-leukemia/complete-guide.md) · [标志物](../chronic-lymphocytic-leukemia/biomarker-research.md) · [多组学与数据](../chronic-lymphocytic-leukemia/omics-research.md) · [横向论文时间线](../chronic-lymphocytic-leukemia/paper-discovery-timeline.md)（27 个证据节点）
 
-- 待写｜毛细胞白血病
+- [首版｜毛细胞白血病](../hairy-cell-leukemia/README.md) · [临床指南与报告](../hairy-cell-leukemia/complete-guide.md) · [标志物](../hairy-cell-leukemia/biomarker-research.md) · [多组学与数据](../hairy-cell-leukemia/omics-research.md) · [横向论文时间线](../hairy-cell-leukemia/paper-discovery-timeline.md)（33 个证据节点）
 
 - [首版｜弥漫大 B 细胞淋巴瘤](../diffuse-large-b-cell-lymphoma/README.md) · [临床指南与报告](../diffuse-large-b-cell-lymphoma/complete-guide.md) · [标志物](../diffuse-large-b-cell-lymphoma/biomarker-research.md) · [多组学与数据](../diffuse-large-b-cell-lymphoma/omics-research.md) · [横向论文时间线](../diffuse-large-b-cell-lymphoma/paper-discovery-timeline.md)
 
@@ -329,7 +335,7 @@
 
 - 待写｜T／NK 细胞淋巴瘤（含多个待拆分实体）
 
-- 待写｜原发中枢神经系统淋巴瘤
+- [首版｜原发中枢神经系统淋巴瘤](../primary-cns-lymphoma/README.md) · [临床指南与报告](../primary-cns-lymphoma/complete-guide.md) · [标志物](../primary-cns-lymphoma/biomarker-research.md) · [多组学与数据](../primary-cns-lymphoma/omics-research.md) · [横向论文时间线](../primary-cns-lymphoma/paper-discovery-timeline.md)（31 个证据节点）
 
 - 待写｜皮肤 T 细胞淋巴瘤
 

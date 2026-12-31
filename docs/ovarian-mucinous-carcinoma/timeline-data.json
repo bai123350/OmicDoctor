@@ -1,0 +1,205 @@
+[
+  {
+    "year": 1997,
+    "lane": "up",
+    "title": "同瘤不同区共享 KRAS",
+    "summary": "95例黏液性肿瘤中，15个有两种不同分化区域的肿瘤接受分区检测，12个两区有相同点突变。共同祖先的线索，不能据此预测哪一例良性肿瘤会进展。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9118042/"
+  },
+  {
+    "year": 2001,
+    "lane": "up",
+    "title": "空间相邻不等于时间先后",
+    "summary": "对同一肿瘤内相邻的良性、交界性及癌性上皮比较 KRAS，检验早期克隆事件；这不是追踪未治疗患者的自然病史。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11444200/"
+  },
+  {
+    "year": 2003,
+    "lane": "down",
+    "title": "原发还是转移？先看分布",
+    "summary": "25例Ⅰ期卵巢原发与25例转移比较：双侧、表面累及及浸润性生长更提示转移；膨胀性生长更支持原发。两组是有选择的典型病例，不能把大小当作确诊阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12604884/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "晚期含铂疗效出现组织型差异",
+    "summary": "27例晚期黏液性癌与54例其他组织型匹配对照，客观缓解率分别为26.3%和64.9%。非随机、诊断标准属当时，不能推论某一种替代方案优胜。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15020606/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "跨组织型表达参照",
+    "summary": "GSE6008公开99份卵巢癌和4份正常卵巢组织，其中黏液性癌仅13份；适合观察组织型表达差异，不是103例黏液性癌。",
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE6008"
+  },
+  {
+    "year": 2009,
+    "lane": "up",
+    "title": "HER2 扩增只在部分病例",
+    "summary": "33例癌有6例扩增，16例交界性有3例；少量复发病例接受联合治疗，个案响应不是对照试验的疗效估计。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20003286/"
+  },
+  {
+    "year": 2012,
+    "lane": "up",
+    "title": "看清 HER2 检测分母",
+    "summary": "189例癌的研究队列中，有明确测定的154例里29例过表达或扩增；部分肿瘤不同区域结果不一致，不能用整个入组人数当检测分母。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22899400/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "RNF43 作为分子线索",
+    "summary": "先在12个黏液性肿瘤做外显子测序，再扩大筛查。29例癌中6例、22例交界性中2例有变异；不据基因命名新治疗适应证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23096461/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "跨良性、交界性和癌的外显子比较",
+    "summary": "发现队列24个肿瘤（5良性、8交界性、11癌），另58个肿瘤复核部分基因。序列谱提示不止一条演化路径；2017有更正，阅读时并看。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26257827/"
+  },
+  {
+    "year": 2015,
+    "lane": "up",
+    "title": "热点测序和亚克隆",
+    "summary": "69个黏液性肿瘤分析50个基因热点，对两个扩增异质的癌分区检测。热点未检出不等于整个基因或通路正常。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25986173/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "GOG-0241 提前停止",
+    "summary": "50例入组后因招募缓慢关闭；有组织可复核的40例中仅18例确认原发。两项主要总生存比较均不显著，不能宣称胃肠方案胜出或两方案等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31005287/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "双标记辅助区分下消化道来源",
+    "summary": "155例卵巢黏液性肿瘤与230例下消化道肿瘤构成测试集。CK7＋SATB2按阴性、局灶、弥漫分级准确率95.3%；不能外推到胃或胰腺来源。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31239549/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "分级、拷贝数和侵袭",
+    "summary": "多中心比较良性、交界性、不同分级癌和卵巢外来源；TP53异常、较高拷贝数异常负担与进展相关，支持部分原发癌的前驱病变模型，而非所有卵巢黏液性病变均原发。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31477716/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "p53 染色要考虑区域异质性",
+    "summary": "初始113例以测序作参照，经全切片复核及判读标准修订，一致从82/113变为106/113。在424例癌中，TP53异常与总生存无显著关联。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32724153/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "免疫细胞的位置与分母",
+    "summary": "126人组织微阵列分别量化上皮与间质；可聚类的76例中11例炎症型。免疫浸润不是接受免疫治疗的反应率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36368129/"
+  },
+  {
+    "year": 2022,
+    "lane": "up",
+    "title": "表达与浸润方式联系",
+    "summary": "604名患者的靶向表达数据中333名为原发癌。THBS2、TAGLN较高与生存较短相关；Ⅰ期浸润型相对膨胀型的前两年死亡风险比2.77（95% CI 1.04–7.41），不是各时期固定倍数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36222710/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "同一形态的判读一致性",
+    "summary": "4名专科病理医师判读134例，浸润型判断平均κ为0.60；98例进一步做间质蛋白染色。报告有生物学意义，也存在观察者差异。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38155475/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "荷兰全国队列比较两种生长方式",
+    "summary": "409名经手术患者中，膨胀型257例、浸润型152例；其中Ⅰ期分别243和116。浸润型中充分分期与较好生存相关，非随机治疗不能证明分期手术的因果效应。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38460968/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "术中冰冻不是终诊",
+    "summary": "180名黏液性肿瘤患者中，冰冻与石蜡结果141例一致，28例低估、11例高估；巨大的异质肿物尤其需充分取材。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38774151/"
+  },
+  {
+    "year": 2024,
+    "lane": "up",
+    "title": "HER2 评分方法影响结果",
+    "summary": "23人贡献29个肿瘤，比对不同 IHC 评分与 FISH；判为2+的比例随标准变化。HER2-low 的检出并不建立本病治疗获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38436360/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "美国泛实体瘤适应证",
+    "summary": "FDA加速批准的范围是既往接受全身治疗、无满意替代方案、不可切除或转移的成人 HER2 IHC 3+ 实体瘤。不能把胃癌或乳癌的较低阈值平移到卵巢癌。",
+    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-fam-trastuzumab-deruxtecan-nxki-unresectable-or-metastatic-her2"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "亚洲共识按分期和生长方式分支",
+    "summary": "充分分期的膨胀型IA/IB不推荐辅助化疗；膨胀型IC、浸润型IA的获益不确定，列为可选。是专家共识，不是黏液性癌专门随机试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40494042/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "胰腺来源另需标记组合",
+    "summary": "对256例胰腺导管癌、102例卵巢黏液性癌及58例交界性肿瘤进行组织微阵列研究；五标记组合准确率91.8%，仍须结合临床及形态。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40970686/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "数字切片辅助推断原发部位",
+    "summary": "三院167人建立模型，内部交叉验证平均AUROC 0.91，外部0.96；区分度不等于在罕见病人群中阳性预测值，更不能取代病理会诊。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41735519/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "甲基化外部验证",
+    "summary": "独立三机构45份FFPE（21原发、24转移），使用训练时未用的EPICv2，正确41/45；错误集中于少数个案。不是治疗获益验证，也非所有可能原发部位均能定位。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42508406/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "胃癌样表型和潜在治疗靶点",
+    "summary": "103例卵巢原发癌、265例胰腺导管癌、159例胃癌的组织微阵列比较。卵巢组42%见高CLDN18.2、25%见HER2 IHC3+；三类总体分类准确率77.8%，表达仅支持试验分层。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42804804/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "配对多区域区分早期与后期改变",
+    "summary": "31个黏液性肿瘤共58区；21个有配对成分者中17个的靶面板突变相同。不是31例浸润癌，也不排除拷贝数、表观调控和未测序改变。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43104460/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "四位供体的类器官药效差异",
+    "summary": "5个细胞系及相应类器官源于4人，其中2个系来自同一人。MEK抑制后增殖标记及磷酸化信号随模型变化，不是5位病人的临床缓解。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43176450/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "阑尾外观与选择性切除的观察",
+    "summary": "128例黏液性卵巢肿瘤回顾资料中58例同步切除阑尾；55个肉眼正常阑尾未见组织异常。非随机且并非全为癌，不能据此统一取消阑尾评估。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43238052/"
+  }
+]
