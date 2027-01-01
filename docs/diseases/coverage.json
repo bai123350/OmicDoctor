@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-31",
+  "review_date": "2027-01-01",
   "status": "evidence-draft",
   "topics": [
     {
@@ -974,6 +974,35 @@
         "Hashimoto thyroiditis",
         "autoimmune thyroiditis",
         "桥本甲状腺炎"
+      ]
+    },
+    {
+      "slug": "adult-pulmonary-tuberculosis",
+      "title": "成人肺结核",
+      "path": "docs/adult-pulmonary-tuberculosis/README.md",
+      "milestones": 31,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adult-pulmonary-tuberculosis/index.html",
+      "aliases": [
+        "pulmonary tuberculosis",
+        "TB",
+        "结核病",
+        "肺结核"
+      ]
+    },
+    {
+      "slug": "adult-sepsis",
+      "title": "成人脓毒症与脓毒性休克",
+      "path": "docs/adult-sepsis/README.md",
+      "milestones": 33,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adult-sepsis/index.html",
+      "aliases": [
+        "adult sepsis",
+        "septic shock",
+        "脓毒症",
+        "败血症",
+        "脓毒性休克"
       ]
     }
   ]

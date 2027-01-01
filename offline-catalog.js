@@ -787,6 +787,29 @@ const offlineDiseaseTopics = [
       "桥本甲状腺炎"
     ],
     "topicPath": "docs/hashimoto-thyroiditis/index.html"
+  },
+  {
+    "id": "adult-pulmonary-tuberculosis",
+    "name": "成人肺结核",
+    "aliases": [
+      "pulmonary tuberculosis",
+      "TB",
+      "结核病",
+      "肺结核"
+    ],
+    "topicPath": "docs/adult-pulmonary-tuberculosis/index.html"
+  },
+  {
+    "id": "adult-sepsis",
+    "name": "成人脓毒症与脓毒性休克",
+    "aliases": [
+      "adult sepsis",
+      "septic shock",
+      "脓毒症",
+      "败血症",
+      "脓毒性休克"
+    ],
+    "topicPath": "docs/adult-sepsis/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

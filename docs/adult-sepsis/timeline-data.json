@@ -1,0 +1,233 @@
+[
+  {
+    "year": 1992,
+    "lane": "down",
+    "title": "SIRS 年代",
+    "summary": "共识以全身炎性反应与感染等描述连续谱。今天查老队列必须还原入组标准；旧称“严重脓毒症”不能机械等同今天所有病例。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1597042/"
+  },
+  {
+    "year": 1996,
+    "lane": "up",
+    "title": "SOFA 记录六个器官系统",
+    "summary": "提出用可重复的器官功能评分描述病程；它本身不是感染检测。相同总分可能由完全不同的系统贡献。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8844239/"
+  },
+  {
+    "year": 2001,
+    "lane": "down",
+    "title": "Rivers：早期目标导向复苏",
+    "summary": "单中心急诊研究比较最初6小时方案与当时常规治疗，院内死亡30.5%与46.5%；不能将当年的对照照护搬到今天。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11794169/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "CORTICUS：休克逆转与死亡",
+    "summary": "499名休克患者中，氢化可的松未显著降低28天死亡。血流动力学终点更快改善与生存获益是不同命题。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18184957/"
+  },
+  {
+    "year": 2008,
+    "lane": "down",
+    "title": "VASST：加用升压素",
+    "summary": "已用升压药者随机接受低剂量升压素或去甲肾上腺素，叠加常规治疗；总体28天与90天死亡均无显著组间差异，不是比较两药在所有患者的起始疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18305265/"
+  },
+  {
+    "year": 2012,
+    "lane": "down",
+    "title": "PROWESS-SHOCK 再验证",
+    "summary": "在持续性脓毒性休克成人中，活化蛋白C与安慰剂相比并未降低28天死亡；病理机制合理并不能替代临床终点。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22616830/"
+  },
+  {
+    "year": 2013,
+    "lane": "up",
+    "title": "全血动态表达",
+    "summary": "脓毒症患者与健康人全血芯片显示淋巴细胞与抗原呈递相关通路下降，最多连续采5天；细胞比例和时间都可改变混合样本信号。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23807251/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "ProCESS：方案与当时常规照护",
+    "summary": "美国多中心研究比较三种早期复苏策略，60天内院内死亡无显著改善。不是说可以拖延抗感染和循环支持。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24635773/"
+  },
+  {
+    "year": 2015,
+    "lane": "down",
+    "title": "ProMISe：严格目标并非普适",
+    "summary": "英国在已早期识别、开始抗生素与补液的休克患者中，严格早期目标导向方案未降低90天死亡，治疗强度和成本较高。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25776532/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "Sepsis-3 重新定义",
+    "summary": "核心从炎症体征转为感染导致的危及生命的急性器官障碍；休克是有特定循环和代谢异常的亚群，而非感染的同义词。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26903338/"
+  },
+  {
+    "year": 2016,
+    "lane": "up",
+    "title": "SRS1 / SRS2：人群有边界",
+    "summary": "英国社区获得性肺炎脓毒症265人发现、106人复核；SRS1与较高14天死亡相关。7基因判型是该人群分类器，不是处方。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26917434/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "MARS 四种转录内型",
+    "summary": "发现306人、荷兰验证216人、英国肺炎队列验证265人。仅Mars1与28天死亡的不良关联跨队列一致；不是四种独立疾病。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28864056/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "ADRENAL：单用氢化可的松",
+    "summary": "需要机械通气的脓毒性休克人群中，氢化可的松未显著降低90天死亡，但休克逆转更快；单药试验不回答联合用药是否更佳。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29347874/"
+  },
+  {
+    "year": 2018,
+    "lane": "down",
+    "title": "APROCCHSS：另一组人、另一方案",
+    "summary": "在所纳入的休克患者中，氢化可的松加氟氢可的松对安慰剂的90天死亡为43.0%与49.1%。与ADRENAL不能作头对头比较。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29490185/"
+  },
+  {
+    "year": 2019,
+    "lane": "up",
+    "title": "四种床旁临床表型",
+    "summary": "推导阶段20,189次脓毒症记录来自16,552名不同患者，识别α至δ四型。模拟的疗效异质性不等于按型治疗的随机证据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31104070/"
+  },
+  {
+    "year": 2019,
+    "lane": "down",
+    "title": "ANDROMEDA-SHOCK：末梢灌注",
+    "summary": "424人随机，毛细血管再充盈时间目标与乳酸目标的28天死亡34.9%与43.4%，P=0.06；不能把数值差写成已证实可降低死亡。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30772908/"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "MS1 单核细胞状态",
+    "summary": "29名患者和36名对照的血细胞单细胞分析发现CD14阳性状态扩增；18个公开转录组队列1,467人用于外部评估，并非新增1,467份单细胞。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32066974/"
+  },
+  {
+    "year": 2020,
+    "lane": "down",
+    "title": "中国急诊早期识别与阻断",
+    "summary": "专家共识从高危感染人群、器官功能评估和动态观察组织急诊路径；是本地照护共识，不是新诊断检验的验证试验。",
+    "source": "https://doi.org/10.13201/j.issn.1009-5918.2020.07.001"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "同一人的零时与6小时",
+    "summary": "革兰阴性细菌脓毒症试点研究比较早期宿主状态；GEO有5名患者配对两次采血，另2名健康者。组别很小，不能推导通用预后阈值。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34558746/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "CLASSIC：ICU 限液",
+    "summary": "已开始复苏的ICU休克患者中，限液与常规组90天死亡为323/764与329/781。比较的是后续策略，不是不给初始复苏。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35709019/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "LOVIT：静脉维生素C",
+    "summary": "ICU使用升压药者中，28天死亡或持续器官功能障碍为191/429与167/434，RR 1.21；不能把维生素假定为无害的常规辅助治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35704292/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "CLOVERS：早期低血压",
+    "summary": "接受初始补液后仍低血压者，限制性与宽松性策略90天前回家出院前死亡14.0%与14.9%，无显著差异；不同于CLASSIC的ICU场景。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36688507/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "EXIT-SEP：中国试验",
+    "summary": "中国45中心随机1,817人；28天死亡为血必净165/878、安慰剂230/882。适用于所入选18–75岁、SOFA 2–13的患者；不推广到所有年龄或辖区。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37126332/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "ADAPT-Sepsis：疗程不是起药",
+    "summary": "英国41家ICU共2,760名已开始治疗的疑似病例，PCT组疗程均值9.8天、常规组10.7天，28天死亡通过预设非劣界值；CRP组未缩短疗程。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39652885/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "SOFA-2：描述当代重症",
+    "summary": "在多个国家成人ICU资料中更新六系统阈值和器官支持项目，验证对ICU死亡的区分；预测死亡不是证明病因来自感染。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41159833/"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "解剖来源与年龄分层",
+    "summary": "281名成人与儿童病例和对照的血液多组学，部分细胞状态因年龄及感染部位而异。成人血液观察不能直接替代儿童证据，也不是病灶组织测量。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41339491/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ANDROMEDA-SHOCK-2：复合终点",
+    "summary": "1,501人随机、1,467人进入主要分析；个体化末梢灌注策略分层胜率比1.16（95% CI 1.02–1.33），优势主要来自器官支持时长，不是死亡下降16%。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41159835/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "ImmunoSep：分层而非普用",
+    "summary": "281人随机、276人主分析，9天内平均SOFA较基线下降达到预设目标者46/131与26/145；28天死亡无显著差异，不是常规选药依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41359996/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "免疫状态与住院日不同步",
+    "summary": "与择期心脏手术作对照的纵向研究用四个临床时间点描述三种免疫轨迹状态。拟时序并非同一患者真实免疫时钟或药物疗效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42664959/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "跨队列 CD11c 信号的边界",
+    "summary": "单核细胞ITGAX的结论随人均值与伪汇总分析而变；仅部分组成差异可跨队列重现，不能从RNA自动还原临床流式表面阳性率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43092119/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "SSC 成人指南更新",
+    "summary": "面向成人，区分休克可能性与感染确定度，强调病灶控制、抗菌药再评价及动态循环评估；推荐等级不同，不是无条件统一时限。",
+    "source": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "ARISE FLUIDS：早期升压比较",
+    "summary": "急诊1,000人随机、963人进入意向治疗分析；90天存活且院外天数中位两组均76天（差0.0天，95% CI −2.7至2.7）。无优效不等于所有人等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42274006/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "WHO 首48小时管理指南",
+    "summary": "12月11日发布，兼顾资源有限地区，区分成人与儿童建议。重点为院内最初48小时复苏、血流监测及辅助措施，不是抗菌药品种目录。",
+    "source": "https://www.who.int/publications/i/item/9789240127418"
+  }
+]

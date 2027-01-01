@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>成人肺结核：数据与证据空白直达</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f8fc;color:#142f42;font:17px/1.8 system-ui,sans-serif}main{max-width:68rem;margin:auto;padding:clamp(14px,4vw,48px);background:#fff}h1,h2,h3{line-height:1.4}a{color:#075c84;text-underline-offset:3px}table{border-collapse:collapse;min-width:42rem}th,td{border:1px solid #c9d7e4;padding:.6rem;text-align:left;vertical-align:top}th{background:#e9f3f8}.scroll{display:block;overflow-x:auto;max-width:100%}img{max-width:100%;height:auto}.tl img{max-width:none;height:auto}p,td,code{overflow-wrap:anywhere}code{color:#663d21}figure{margin:1em 0}</style><main><h1 id="成人肺结核数据与证据空白直达">成人肺结核：数据与证据空白直达</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与读报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="datasets-and-gaps.html">数据与空白</a> · <a href="paper-discovery-timeline.html">横向时间线</a></p>
+<h2 id="可用数据集入口开放不等于每个文件都适合分析">可用数据集：入口开放，不等于每个文件都适合分析</h2>
+<p>以下仅列<strong>人的宿主表达与组织描述</strong>；统计单位是供体，同一人多次抽血/切片并非独立重复。只报告公共归档的汇总核验，不转存原始表达或患者级数据。芯片单位是探针，不能当唯一基因数。核查日2027-01-01。</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>来源与材料</th>
+<th>设计、分母、可用文件</th>
+<th>可以怎样用；不能怎样用</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19439">GSE19439</a>，英国训练，全血芯片</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE19nnn/GSE19439/matrix/GSE19439_series_matrix.txt.gz">实测处理矩阵</a> 48,791探针×42列：活动肺结核13、潜伏感染17、对照12（BCG接种与否各6）</td>
+<td>建基线模型时保留原训练设定；小样本不能支持临床阈值。不是单细胞计数</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19444">GSE19444</a>，英国测试，全血芯片</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE19nnn/GSE19444/matrix/GSE19444_series_matrix.txt.gz">实测矩阵</a> 48,803×54；活动21、潜伏21、对照12</td>
+<td>同论文测试，不可再用来调参并称外部复现；与纵向子集的样本标题有共同受试者前缀</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19442">GSE19442</a>，南非验证，全血芯片</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE19nnn/GSE19442/matrix/GSE19442_series_matrix.txt.gz">实测矩阵</a> 48,803×51，活动20、潜伏31，无健康对照</td>
+<td>可用封存阈值比较两类之间的判别；不能与健康对照诊断性能横向硬比</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19435">GSE19435</a>，英国治疗纵向，全血芯片</td>
+<td><a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE19nnn/GSE19435/matrix/GSE19435_series_matrix.txt.gz">实测矩阵</a> 48,803×33；12对照列和7名患者治疗前、开始后2个月及12个月各一列</td>
+<td>分析配对变化而非把21列当21人；不是从初诊人群中随机判定“能否停药”的试验</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184537">GSE184537</a>，手术肺组织bulk RNA-seq</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40447570/">论文</a>的分析为13人44份；GEO设计记14人48份，列出处理后的表达工作簿。此轮核对记录，未重跑计数</td>
+<td>按患者和病灶区域配对；优先追踪来源论文排除过程。邻近非病变不是健康供体，手术组也非社区新诊总体</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296399">GSE296399</a>及<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296400">GSE296400</a>，单细胞与Visium</td>
+<td>前者是肺病灶3位供体4份；后者4位供体4份（P1、P2、PL、LN，含非肺实质）。GEO两边均列补充TAR与BioProject；本轮只核对归档和<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12421895/">论文图2–3</a>，未重跑</td>
+<td>P1、P2相邻切片跨技术可对读；其余不要强凑配对。Visium单位spot、不等于单细胞；同组GEO多篇引用不增加供体数</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276083">GSE276083</a>，CosMx肺部FFPE靶向约1000基因</td>
+<td>7名患者、7标本（3结核、4非结核分枝杆菌病，后者不是健康肺）；已实测<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE276nnn/GSE276083/suppl/GSE276083_CosMx_annotations.csv.gz">注释</a>及<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE276nnn/GSE276083/suppl/GSE276083_CosMx_spatial_coordinates.csv.gz">名为坐标的文件</a>，另实测<a href="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8490nnn/GSM8490672/suppl/GSM8490672_Run5609_18_72_TB_csv.tar.gz">GSM8490672样本归档</a></td>
+<td>应用于鉴别病理组织，不应用于健康筛查。GEO此条未挂论文PMID，本轮不声称独立临床验证；该项目文件的关键限制见下</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>另一套公开入口。</strong> Mbano等将人肺单细胞与空间文件列在<a href="https://singlecell.broadinstitute.org/single_cell/study/SCP3227/single-cell-and-spatial-profiling-reveals-a-role-for-tuberculosis-induced-myofibroblasts-in-the-immunopathology-of-infected-lungs">Broad SCP3227</a>。病例9人与肿瘤切缘对照4人做单细胞，30份空间材料来自另一批；没有把附近淋巴结的既有bulk验证集算作新肺样本。本轮从<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12767585/">论文数据声明</a>核对入口，未实测其全部矩阵。</p>
+<p><strong>重用记账。</strong> Berry研究的上述四个芯片子集同属<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19491">GSE19491</a>，不是四项独立临床试验。英国测试与纵向样本标题如同一编号加纵向后缀，是重用提示，不能把它们当作不同来源验证同一分类器。用明确探针ID交集对齐，不按行号硬拼48,791和48,803行文件；表达来自已经处理的总血细胞混合物，不是某个细胞分型的表达变化。<a href="https://pubmed.ncbi.nlm.nih.gov/20725040/">原文</a>。</p>
+<p><strong>CosMx 坐标实测。</strong> 两个汇总文件各有300,841条唯一细胞记录，ID全数对应。但名为 spatial_coordinates 的文件除了ID仅有 Width、Height；两个值逐行都等于注释中的 Width、Height。那是细胞尺寸，不是组织(x,y)。不能拿这两列计算距离或邻近。回到样本级 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8490672">GSM8490672</a> 的CSV归档：有表达、细胞metadata、FOV位置、多边形及转录本表；metadata实际含 CenterX_local_px、CenterY_local_px 和全局像素中心，FOV位置另列。本例表达表87,116行（含21行cell_ID=0）；去掉这21行，以 (fov, cell_ID) 为键，与metadata中87,095个唯一、全局像素质心均为有限数的细胞全部对应，覆盖21个有细胞记录的FOV；另有25行FOV位置，不能当25位患者。两张汇总表有300,841条记录不代表单一样本有这些细胞。 像素不是微米，合并不同切片前需独立坐标系/尺度信息；其他6个标本没有逐包核验。避免跨患者或跨不连续FOV制造“邻居”。</p>
+<h2 id="当前研究空白可检验的问题">当前研究空白：可检验的问题</h2>
+<ol type="1">
+<li><strong>真实门诊的血RNA信号能否增加诊断效用？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/20725040/">Berry</a>的病例与潜伏/健康对照并不等于连续疑诊者。<a href="https://pubmed.ncbi.nlm.nih.gov/33508224/">CORTIS</a>的高危识别也未直接产生预防获益。在从未用于挑基因的连续症状就诊者中，比较现行流程与加入预设RNA阈值的流程；按患者、中心及既往结核/HIV分层，看减少漏诊、无益治疗及等待时间多少，而不仅报AUC。</li>
+<li><strong>治疗后RNA下降是背景炎症减轻，还是识别复发的额外信号？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/43240875/">SMA-TB</a>缺独立验证。以治疗前为共同起点，在新队列预先锁定检测时点与阈值，给每人保留完整的成对测量和停药后随访；与基线影像、培养和治疗依从性比较预测增益，区分复发与再次感染。不能按抽血样本随机拆分训练测试。</li>
+<li><strong>手术病灶的结构能否解释普通患者的长期气促？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/41489684/">Mbano等</a>的病例已接受治疗，肿瘤切缘不是正常人群；另一<a href="https://pubmed.ncbi.nlm.nih.gov/40447570/">切除队列</a>的多块标本来自同人。将小样本空间发现与独立患者的影像、治疗前后肺功能和生活质量对照，留出整个中心与整个患者；相关性不能直接证明纤维化有可逆治疗靶点。</li>
+<li><strong>空间关联能否排除几何和疾病对照造成的假象？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/40772762/">配对Visium/scRNA</a>仅两例相邻切片跨模态；<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276083">CosMx</a>只有3例结核、4例非结核分枝杆菌病。需独立、有病理界定区域的切片，统一尺度，用真实坐标、同一组织内对照和患者层汇总复核。阳性细胞更多不代表变强的细胞通信，也不是临床鉴别诊断试验。</li>
+<li><strong>近患者检测改善了诊疗还是只改善灵敏度？</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/42054680/">MiniDock七国准确性研究</a>以培养作参照，并非随机实施试验。基层连续疑诊者中比较转诊漏失、首次有效治疗时间、失访、无谓治疗和花费；应预设无痰者、既往TB、免疫抑制亚组及本地设备可及性，不能从阳性率推定净获益。</li>
+</ol>
+</main></html>

@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md) · [常见病目录](../diseases/README.md)
 
-> 证据草稿 · 核对 2026-12-09。成人哮喘诊疗为主，明确与慢阻肺以及儿童阈值的边界。 本页不替代诊断、处方或急诊评估。
+> 证据草稿 · 临床主干核对 2026-12-09；中国医保支付条款复核 2027-01-01。成人哮喘诊疗为主，明确与慢阻肺以及儿童阈值的边界。 本页不替代诊断、处方或急诊评估。
 
 上方为疾病机制、流行病学、标志物或多组学；下方为试验、预防、临床与指南。**同一年共用刻度，仅有节点的年份占一格，间距不代表实际时长。** 图后可逐条阅读、核对原始出处。指南、会议报告、原始研究分开看，不等同于完整系统综述。
 
@@ -25,4 +25,4 @@
 - **2026｜CD97/ADGRE5 与 2 型炎症**（发现／组学）：机制论文复用 Alladina GSE193816 人单细胞数据，不算独立人体复现。 [原始来源](https://www.nature.com/articles/s41467-026-76948-9) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20CD97/ADGRE5%20%E4%B8%8E%202%20%E5%9E%8B%E7%82%8E%E7%97%87)
 - **2026｜中国基层诊疗与管理指南**（临床／预防）：规范基层识别、监测和转诊，参考了 GINA 2025；与同年发布的新版 GINA 分开引述。 [原始来源](https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn114798-20250621-00792) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E4%B8%AD%E5%9B%BD%E5%9F%BA%E5%B1%82%E8%AF%8A%E7%96%97%E4%B8%8E%E7%AE%A1%E7%90%86%E6%8C%87%E5%8D%97)
 - **2026｜GINA 策略更新**（临床／预防）：成人阳性舒张反应使用基线增加 ≥12% 且 ≥200 mL；炎症指标和肺功能回答不同问题。 [原始来源](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=29) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20GINA%20%E7%AD%96%E7%95%A5%E6%9B%B4%E6%96%B0)
-- **2026｜国家医保目录公布**（临床／预防）：11 月 14 日公布，2027 年 1 月 1 日执行；重度哮喘与重度嗜酸性哮喘支付范围不同，付款规则不是批准或疗效结论。 [原始来源](https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E7%9B%AE%E5%BD%95%E5%85%AC%E5%B8%83)
+- **2026｜国家医保目录公布**（临床／预防）：2026 年 11 月 14 日公布；2027 年 1 月 1 日起已执行。两项重度哮喘维持治疗支付条款的人群不同；不证明新的疗效，不等于个人报销比例。 [原始来源](https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%93%AE%E5%96%98%20%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E7%9B%AE%E5%BD%95%E5%85%AC%E5%B8%83)
