@@ -155,6 +155,13 @@
   },
   {
     "year": 2026,
+    "lane": "up",
+    "title": "配对制造的骨髓瘤 CAR-T 产品：持久反应来自哪里？",
+    "summary": "12 月 18 日，三对供体产品测序，两对来自骨髓瘤患者；九对产品体外反复刺激后的扩增不同，不是患者生存获益。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886014/"
+  },
+  {
+    "year": 2026,
     "lane": "down",
     "title": "美国加速批准新的抗 BCMA CAR-T",
     "summary": "12 月 21 日 FDA 依据单臂缓解与持续时间批准 anitocabtagene autoleucel 的特定后线适应证。",

@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>可用数据与研究空白：边缘区淋巴瘤｜OmicDoctor</title><style>body{margin:0 auto;max-width:880px;padding:18px clamp(14px,4vw,42px) 60px;color:#183146;font:17px/1.8 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2{line-height:1.35;color:#123d56}h1{font-size:clamp(1.65rem,5vw,2.3rem)}h2{margin-top:2rem;border-top:1px solid #d2dee6;padding-top:1rem;font-size:1.4rem}a{color:#165875}table{border-collapse:collapse;width:100%;font-size:.91em}th,td{vertical-align:top;border:1px solid #bbced7;padding:8px}th{background:#eaf3f5}figure{margin:1.2em 0;overflow-x:auto}img{max-width:100%;height:auto}figure img[src*="timeline-"]{max-width:none;height:auto}figcaption{font-size:.85em}code{overflow-wrap:anywhere;white-space:normal}@media(max-width:650px){table{display:block;overflow-x:auto}}nav{padding:.75em;background:#eaf3f5}footer{color:#45616b}</style></head><body><main><h1 id="可用数据与研究空白边缘区淋巴瘤">可用数据与研究空白：边缘区淋巴瘤</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床与读报告</a> · <a href="biomarker-research.html">标志物</a> · <a href="omics-research.html">多组学</a> · <a href="datasets-and-gaps.html">数据集与研究空白</a> · <a href="paper-discovery-timeline.html">论文时间线</a> · <a href="sources.html">证据来源</a> · <a href="../oncology/index.html">肿瘤总目录</a></p>
+<p>本附录与<a href="omics-research.html">多组学正文</a>保留同一数据核验清单。</p>
+<h2 id="数据集从文件能做什么开始">可用数据集：从文件能做什么开始</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>范围与入口</th>
+<th>实际分母及文件</th>
+<th>适合的问题；边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>脾型空间 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE228056">GSE228056</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38828498/">PMID 38828498</a></td>
+<td>4个GSM：3个病例脾和1个健康脾。公开表达、注释、坐标三个压缩TSV均已逐行读取。</td>
+<td>可看个案中B/T细胞优势区域；并非4病例+1对照。切片是取样，spot不是独立患者，三表不能按行号拼接。</td>
+</tr>
+<tr class="even">
+<td>同项研究5′ 单细胞、免疫受体 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227833">GSE227833</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38828498/">PMID 38828498</a></td>
+<td>8个GSM，含3位病例的脾/血取样与健康参照。SOFT列出GEX、注释以及分别标为B与T的表；此处核过清单，未核对全量表达计数或受体配对率。</td>
+<td>先按组织和人重建克隆型，再比脾与血状态。它与上行空间数据来自同一项研究，不能充作独立外部验证。</td>
+</tr>
+<tr class="odd">
+<td>结内型miRNA和表达 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32232">GSE32232</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32231">GSE32231</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22110251/">PMID 22110251</a></td>
+<td>miRNA矩阵实读525行探针×46列样本（15 NMZL、25滤泡性淋巴瘤、6反应性淋巴结）。mRNA为配套子库，二者同属GSE32233。</td>
+<td>比较对象不是只有健康人。探针需映射其平台/miRBase版本；论文另用61例FFPE NMZL做验证，并非46列中有61名患者。</td>
+</tr>
+<tr class="even">
+<td>三亚型DNA拷贝数 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24881">GSE24881</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/21115979/">PMID 21115979</a></td>
+<td>218人：134脾、57结外、25结内、2未定；仅33人有配对表达。GEO列有SNP阵列，未重跑CEL。</td>
+<td>可核7q等拷贝数事件的部位差异；不能把全218人当成可做DNA/RNA配对的双组学队列。</td>
+</tr>
+<tr class="odd">
+<td>MALT跨组织图谱 <a href="https://zenodo.org/records/19388891">Zenodo</a> · <a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA013147">HRA013147</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42066772/">PMID 42066772</a></td>
+<td>华西82人89份肿瘤；89份bulk、16份单核、9份空间。实读公开bulk压缩包：22,677特征×145列；145个唯一样本键与临床表全匹配。</td>
+<td>145是标本列：华西肿瘤89、Shi肿瘤21及参照17、Wolf肿瘤10及参照8。合计肿瘤120/参照25；整合包包含外部样本，不能再用这些样本做独立验证。</td>
+</tr>
+<tr class="even">
+<td>O2方案的组织空间子研究 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337521">GSE337521</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42436125/">PMID 42436125</a></td>
+<td>26人接受前瞻观察治疗；空间子集只有3份FFPE（胃、甲状腺、唇部MALT），GSM9856932–34。系列页列有处理后TAR.GZ，未下载核矩阵。</td>
+<td>不是26人空间队列，不是已构成给药前后配对。单一病例和器官几乎捆绑，不能据位置差异推断疗效差异。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>可直接复核的文件</strong>：<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE228nnn/GSE228056/suppl/GSE228056_Matrix_SMZL_spatial_GEX.tsv.gz">空间表达</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE228nnn/GSE228056/suppl/GSE228056_Matrix_SMZL_spatial_Annotations.tsv.gz">注释</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE228nnn/GSE228056/suppl/GSE228056_Matrix_SMZL_tissue_positions_coordinates.tsv.gz">坐标</a>、<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE32nnn/GSE32232/matrix/GSE32232_series_matrix.txt.gz">结内型miRNA矩阵</a>、<a href="https://zenodo.org/api/records/19388891/files/bulk_rnaseq.zip/content">MALT整合bulk压缩包</a>。五份文件的长度、SHA-256及核验结果保存于<a href="public-verification.json">机器可读核验单</a>。未下载者不能称为“已复现”。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE228056">GSE228056</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32232">GSE32232</a> · <a href="https://zenodo.org/records/19388891">Zenodo</a></p>
+<p><strong>空间表为什么少了1,678个点？</strong> 表达矩阵7,116个不重复点位×36,601个基因列，去掉表达行名开头的固定“spleen_”并保留病例前缀后，与注释按键全部对应。坐标只有5,438个不同键，全部在前二表中；余下1,678个有表达、有注释、无该表所给坐标，原因未由本核验确定。不能补零，也不能把这些点当成基因未检出。齐全的点分别为三病例719、1,115、2,798，参照806；其中第一例由2,220个有注释点减至719个。只在交集上做空间测距，同时报告每人的保留比例；否则病例之间的空间统计可能受缺失覆盖影响。坐标为高分辨率图像坐标，不是未经标定即可使用的微米。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE228056">GSE228056</a></p>
+<p><strong>下载层级</strong>：MALT图谱原始测序标注为HRA013147，此处没有取得原始数据或核对访问审批；不是“原始FASTQ完全开放”的声明。Zenodo版本19388891的bulk包11,409,504字节、MD5与仓库记录一致；单核包3,267,370,738字节、空间包732,300,875字节仅核实文件目录与大小，未实读。GSE337521优先使用系列页的实际补充文件清单，不以能打开GEO首页冒充矩阵已解析。<a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA013147">HRA013147</a> · <a href="https://zenodo.org/records/19388891">Zenodo</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337521">GSE337521</a></p>
+<h2 id="当前的研究空白下一份数据要补什么">当前的研究空白：下一份数据要补什么？</h2>
+<ol type="1">
+<li><strong>脾的空间分区能否跨患者复现？</strong> 目前原始空间系列只有三位病例、一位参照，而且每例定位可用率不同。需要独立中心、更多非肿瘤脾及其他小B细胞淋巴瘤对照、相同解剖区的病理标注；按患者留一验证，报告低覆盖去除前后稳定性。目标是可复现的组织模式，不是把几千个点当几千名患者。<a href="https://pubmed.ncbi.nlm.nih.gov/38828498/">PMID 38828498</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE228056">GSE228056</a></li>
+<li><strong>MALT微环境反映肿瘤还是正常器官背景？</strong> 胃、唾液腺和眼附属器本就不同；三类微环境是发现模型。需要同器官、炎症/感染状态可比的非肿瘤对照，冻结分类器与阈值，按器官和中心留出独立验证。报告其对既有分期和MALT-IPI的增量，而不是在同一整合样本上再次做生存分层。<a href="https://pubmed.ncbi.nlm.nih.gov/42066772/">PMID 42066772</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43194682/">PMID 43194682</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28720586/">PMID 28720586</a></li>
+<li><strong>术前血液能否代表脾内克隆？</strong> 同一人血与组织内克隆比例和微环境可能不同；既有脾/血数据产生线索，不能替代诊断或疗效评估。宜用配对血、脾或骨髓的纵向标本和病理金标准，区分“追踪同一个克隆”和“预测该克隆将导致进展”；治疗前后记录采样间隔与抗体暴露。<a href="https://pubmed.ncbi.nlm.nih.gov/38828498/">PMID 38828498</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227833">GSE227833</a></li>
+<li><strong>结内型分类和转化风险是否可信？</strong> 历史微阵列样本量有限，继发淋巴结受累和原发结内型易被混分。需中央复核、统一分类版本、纳入常见鉴别病种；从首诊随访，转化必须有组织证实，死亡作竞争风险，注明失访与未活检疑似病例。不可用后期转化者的肿瘤反推基线时的风险。<a href="https://pubmed.ncbi.nlm.nih.gov/22110251/">PMID 22110251</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39321424/">PMID 39321424</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43188344/">PMID 43188344</a></li>
+<li><strong>药物选择是否真的取决于某个空间表型？</strong> O2观察队列26人，对照是历史病例；空间子集3份，不能识别治疗与标志物的交互效应。应在独立、按MZL实体和治疗线别分层的有比较组研究中，预先规定反应时间、感染/血毒性及患者感受；CAR-T同时呈现单采、输注、可评价的分母和流失原因。<a href="https://pubmed.ncbi.nlm.nih.gov/42436125/">PMID 42436125</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43128213/">PMID 43128213</a> · <a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-lisocabtagene-maraleucel-relapsed-or-refractory-marginal-zone-lymphoma">FDA细胞治疗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41692020/">PMID 41692020</a></li>
+</ol>
+</main><footer>OmicDoctor · 证据核对 2027-01-01 · 教育资料，不代替临床评估</footer></body></html>

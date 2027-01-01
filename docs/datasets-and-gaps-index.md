@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-2026-12-31 核对：本草稿分支多组学正文已补 **69/69** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+2027-01-01 核对：本草稿分支多组学正文已补 **72/72** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -80,6 +80,10 @@
 - [卵巢黏液性癌](ovarian-mucinous-carcinoma/omics-research.md)
 - [毛细胞白血病](hairy-cell-leukemia/omics-research.md)
 - [原发中枢神经系统淋巴瘤](primary-cns-lymphoma/omics-research.md)
+
+- [卵巢恶性生殖细胞肿瘤](ovarian-germ-cell-tumors/omics-research.md)
+- [边缘区淋巴瘤](marginal-zone-lymphoma/omics-research.md)
+- [华氏巨球蛋白血症](waldenstrom-macroglobulinemia/omics-research.md)
 
 ## 待逐专题核查
 

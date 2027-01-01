@@ -1,0 +1,73 @@
+{
+  "verified": "2027-01-01",
+  "files": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE228nnn/GSE228056/suppl/GSE228056_Matrix_SMZL_spatial_Annotations.tsv.gz",
+      "bytes": 46728,
+      "sha256": "3f8154ae62628df13f9006c4251aacb2770aa609126e61f31233261ba3d68b54",
+      "nrows": 7116
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE228nnn/GSE228056/suppl/GSE228056_Matrix_SMZL_tissue_positions_coordinates.tsv.gz",
+      "bytes": 68811,
+      "sha256": "cf68e9b7cfd81ed0e75d2b8d2edceb025648f10a769faee21e8c2855e2a6f698",
+      "nrows": 5438
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE228nnn/GSE228056/suppl/GSE228056_Matrix_SMZL_spatial_GEX.tsv.gz",
+      "bytes": 42985314,
+      "sha256": "e6a109afa586e30fdc3b5dad3663a37f617eedbd040b48678ece56260127357f",
+      "nrows": 7116
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE32nnn/GSE32232/matrix/GSE32232_series_matrix.txt.gz",
+      "bytes": 71334,
+      "sha256": "9f901eaf5ed98f5b20f45fd19c5481fa08801e62a577b5072a8ae2ac57bb1c94",
+      "nrows": 525,
+      "columns": 46
+    },
+    {
+      "url": "https://zenodo.org/api/records/19388891/files/bulk_rnaseq.zip/content",
+      "sha256": "3a3a55e7aff0ec6220e76f186d3ffb5e4ae3455f994f4df918f17caad6b3dcb2",
+      "md5": "5eea1034740b339f6b1fdabf7a2b5ae6",
+      "bytes": 11409504,
+      "features": 22677,
+      "ncols": 145,
+      "nrowmeta": 145,
+      "unique_keys": 145,
+      "intersection": 145,
+      "byGroup": {
+        "Tumor": 120,
+        "Normal": 25
+      },
+      "CohortGroup": {
+        "WCH Tumor": 89,
+        "Shi_2022 Tumor": 21,
+        "Shi_2022 Normal": 17,
+        "Wolf_2023 Normal": 8,
+        "Wolf_2023 Tumor": 10
+      }
+    }
+  ],
+  "spatialJoin": {
+    "expressionUniqueKeys": 7116,
+    "featureColumns": 36601,
+    "annotationKeys": 7116,
+    "coordinateKeys": 5438,
+    "tripleIntersection": 5438,
+    "annotationOnly": 1678,
+    "coordinateOnly": 0,
+    "byPrefix": {
+      "SMZL1": 719,
+      "SMZL2": 1115,
+      "SMZL3": 2798,
+      "HD2": 806
+    },
+    "annotationMatchedExpression": 7116
+  },
+  "notes": [
+    "GSE228056 ID normalization removes quotes and leading literal spleen_ only; donor prefix retained.",
+    "GEX and annotation both have 7116 unique IDs; 1678 without coordinate in deposited coordinate table.",
+    "Group counts are sample counts, not independent cohorts or patients. No row-level clinical records republished."
+  ]
+}

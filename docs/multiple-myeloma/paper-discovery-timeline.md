@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [横向时间线](paper-discovery-timeline.md) · [分类总目录](../oncology/README.md)
 
-> 证据草稿，核对 2026-12-24。以成人骨髓克隆性浆细胞肿瘤为主；MGUS 和冒烟型仅作为鉴别和进展前驱。孤立性浆细胞瘤、AL 淀粉样变、MGRS、淋巴浆细胞淋巴瘤不是活动性骨髓瘤的别名。 不替代面诊、诊断或处方。
+> 证据草稿，临床主干核对 2026-12-24；产品单细胞、蛋白数据及试验登记补核 2027-01-01。以成人骨髓克隆性浆细胞肿瘤为主；MGUS 和冒烟型仅作为鉴别和进展前驱。孤立性浆细胞瘤、AL 淀粉样变、MGRS、淋巴浆细胞淋巴瘤不是活动性骨髓瘤的别名。 不替代面诊、诊断或处方。
 
 ## 横向时间线：机制及组学在上，临床及预防在下
 
@@ -156,13 +156,19 @@
 
 [原始来源](https://pubmed.ncbi.nlm.nih.gov/42855750/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%A4%9A%E5%8F%91%E6%80%A7%E9%AA%A8%E9%AB%93%E7%98%A4%20%E4%B8%AD%E5%9B%BD%E6%8C%87%E5%8D%97%E4%BF%AE%E8%AE%A2%E7%A1%AE%E7%AB%8B%E6%9C%AC%E5%9C%B0%E6%B2%BB%E7%96%97%E4%B8%8E%E5%88%86%E5%B1%82%E5%8F%A3%E5%BE%84)
 
-#### 23. 2026｜美国加速批准新的抗 BCMA CAR-T
+#### 23. 2026｜配对制造的骨髓瘤 CAR-T 产品：持久反应来自哪里？
+
+**上方 · 机制与组学**：12 月 18 日，三对供体产品测序，两对来自骨髓瘤患者；九对产品体外反复刺激后的扩增不同，不是患者生存获益。
+
+[原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13886014/) · [原始数据](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333279) · [完整数据解读](omics-research.md)
+
+#### 24. 2026｜美国加速批准新的抗 BCMA CAR-T
 
 **下方 · 临床与预防**：12 月 21 日 FDA 依据单臂缓解与持续时间批准 anitocabtagene autoleucel 的特定后线适应证。
 
 [原始来源](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E5%A4%9A%E5%8F%91%E6%80%A7%E9%AA%A8%E9%AB%93%E7%98%A4%20%E7%BE%8E%E5%9B%BD%E5%8A%A0%E9%80%9F%E6%89%B9%E5%87%86%E6%96%B0%E7%9A%84%E6%8A%97%20BCMA%20CAR-T)
 
-#### 24. 2026｜空间骨髓活检解析 CAR-T 后持续血细胞减少
+#### 25. 2026｜空间骨髓活检解析 CAR-T 后持续血细胞减少
 
 **上方 · 机制与组学**：12 月 23 日发表：24 位不同参与者，发现和验证组有重叠；组织关联与体外功能证据不是治疗试验。
 

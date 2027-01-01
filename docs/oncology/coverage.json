@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-31",
+  "revision": "2027-01-01",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -27,7 +27,7 @@
     },
     {
       "name": "妇科",
-      "scope": "首版 7；研究补充 0；待写 5"
+      "scope": "首版 8；研究补充 0；待写 4"
     },
     {
       "name": "泌尿与男性生殖",
@@ -55,7 +55,7 @@
     },
     {
       "name": "造血与淋巴",
-      "scope": "首版 14；研究补充 0；待写 6"
+      "scope": "首版 16；研究补充 0；待写 4"
     },
     {
       "name": "儿童特有路径",
@@ -847,7 +847,7 @@
       "biomarkers": "docs/multiple-myeloma/biomarker-research.md",
       "omics": "docs/multiple-myeloma/omics-research.md",
       "timeline": "docs/multiple-myeloma/paper-discovery-timeline.md",
-      "milestones": 24,
+      "milestones": 25,
       "status": "evidence-draft",
       "aliases": [
         "multiple-myeloma",
@@ -1283,6 +1283,62 @@
         "primary CNS lymphoma",
         "原发中枢神经系统淋巴瘤"
       ]
+    },
+    {
+      "slug": "ovarian-germ-cell-tumors",
+      "title": "卵巢恶性生殖细胞肿瘤",
+      "language": "zh-CN",
+      "directory": "docs/ovarian-germ-cell-tumors/",
+      "guide": "docs/ovarian-germ-cell-tumors/complete-guide.md",
+      "biomarkers": "docs/ovarian-germ-cell-tumors/biomarker-research.md",
+      "omics": "docs/ovarian-germ-cell-tumors/omics-research.md",
+      "timeline": "docs/ovarian-germ-cell-tumors/paper-discovery-timeline.md",
+      "milestones": 33,
+      "status": "evidence-draft",
+      "aliases": [
+        "MOGCT",
+        "ovarian malignant germ cell tumor",
+        "卵巢生殖细胞瘤",
+        "卵黄囊瘤"
+      ]
+    },
+    {
+      "slug": "marginal-zone-lymphoma",
+      "title": "边缘区淋巴瘤",
+      "language": "zh-CN",
+      "directory": "docs/marginal-zone-lymphoma/",
+      "guide": "docs/marginal-zone-lymphoma/complete-guide.md",
+      "biomarkers": "docs/marginal-zone-lymphoma/biomarker-research.md",
+      "omics": "docs/marginal-zone-lymphoma/omics-research.md",
+      "timeline": "docs/marginal-zone-lymphoma/paper-discovery-timeline.md",
+      "milestones": 34,
+      "status": "evidence-draft",
+      "aliases": [
+        "marginal zone lymphoma",
+        "MZL",
+        "MALT lymphoma",
+        "SMZL",
+        "NMZL",
+        "边缘区淋巴瘤"
+      ]
+    },
+    {
+      "slug": "waldenstrom-macroglobulinemia",
+      "title": "华氏巨球蛋白血症",
+      "language": "zh-CN",
+      "directory": "docs/waldenstrom-macroglobulinemia/",
+      "guide": "docs/waldenstrom-macroglobulinemia/complete-guide.md",
+      "biomarkers": "docs/waldenstrom-macroglobulinemia/biomarker-research.md",
+      "omics": "docs/waldenstrom-macroglobulinemia/omics-research.md",
+      "timeline": "docs/waldenstrom-macroglobulinemia/paper-discovery-timeline.md",
+      "milestones": 34,
+      "status": "evidence-draft",
+      "aliases": [
+        "Waldenström macroglobulinemia",
+        "Waldenstrom macroglobulinemia",
+        "WM",
+        "华氏巨球蛋白血症"
+      ]
     }
   ],
   "research_supplements": [
@@ -1343,11 +1399,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 68,
-    "evidence_milestones": 1684,
+    "first_version_topics": 71,
+    "evidence_milestones": 1786,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 51
+    "planned_topics": 48
   },
   "topic_inventory": [
     {
@@ -1570,7 +1626,8 @@
         {
           "slug": "ovarian-germ-cell-tumors",
           "title": "卵巢恶性生殖细胞肿瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/ovarian-germ-cell-tumors/README.md"
         },
         {
           "slug": "ovarian-sex-cord-stromal-tumors",
@@ -1970,7 +2027,8 @@
         {
           "slug": "marginal-zone-lymphoma",
           "title": "边缘区淋巴瘤",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/marginal-zone-lymphoma/README.md"
         },
         {
           "slug": "burkitt-lymphoma",
@@ -2009,7 +2067,8 @@
         {
           "slug": "waldenstrom-macroglobulinemia",
           "title": "华氏巨球蛋白血症",
-          "status": "planned"
+          "status": "evidence-draft",
+          "path": "docs/waldenstrom-macroglobulinemia/README.md"
         },
         {
           "slug": "myelodysplastic-neoplasms",

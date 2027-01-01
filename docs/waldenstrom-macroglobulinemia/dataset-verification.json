@@ -1,0 +1,82 @@
+{
+  "checked": "2027-01-01",
+  "series_matrices": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE171nnn/GSE171739/matrix/GSE171739_series_matrix.txt.gz",
+      "compressed_bytes": 31610673,
+      "sha256": "81b040f4da04acc64b6707df529e1d819b274b5d4772f7ccf86b791d6e079804",
+      "rows": 54675,
+      "columns": 105,
+      "widths": {
+        "105": 54675
+      }
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61597/matrix/GSE61597_series_matrix.txt.gz",
+      "compressed_bytes": 4151754,
+      "sha256": "179fa242d85711d030515ea1466d70dcaad01e44ff89ae8cbd538c4cabde8727",
+      "rows": 33297,
+      "columns": 31,
+      "widths": {
+        "31": 33297
+      }
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232994/matrix/GSE232994_series_matrix.txt.gz",
+      "compressed_bytes": 3613,
+      "sha256": "217dfe8e11b476799072363576a84650efa61d5ab797e59a61ccfb9b4cb0be46",
+      "rows": 0,
+      "columns": 28,
+      "widths": {}
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE296nnn/GSE296167/matrix/GSE296167_series_matrix.txt.gz",
+      "compressed_bytes": 4454,
+      "sha256": "0146d48d79dc06d649864a66c8a18cac96b334403bfe19cb2a64160527be6e57",
+      "rows": 0,
+      "columns": 26,
+      "widths": {}
+    }
+  ],
+  "processed_bulk": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE232nnn/GSE232994/suppl/GSE232994_Processed-Counts.txt.gz",
+    "sha256": "8c53e1f84408229bf47be2187e6e9156028d561ad293cb64c6cd9027adf5cc56",
+    "bytes": 1061235,
+    "dataRows": 14197,
+    "dataColumnCounts": {
+      "29": 14197
+    },
+    "features": 14197,
+    "sample_columns": 28
+  },
+  "one_single_cell_sample": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8966nnn/GSM8966264/suppl/GSM8966264_WM65_barcodes.tsv.gz",
+      "compressed_bytes": 2082085,
+      "sha256": "f22aac9d963bbc8322c4a250f07d20842b47c668c877ddc8b9abb341e3e1b03d",
+      "rows": 591719
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8966nnn/GSM8966264/suppl/GSM8966264_WM65_features.tsv.gz",
+      "compressed_bytes": 2050517,
+      "sha256": "6df2d4bcb9573fb2c3fba1ba2391c10938eecd3411e7ec2e7d5d1c6b7754c36c",
+      "rows": 105445,
+      "feature_types": {
+        "Gene Expression": 36601,
+        "Peaks": 68844
+      }
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8966nnn/GSM8966264/suppl/GSM8966264_WM65_matrix.mtx.gz",
+      "compressed_bytes": 156721623,
+      "sha256": "4652311d17e3d392ee2212c8280fbc7b2d512ee508882d6fd389150f7031589d",
+      "dimensions": [
+        105445,
+        591719,
+        40603219
+      ],
+      "coordinate_rows": 40603219
+    }
+  ],
+  "notes": "矩阵大小和校验值，不含受试者级数据。0行的 Series Matrix 只载元数据，不能当作阴性表达。"
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "year": 1994,
+    "lane": "down",
+    "title": "切净后含铂辅助治疗",
+    "summary": "GOG 单臂试验93人可评价；89人持续无生殖细胞癌，含二次探查发现小灶后的病例，报告时无病者91人。背景是充分分期、术后切净，历史方案不能外推为今天所有分期一律化疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7512129/"
+  },
+  {
+    "year": 1997,
+    "lane": "down",
+    "title": "不立即化疗的代价与获益",
+    "summary": "24位ⅠA期患者接受切除后严密观察；5年无病生存68%，总生存95%。8人因复发或对侧新发接受化疗；“存活”不等于从来没有再次治疗。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9053485/"
+  },
+  {
+    "year": 1998,
+    "lane": "up",
+    "title": "染色体12p与病理成分",
+    "summary": "27个肿瘤中，21个无性细胞瘤、卵黄囊瘤或混合瘤中16个有12p增加；另6个未成熟畸胎瘤的染色体变化不同。不能用12p独立诊断所有成分。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9679978/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "倍体揭示不同发生路径",
+    "summary": "47个恶性生殖细胞肿瘤的影像细胞计量与比较基因组杂交研究中，未成熟畸胎瘤均为二倍体。组织学构成和残留病灶等同时影响预后，倍体未取代分期。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15527899/"
+  },
+  {
+    "year": 2004,
+    "lane": "up",
+    "title": "增殖不只由序列突变决定",
+    "summary": "42份病灶中9份未检出p16蛋白；其启动子甲基化与增殖指标相关。关联并非治疗靶点已被临床验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15476271/"
+  },
+  {
+    "year": 2004,
+    "lane": "down",
+    "title": "儿童局限性疾病中的PEB",
+    "summary": "跨性腺研究74人，卵巢Ⅰ、Ⅱ期各41、16人，其余17人为睾丸Ⅱ期。6年EFS分别为95.1%与87.5%（卵巢两组）；不能把全队列当卵巢病例。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15337806/"
+  },
+  {
+    "year": 2007,
+    "lane": "up",
+    "title": "KIT染色并不等价于突变",
+    "summary": "对KIT热点进行检测的单侧无性细胞瘤13例有5例突变，双侧4例均未检出；检查位点和入组选择限定解释。免疫染色与DNA检测回答不同问题。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17274819/"
+  },
+  {
+    "year": 2007,
+    "lane": "down",
+    "title": "保留器官后的生育与性生活",
+    "summary": "132位幸存者与137位匹配对照参与问卷；71位曾保留生育功能，24位幸存者报告治疗后共有37名子女。不能用所有幸存者作尝试妊娠者的分母。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17602084/"
+  },
+  {
+    "year": 2009,
+    "lane": "down",
+    "title": "听力与末梢神经纳入随访",
+    "summary": "GOG长期调查再次采用132位幸存者与137位对照的结构，治疗组更常诉耳鸣、麻木。不要与2007年问卷简单相加；自述和存活者选择限制推论。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19636015/"
+  },
+  {
+    "year": 2014,
+    "lane": "down",
+    "title": "儿童观察策略分开EFS与OS",
+    "summary": "COG AGCT0132的25名Ⅰ期女孩须含卵黄囊、胚胎癌或绒癌成分。12人持续或复发，11人成功挽救；4年EFS 52%而OS 96%。不代表纯无性细胞瘤或所有成年人。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24395845/"
+  },
+  {
+    "year": 2016,
+    "lane": "down",
+    "title": "长时间观察后的复发挽救",
+    "summary": "31例Ⅰ期切除后观察，中位随访137个月，7例复发、6例挽救成功；10年无病生存77%、总生存97%。单中心回顾，不能认为推迟治疗没有风险。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27101582/"
+  },
+  {
+    "year": 2017,
+    "lane": "up",
+    "title": "非上皮瘤的小RNA图谱",
+    "summary": "12份新鲜冰冻组织分为7良性生殖细胞瘤、2恶性和3性索间质瘤。表达差异能产生假设，但2份恶性组织不足以建立筛查性能。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29138809/"
+  },
+  {
+    "year": 2017,
+    "lane": "down",
+    "title": "观察与铂类替代进入前瞻注册",
+    "summary": "AGCT1531 首次登记于3月。低危观察与标准风险卡铂对顺铂的问题属于不同组别；登记条目本身不是等效性结果。",
+    "source": "https://clinicaltrials.gov/study/NCT03067181"
+  },
+  {
+    "year": 2020,
+    "lane": "up",
+    "title": "同一卵巢内多成分的克隆关系",
+    "summary": "10人的52个病理分区接受外显子测序；同侧成熟、未成熟等成分可共享杂合性丢失模式，而可分析的4例双侧病变左右不同。采样区域数不是独立患者数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31911616/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "卵黄囊瘤的原发与复发图谱",
+    "summary": "30位患者、41份临床瘤样本；RNA比较仅3份敏感原发与9份复发。OVOL2与复发表达及体外耐药有关；并非前瞻性顺铂获益检测。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34117242/"
+  },
+  {
+    "year": 2021,
+    "lane": "up",
+    "title": "外显子与组织染色结合",
+    "summary": "60例恶性卵巢生殖细胞瘤研究使用血液与肿瘤区分候选胚系和体细胞改变。POU5F1在不同组织型的染色位置不同，不能由候选序列给家属下遗传诊断。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33739378/"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "儿童中国诊疗规范",
+    "summary": "国家卫健委儿童颅外恶性生殖细胞肿瘤规范适用未治疗、年龄小于18岁等条件；卵巢只是所覆盖原发部位之一。儿童分期和方案需单独标注。",
+    "source": "https://www.nhc.gov.cn/cms-search/downFiles/eea2244f614c48498f64cb83cfc600bf.pdf"
+  },
+  {
+    "year": 2021,
+    "lane": "down",
+    "title": "术后再分期改变监测入组",
+    "summary": "MITO-9前瞻观察分析47例，其中2例再分期阳性排除；余45人中31观察、14化疗。观察组1例复发并成功挽救。这不是随机非劣性试验。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34035080/"
+  },
+  {
+    "year": 2022,
+    "lane": "down",
+    "title": "倾向匹配仍是观察证据",
+    "summary": "北京协和16例Ⅰ期未成熟畸胎瘤观察与16例辅助化疗者配对；各组各1次复发。样本很小且年龄仍不完全平衡，未见显著差异不等于证实等效。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35434235/"
+  },
+  {
+    "year": 2023,
+    "lane": "up",
+    "title": "三位患者的单细胞组织图谱",
+    "summary": "3份Ⅲ级未成熟畸胎瘤有22,153个质控后细胞、28簇；SOX2与DCX标记不同神经状态。另有7名分级验证病例，非7个额外单细胞供体。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36936909/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "儿童不同协作组实践对照",
+    "summary": "MaGIC对照巴西42名与美英98名儿童，晚期组使用术后化疗比例很不同，未见明确EFS或OS改善。组间非随机、事件少，不能作为成年人去治疗的依据。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37243320/"
+  },
+  {
+    "year": 2023,
+    "lane": "down",
+    "title": "扩大观察队列仍须防重复",
+    "summary": "北京协和排除ⅠA低级别后纳入103例Ⅰ期未成熟畸胎瘤：40人监测、63人化疗，由共同决策分组。与2022年同中心研究的年份交叠，不作两批独立验证。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37981770/"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "中国形成病种专门共识",
+    "summary": "中国专家组分别讨论儿童、青少年与成人的病理分型、危险分层、保留生育功能和长期管理；它是专业共识，不是某个新药获批。",
+    "source": "https://doi.org/10.13283/j.cnki.xdfckjz.2024.08.001"
+  },
+  {
+    "year": 2024,
+    "lane": "down",
+    "title": "未成熟畸胎瘤的分歧被明确列出",
+    "summary": "MaGIC比较成人和儿科对纯未成熟畸胎瘤的不同路径，重点包括AFP升高、微小卵黄囊成分和残余包块。不宜把专家建议写成随机试验。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S2589537024000324"
+  },
+  {
+    "year": 2025,
+    "lane": "up",
+    "title": "靶向免疫转录不等于用药指征",
+    "summary": "巴西17名儿童中11例卵巢、3例睾丸、3例中枢；另有4份非肿瘤对照。NanoString提示无性细胞瘤相对免疫活跃，未在此队列检验免疫治疗获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40621458/"
+  },
+  {
+    "year": 2025,
+    "lane": "down",
+    "title": "全国登记中的真实病例构成",
+    "summary": "瑞典184位成年人包括33位畸胎瘤体细胞恶变者；10年相对生存95%，总生存88%。相对生存和总生存不同，也不能将合并值套用给纯卵黄囊瘤。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41166982/"
+  },
+  {
+    "year": 2026,
+    "lane": "up",
+    "title": "儿科跨性腺基因评分仍待外验",
+    "summary": "89基因面板，72例含45卵巢、27睾丸；20人签名阳性，52人阴性，3年EFS为65.0%与88.5%。OS差异无统计学显著性；尚非卵巢独立预后模型。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42592012/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "中央复核后的多中心病理队列",
+    "summary": "德国CORSETT在20中心收集77例：36无性细胞瘤、21恶性畸胎瘤、20混合瘤。复发比例分别约5%、14%、45%；分母小，治疗方式不是随机分派。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41797204/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "成人较晚期风险的长期观察",
+    "summary": "国际系列254例FIGO IC–IV期并接受手术和化疗；215例一线完全缓解。10年PFS 82.8%、肿瘤特异生存83.2%。跨1971–2018年入组，不能按救治组比较推断因果获益。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42090637/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "月经恢复和妊娠需不同分母",
+    "summary": "170人的回顾系列含7例成熟畸胎瘤伴体细胞恶变；134人保留生育，117人恢复月经，记录18次成功妊娠。不知道多少人试孕就不能报告生育成功率。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42210622/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "实际尝试妊娠者与所有存活者",
+    "summary": "泰国44例保留生育手术加化疗者和44位对照；17人尝试受孕，9人共10次妊娠。月经恢复不等于必然受孕，且成功妊娠次数不等于孕妇人数。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42695620/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "淋巴结清扫的代价与选择偏倚",
+    "summary": "中国三中心213人，57人清扫、156人未清扫；加权分析未见生存获益，并见手术负担增加。并非可疑淋巴结都无需评估。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42750303/"
+  },
+  {
+    "year": 2026,
+    "lane": "down",
+    "title": "日本指南明确监测讨论范围",
+    "summary": "日本妇科肿瘤学会2025版英文报告2026年发表，CQ42–45说明保育手术、选定病人严密观察及残余病变评估；国家不同、年龄不同不能照搬。",
+    "source": "https://doi.org/10.3802/jgo.2026.37.e150"
+  }
+]

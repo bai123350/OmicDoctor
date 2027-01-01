@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2026-12-31：14 个目录分组，120 个编辑单元。**68 个证据首版、1 个研究补充、51 个待写**。首版共有 1684 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2027-01-01：14 个目录分组，120 个编辑单元。**71 个证据首版、1 个研究补充、48 个待写**。首版共有 1786 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [卵巢恶性生殖细胞肿瘤](../ovarian-germ-cell-tumors/README.md)：33 个证据节点。
+- [边缘区淋巴瘤](../marginal-zone-lymphoma/README.md)：34 个证据节点。
+- [华氏巨球蛋白血症](../waldenstrom-macroglobulinemia/README.md)：34 个证据节点。
+
+### 上一轮（12 月 31 日）
 
 - [卵巢黏液性癌](../ovarian-mucinous-carcinoma/README.md)：29 个证据节点。
 - [毛细胞白血病](../hairy-cell-leukemia/README.md)：33 个证据节点。
@@ -50,7 +56,7 @@
 
 ### 上一轮（12 月 24 日）
 
-- [多发性骨髓瘤](../multiple-myeloma/README.md)：24 个证据节点。
+- [多发性骨髓瘤](../multiple-myeloma/README.md)：25 个证据节点。
 - [慢性髓性白血病](../chronic-myeloid-leukemia/README.md)：24 个证据节点。
 - [胃肠间质瘤](../gastrointestinal-stromal-tumor/README.md)：24 个证据节点。
 
@@ -169,7 +175,7 @@
 
 - [首版｜卵巢黏液性癌](../ovarian-mucinous-carcinoma/README.md) · [临床指南与报告](../ovarian-mucinous-carcinoma/complete-guide.md) · [标志物](../ovarian-mucinous-carcinoma/biomarker-research.md) · [多组学与数据](../ovarian-mucinous-carcinoma/omics-research.md) · [横向论文时间线](../ovarian-mucinous-carcinoma/paper-discovery-timeline.md)（29 个证据节点）
 
-- 待写｜卵巢恶性生殖细胞肿瘤
+- [首版｜卵巢恶性生殖细胞肿瘤](../ovarian-germ-cell-tumors/README.md) · [临床指南与报告](../ovarian-germ-cell-tumors/complete-guide.md) · [标志物](../ovarian-germ-cell-tumors/biomarker-research.md) · [多组学与数据](../ovarian-germ-cell-tumors/omics-research.md) · [横向论文时间线](../ovarian-germ-cell-tumors/paper-discovery-timeline.md)（33 个证据节点）
 
 - 待写｜卵巢性索间质恶性肿瘤
 
@@ -327,7 +333,7 @@
 
 - [首版｜套细胞淋巴瘤](../mantle-cell-lymphoma/README.md) · [临床指南与报告](../mantle-cell-lymphoma/complete-guide.md) · [标志物](../mantle-cell-lymphoma/biomarker-research.md) · [多组学与数据](../mantle-cell-lymphoma/omics-research.md) · [横向论文时间线](../mantle-cell-lymphoma/paper-discovery-timeline.md)
 
-- 待写｜边缘区淋巴瘤
+- [首版｜边缘区淋巴瘤](../marginal-zone-lymphoma/README.md) · [临床指南与报告](../marginal-zone-lymphoma/complete-guide.md) · [标志物](../marginal-zone-lymphoma/biomarker-research.md) · [多组学与数据](../marginal-zone-lymphoma/omics-research.md) · [横向论文时间线](../marginal-zone-lymphoma/paper-discovery-timeline.md)（34 个证据节点）
 
 - [首版｜Burkitt 淋巴瘤](../burkitt-lymphoma/README.md) · [临床指南与报告](../burkitt-lymphoma/complete-guide.md) · [标志物](../burkitt-lymphoma/biomarker-research.md) · [多组学与数据](../burkitt-lymphoma/omics-research.md) · [横向时间线](../burkitt-lymphoma/paper-discovery-timeline.md)（31 个证据节点）
 
@@ -341,7 +347,7 @@
 
 - [首版｜多发性骨髓瘤](../multiple-myeloma/README.md) · [临床指南与报告](../multiple-myeloma/complete-guide.md) · [标志物](../multiple-myeloma/biomarker-research.md) · [多组学与数据](../multiple-myeloma/omics-research.md) · [时间线](../multiple-myeloma/paper-discovery-timeline.md)（24 个证据节点）
 
-- 待写｜华氏巨球蛋白血症
+- [首版｜华氏巨球蛋白血症](../waldenstrom-macroglobulinemia/README.md) · [临床指南与报告](../waldenstrom-macroglobulinemia/complete-guide.md) · [标志物](../waldenstrom-macroglobulinemia/biomarker-research.md) · [多组学与数据](../waldenstrom-macroglobulinemia/omics-research.md) · [横向论文时间线](../waldenstrom-macroglobulinemia/paper-discovery-timeline.md)（34 个证据节点）
 
 - [首版｜骨髓增生异常肿瘤](../myelodysplastic-neoplasms/README.md) · [临床指南与报告](../myelodysplastic-neoplasms/complete-guide.md) · [标志物](../myelodysplastic-neoplasms/biomarker-research.md) · [多组学与数据](../myelodysplastic-neoplasms/omics-research.md) · [横向论文时间线](../myelodysplastic-neoplasms/paper-discovery-timeline.md)
 
