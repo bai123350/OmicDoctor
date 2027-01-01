@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 1 月 1 日新增专题
+
+- [卵巢恶性生殖细胞肿瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-germ-cell-tumors/README.md)
+- [边缘区淋巴瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/marginal-zone-lymphoma/README.md)
+- [华氏巨球蛋白血症](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/waldenstrom-macroglobulinemia/README.md)
+- [成人肺结核](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adult-pulmonary-tuberculosis/README.md)
+- [成人脓毒症与脓毒性休克](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adult-sepsis/README.md)
+
 ### 12 月 31 日新增专题
 
 - [卵巢黏液性癌](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-mucinous-carcinoma/README.md)
