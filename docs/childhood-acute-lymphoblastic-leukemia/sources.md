@@ -1,0 +1,71 @@
+# 证据来源与持续检索
+
+[专题首页](README.md) · [诊断治疗](complete-guide.md) · [看报告与标志物](biomarker-research.md) · [多组学](omics-research.md) · [数据集与研究空白](datasets-and-gaps.md) · [论文时间线](paper-discovery-timeline.md) · [证据来源](sources.md) · [肿瘤目录](../oncology/README.md)
+
+检索截止2027-01-02；以PubMed/Europe PMC核题名、PMID、DOI，以原始研究核年龄、人群、对照与终点。地区适应证明列地区，证据库未核实的资质不进行推断。本页为分层精选，不是系统综述或临床指南。
+
+## 临床规范、监管与公开数据库
+
+- [NCI：儿童ALL治疗专业版PDQ](https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq)
+- [中国儿童ALL临床路径（2019年版，政府网站存档）](https://ylbzj.qdn.gov.cn/lclj/xylptb/2019nb/202208/P020220817540095731889.pdf)
+- [NCI：儿童肿瘤治疗远期效应PDQ](https://www.cancer.gov/types/childhood-cancers/late-effects-hp-pdq)
+- [FDA：贝林妥欧巩固适应证](https://www.fda.gov/drugs/cancer-approvals/fda-approves-blinatumomab-consolidation-cd19-positive-philadelphia-chromosome-negative-b-cell)
+- [FDA：奥加伊妥珠单抗儿科标签](https://www.fda.gov/drugs/cancer-approvals/fda-approves-inotuzumab-ozogamicin-pediatric-patients-acute-lymphoblastic-leukemia)
+- [FDA：Kymriah](https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah)
+- [EMA：Kymriah](https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah)
+- [EMA：Blincyto](https://www.ema.europa.eu/en/medicines/human/EPAR/blincyto)
+- [国家药监局：普基奥仑赛附条件批准](https://cfdi.org.cn/cfdi/resource/newsmobile/16550.html)
+- [天津经开区：纳基奥仑赛儿童新适应证](https://www.teda.gov.cn/contents/26/118009.html)
+- [中国儿童R/R B-ALL贝林妥欧批准公告](https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0504/2022050402014.pdf)
+- [GSE132509](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132509)
+- [GSE28460](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE28460)
+- [GSE11877](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11877)
+- [GSE67684](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67684)
+
+## 原始论文
+
+- 1995 · Fusion of the TEL gene on 12p13 to the AML1 gene on 21q22 in acute lymphoblastic leukemia. · [PMID 7761424](https://pubmed.ncbi.nlm.nih.gov/7761424/) · [DOI](https://doi.org/10.1073/pnas.92.11.4917)
+- 1996 · Uniform approach to risk classification and treatment assignment for children with acute lymphoblastic leukemia. · [PMID 8558195](https://pubmed.ncbi.nlm.nih.gov/8558195/) · [DOI](https://doi.org/10.1200/jco.1996.14.1.18)
+- 1998 · Prognostic value of minimal residual disease in acute lymphoblastic leukaemia in childhood. · [PMID 9848348](https://pubmed.ncbi.nlm.nih.gov/9848348/) · [DOI](https://doi.org/10.1016/s0140-6736(98)04058-6)
+- 1999 · Prenatal origin of acute lymphoblastic leukaemia in children. · [PMID 10551495](https://pubmed.ncbi.nlm.nih.gov/10551495/) · [DOI](https://doi.org/10.1016/s0140-6736(99)09403-9)
+- 2002 · Classification, subtype discovery, and prediction of outcome in pediatric acute lymphoblastic leukemia by gene expression profiling. · [PMID 12086872](https://pubmed.ncbi.nlm.nih.gov/12086872/) · [DOI](https://doi.org/10.1016/s1535-6108(02)00032-6)
+- 2007 · Genome-wide analysis of genetic alterations in acute lymphoblastic leukaemia. · [PMID 17344859](https://pubmed.ncbi.nlm.nih.gov/17344859/) · [DOI](https://doi.org/10.1038/nature05690)
+- 2008 · Clinical significance of minimal residual disease in childhood acute lymphoblastic leukemia and its relationship to other prognostic factors: a Children's Oncology Group study. · [PMID 18388178](https://pubmed.ncbi.nlm.nih.gov/18388178/) · [DOI](https://doi.org/10.1182/blood-2008-01-132837)
+- 2008 · Genomic analysis of the clonal origins of relapsed acute lymphoblastic leukemia. · [PMID 19039135](https://pubmed.ncbi.nlm.nih.gov/19039135/) · [DOI](https://doi.org/10.1126/science.1164266)
+- 2009 · Deletion of IKZF1 and prognosis in acute lymphoblastic leukemia. · [PMID 19129520](https://pubmed.ncbi.nlm.nih.gov/19129520/) · [DOI](https://doi.org/10.1056/nejmoa0808253)
+- 2009 · Treating childhood acute lymphoblastic leukemia without cranial irradiation. · [PMID 19553647](https://pubmed.ncbi.nlm.nih.gov/19553647/) · [DOI](https://doi.org/10.1056/nejmoa0900386)
+- 2009 · Improved early event-free survival with imatinib in Philadelphia chromosome-positive acute lymphoblastic leukemia: a children's oncology group study. · [PMID 19805687](https://pubmed.ncbi.nlm.nih.gov/19805687/) · [DOI](https://doi.org/10.1200/jco.2008.21.2514)
+- 2009 · Gene expression classifiers for relapse-free survival and minimal residual disease improve risk classification and outcome prediction in pediatric B-precursor acute lymphoblastic leukemia. · [PMID 19880498](https://pubmed.ncbi.nlm.nih.gov/19880498/) · [DOI](https://doi.org/10.1182/blood-2009-05-218560)
+- 2011 · Integrated genomic analysis of relapsed childhood acute lymphoblastic leukemia reveals therapeutic strategies. · [PMID 21921043](https://pubmed.ncbi.nlm.nih.gov/21921043/) · [DOI](https://doi.org/10.1182/blood-2011-04-345595)
+- 2013 · The genomic landscape of hypodiploid acute lymphoblastic leukemia. · [PMID 23334668](https://pubmed.ncbi.nlm.nih.gov/23334668/) · [DOI](https://doi.org/10.1038/ng.2532)
+- 2013 · Relapse-specific mutations in NT5C2 in childhood acute lymphoblastic leukemia. · [PMID 23377183](https://pubmed.ncbi.nlm.nih.gov/23377183/) · [DOI](https://doi.org/10.1038/ng.2558)
+- 2014 · Targetable kinase-activating lesions in Ph-like acute lymphoblastic leukemia. · [PMID 25207766](https://pubmed.ncbi.nlm.nih.gov/25207766/) · [DOI](https://doi.org/10.1056/nejmoa1403088)
+- 2014 · Chimeric antigen receptor T cells for sustained remissions in leukemia. · [PMID 25317870](https://pubmed.ncbi.nlm.nih.gov/25317870/) · [DOI](https://doi.org/10.1056/nejmoa1407222)
+- 2016 · Deregulation of DUX4 and ERG in acute lymphoblastic leukemia. · [PMID 27776115](https://pubmed.ncbi.nlm.nih.gov/27776115/) · [DOI](https://doi.org/10.1038/ng.3691)
+- 2017 · Measurable residual disease detection by high-throughput sequencing improves risk stratification for pediatric B-ALL. · [PMID 29284596](https://pubmed.ncbi.nlm.nih.gov/29284596/) · [DOI](https://doi.org/10.1182/blood-2017-09-806521)
+- 2018 · Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia. · [PMID 29385370](https://pubmed.ncbi.nlm.nih.gov/29385370/) · [DOI](https://doi.org/10.1056/nejmoa1709866)
+- 2018 · Single-cell developmental classification of B cell precursor acute lymphoblastic leukemia at diagnosis reveals predictors of relapse. · [PMID 29505032](https://pubmed.ncbi.nlm.nih.gov/29505032/) · [DOI](https://doi.org/10.1038/nm.4505)
+- 2018 · Optimal predictor for 6-mercaptopurine intolerance in Chinese children with acute lymphoblastic leukemia: NUDT15, TPMT, or ITPA genetic variants? · [PMID 29720126](https://pubmed.ncbi.nlm.nih.gov/29720126/) · [DOI](https://doi.org/10.1186/s12885-018-4398-2)
+- 2018 · Effective Response Metric: a novel tool to predict relapse in childhood acute lymphoblastic leukaemia using time-series gene expression profiling. · [PMID 29808917](https://pubmed.ncbi.nlm.nih.gov/29808917/) · [DOI](https://doi.org/10.1111/bjh.15252)
+- 2019 · PAX5-driven subtypes of B-progenitor acute lymphoblastic leukemia. · [PMID 30643249](https://pubmed.ncbi.nlm.nih.gov/30643249/) · [DOI](https://doi.org/10.1038/s41588-018-0315-5)
+- 2020 · Single-cell analysis of childhood leukemia reveals a link between developmental states and ribosomal protein expression as a source of intra-individual heterogeneity. · [PMID 32415257](https://pubmed.ncbi.nlm.nih.gov/32415257/) · [DOI](https://doi.org/10.1038/s41598-020-64929-x)
+- 2020 · Children's Oncology Group AALL0434: A Phase III Randomized Clinical Trial Testing Nelarabine in Newly Diagnosed T-Cell Acute Lymphoblastic Leukemia. · [PMID 32813610](https://pubmed.ncbi.nlm.nih.gov/32813610/) · [DOI](https://doi.org/10.1200/jco.20.00256)
+- 2021 · Effect of Postreinduction Therapy Consolidation With Blinatumomab vs Chemotherapy on Disease-Free Survival in Children, Adolescents, and Young Adults With First Relapse of B-Cell Acute Lymphoblastic Leukemia: A Randomized Clinical Trial. · [PMID 33651090](https://pubmed.ncbi.nlm.nih.gov/33651090/) · [DOI](https://doi.org/10.1001/jama.2021.0669)
+- 2021 · Effect of Blinatumomab vs Chemotherapy on Event-Free Survival Among Children With High-risk First-Relapse B-Cell Acute Lymphoblastic Leukemia: A Randomized Clinical Trial. · [PMID 33651091](https://pubmed.ncbi.nlm.nih.gov/33651091/) · [DOI](https://doi.org/10.1001/jama.2021.0987)
+- 2021 · Pulse therapy with vincristine and dexamethasone for childhood acute lymphoblastic leukaemia (CCCG-ALL-2015): an open-label, multicentre, randomised, phase 3, non-inferiority trial. · [PMID 34329606](https://pubmed.ncbi.nlm.nih.gov/34329606/) · [DOI](https://doi.org/10.1016/s1470-2045(21)00328-4)
+- 2022 · Phase II Trial of Inotuzumab Ozogamicin in Children and Adolescents With Relapsed or Refractory B-Cell Acute Lymphoblastic Leukemia: Children's Oncology Group Protocol AALL1621. · [PMID 35007127](https://pubmed.ncbi.nlm.nih.gov/35007127/) · [DOI](https://doi.org/10.1200/jco.21.01693)
+- 2022 · Elucidating minimal residual disease of paediatric B-cell acute lymphoblastic leukaemia by single-cell analysis. · [PMID 35145224](https://pubmed.ncbi.nlm.nih.gov/35145224/) · [DOI](https://doi.org/10.1038/s41556-021-00814-7)
+- 2022 · The genomic landscape of pediatric acute lymphoblastic leukemia. · [PMID 36050548](https://pubmed.ncbi.nlm.nih.gov/36050548/) · [DOI](https://doi.org/10.1038/s41588-022-01159-z)
+- 2022 · Outcomes After Nonresponse and Relapse Post-Tisagenlecleucel in Children, Adolescents, and Young Adults With B-Cell Acute Lymphoblastic Leukemia. · [PMID 36108252](https://pubmed.ncbi.nlm.nih.gov/36108252/) · [DOI](https://doi.org/10.1200/jco.22.01076)
+- 2023 · Genomic landscape of Down syndrome-associated acute lymphoblastic leukemia. · [PMID 37001051](https://pubmed.ncbi.nlm.nih.gov/37001051/) · [DOI](https://doi.org/10.1182/blood.2023019765)
+- 2023 · Blinatumomab Added to Chemotherapy in Infant Lymphoblastic Leukemia. · [PMID 37099340](https://pubmed.ncbi.nlm.nih.gov/37099340/) · [DOI](https://doi.org/10.1056/nejmoa2214171)
+- 2023 · Chromatin accessibility landscape of relapsed pediatric B-lineage acute lymphoblastic leukemia. · [PMID 37880218](https://pubmed.ncbi.nlm.nih.gov/37880218/) · [DOI](https://doi.org/10.1038/s41467-023-42565-z)
+- 2024 · Clonal evolution of the 3D chromatin landscape in patients with relapsed pediatric B-cell acute lymphoblastic leukemia. · [PMID 39198446](https://pubmed.ncbi.nlm.nih.gov/39198446/) · [DOI](https://doi.org/10.1038/s41467-024-51492-6)
+- 2024 · Blinatumomab in Standard-Risk B-Cell Acute Lymphoblastic Leukemia in Children. · [PMID 39651791](https://pubmed.ncbi.nlm.nih.gov/39651791/) · [DOI](https://doi.org/10.1056/nejmoa2411680)
+- 2025 · Differentiation-dependent EBF1 activity determines CD22 transcription and leukemia sensitivity to inotuzumab ozogamicin. · [PMID 40435412](https://pubmed.ncbi.nlm.nih.gov/40435412/) · [DOI](https://doi.org/10.1182/blood.2024028215)
+- 2026 · Blinatumomab for Replacing Chemotherapy in Pediatric Acute Lymphoblastic Leukemia. · [PMID 42748428](https://pubmed.ncbi.nlm.nih.gov/42748428/) · [DOI](https://doi.org/10.1056/nejmoa2604166)
+- 2026 · Identifying novel genomic alterations in relapsed childhood B-ALL: a report from the Children's Oncology Group. · [PMID 42970619](https://pubmed.ncbi.nlm.nih.gov/42970619/) · [DOI](https://doi.org/10.1182/blood.2025032369)
+
+## 有针对性地更新
+
+[PubMed：儿科B-ALL、MRD、复发、单细胞及随机试验](https://pubmed.ncbi.nlm.nih.gov/?term=%28%22precursor%20B-cell%20lymphoblastic%20leukemia-lymphoma%22%5BMeSH%20Terms%5D%20OR%20B-ALL%29%20AND%20%28child%2A%20OR%20pediatric%20OR%20paediatric%29%20AND%20%28residual%20disease%20OR%20single-cell%20OR%20relapse%20OR%20random%2A%29) · [可核验的数据文件说明](dataset-verification.json) · [结构化来源表](source-ledger.json)

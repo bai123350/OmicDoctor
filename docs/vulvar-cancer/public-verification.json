@@ -1,0 +1,71 @@
+{
+  "GSE183454": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183454/suppl/GSE183454_gene_count.txt.gz",
+    "compressedBytes": 1242132,
+    "sha256": "a925ffd4c5cb7751fcbe2ab6a57ea4d16a7bff476b292b153d3a0bd8b3c59d78",
+    "featureRows": 67076,
+    "sampleColumns": 23,
+    "uniqueFeatureIds": 67076,
+    "columnCounts": {
+      "24": 67077
+    },
+    "nonnegativeIntegerCells": true,
+    "ensemblGeneRows": 67071,
+    "nonEnsemblRows": [
+      "__alignment_not_unique",
+      "__ambiguous",
+      "__no_feature",
+      "__not_aligned",
+      "__too_low_aQual"
+    ],
+    "distinctSampleCodeSetsMatch": true,
+    "columnOrderMatches": false,
+    "positive": 12,
+    "negative": 11
+  },
+  "GSE38228": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE38nnn/GSE38228/matrix/GSE38228_series_matrix.txt.gz",
+    "compressedBytes": 4712053,
+    "sha256": "dc1c5e5424b58f05c11513f7bea58db50a02ae96bad8c83d954ed3ef4782d7f0",
+    "listedSamples": 18,
+    "featureRows": 47323,
+    "sampleColumns": 18,
+    "expressionSubset": {
+      "SCC": 13,
+      "normal": 5
+    }
+  },
+  "GSE63678": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63678/matrix/GSE63678_series_matrix.txt.gz",
+    "compressedBytes": 4321270,
+    "sha256": "154b1d19f672d9bcd85299e277e2fd92c69f0d79e4fb8ac81e195a7743eed770",
+    "listedSamples": 35,
+    "featureRows": 22277,
+    "sampleColumns": 35,
+    "vulvarSubset": {
+      "carcinoma": 6,
+      "normal": 7
+    }
+  },
+  "GSE183454-meta": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183454/matrix/GSE183454_series_matrix.txt.gz",
+    "compressedBytes": 2399,
+    "sha256": "a4b2693f915bcebc6884c46c090bbd20bedd807f04bc10438626ff06ed1f090f",
+    "listedSamples": 23,
+    "featureRows": 0,
+    "sampleColumns": 23
+  },
+  "GSE311892-meta": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311892/matrix/GSE311892_series_matrix.txt.gz",
+    "compressedBytes": 1646,
+    "sha256": "5ea8b36363e50e1d7c40748c99f882f33c24cc7f065428c2abf28cf058fdc0d9",
+    "listedSamples": 36,
+    "featureRows": 0,
+    "sampleColumns": 36,
+    "timepointCounts": {
+      "Pre": 20,
+      "Post": 11,
+      "Healthy": 5
+    }
+  }
+}

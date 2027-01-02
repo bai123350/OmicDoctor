@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-2027-01-01 核对：本草稿分支多组学正文已补 **72/72** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+2027-01-02 核对：本草稿分支多组学正文已补 **75/75** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -84,6 +84,9 @@
 - [卵巢恶性生殖细胞肿瘤](ovarian-germ-cell-tumors/omics-research.md)
 - [边缘区淋巴瘤](marginal-zone-lymphoma/omics-research.md)
 - [华氏巨球蛋白血症](waldenstrom-macroglobulinemia/omics-research.md)
+- [外阴癌（原发外阴鳞状细胞癌为主）](vulvar-cancer/omics-research.md)
+- [卵巢性索间质恶性肿瘤（成人型颗粒细胞瘤为主）](ovarian-sex-cord-stromal-tumors/omics-research.md)
+- [儿童急性淋巴细胞白血病（前体B-ALL为主）](childhood-acute-lymphoblastic-leukemia/omics-research.md)
 
 ## 待逐专题核查
 

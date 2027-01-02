@@ -1,0 +1,274 @@
+[
+  {
+    "lane": "up",
+    "title": "隐匿融合被发现",
+    "summary": "TEL与AML1融合（今ETV6::RUNX1）将一组形态相似的前体B白血病按遗传事件识别出来；常规核型未见易位不等于没有该融合。",
+    "source_key": "7761424",
+    "year": 1995,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7761424/"
+  },
+  {
+    "lane": "down",
+    "title": "统一初始风险分组",
+    "summary": "年龄和初诊白细胞数给不同合作组一个可对照的风险起点；其后加入了谱系、遗传和治疗反应，初始分组不是最终预后。",
+    "source_key": "8558195",
+    "year": 1996,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8558195/"
+  },
+  {
+    "lane": "down",
+    "title": "形态缓解仍有残留",
+    "summary": "240名儿童的连续骨髓样本显示，早期多个时点的克隆标记PCR可识别不同复发风险；同样写作“缓解”的患儿体内残留量可能不同。",
+    "source_key": "9848348",
+    "year": 1998,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9848348/"
+  },
+  {
+    "lane": "up",
+    "title": "出生血斑回溯起点",
+    "summary": "从诊断时融合断点回查新生儿血斑：除双生子外，9个可评价散发病例中6例检出。证据支持部分患儿第一步发生在出生前，不能预测哪位新生儿会发病。",
+    "source_key": "10551495",
+    "year": 1999,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10551495/"
+  },
+  {
+    "lane": "up",
+    "title": "表达谱看见分型",
+    "summary": "芯片表达模式可区分多种已知儿科ALL遗传亚型，并提示新群体；研究上的表达簇要经独立人群、分子检测与临床结局验证。",
+    "source_key": "12086872",
+    "year": 2002,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12086872/"
+  },
+  {
+    "lane": "up",
+    "title": "B系分化程序受损",
+    "summary": "全基因组拷贝数分析发现反复影响B细胞发育调控基因的变化，说明染色体易位之外还有附加病变；不是每个细胞都具有所有事件。",
+    "source_key": "17344859",
+    "year": 2007,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17344859/"
+  },
+  {
+    "lane": "down",
+    "title": "把MRD放回时间轴",
+    "summary": "2,143名儿童前体B-ALL中，诱导第29天骨髓流式MRD与复发相关；第8天外周血、第29天骨髓、巩固结束是不同变量。",
+    "source_key": "18388178",
+    "year": 2008,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18388178/"
+  },
+  {
+    "lane": "up",
+    "title": "复发不等于原样返回",
+    "summary": "61名患儿初诊和复发配对的DNA拷贝数谱显示，复发克隆可来自较早分支；仅比较两个时间点的主体细胞会错过弱小亚克隆。",
+    "source_key": "19039135",
+    "year": 2008,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19039135/"
+  },
+  {
+    "lane": "up",
+    "title": "IKZF1进入风险研究",
+    "summary": "221例高危儿童B前体ALL发现队列、258例独立验证队列显示IKZF1异常与较差结局相关；发现组排除已知极高危类型，不能归纳为人人必复发。",
+    "source_key": "19129520",
+    "year": 2009,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19129520/"
+  },
+  {
+    "lane": "down",
+    "title": "减少颅脑照射",
+    "summary": "在风险调整的联合方案和中枢预防下评估不常规预防性颅脑放疗；研究支持减少晚期伤害的路径，不意味着中枢预防可以取消。",
+    "source_key": "19553647",
+    "year": 2009,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19553647/"
+  },
+  {
+    "lane": "down",
+    "title": "Ph阳性引入激酶抑制",
+    "summary": "儿童/青年Ph阳性ALL在化疗骨架加伊马替尼，持续暴露队列与历史队列比较改善；历史对照不能隔离时代、支持治疗和移植选择的影响。",
+    "source_key": "19805687",
+    "year": 2009,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19805687/"
+  },
+  {
+    "lane": "up",
+    "title": "比较同一人的前后差异",
+    "summary": "儿童B前体ALL诊断与复发配对的表达及其他分子层，发现不同时点和不同复发间隔的变化。结果受取样和治疗选择压力共同影响。",
+    "source_key": "21921043",
+    "year": 2011,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21921043/"
+  },
+  {
+    "lane": "up",
+    "title": "低倍体并非一种机制",
+    "summary": "近单倍体与低亚二倍体具有不同分子特征；部分儿童低亚二倍体中的TP53改变涉及胚系，肿瘤样本阳性需遗传咨询而不是直接判遗传。",
+    "source_key": "23334668",
+    "year": 2013,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23334668/"
+  },
+  {
+    "lane": "up",
+    "title": "复发克隆的代谢改变",
+    "summary": "配对儿童样本发现复发相关NT5C2变异，为部分嘌呤类似物耐药提供机制解释；不是所有复发共用的标记。",
+    "source_key": "23377183",
+    "year": 2013,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23377183/"
+  },
+  {
+    "lane": "up",
+    "title": "Ph样拆成多条信号支路",
+    "summary": "Ph样表达不等于带有BCR::ABL1。病例中的不同激酶融合或突变指向不同候选通路；实验室药敏不能替代逐异常的临床证据。",
+    "source_key": "25207766",
+    "year": 2014,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25207766/"
+  },
+  {
+    "lane": "down",
+    "title": "CD19细胞疗法早期证据",
+    "summary": "难治或复发ALL的早期单组队列观察到输注后缓解及细胞因子释放综合征；可行性研究不是一线随机比较。",
+    "source_key": "25317870",
+    "year": 2014,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25317870/"
+  },
+  {
+    "lane": "up",
+    "title": "DUX4与ERG",
+    "summary": "表达、结构和功能研究揭示DUX4异常与ERG调控紊乱相关的B-ALL亚群；仅依赖常规染色体核型会遗漏部分事件。",
+    "source_key": "27776115",
+    "year": 2016,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27776115/"
+  },
+  {
+    "lane": "down",
+    "title": "序列法与流式逐例对照",
+    "summary": "619组初诊/诱导末骨髓资料中，按0.01%阈值，高通量克隆测序和流式的结果并不完全一致；需要注明标本、方法及检出限。",
+    "source_key": "29284596",
+    "year": 2017,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29284596/"
+  },
+  {
+    "lane": "down",
+    "title": "ELIANA国际多中心",
+    "summary": "75名接受输注的儿童和年轻人中，3个月内总缓解率81%；这个分母不是所有筛查、登记或考虑治疗者，且缓解不等于长期无病。",
+    "source_key": "29385370",
+    "year": 2018,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29385370/"
+  },
+  {
+    "lane": "up",
+    "title": "从表面表型看信号状态",
+    "summary": "对60份初诊B前体ALL样本以质谱流式同时测量35种蛋白，建模识别与复发有关的发育及信号特征；未被验证为替代临床MRD的检测。",
+    "source_key": "29505032",
+    "year": 2018,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29505032/"
+  },
+  {
+    "lane": "up",
+    "title": "PAX5相关亚型",
+    "summary": "整合转录组与基因组区分PAX5改变相关亚群。普通报告中出现任意PAX5异常，不代表满足特定亚型的完整定义。",
+    "source_key": "30643249",
+    "year": 2019,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30643249/"
+  },
+  {
+    "lane": "up",
+    "title": "单细胞画出发育状态",
+    "summary": "6例B-ALL、2例T-ALL、3名健康儿童骨髓对照显示同一患儿可有不同转录状态；核糖体蛋白表达与推断成熟度相关，不能单凭轨迹决定治疗。",
+    "source_key": "32415257",
+    "year": 2020,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32415257/"
+  },
+  {
+    "lane": "down",
+    "title": "首次复发的COG随机试验",
+    "summary": "中高危首次复发208人随机；贝林妥欧替代部分强化疗，主要DFS单侧P=0.03，未达预设0.025。试验提前终止，不把数值差异改写成主要终点阳性。",
+    "source_key": "33651090",
+    "year": 2021,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33651090/"
+  },
+  {
+    "lane": "down",
+    "title": "高危首复发另一项随机试验",
+    "summary": "108名儿童按54∶54随机；在移植前第三次巩固比较单周期贝林妥欧与化疗，事件HR 0.33（95% CI 0.18–0.61）。此研究与COG试验的纳入和终点不一样。",
+    "source_key": "33651091",
+    "year": 2021,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/33651091/"
+  },
+  {
+    "lane": "down",
+    "title": "中国队列研究减量边界",
+    "summary": "CCCG-ALL-2015比较特定阶段长春新碱/地塞米松脉冲。低危2,923人达到非劣界限，中高危2,131人未能同样确证；不能泛化为所有维持治疗可停止。",
+    "source_key": "34329606",
+    "year": 2021,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34329606/"
+  },
+  {
+    "lane": "up",
+    "title": "稀有残留细胞的状态",
+    "summary": "161,986个单细胞转录组，结合BCR测序分析诊断、残留和复发。复发细胞倾向较不成熟，残留期更复杂；低氧通路的功能支持来自模型。",
+    "source_key": "35145224",
+    "year": 2022,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35145224/"
+  },
+  {
+    "lane": "up",
+    "title": "整合大样本基因组",
+    "summary": "2,754名儿童ALL的全基因组、外显子或转录组分析，预测到376个候选驱动基因；含B和T谱系，不是2,754名B-ALL均接受三项测量。",
+    "source_key": "36050548",
+    "year": 2022,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36050548/"
+  },
+  {
+    "lane": "down",
+    "title": "婴儿KMT2A重排专门验证",
+    "summary": "30名小于1岁患儿加一个疗程贝林妥欧，2年DFS 81.6%，所引历史Interfant-06为49.4%。非同期随机对照，尤其不能与普通标危儿童直接比较。",
+    "source_key": "37099340",
+    "year": 2023,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37099340/"
+  },
+  {
+    "lane": "up",
+    "title": "复发的染色质可及性",
+    "summary": "把ATAC可及性与表达等层次配对，发现亚型、等位基因不平衡和复发相关的调控区。位点开放是候选调控信号，不是蛋白必结合的证据。",
+    "source_key": "37880218",
+    "year": 2023,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37880218/"
+  },
+  {
+    "lane": "up",
+    "title": "复发时三维染色质改变",
+    "summary": "用配对初诊/复发材料整合Hi-C、ATAC和RNA，发现染色体区室、拓扑域、环及结构变化；局部功能验证并不等于每个环变化造成耐药。",
+    "source_key": "39198446",
+    "year": 2024,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39198446/"
+  },
+  {
+    "lane": "down",
+    "title": "初治标危中的加法",
+    "summary": "AALL1731：标危中再筛选复发平均或较高风险者；1,440人随机，3年DFS贝林妥欧加化疗96.0%，单化疗87.9%。风险最低者并非此随机问题。",
+    "source_key": "39651791",
+    "year": 2024,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39651791/"
+  },
+  {
+    "lane": "up",
+    "title": "CD22强弱与药物反应",
+    "summary": "EBF1调控与CD22表达、体外奥加伊妥珠单抗反应有关，模型实验支持方向；不是给患者凭EBF1数值选药的已获准伴随诊断。",
+    "source_key": "40435412",
+    "year": 2025,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40435412/"
+  },
+  {
+    "lane": "down",
+    "title": "初治高危中的替代",
+    "summary": "AIEOP-BFM ALL 2017：768名符合条件者中709人随机，用两周期贝林妥欧替代两周期巩固后化疗；中期估算4年EFS 83.0%对70.3%。不是全程无化疗。",
+    "source_key": "42748428",
+    "year": 2026,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42748428/"
+  },
+  {
+    "lane": "up",
+    "title": "在遗传亚型内追踪复发",
+    "summary": "AALL1331研究288名患者，183组初诊/初复发/胚系三联标本、105人额外初复发资料，另分析41份二次复发标本。不是329名独立患者或独立于该临床试验的外部验证。",
+    "source_key": "42970619",
+    "year": 2026,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42970619/"
+  }
+]

@@ -1,12 +1,18 @@
 # OmicDoctor 肿瘤专题
 
-核对 2027-01-01：14 个目录分组，120 个编辑单元。**71 个证据首版、1 个研究补充、48 个待写**。首版共有 1786 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
+核对 2027-01-02：14 个目录分组，120 个编辑单元。**74 个证据首版、1 个研究补充、45 个待写**。首版共有 1887 个证据节点（包含监管、指南和同一研究随访），不是独立论文数。
 
 [OmicDoctor 首页](../../index.html) · [WHO/IARC 分类](https://tumourclassification.iarc.who.int/) · [WHO ICD-O](https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology) · [NCI 癌症 A–Z](https://www.cancer.gov/types) · [版本与计数说明](classification-coverage.md) · [跨癌种组学审计](shared-sctme-reference.md)
 
 这是可持续扩充的覆盖清单，不是 WHO 全部实体的逐项映射。编辑单元可能是一组需再拆分的实体，也可能把明确需要独立临床路线的同一部位肿瘤分别列出。**待写不建占位详情页，不算作已完成。** 淋巴瘤、白血病、肉瘤和儿童恶性肿瘤都纳入；转移仍按原发病归类。罕见组织学、儿科和特定分子亚型按疾病定义、风险或治疗路径拆分，不凭一个靶点增加新癌种。
 
 ## 本轮新增／升级
+
+- [外阴癌（原发外阴鳞状细胞癌为主）](../vulvar-cancer/README.md)：33 个证据节点。
+- [卵巢性索间质恶性肿瘤（成人型颗粒细胞瘤为主）](../ovarian-sex-cord-stromal-tumors/README.md)：34 个证据节点。
+- [儿童急性淋巴细胞白血病（前体B-ALL为主）](../childhood-acute-lymphoblastic-leukemia/README.md)：34 个证据节点。
+
+### 上一轮（1 月 1 日）
 
 - [卵巢恶性生殖细胞肿瘤](../ovarian-germ-cell-tumors/README.md)：33 个证据节点。
 - [边缘区淋巴瘤](../marginal-zone-lymphoma/README.md)：34 个证据节点。
@@ -177,9 +183,9 @@
 
 - [首版｜卵巢恶性生殖细胞肿瘤](../ovarian-germ-cell-tumors/README.md) · [临床指南与报告](../ovarian-germ-cell-tumors/complete-guide.md) · [标志物](../ovarian-germ-cell-tumors/biomarker-research.md) · [多组学与数据](../ovarian-germ-cell-tumors/omics-research.md) · [横向论文时间线](../ovarian-germ-cell-tumors/paper-discovery-timeline.md)（33 个证据节点）
 
-- 待写｜卵巢性索间质恶性肿瘤
+- [首版｜卵巢性索间质恶性肿瘤（成人型颗粒细胞瘤为主）](../ovarian-sex-cord-stromal-tumors/README.md) · [临床指南与报告](../ovarian-sex-cord-stromal-tumors/complete-guide.md) · [标志物](../ovarian-sex-cord-stromal-tumors/biomarker-research.md) · [多组学与数据](../ovarian-sex-cord-stromal-tumors/omics-research.md) · [横向论文时间线](../ovarian-sex-cord-stromal-tumors/paper-discovery-timeline.md)（34 个证据节点）
 
-- 待写｜外阴癌
+- [首版｜外阴癌（原发外阴鳞状细胞癌为主）](../vulvar-cancer/README.md) · [临床指南与报告](../vulvar-cancer/complete-guide.md) · [标志物](../vulvar-cancer/biomarker-research.md) · [多组学与数据](../vulvar-cancer/omics-research.md) · [横向论文时间线](../vulvar-cancer/paper-discovery-timeline.md)（33 个证据节点）
 
 - 待写｜阴道癌
 
@@ -371,7 +377,7 @@
 
 - 待写｜非典型畸胎样／横纹肌样肿瘤
 
-- 待写｜儿童急性淋巴细胞白血病
+- [首版｜儿童急性淋巴细胞白血病（前体B-ALL为主）](../childhood-acute-lymphoblastic-leukemia/README.md) · [临床指南与报告](../childhood-acute-lymphoblastic-leukemia/complete-guide.md) · [标志物](../childhood-acute-lymphoblastic-leukemia/biomarker-research.md) · [多组学与数据](../childhood-acute-lymphoblastic-leukemia/omics-research.md) · [横向论文时间线](../childhood-acute-lymphoblastic-leukemia/paper-discovery-timeline.md)（34 个证据节点）
 
 - 待写｜儿童急性髓系白血病
 

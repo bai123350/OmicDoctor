@@ -1,0 +1,153 @@
+{
+  "review_date": "2027-01-02",
+  "purpose": "仅核对公开文件和聚合维度，不复刻病历，不是新的差异表达研究",
+  "files": [
+    {
+      "url": "https://zenodo.org/api/records/15384724",
+      "bytes": 10803,
+      "sha256": "b1a7ba2d06362997e05c4cd33fb7e893d92843f5b881992754220514334c30ff",
+      "file_manifest": [
+        [
+          "IMC-images_Raw_OME-TIFF.zip",
+          1701537850
+        ],
+        [
+          "Clinical characteristics by patient.xlsx",
+          13063
+        ],
+        [
+          "H&E_Images.zip",
+          10625467825
+        ],
+        [
+          "Output_Data.zip",
+          199396315
+        ],
+        [
+          "ROIs_Selection.zip",
+          13917506
+        ]
+      ]
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE190nnn/GSE190942/suppl/GSE190942_Fresh_frozen_samples_read_counts.xlsx",
+      "bytes": 2150980,
+      "sha256": "4992ed0a4d69d430691757beb745bb89060cf823be452e929464c662fe409f88",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "header_cols": 7,
+          "header_first": [
+            null,
+            "Patient 28 primary (frozen)",
+            "Patient 29 primary (frozen)",
+            "Patient 30 primary (frozen)",
+            "Patient 31 relapse (frozen)"
+          ],
+          "header_last": [
+            "Patient 31 relapse (frozen)",
+            "Patient 32 relapse (frozen)",
+            "Patient 33 relapse (frozen)"
+          ],
+          "rows_excluding_header": 60204,
+          "row_lengths": [
+            7
+          ],
+          "distinct_first_column": 60204
+        }
+      ]
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE190nnn/GSE190942/suppl/GSE190942_GCT_data_TMM_normalized_log2.xlsx",
+      "bytes": 19434346,
+      "sha256": "a4dff7be107a8cbc0d1e6fc5fbe8d447ed755f7f7dbdeffebfceff32bd52d317",
+      "sheets": [
+        {
+          "sheet": "Sheet1",
+          "header_cols": 51,
+          "header_first": [
+            null,
+            "genes",
+            "ensembl_gene_id",
+            "start_position",
+            "end_position"
+          ],
+          "header_last": [
+            "Patient_25_Relapse (CPM)",
+            null,
+            "Patient_27_Relapse (CPM)"
+          ],
+          "rows_excluding_header": 60619,
+          "row_lengths": [
+            51
+          ],
+          "distinct_first_column": 60619
+        }
+      ]
+    },
+    {
+      "GSE190942_metadata_and_matrices": {
+        "FFPE_sample_columns": 35,
+        "total_excel_columns": 51,
+        "unlabelled_all_empty_column_excel": "AX",
+        "unlabelled_column_empty_feature_rows": 60619,
+        "n_feature_rows": 60619,
+        "unique_ensembl_id_column_values": 60619,
+        "target_symbol_rows": {
+          "FOXL2": {
+            "n_samples_numeric": 35,
+            "min": 8.05709659168164,
+            "max": 10.6858936733676,
+            "ensembl_id": "ENSG00000183770"
+          },
+          "ASS1": {
+            "n_samples_numeric": 35,
+            "min": 2.53928524094811,
+            "max": 7.13114846225786,
+            "ensembl_id": "ENSG00000130707"
+          },
+          "PLIN4": {
+            "n_samples_numeric": 35,
+            "min": 2.45903814852298,
+            "max": 4.9238626966672,
+            "ensembl_id": "ENSG00000167676"
+          },
+          "PLVAP": {
+            "n_samples_numeric": 35,
+            "min": -1.87231156386575,
+            "max": 5.32798122430783,
+            "ensembl_id": "ENSG00000130300"
+          }
+        },
+        "frozen": 6,
+        "series_GSM": 41,
+        "distinct_patient_numbers_in_titles": 33,
+        "repeated_patient_numbers": 8,
+        "mixed_preparation_patient_numbers": 2,
+        "example_verbatim_expression_headers": [
+          "Ptient_6_Primary (CPM)",
+          "Pateint_23_Primary (with a relapse) (CPM)",
+          "Ptatient_26_Primary (with a relapse) (CPM)"
+        ],
+        "first_15_columns_include_row_index_and_annotation": true
+      }
+    },
+    {
+      "GSE70026_series_matrix_gz_bytes": 214241,
+      "sha256": "174e7d5db35791cdfe5cf48a0c6bbb360d2d6b37cffd55ada6b1864c959f53b7",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70026/matrix/GSE70026_series_matrix.txt.gz",
+      "n_feature_rows": 5683,
+      "n_unique_feature_ids": 5683,
+      "sample_columns": 10,
+      "adult": 5,
+      "juvenile": 5
+    },
+    {
+      "GSE190942_series_matrix_gz_bytes": 4364,
+      "sha256": "eb53da48691d16fc4dd8e515f37300149372f40a7894741249c4829c00e3d197",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE190nnn/GSE190942/matrix/GSE190942_series_matrix.txt.gz",
+      "n_feature_rows": 0,
+      "sample_columns": 41
+    }
+  ]
+}

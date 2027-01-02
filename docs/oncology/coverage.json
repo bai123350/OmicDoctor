@@ -1,5 +1,5 @@
 {
-  "revision": "2027-01-01",
+  "revision": "2027-01-02",
   "classification": {
     "iarc": "https://tumourclassification.iarc.who.int/",
     "icdo": "https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology",
@@ -27,7 +27,7 @@
     },
     {
       "name": "妇科",
-      "scope": "首版 8；研究补充 0；待写 4"
+      "scope": "首版 10；研究补充 0；待写 2"
     },
     {
       "name": "泌尿与男性生殖",
@@ -59,7 +59,7 @@
     },
     {
       "name": "儿童特有路径",
-      "scope": "首版 1；研究补充 1；待写 7"
+      "scope": "首版 2；研究补充 1；待写 6"
     },
     {
       "name": "交叉与少见",
@@ -1339,6 +1339,64 @@
         "WM",
         "华氏巨球蛋白血症"
       ]
+    },
+    {
+      "slug": "vulvar-cancer",
+      "title": "外阴癌（原发外阴鳞状细胞癌为主）",
+      "language": "zh-CN",
+      "directory": "docs/vulvar-cancer/",
+      "guide": "docs/vulvar-cancer/complete-guide.md",
+      "biomarkers": "docs/vulvar-cancer/biomarker-research.md",
+      "omics": "docs/vulvar-cancer/omics-research.md",
+      "timeline": "docs/vulvar-cancer/paper-discovery-timeline.md",
+      "milestones": 33,
+      "status": "evidence-draft",
+      "aliases": [
+        "外阴癌",
+        "外阴鳞状细胞癌",
+        "vulvar cancer",
+        "vulvar squamous cell carcinoma",
+        "VSCC"
+      ]
+    },
+    {
+      "slug": "ovarian-sex-cord-stromal-tumors",
+      "title": "卵巢性索间质恶性肿瘤（成人型颗粒细胞瘤为主）",
+      "language": "zh-CN",
+      "directory": "docs/ovarian-sex-cord-stromal-tumors/",
+      "guide": "docs/ovarian-sex-cord-stromal-tumors/complete-guide.md",
+      "biomarkers": "docs/ovarian-sex-cord-stromal-tumors/biomarker-research.md",
+      "omics": "docs/ovarian-sex-cord-stromal-tumors/omics-research.md",
+      "timeline": "docs/ovarian-sex-cord-stromal-tumors/paper-discovery-timeline.md",
+      "milestones": 34,
+      "status": "evidence-draft",
+      "aliases": [
+        "ovarian sex cord stromal tumor",
+        "adult granulosa cell tumor",
+        "AGCT",
+        "颗粒细胞瘤",
+        "卵巢性索间质肿瘤"
+      ]
+    },
+    {
+      "slug": "childhood-acute-lymphoblastic-leukemia",
+      "title": "儿童急性淋巴细胞白血病（前体B-ALL为主）",
+      "language": "zh-CN",
+      "directory": "docs/childhood-acute-lymphoblastic-leukemia/",
+      "guide": "docs/childhood-acute-lymphoblastic-leukemia/complete-guide.md",
+      "biomarkers": "docs/childhood-acute-lymphoblastic-leukemia/biomarker-research.md",
+      "omics": "docs/childhood-acute-lymphoblastic-leukemia/omics-research.md",
+      "timeline": "docs/childhood-acute-lymphoblastic-leukemia/paper-discovery-timeline.md",
+      "milestones": 34,
+      "status": "evidence-draft",
+      "aliases": [
+        "儿童急性淋巴细胞白血病",
+        "儿童B细胞急性淋巴细胞白血病",
+        "儿童B-ALL",
+        "childhood acute lymphoblastic leukemia",
+        "pediatric B-ALL",
+        "childhood B-cell precursor acute lymphoblastic leukemia"
+      ]
     }
   ],
   "research_supplements": [
@@ -1399,11 +1457,11 @@
     ]
   },
   "totals": {
-    "first_version_topics": 71,
-    "evidence_milestones": 1786,
+    "first_version_topics": 74,
+    "evidence_milestones": 1887,
     "editorial_topics": 120,
     "research_supplements": 1,
-    "planned_topics": 48
+    "planned_topics": 45
   },
   "topic_inventory": [
     {
@@ -1631,13 +1689,15 @@
         },
         {
           "slug": "ovarian-sex-cord-stromal-tumors",
-          "title": "卵巢性索间质恶性肿瘤",
-          "status": "planned"
+          "title": "卵巢性索间质恶性肿瘤（成人型颗粒细胞瘤为主）",
+          "status": "evidence-draft",
+          "path": "docs/ovarian-sex-cord-stromal-tumors/README.md"
         },
         {
           "slug": "vulvar-cancer",
-          "title": "外阴癌",
-          "status": "planned"
+          "title": "外阴癌（原发外阴鳞状细胞癌为主）",
+          "status": "evidence-draft",
+          "path": "docs/vulvar-cancer/README.md"
         },
         {
           "slug": "vaginal-cancer",
@@ -2126,8 +2186,9 @@
         },
         {
           "slug": "childhood-acute-lymphoblastic-leukemia",
-          "title": "儿童急性淋巴细胞白血病",
-          "status": "planned"
+          "title": "儿童急性淋巴细胞白血病（前体B-ALL为主）",
+          "status": "evidence-draft",
+          "path": "docs/childhood-acute-lymphoblastic-leukemia/README.md"
         },
         {
           "slug": "childhood-acute-myeloid-leukemia",

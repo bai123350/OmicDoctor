@@ -1,0 +1,50 @@
+{
+  "checked": "2027-01-02",
+  "kind": "public aggregate file verification; not patient outcome reanalysis",
+  "cell_annotation": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE132nnn/GSE132509/suppl/GSE132509_cell_annotations.tsv.gz",
+    "compressed_bytes": 3341185,
+    "sha256": "d963f78aeb5a4ea8ef68ff4661f337835cf280b3e3a8549af53960882253247a",
+    "rows": 38922,
+    "unique_cell_ids": 38922,
+    "columns": 15,
+    "sample_keys": 11,
+    "aggregate_counts_by_source_group": {
+      "ETV6.RUNX1": 17644,
+      "HHD": 8695,
+      "PRE-T": 5686,
+      "PBMMC": 6897
+    },
+    "caution": "published transcriptomes 39375; 38922 annotation rows; reason for difference not proven. No counts loaded or inference performed."
+  },
+  "paired_series_matrix": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE28nnn/GSE28460/matrix/GSE28460_series_matrix.txt.gz",
+    "compressed_bytes": 30935117,
+    "sha256": "048c949a101e556675289631107818dd5dd57e045d42912638ee57b24b540f92",
+    "probe_rows": 54675,
+    "sample_columns": 98,
+    "row_width_counts": {
+      "98": 54675
+    },
+    "paired_keys": 49,
+    "pairing": "all anonymous title prefixes have exactly one D and one R; specimen-level aggregate only, no personal identifiers"
+  },
+  "series_checked": {
+    "GSE132509": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132509",
+      "gsm": 11
+    },
+    "GSE28460": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE28460",
+      "gsm": 98
+    },
+    "GSE11877": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11877",
+      "gsm": 207
+    },
+    "GSE67684": {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67684",
+      "gsm": 420
+    }
+  }
+}
