@@ -2,7 +2,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
-> 证据草稿 · 更新日期 2026-12-31。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
+> 证据草稿 · 更新日期 2027-01-02。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
 
 上方：机制、标志物及组学。下方：临床、治疗、预防与指南。时间从左到右，按有节点的年份等距排布，刻度间距不代表经过时长。节点采用确认的研究首发年、指南发布年或数据收录年；特别标明线上首发与卷期不一致的节点。图后列出每条的直接来源。
 
@@ -21,6 +21,7 @@
 - **2021｜STEP**（临床）：中国 60–80 岁：主要终点 3.5% 对 4.6%。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/34491661/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20STEP)
 - **2021｜SSaSS**（临床）：中国农村 600 村，代用盐与卒中、心血管事件；不适用于所有高钾风险人群。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/34459569/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20SSaSS)
 - **2023｜中国农村 CRHCP**（临床）：整群随机：基层人员综合干预改善心血管结局，不归因于单药。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/36871573/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9D%91%20CRHCP)
+- **2023｜大鼠肾主细胞与非奈利酮**（发现）：肾损伤模型 6 周：细分主细胞 Atp1a1 的 avg_log2FC，DOCA 对假手术为 +1.068279，DOCA 加非奈利酮对 DOCA 为 −0.580002。2023-10-31 期刊预发表，2024-01-02 正式卷期；非人体药效。 [JCI 预发表版本与日期](https://www.jci.org/articles/view/157165/version/1) · [正式版与作者补表 7](https://www.jci.org/articles/view/157165/sd/8) · [检出比例与分析边界](omics-research.md)
 - **2024｜人肾组学整合**（发现）：最多约 700 份肾样本，遗传预测 RNA/蛋白与血压。 [原始来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950894/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20%E4%BA%BA%E8%82%BE%E7%BB%84%E5%AD%A6%E6%95%B4%E5%90%88)
 - **2024｜百万级血压 PRS**（发现）：发现 113 个新位点；临床迁移仍需外部校准。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/38689001/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20%E7%99%BE%E4%B8%87%E7%BA%A7%E8%A1%80%E5%8E%8B%20PRS)
 - **2024｜ESPRIT**（临床）：中国高危人群 11,255 人；主要事件 9.7% 对 11.1%。 [原始来源](https://pubmed.ncbi.nlm.nih.gov/38945140/) · [Google Scholar 扩展检索](https://scholar.google.com/scholar?q=%E9%AB%98%E8%A1%80%E5%8E%8B%20ESPRIT)

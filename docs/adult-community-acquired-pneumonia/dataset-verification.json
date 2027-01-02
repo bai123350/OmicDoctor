@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-02",
+  "resources": [
+    {
+      "file": "GSE164948_cap_control_count_metadata.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164948/suppl/GSE164948_cap_control_count_metadata.csv.gz",
+      "bytes": 92957,
+      "sha256": "acea570c4fd4a962645b7739e6a6bff9de9814d78dfb0c6f0a924ac6e08bf215",
+      "observation": "分号CSV，9630行；12名供者。"
+    },
+    {
+      "file": "GSE164948_Sample_annotation.xlsx",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164948/suppl/GSE164948_Sample_annotation.xlsx",
+      "bytes": 15879,
+      "sha256": "82e77a62ff3d064bfb88f3f0a1f4cd7c114b35f74d585ac6262cd300c0fbccc9",
+      "observation": "工作表20行，涵盖4个混池。"
+    },
+    {
+      "file": "GSE196399_count_matrix.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE196nnn/GSE196399/suppl/GSE196399_count_matrix.csv.gz",
+      "bytes": 3311588,
+      "sha256": "4b6ad6295010e11769c3a06c1272a876f38cc3eb0fb925c791ad5087c7c78866",
+      "observation": "60664特征×77样本，完整解析。"
+    },
+    {
+      "file": "GSE196399_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE196nnn/GSE196399/matrix/GSE196399_series_matrix.txt.gz",
+      "bytes": 5022,
+      "sha256": "d22d3f46ad094a2b877d029a12dca0ea3079628bbb15b87dadab2b17eb122a4b",
+      "observation": "77样本，元数据，无表达特征行。"
+    },
+    {
+      "file": "GSE160329_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE160nnn/GSE160329/matrix/GSE160329_series_matrix.txt.gz",
+      "bytes": 10187,
+      "sha256": "87a299224f9354b52b95ef7e3bd6b96ee49c4bc2260ad2efb98cf915c7fc376d",
+      "observation": "166份样本元数据；69急性、56随访、41对照；50人配对。"
+    },
+    {
+      "file": "GSE188309_series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE188nnn/GSE188309/matrix/GSE188309_series_matrix.txt.gz",
+      "bytes": 21298549,
+      "sha256": "d874d12e5c7c55db0d613ef0a8263f0940ab1824141fcec8d2ae0b7c66812d0e",
+      "observation": "24351平台特征×198样本，其中13份死亡。"
+    },
+    {
+      "file": "GSE164948_cap_control_RNA_counts.csv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164948/suppl/GSE164948_cap_control_RNA_counts.csv.gz",
+      "sha256": "9b67033f1a086e5912b23ba15d725d19af38f85d48ddc4901c3193ae11fa6c91",
+      "scope": "本站分两路核对：流读取表头与首行，并由独立复核完整解析CSV及哈希。",
+      "observation": "33538基因行×9630表达列，每行宽度正确；9630个条码与元数据顺序完全一致。首个特征MIR1302-2HG。"
+    }
+  ]
+}

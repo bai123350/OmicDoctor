@@ -2,7 +2,7 @@
 
 [专题 Markdown 首页](README.md) · [专题离线入口](index.html) · [多组学专章](omics-research.md)
 
-> 核对日期：2026-12-31。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。
+> 核对日期：2027-01-02。只列与本专题有关、可追溯的公开登记、开放文件或申请入口。未标明实测的文件未做整包下载。开放不等于可任意转载；受控文件应按项目申请。
 
 ## 可用数据集与访问状态
 
@@ -22,6 +22,21 @@
 2. **状态是原因、损伤还是药物反应？** 模型时间点与人体动态血压、药物及肾功能纵向记录分别检验先后。有条件用同组织空间 RNA/蛋白验证，不把位置重叠当通讯；SPRINT 无跨器官人体单细胞，不能搭配解释成直接中介证据。[Science](https://pubmed.ncbi.nlm.nih.gov/42594205/) · [SPRINT](https://biolincc.nhlbi.nih.gov/studies/sprint/)
 3. **巨噬细胞中的 SPP1 偏高，能否在另一批人的血管里重现？** 在独立升主动脉队列记录病程、用药、年龄及取材区室，按供体而非细胞数比较巨噬细胞 SPP1；用组织内蛋白或原位 RNA 验证信号位置，再区分细胞数增多与每细胞表达升高。即使方向一致，也不能由此断言分泌蛋白已结合受体或阻断它可以降压。[原文 Fig. 8、S16–S18](https://pmc.ncbi.nlm.nih.gov/articles/PMC13809694/)
 
-**补核｜非奈利酮与集合管主细胞（2026-12-19）。** [Abedini 等 JCI](https://www.jci.org/articles/view/157165) 在单肾切除 DOCA–盐大鼠实验中观察到，6 周非奈利酮组的集合管主细胞 Atp1a1 RNA 低于 DOCA + 载体组。这里写的是作者报告的方向，不是 RNA 定量重分析、同一动物连续测量或临床降压效果。药物直接拮抗的是 MR 蛋白（大鼠基因 Nr3c2、人基因 NR3C2），不是 ATPase；[正式标签药理](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c&type=display)与动物 RNA 读数分开。
+## GSE183839｜大鼠肾：先分清核、文库与动物，再看药物效应
 
-数据从 [RNA GSE183839](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183839) 入手：22 条肾样本 GSM，1.7 MB 元数据与约 2.1 GB 计数 RDS。GEO 早期设计文字描述 11 条文库子集，应先核实际的给药组、时间及动物键，不推断每组动物数。[ATAC GSE183840](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183840) 与 [bulk RNA GSE183841](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183841) 是独立登记模态，不把 profile 或相加的文库当动物。未下载矩阵或试算效应；[补表 7](https://www.jci.org/articles/view/157165/sd/8) 的二进制内容未核。
+[Abedini 等原文](https://www.jci.org/articles/view/157165)与[RNA 登记](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183839)对应的是雄性 Sprague–Dawley 大鼠肾，不是患者队列。这里实读了[处理后逐核元数据（gzip）](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183839/suppl/GSE183839_EXPORT_snRNAseq_metadata.txt.gz)、[GEO 逐样本 SOFT（gzip）](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183839/soft/GSE183839_family.soft.gz)和[作者补表 7](https://www.jci.org/articles/view/157165/sd/8)。[目录中](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183839/suppl/)约 2.1 GB 的计数 RDS 未在这次核验中下载；没有重跑差异表达。
+
+| 组别 | 元数据 RK 标签数（全时点） | 总核数（全时点） | 广义 PC 核数（全时点） | SOFT 标为 6 周的 GSM 数 |
+| --- | ---: | ---: | ---: | ---: |
+| 假手术对照 | 5 | 46,857 | 3,204 | 5 |
+| DOCA + 载体 | 5 | 47,264 | 3,234 | 4 |
+| DOCA + 非奈利酮 | 5 | 118,238 | 3,488 | 4 |
+| DOCA + 螺内酯 | 5 | 76,607 | 4,089 | 4 |
+| DOCA + 阿米洛利 | 2 | 21,316 | 1,326 | 2 |
+| **合计** | **22** | **310,282** | **15,341** | **19** |
+
+元数据按含后缀的完整核标识查重，归入 16 种细胞注释；22 个 RK 标签均有 PC，每个 30–2,127 个。表前三个数字列来自处理后文件，最后一列按 GEO 逐样本记录**独立**统计；二者不能按排列顺序一对一对齐。GEO 早期设计文字中的 11 个文库不是完整清单。实际 22 个 GSM 中，3 周记录为 GSM6918464（DOCA）、GSM6918465（螺内酯）、GSM6918466（非奈利酮），其余 19 个标为 6 周。22 个 BioSample、36 个 SRA run 也不是动物数量。[ATAC GSE183840](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183840) 和 [bulk RNA GSE183841](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183841) 是同一研究的其他模态，不作独立验证队列。
+
+**能核验哪一步？** 对 6 周细分 PC 中的 Atp1a1，[补表 7 下载](https://dm5migu4zj3pb.cloudfront.net/manuscripts/157000/157165/JCI157165.sdt7.xlsx) 的亚群表分别给出 DOCA 对假手术对照 +1.068279（校正 P=4.10148 × 10⁻²⁴）和非奈利酮对 DOCA −0.580002（校正 P=1.39507 × 10⁻⁷）的 avg_log2FC。广义 PC 的 15,341 个核不是该亚群该时间窗的检验分母。两组比较与检出率的读法见[多组学专章](omics-research.md)。
+
+**仍缺什么？** 公开核表只有 RK 标记、处理、细胞型和核标识；BioSample 的 strain、tissue、age、treatment 等注释没有逐只动物 ID，SRA 表的 Subject_ID、LibraryName 也为空。若要按独立动物汇总计数（pseudobulk），须先取得 RK → GSM → 动物及时间的实验对应表，明确同一动物是否被重复制库。不能靠处理组名相同、核条码后缀或样本排序臆配。现有数字不是同一动物随访，更不能作为人体排钠、血压或用药效果的预测。本次核验：2027-01-02。

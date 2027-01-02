@@ -1,6 +1,6 @@
 # 可用数据集与研究空白｜覆盖核对
 
-2027-01-01 核对：本草稿分支多组学正文已补 **64/64** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
+2027-01-02 核对：本草稿分支多组学正文已补 **66/66** 个已收录专题（含已收录的研究补充，不含待写病种）。尚待回填的专题不是无可用数据。
 
 ## 核验规则
 
@@ -76,6 +76,8 @@
 
 - [成人肺结核](adult-pulmonary-tuberculosis/omics-research.md)
 - [成人脓毒症与脓毒性休克](adult-sepsis/omics-research.md)
+- [成人 HIV 感染与艾滋病](adult-hiv-infection/omics-research.md)
+- [成人社区获得性肺炎](adult-community-acquired-pneumonia/omics-research.md)
 
 ## 待逐专题核查
 

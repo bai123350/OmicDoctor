@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>宿主多组学与单细胞：免疫为何未必同步恢复 | OmicDoctor</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f2f5f7;color:#193343;font:17px/1.82 system-ui,sans-serif}main{max-width:64rem;margin:auto;background:white;padding:clamp(15px,4vw,48px);overflow-wrap:anywhere}h1,h2,h3{line-height:1.4;color:#16394e}h2{border-top:1px solid #cddae3;padding-top:1rem}a{color:#005c83;text-underline-offset:3px}.scroll{max-width:100%;overflow-x:auto}table{border-collapse:collapse;min-width:42rem}th,td{border:1px solid #b9cdd9;text-align:left;padding:.6rem;vertical-align:top}th{background:#e6f0f5}img{max-width:100%;height:auto}figure{margin:1.1rem 0}figure.timeline img{max-width:none;min-width:650px}figcaption{font-size:.85em;color:#466476}blockquote{background:#f3f5f0;padding:.8rem}code{font-size:.87em}ol li{margin:.7rem 0}</style></head><body><main><h1 id="宿主多组学与单细胞免疫为何未必同步恢复">宿主多组学与单细胞：免疫为何未必同步恢复</h1>
+<p><a href="index.html">专题首页</a> · <a href="complete-guide.html">临床路线</a> · <a href="biomarker-research.html">读报告</a> · <a href="omics-research.html">单细胞与多组学</a> · <a href="datasets-and-gaps.html">数据与空白</a> · <a href="paper-discovery-timeline.html">横向时间线</a></p>
+<h2 id="1从血液混合信号分解到细胞状态">1｜从血液混合信号分解到细胞状态</h2>
+<p>一份血样中的干扰素应答评分比另一份高，至少有两种解释：同类细胞中相关基因平均表达升高，或本来就高表达这些基因的细胞所占比例变大。整体转录组把两者合在一起。单细胞 RNA 测序可以把不同细胞群分开观察，但测的是当次取样、能被捕获的细胞；RNA 相对丰度既不等于蛋白功能，也不能代替临床 CD4 绝对计数。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143742">全血队列</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/32954948/">2020 年单细胞图谱</a>。</p>
+<p>2020年的研究分析6名感染者的28,610个细胞和4名健康者的37,847个细胞，显示外周免疫细胞转录状态并不一致。一个常见复现陷阱：论文整合10个人，而 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157829">GSE157829</a> 的设计是本研究自产6名感染者加1名健康供者，只有7个 GSM。仓库不是论文所有对照的同义词。某一簇在有限对照中没检出，不等于任何健康人的血液里都没有这类状态。</p>
+<h2 id="2病毒控制得好为什么-cd4-还是低研究如何组队">2｜“病毒控制得好，为什么 CD4 还是低？”研究如何组队</h2>
+<p>2025年北京团队以免疫恢复不佳者（INR）、恢复较好者（IR）、健康对照（HC）为分组。对新招募队列，INR 定义要求较长时间 ART、持续抑制且 CD4&lt;350/μL，是研究定义，不是国际通用诊断阈值。新做的单细胞/免疫组库队列为7 INR、9 IR、4 HC；又加入外部3 INR、5 IR、5 HC，合计是10、14、9人，不是33位新招募者。另做整体转录组的60人（23 INR、37 IR）与以上33人不重叠。<strong>每位供者的不同细胞不是新的受试者。</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/40184908/">原文、方法和补充表</a>。</p>
+<p>两组在 CD4 T 细胞宿主干扰素应答等状态分布上有差异。多数 INR 初始 CD4 已偏低，这本身既预示恢复困难，也可能与后续免疫状态相关；组间差异不能单独说明哪一个改变先发生。免疫组库提供克隆群体构成等另一层信息，但克隆扩张不能直接等同于抗原特异性或保护性。横断面拟时序只是按分子状态排序，不能当成每位患者从早到晚真实经历的路线。<a href="https://pubmed.ncbi.nlm.nih.gov/40184908/">原始论文：设计、局限与数据可用性</a>。</p>
+<h2 id="3检验组学结论的最小分析单元是人">3｜检验组学结论的最小分析单元是人</h2>
+<p>对“同一类细胞内表达是否不同”，可先按<strong>供者 × 细胞类型</strong>汇总，再比较群体；统计单位是供者而非单个细胞。对“细胞群比例是否不同”，分母应写明是合格 PBMC、全部 T 细胞还是 CD4 T 细胞；缺失的小群不能填成表达为零。训练与验证按供者、最好按医院或采样批次分开；同一人不同时间点放两侧会夸大性能。全血微阵列不宜与单细胞测序计数直接拼接；可先在各队列内部验证方向，再评估细胞比例、年龄、起始 CD4、治疗时长和其他疾病的影响。以上是基于实际资料结构提出的分析建议，非验证结果。<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77939">GSE77939</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143742">GSE143742</a>、<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157829">GSE157829</a>。</p>
+<h2 id="4数据与研究空白">4｜数据与研究空白</h2>
+<p>外周血不能重建淋巴组织的空间格局；组学研究中出现一个与持续感染相关的分子信号，也不能由此预测个人可否安全停药。2026年一项关于75名治疗期间已抑制者的研究报告组水平相关性，并未建立可用于门诊的独立、安全停药判据。<a href="https://pubmed.ncbi.nlm.nih.gov/41864210/">原始研究</a>。下一步值得问的是：在有临床基线与纵向随访的独立人群中，宿主评分能否在 CD4、RNA、年龄、合并病之上，增加对免疫恢复或健康结局的可重复解释？尚不能用一个漂亮的 UMAP 或一个显著 P 值回答。下页列出可取到的文件、分母和本次核验边界。<a href="datasets-and-gaps.html">数据与空白</a>。</p>
+<h2 id="body-datasets-and-gaps">可用数据集与研究空白（正文核验明细）</h2>
+<p>以下是与成人 HIV 宿主免疫研究有关的<strong>可访问数据与尚待核实部分</strong>。没有将个人数据、条码、受控原始测序或任何患者级结果复制进网站。本次仅核对文件结构、校验值、组别数和公开论文陈述；未计算临床分类模型或疗效。</p>
+<div class="scroll" tabindex="0" aria-label="可水平滚动的数据表"><table>
+<thead>
+<tr class="header">
+<th>资源、组织与测量</th>
+<th>实取或核对的分母</th>
+<th>适合回答的问题；不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77939">GSE77939</a>，外周血单个核细胞，Affymetrix GPL15207；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77939/matrix/GSE77939_series_matrix.txt.gz">处理后矩阵</a></td>
+<td>解压检查：49,395行探针集×21列样本。分组7个治疗后免疫反应差、5个反应好、5个未治疗、4个健康；RMA 处理。分组为 metadata 明示。<a href="https://pubmed.ncbi.nlm.nih.gov/32579550/">对应论文</a></td>
+<td>可作小样本组间对比、验证宿主表达方向。探针集不是49,395个独立基因；不是同一人治疗前后21次，不能得出个人治疗效果。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143742">GSE143742</a>，Illumina GPL10558；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE143nnn/GSE143742/matrix/GSE143742_series_matrix.txt.gz">处理后矩阵</a></td>
+<td>47,231行探针×61列样本；标签 IR 17、INR 44。提交说明描述全血；样本字段同时出现 whole blood 与 CD4 T cells；全列均经分位数标准化与 log2 转换。</td>
+<td>可核查分组和总体关联；在核清组织/细胞处理差异前，不将其当成纯化 CD4 细胞实验。其 IR/INR 准入阈值与别的队列可能不同。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157829">GSE157829</a>，人外周血 PBMC，单细胞转录组；<a href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157829/suppl/filelist.txt">GEO 文件清单</a></td>
+<td>包清单：7套 matrix/genes/barcodes 共21件，归档122,654,720字节，扩展名 RAW.tar 但内是处理后计数而非 FASTQ。单独完整读取一份健康对照宿主矩阵：32,738特征×6,864条码，8,105,633条非零坐标记录。<a href="https://pubmed.ncbi.nlm.nih.gov/32954948/">原论文</a></td>
+<td>论文合并分析6例感染者+4例健康者；本系列自产6+1，不能凭这一个 GEO 重建论文全部对照。条码数未经本文 QC，不等于论文保留细胞数。其他6份仅核对目录，未冒称全量重算。</td>
+</tr>
+<tr class="even">
+<td><a href="https://ngdc.cncb.ac.cn/gsa-human/browse/HRA008420">HRA008420，GSA-Human</a>，<a href="https://pubmed.ncbi.nlm.nih.gov/40184908/">论文披露</a></td>
+<td>论文新做20人（INR/IR/HC=7/9/4），外部复用13人，总33人。另60人做整体转录组（23/37），论文说明与上述人群不重叠。</td>
+<td>已核论文的数据可用声明；未获取受控或患者级数据，不把项目编号写成可匿名下载的处理矩阵，也不声称档案包括全部33+60人。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>文件核验记录（2027-01-02）。</strong> 两份 bulk gzip 都读取到表尾，且每行列数一致。以下是下载的压缩文件 SHA-256；日后仓库如更新，应记录新日期与校验值。对单细胞仅统计形状、记录数并测试 gzip 完整性，不公开细胞级资料。</p>
+<div class="scroll" tabindex="0" aria-label="可水平滚动的数据表"><table>
+<thead>
+<tr class="header">
+<th>对象</th>
+<th style="text-align: right;">压缩字节</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GSE77939 series matrix</td>
+<td style="text-align: right;">4,937,661</td>
+<td><code>43708c96669de362bbd763d5cceece1312929fc7a5177f30e2675b88ad4387b3</code></td>
+</tr>
+<tr class="even">
+<td>GSE143742 series matrix</td>
+<td style="text-align: right;">9,258,108</td>
+<td><code>6cc1150cd5fb50cda68c0f1ad94b71e4e2f40658c9c96b04efb978bf3e7677d9</code></td>
+</tr>
+<tr class="odd">
+<td>GSE157829 第一个对照的宿主 MTX</td>
+<td style="text-align: right;">26,367,132</td>
+<td><code>fd9dbb909c1826b03f8f6131b3c476dadb41a5054325cfbe5cf66af2b19b99a1</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="尚不能回答什么什么资料能推进一步">尚不能回答什么；什么资料能推进一步</h2>
+<ol type="1">
+<li><strong>持续病毒抑制后，免疫恢复不佳是同一状态吗？</strong> 各论文 INR 的阈值、治疗时长、年龄、基线 CD4 不相同；先建立匹配基线、有重复测量、随访机会性感染及生活质量的独立纵向队列。比较模型时应与“仅临床资料”作基准，而不是只报 AUC 显著。<a href="https://pubmed.ncbi.nlm.nih.gov/40184908/">原文局限</a>、<a href="https://clinicalinfo.hiv.gov/sites/clinicalinfo/files/guidelines/documents/adult-adolescent-arv/suboptimal-cd4-cell-recovery-adult-adolescent-arv.pdf">NIH 指南</a>。</li>
+<li><strong>血中的转录信号代表哪些组织？</strong> 上述公开数据主要来自外周血；缺少同一参与者、同一时间的组织及空间信息，不应绘成“全身器官变化”。组织来源和组织内细胞比例必须分别检验，且获取组织要有临床/伦理依据。<a href="https://pubmed.ncbi.nlm.nih.gov/32954948/">单细胞论文</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/40184908/">免疫恢复研究</a>。</li>
+<li><strong>当长效药从试验走进门诊，谁真正受益？</strong> PURPOSE 的主要终点是试验随访中的新发感染，不能直接代表长期持续就诊、支付能力、偏远地区或服务中断后的保护。实施研究应报告符合条件、实际启动、按时复诊、退出和新发感染的不同分母，而不仅报告注射次数。<a href="https://pubmed.ncbi.nlm.nih.gov/39046157/">PURPOSE 1</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/39602624/">PURPOSE 2</a>、<a href="https://www.who.int/publications/i/item/9789240111608">WHO 实施建议</a>。</li>
+<li><strong>研究性持续状态读数能指导临床吗？</strong> 探索性群体关联不能代替有独立验证及临床终点的检测；不能凭一个多组学得分诊断无药缓解，尤其不宜自行停药。更接近患者需要的结局是长期健康、治疗可及、并发症减少，以及生活质量。<a href="https://pubmed.ncbi.nlm.nih.gov/17135583/">SMART</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/41864210/">2026 原始研究</a>。</li>
+<li><strong>隐私是纳入和评价的一部分。</strong> HIV 信息敏感；研究应遵守原始同意和访问条件，只发布汇总，避免自由文本、地点、罕见诊断等组合带来的再识别风险，不重建联系网络。观察结果不可成为否定某人服务资格的评分。<a href="https://www.mee.gov.cn/zcwj/gwywj/202412/t20241212_1098504.shtml">国家防治规划</a>。</li>
+</ol>
+</main></body></html>

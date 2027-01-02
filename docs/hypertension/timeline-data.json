@@ -91,6 +91,13 @@
     "source": "https://pubmed.ncbi.nlm.nih.gov/36871573/"
   },
   {
+    "year": 2023,
+    "lane": "up",
+    "title": "大鼠肾主细胞与非奈利酮",
+    "summary": "肾损伤模型 6 周：细分主细胞 Atp1a1 的 avg_log2FC，DOCA 对假手术为 +1.068279，DOCA 加非奈利酮对 DOCA 为 −0.580002。2023-10-31 期刊预发表，2024-01-02 正式卷期；非人体药效。",
+    "source": "https://www.jci.org/articles/view/157165/version/1"
+  },
+  {
     "year": 2024,
     "lane": "up",
     "title": "人肾组学整合",

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" role="img" aria-labelledby="title desc">
+<title id="title">三组大鼠肾集合管主细胞亚群中 Atp1a1 RNA 的检出率</title><desc id="desc">以零到百分之百显示三组；假手术对照37.9%，DOCA加载体62.9%，DOCA加非奈利酮44.5%。不是纵向随访、药物直接靶点或泵活性。数据来自 Abedini 等作者补表7。</desc>
+<rect width="760" height="336" rx="15" fill="#f6f9fd"/>
+<g font-family="system-ui, sans-serif" fill="#173650">
+<text x="24" y="37" font-size="23" font-weight="700">肾集合管主细胞：多少核检出 Atp1a1 RNA？</text>
+<text x="24" y="67" font-size="15">大鼠 · 6 周时的分组比较 · 分母为各组纳入分析的细分 PC 核</text><text x="24" y="117" font-size="18">假手术对照</text><rect x="200" y="96" width="470" height="29" rx="3" fill="#dbe5ee"/><rect x="200" y="96" width="178.13" height="29" rx="3" fill="#546c83"/><text x="687" y="117" font-size="17" font-weight="700">37.9%</text>
+<text x="24" y="177" font-size="18">DOCA + 载体</text><rect x="200" y="156" width="470" height="29" rx="3" fill="#dbe5ee"/><rect x="200" y="156" width="295.63" height="29" rx="3" fill="#255785"/><text x="687" y="177" font-size="17" font-weight="700">62.9%</text>
+<text x="24" y="237" font-size="18">DOCA + 非奈利酮</text><rect x="200" y="216" width="470" height="29" rx="3" fill="#dbe5ee"/><rect x="200" y="216" width="209.15" height="29" rx="3" fill="#856c29"/><text x="687" y="237" font-size="17" font-weight="700">44.5%</text>
+<text x="200" y="273" font-size="14">0%</text><text x="670" y="273" text-anchor="end" font-size="14">100%</text>
+<text x="24" y="308" font-size="14">重绘自 JCI 157165 补表 7；横条不是表达量、动物层差异或治疗前后轨迹。</text>
+</g></svg>

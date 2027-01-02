@@ -4,7 +4,7 @@
 
 [专题首页](README.md) · [临床指南与报告](complete-guide.md) · [标志物](biomarker-research.md) · [多组学](omics-research.md) · [论文时间线](paper-discovery-timeline.md)
 
-> 证据草稿 · 更新日期 2026-12-31。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
+> 证据草稿 · 更新日期 2027-01-02。成人非妊娠高血压，优先中国基层路径。本文不替代医生诊断、个体化治疗或急诊评估。
 
 ## 01｜GWAS 找到什么，又没有找到什么？
 
@@ -62,6 +62,19 @@ SPP1 编码骨桥蛋白 OPN。另一个实验在血管紧张素 II 小鼠与假�
 
 同文 [GSE104530](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104530) 的 9 个 bulk RNA-seq 文库为成年 BPH、幼年 BPH、成年 BPN × 3，仅适合背景比较；尽管数据集摘要提及氨氯地平，样本表没有给药组，不能在该矩阵上直接计算药效。与前一节的 SHR 肾皮质研究不是相同模型、组织或随访。
 
-**补核｜非奈利酮与集合管主细胞（2026-12-19）。** [Abedini 等 JCI](https://www.jci.org/articles/view/157165) 在单肾切除 DOCA–盐大鼠实验中观察到，6 周非奈利酮组的集合管主细胞 Atp1a1 RNA 低于 DOCA + 载体组。这里写的是作者报告的方向，不是 RNA 定量重分析、同一动物连续测量或临床降压效果。药物直接拮抗的是 MR 蛋白（大鼠基因 Nr3c2、人基因 NR3C2），不是 ATPase；[正式标签药理](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c&type=display)与动物 RNA 读数分开。
+## 大鼠肾集合管：非奈利酮作用的靶点，和下游读到的 RNA，是两回事
 
-数据从 [RNA GSE183839](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183839) 入手：22 条肾样本 GSM，1.7 MB 元数据与约 2.1 GB 计数 RDS。GEO 早期设计文字描述 11 条文库子集，应先核实际的给药组、时间及动物键，不推断每组动物数。[ATAC GSE183840](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183840) 与 [bulk RNA GSE183841](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183841) 是独立登记模态，不把 profile 或相加的文库当动物。未下载矩阵或试算效应；[补表 7](https://www.jci.org/articles/view/157165/sd/8) 的二进制内容未核。
+[Abedini 等（JCI，2023 年在线、2024 年卷期），图 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10760974/#F3) 研究的是雄性 Sprague–Dawley 大鼠：单侧肾切除后以醋酸脱氧皮质酮（DOCA）加盐建立高血压肾损伤模型。下面是 **6 周时不同组** 的肾单核 RNA 比较，不是同一只动物的治疗前后曲线。肾集合管里的主细胞（PC）参与盐水调节；非奈利酮拮抗盐皮质激素受体 **MR 蛋白**（大鼠基因 Nr3c2，人基因 NR3C2）。**Atp1a1** 则编码钠钾泵 α1 亚基。能检出它的 RNA，不等于测到了泵活性、排钠量或血压变化。[原文与方法](https://www.jci.org/articles/view/157165) · [药品标签：作用机制](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c&type=display)
+
+**同一转录本为什么有一正一负？** 在[作者补表 7（XLSX）](https://dm5migu4zj3pb.cloudfront.net/manuscripts/157000/157165/JCI157165.sdt7.xlsx)中，两次比较的参照组不同；均定位到细分后的 PC 栏，不是全部肾细胞。下表照录作者的组间估计，未重新拟合。avg_log2FC 为作者报告的对数表达差异，pct.1、pct.2 为相应两组中检出该转录本的核所占比例，并非组平均表达量。
+
+| 6 周时 A 与 B 的比较（PC 亚群） | Atp1a1：avg_log2FC（A 相对 B） | A / B 检出比例 | 作者报告的校正 P 值 |
+| --- | --- | --- | --- |
+| DOCA + 载体 vs 假手术对照 | +1.068279 | 62.9% / 37.9% | 4.10148 × 10⁻²⁴ |
+| DOCA + 非奈利酮 vs DOCA + 载体 | −0.580002 | 44.5% / 62.9% | 1.39507 × 10⁻⁷ |
+
+![三组大鼠肾 PC 亚群 Atp1a1 RNA 的检出比例：假手术对照 37.9%，DOCA 加载体 62.9%，DOCA 加非奈利酮 44.5%。三组独立排列，不表示同一动物的治疗轨迹。](images/atp1a1-pc-detection.svg)
+
+数据位置：补表工作表 `Subclust. DOCA vs. Control` 第 29 行和 `Subclust. Finerenone vs. DOCA` 第 22 行，均读 PC 的 AC–AH 列。未细分的 `Finerenone vs. DOCA` 表的 **PC 栏没有列出 Atp1a1**；不能把未列出写成表达为零，也不能把其他细胞类型的同名行移到 PC。组间结果只支持：造模组比对照高，非奈利酮组比造模组低；没有直接检验治疗组与假手术对照的等效性，不能称作「恢复正常」。
+
+**能否自己用公开矩阵做动物层验证？** [GSE183839](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183839) 的核注释实读为 **310,282 个唯一核，15,341 个标作广义 PC**，包括全部时间和处理；这不是两项比较的分母。GEO 共 22 个文库记录，19 个标为 6 周，另 3 个标为 3 周。处理后核表的 RK 文库标签未能可靠对应 GSM，再到逐只动物也缺少明确键；不能用核数或文库数作独立动物数，此处不报告动物层 pseudobulk 或人体用药反应。各组文库、文件和可复核范围见[数据集附录](datasets-and-gaps.md)。本次核验：2027-01-02。

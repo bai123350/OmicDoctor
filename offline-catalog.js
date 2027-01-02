@@ -810,6 +810,30 @@ const offlineDiseaseTopics = [
       "脓毒性休克"
     ],
     "topicPath": "docs/adult-sepsis/index.html"
+  },
+  {
+    "id": "adult-hiv-infection",
+    "name": "成人 HIV 感染与艾滋病",
+    "aliases": [
+      "HIV感染",
+      "艾滋病",
+      "AIDS",
+      "成人HIV-1感染",
+      "人类免疫缺陷病毒感染"
+    ],
+    "topicPath": "docs/adult-hiv-infection/index.html"
+  },
+  {
+    "id": "adult-community-acquired-pneumonia",
+    "name": "成人社区获得性肺炎",
+    "aliases": [
+      "成人CAP",
+      "社区获得性肺炎",
+      "community-acquired pneumonia",
+      "adult community-acquired pneumonia",
+      "CAP"
+    ],
+    "topicPath": "docs/adult-community-acquired-pneumonia/index.html"
   }
 ];
 if(typeof module !== 'undefined') module.exports=offlineDiseaseTopics;

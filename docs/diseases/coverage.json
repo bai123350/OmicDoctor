@@ -1,12 +1,12 @@
 {
-  "review_date": "2027-01-01",
+  "review_date": "2027-01-02",
   "status": "evidence-draft",
   "topics": [
     {
       "slug": "hypertension",
       "title": "高血压",
       "path": "docs/hypertension/README.md",
-      "milestones": 25,
+      "milestones": 26,
       "coverage": "initial curated; update in place",
       "offline_path": "docs/hypertension/index.html",
       "aliases": [
@@ -1003,6 +1003,36 @@
         "脓毒症",
         "败血症",
         "脓毒性休克"
+      ]
+    },
+    {
+      "slug": "adult-hiv-infection",
+      "title": "成人 HIV 感染与艾滋病",
+      "path": "docs/adult-hiv-infection/README.md",
+      "milestones": 34,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adult-hiv-infection/index.html",
+      "aliases": [
+        "HIV感染",
+        "艾滋病",
+        "AIDS",
+        "成人HIV-1感染",
+        "人类免疫缺陷病毒感染"
+      ]
+    },
+    {
+      "slug": "adult-community-acquired-pneumonia",
+      "title": "成人社区获得性肺炎",
+      "path": "docs/adult-community-acquired-pneumonia/README.md",
+      "milestones": 39,
+      "coverage": "initial curated; update in place",
+      "offline_path": "docs/adult-community-acquired-pneumonia/index.html",
+      "aliases": [
+        "成人CAP",
+        "社区获得性肺炎",
+        "community-acquired pneumonia",
+        "adult community-acquired pneumonia",
+        "CAP"
       ]
     }
   ]
