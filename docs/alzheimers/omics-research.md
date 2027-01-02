@@ -108,6 +108,10 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 
 对复现，公开入口包括 [SEA-AD/Allen](https://portal.brain-map.org/explore/seattle-alzheimers-disease)、[ROSMAP 研究项目](https://www.radc.rush.edu/) 和 [AD Knowledge Portal](https://adknowledgeportal.synapse.org/)。项目目录可浏览不等于供体级数据可直接下载；空间微胶质论文在 Data availability 区分了受限原始序列和其他可用产物。最低限度应记录供体 ID、脑区、组织块、实验批次、技术、病理和认知结局定义，先按供体去重再谈验证。本文核对文献、图表说明和资源入口，没有下载受控数据或重跑作者结果。核对日期：2026-12-30。
 
+### Cooper 等 2026：高龄人群的四项蛋白读数，需要真实高龄参照
+
+[期刊全文（2026-12-03）](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.72044) 将 480 位 ≥80 岁、无多类已诊断疾病的受选高龄者，以 Simoa 检测 Aβ42/40、p-tau181、NfL、GFAP，与 CHMS 2,500 位 3–79 岁实测参与者构造的参考分布相比。注意这是四项靶向血液标志物，不是发现型全蛋白组，也不能当成单细胞数据。原文表 1 数得 108/480 人的 Aβ42/40 高于参考第 95 百分位、124/480 人的 p-tau181 低于第 3 百分位。四项联合分布与个人病理状态不能从这两个边际人数推回。[详细统计解释](biomarker-research.md)。
+
 ## 可用数据集与访问状态
 
 | 队列 | 可获取与适合问题 | 先排除的误读 |
@@ -121,6 +125,8 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 | [ROSMAP 空间 syn53141470](https://www.synapse.org/Synapse:syn53141470) · [Ng 等原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/) | 21 女性、78 DLPFC 切片、13 AD/8 NCI；作者声明原始及归一矩阵依 Synapse 访问条件，未实下载受控文件。 | 与同文 424 人 snRNA、1,049 人 bulk 均为 ROSMAP 的不同既有数据，未核供体交集；脑区域 spot 不是独立患者。 |
 | [Zenodo 22967143](https://doi.org/10.5281/zenodo.22967143) | 公开 CC BY 4.0；实下载 iTF_Microglia_RNAseq_counts.txt 6,096,980 B，SHA-256 4fe8719b0da0aab0c19c5202d44a908ce4f504d0c5d2e04f52202ee560ca6e94；62,703 唯一带版本 ENSG 行×12 样本，另有 geneID/genename/length 3注释列。sampleInfo.csv 精确匹配12列，四条件均3重复。README 写 .csv，实际为 .txt（逗号分隔）。 | kallisto 估计计数有小数（243,658 个非整数），不可直接当 UMI 整数；同一 iPSC 细胞系的重复不等于12人，不是患者治疗组。未重跑作者统计。 |
 
+| [Cooper 等 2026：CHMS／Super Seniors](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.72044) | 480 位 ≥80 岁；2,500 位 CHMS 参考人群实测年龄 3–79 岁，80–105 岁曲线为外推。原文表 1 可复算人数；[CHMS 官方数据中心入口](https://www.statcan.gc.ca/en/statistical-programs/document/5071_D5_V2)。 | 未取得任一队列个体级文件，不可从公开分箱还原联合分布；不是高龄临床阈值或无症状筛查依据。 |
+
 **未来资源（非当前可下载）**：UKB-PRISM（计划／分阶段访问，2026-12-27 核对）：NULISA Neuro 将测量 221 种蛋白，约 8 万份血样而非 8 万人；7.5 万基线样本包括随机、后续 MRI、罕见变异及帕金森病／痴呆富集分层，另有约 5 千份同人约五年重复血样。约 3,400 例随访新发痴呆是该资源总量，非 AD 特异病例或有效腕部活动数据交集。影像多在血液采集后数年，不能当同步检测。当前只核实项目规划与 Data Discovery Award 早期访问途径，尚未核实普遍开放日期、具体测定蛋白清单或下载权限。可研究中年蛋白与随后影像、认知或 AD 发生的关联，但应先核实按参与者 ID 的模态交集、病例定义、采样时序及选择概率；与既有 UKB 项目存在同队列重叠，不当外部独立验证。 [队列设计](https://www.alzheimersresearchuk.org/wp-content/uploads/2026/12/UKB-PRISM-cohort-overview.pdf) · [访问公告](https://www.alzheimersresearchuk.org/grants/data-discovery-award/)
 
 ## 当前研究空白与可检验问题
@@ -130,3 +136,4 @@ CODEX-CNS 在人脑固定组织上做多轮抗体荧光成像，处理组织自�
 3. **病理特异性。** 在 ROSMAP 核血管共病、混合退行病理与脑区；同时设置非 AD 病理对照，按供体汇总。同一人多脑区能做配对，不是独立验证。[ROSMAP](https://www.synapse.org/Synapse:syn3219045)
 4. **CXCL14 作用能否在人脑不同病理阶段复现？** 独立人供体中控制脑区、脑层、病理与斑块距离，分开阳性比例与阳性细胞内部表达；供体为独立单位，spot/细胞为嵌套。Lau GSE157827 与 Chen GSE220442 不当新队列。GSE352519 用鼠层 pseudobulk 验证基因型×转基因交互，培养按来源分组；人源模型验证 CXCR4 依赖与 CXCL12 关系，尚未证明人体安全、药效和临床效用。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996/)
 5. **OIP5-AS1 的脑区上调与微胶质炎症之间是否存在细胞特异性作用？** 先在独立男女死后供体的相同 DLPFC 区域比较表达和病理、再用定位原位 RNA 与细胞标记校验；Zenodo 12列须按三个生物重复阻断并区分转染对照/未转染，两个 ASO 分别验方向，不能增加供体数；多 iPSC 系与神经元、星形胶质共培养验证。Aβ 吞噬阴性及短时扰动不能推出治疗益处。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/)
+6. **高龄人群分子参照能否真正校准？** 比较选择健康老人的低病理样式与一般高龄人群的实测分布，核查共病、采样年代、蛋白测定与样本保存；同一人配对独立 PET/CSF 和纵向认知结局才能拆解低病理负荷和功能韧性。CHMS 高龄曲线外推不充当确诊界值。[Cooper 表 1](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.72044) · [数据访问边界](datasets-and-gaps.md)

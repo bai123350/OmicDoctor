@@ -1,6 +1,6 @@
 # 阿尔茨海默病重大论文时间线
 
-从 1907 年病例发表到 2026 年的新研究，现选录 40 个研究节点。每个节点写明研究设计、发现及证据边界。近 30 年研究可继续查逐年索引。本页不是系统综述，不声称收全。年份按正式论文年份或历史事件标注，部分网络先刊另注；同年排列不代表因果。核对日期：2026-12-30。
+从 1907 年病例发表到 2026 年的新研究，现选录 41 个研究节点。每个节点写明研究设计、发现及证据边界。近 30 年研究可继续查逐年索引。本页不是系统综述，不声称收全。年份按正式论文年份或历史事件标注，部分网络先刊另注；同年排列不代表因果。核对日期：2027-01-02。
 
 [完整疾病正文](complete-guide.md) · [1997–2026 逐年证据索引](research-map-1997-2026.md) · [标志物论文专章](biomarker-research.md) · [多组学论文专章](omics-research.md)
 
@@ -527,6 +527,18 @@
 **证据边界：** 三种 ROSMAP 数据供体交集未核，Visium 不是单细胞；Aβ 吞噬未见差异，不是人体干预疗效。
 
 [PubMed · PMID 43151224](https://pubmed.ncbi.nlm.nih.gov/43151224/) · [PMC 正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13841537/) · [Zenodo](https://doi.org/10.5281/zenodo.22967143) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1016%2Fj.isci.2026.118291) · [专章详解](omics-research.md)
+
+<a name="paper-43133761"></a>
+
+### 2026｜高龄认知良好者的血浆标志物分布
+
+标志物与诊断 · Cooper 等
+
+**研究与发现：** 480 位≥80 岁经筛选的认知良好者中，Aβ42/40 超过参考第95百分位 108 人，p-tau181 低于参考第3百分位 124 人；期刊标明 2026-12-03 首次发表。
+
+**证据边界：** CHMS 的实测参考样本年龄为 3–79 岁，80–105 岁是统计外推；两项比例不是联合阳性率、临床界值或 AD 病理确证。
+
+[PubMed · PMID 43133761](https://pubmed.ncbi.nlm.nih.gov/43133761/) · [期刊原文 · DOI](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/alz.72044) · [Google Scholar 检索](https://scholar.google.com/scholar?q=10.1002%2Falz.72044) · [专章详解](biomarker-research.md)
 
 ## 论文数据库
 
