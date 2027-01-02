@@ -4,6 +4,14 @@
 
 ## 疾病专题
 
+### 1 月 2 日新增专题
+
+- [外阴癌（原发外阴鳞状细胞癌为主）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/vulvar-cancer/README.md)
+- [卵巢性索间质恶性肿瘤（成人型颗粒细胞瘤为主）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-sex-cord-stromal-tumors/README.md)
+- [儿童急性淋巴细胞白血病（前体B-ALL为主）](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/childhood-acute-lymphoblastic-leukemia/README.md)
+- [成人 HIV 感染与艾滋病](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adult-hiv-infection/README.md)
+- [成人社区获得性肺炎](https://github.com/bai123350/OmicDoctor/blob/evidence/common-disease-foundation/docs/adult-community-acquired-pneumonia/README.md)
+
 ### 1 月 1 日新增专题
 
 - [卵巢恶性生殖细胞肿瘤](https://github.com/bai123350/OmicDoctor/blob/evidence/oncology-foundation/docs/ovarian-germ-cell-tumors/README.md)
